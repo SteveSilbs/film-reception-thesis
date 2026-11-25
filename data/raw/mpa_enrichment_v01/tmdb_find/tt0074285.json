@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074285?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zwJFfKQdfiptK2GY6N8GkZFrAxJ.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 7340,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Carrie",
+        "overview": "Withdrawn and sensitive teenager Carrie White faces bullying from her classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn.",
+        "popularity": 10.4536,
+        "poster_path": "/bJJ3xK4pMnfao0wfzySfC47dp8G.jpg",
+        "release_date": "1976-11-03",
+        "softcore": false,
+        "title": "Carrie",
+        "video": false,
+        "vote_average": 7.34,
+        "vote_count": 4420
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:52.780184+00:00",
+  "source": "TMDb"
+}

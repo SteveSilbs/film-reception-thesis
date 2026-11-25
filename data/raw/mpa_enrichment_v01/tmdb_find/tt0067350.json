@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067350?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bfJOITZlFbxwHtgZPHa6x8z4Q4y.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 27459,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Murders",
+        "overview": "A young nihilistic New Yorker copes with pervasive urban violence, obscene phone calls, rusty water pipes, electrical blackouts, paranoia, and ethnic-racial conflict during a typical summer of the 1970s.",
+        "popularity": 1.4301,
+        "poster_path": "/i2QOxh6pwgy1MUF4bBYDVdPwbWa.jpg",
+        "release_date": "1971-02-09",
+        "softcore": false,
+        "title": "Little Murders",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 76
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:45.281873+00:00",
+  "source": "TMDb"
+}

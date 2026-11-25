@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4226388?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dGEBDMw3FaUmVGLn4vpjdgoTunk.jpg",
+        "genre_ids": [
+          80,
+          53,
+          10749
+        ],
+        "id": 320007,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Victoria",
+        "overview": "A young Spanish woman who has newly moved to Berlin finds her flirtation with a local guy turn potentially deadly as their night out with his friends reveals a dangerous secret.",
+        "popularity": 4.598,
+        "poster_path": "/9P8QgfoMcFX7vp2Gj2cYFecHVRZ.jpg",
+        "release_date": "2015-06-11",
+        "softcore": false,
+        "title": "Victoria",
+        "video": false,
+        "vote_average": 7.578,
+        "vote_count": 1402
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:23.469578+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0163978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f7sQHmdZdPHaRVt3428XmdoZ8Hs.jpg",
+        "genre_ids": [
+          18,
+          12,
+          10749,
+          53
+        ],
+        "id": 1907,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beach",
+        "overview": "Twenty-something Richard travels to Thailand and finds himself in possession of a strange map. Rumours state that it leads to a solitary beach paradise, a tropical bliss - excited and intrigued, he sets out to find it.",
+        "popularity": 7.3805,
+        "poster_path": "/4y7LxD8TSi6AtsM2xSYqUm1gu7u.jpg",
+        "release_date": "2000-02-03",
+        "softcore": false,
+        "title": "The Beach",
+        "video": false,
+        "vote_average": 6.485,
+        "vote_count": 4816
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:48.195342+00:00",
+  "source": "TMDb"
+}

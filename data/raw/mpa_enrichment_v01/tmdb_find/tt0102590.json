@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102590?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6Nir2XRqtFM68bxTm3s6wolmERN.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 39233,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Once Around",
+        "overview": "A struggling woman finds unexpected love with a charismatic older salesman at a real estate seminar. Their passionate relationship clashes with the values of her family, particularly her father.",
+        "popularity": 1.7474,
+        "poster_path": "/A8uBNt0C5hpj1N1UqAUAqHexT3A.jpg",
+        "release_date": "1991-01-18",
+        "softcore": false,
+        "title": "Once Around",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:31.786175+00:00",
+  "source": "TMDb"
+}

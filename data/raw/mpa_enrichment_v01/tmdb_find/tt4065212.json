@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4065212?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7xcvW5BL7WttEAPNTYYc6P7oy2o.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 398891,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Bakery in Brooklyn",
+        "overview": "Brooklyn, New York. After the sudden death of their aunt Isabelle, Vivien and Chloe inherit her historic bakery. Vivien wants to keep up the tradition; Chloe feels that the business needs to be modernized. But when notified that they are about to be evicted, the two do not hesitate to work together to preserve the family legacy.",
+        "popularity": 3.1175,
+        "poster_path": "/JMQhYg65RQkpZhjeL4tPJVhIQ.jpg",
+        "release_date": "2016-06-30",
+        "softcore": false,
+        "title": "Bakery in Brooklyn",
+        "video": false,
+        "vote_average": 5.197,
+        "vote_count": 155
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:36.863864+00:00",
+  "source": "TMDb"
+}

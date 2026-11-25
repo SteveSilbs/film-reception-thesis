@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10192704?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AlzJOphmgvdy4vB65CINfXsAiH8.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 802803,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My True Fairytale",
+        "overview": "Angie Goodwin, 17, along with her best friends, Sarah and Andre, go through a horrific car crash. While her friends miraculously survive, Angie disappears. She decides to fulfill her childhood fantasy & embarks on a mysterious journey.",
+        "popularity": 0.814,
+        "poster_path": "/7NJwotRrsebLJpiSaUHxbraSzYk.jpg",
+        "release_date": "2021-04-09",
+        "softcore": false,
+        "title": "My True Fairytale",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:17.464591+00:00",
+  "source": "TMDb"
+}

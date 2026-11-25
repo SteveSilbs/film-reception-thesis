@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111488?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A9oxp0W1fpI4beE3LECEmzlNnq4.jpg",
+        "genre_ids": [
+          18,
+          28,
+          53
+        ],
+        "id": 41590,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trial by Jury",
+        "overview": "Valerie is a juror in the trial of a mob boss. When her young son's life is threatened, she has no option other than to see that justice isn't done.",
+        "popularity": 1.8555,
+        "poster_path": "/uYVGv35bMH7MybbfvWHEC9xQDMY.jpg",
+        "release_date": "1994-09-09",
+        "softcore": false,
+        "title": "Trial by Jury",
+        "video": false,
+        "vote_average": 5.389,
+        "vote_count": 54
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:39.545939+00:00",
+  "source": "TMDb"
+}

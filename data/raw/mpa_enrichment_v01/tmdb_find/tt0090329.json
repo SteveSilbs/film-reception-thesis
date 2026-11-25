@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090329?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aDn3wL0ObbA5TCn5ZLri9xI2kUZ.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 9281,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Witness",
+        "overview": "While protecting an Amish boy—the sole witness to a brutal murder—and his mother, a detective is forced to seek refuge within their community when his own life comes under threat.",
+        "popularity": 6.0447,
+        "poster_path": "/kOymD1rChAMykmDVEzJpIh4OYS7.jpg",
+        "release_date": "1985-02-08",
+        "softcore": false,
+        "title": "Witness",
+        "video": false,
+        "vote_average": 7.09,
+        "vote_count": 1955
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:33.731839+00:00",
+  "source": "TMDb"
+}

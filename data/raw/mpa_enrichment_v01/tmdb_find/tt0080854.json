@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080854?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w8Q6gVbraBR2beooA0xTKF9ru9w.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 190173,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heart Beat",
+        "overview": "An exploration of the relationship between Beat Generation writers Jack Kerouac and Neal Cassady, and Cassady's wife, Carolyn.",
+        "popularity": 1.5562,
+        "poster_path": "/1UpksjhMB9f1XWQZOvKF5cNtNrn.jpg",
+        "release_date": "1980-04-25",
+        "softcore": false,
+        "title": "Heart Beat",
+        "video": false,
+        "vote_average": 5.591,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:57.908112+00:00",
+  "source": "TMDb"
+}

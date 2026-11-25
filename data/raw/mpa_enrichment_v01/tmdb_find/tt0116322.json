@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116322?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/750Uayj0Bww4QfqMUJCymW3EJkC.jpg",
+        "genre_ids": [
+          12,
+          10751
+        ],
+        "id": 36355,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flipper",
+        "overview": "Sandy Ricks is sent by his mom to Coral Key, a rustic island in the Florida keys, to spend the summer with his uncle Porter Ricks. Sandy dislikes everything about his new environment until a new friend comes into his life, a dolphin named Flipper, that brings uncle and nephew together and leads Sandy on the summer adventure of a lifetime.",
+        "popularity": 2.5151,
+        "poster_path": "/c3KEzecZ5oE6CpSrWX6wCLrBJbf.jpg",
+        "release_date": "1996-05-17",
+        "softcore": false,
+        "title": "Flipper",
+        "video": false,
+        "vote_average": 5.559,
+        "vote_count": 362
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:03.630045+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8647310?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vLI1uQuvk3lUnTWER0bJ9RSRnKM.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 547012,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buffaloed",
+        "overview": "Set in the underworld of debt-collecting, homegrown hustler Peg Dahl will do anything to escape Buffalo, NY.",
+        "popularity": 4.1767,
+        "poster_path": "/7ecianrsS9xYzqoAtVIW8tMcbIX.jpg",
+        "release_date": "2020-02-14",
+        "softcore": false,
+        "title": "Buffaloed",
+        "video": false,
+        "vote_average": 6.598,
+        "vote_count": 291
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:17.061609+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102798?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kuLk79GQq8WQb8fZxc6MtvIhPaC.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 8367,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Robin Hood: Prince of Thieves",
+        "overview": "Nobleman crusader Robin of Locksley breaks out of a Jerusalem prison with the help of Moorish fellow prisoner Azeem and travels back home to England. But upon arrival he discovers his dead father in the ruins of his family estate, killed by the vicious sheriff of Nottingham, Robin and Azeem join forces with outlaws Little John and Will Scarlett to save the kingdom from the sheriff's villainy.",
+        "popularity": 9.3439,
+        "poster_path": "/hbRnWUNJkKKVN5mkcuC5ooqjE4e.jpg",
+        "release_date": "1991-06-14",
+        "softcore": false,
+        "title": "Robin Hood: Prince of Thieves",
+        "video": false,
+        "vote_average": 6.853,
+        "vote_count": 3691
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:44.031278+00:00",
+  "source": "TMDb"
+}

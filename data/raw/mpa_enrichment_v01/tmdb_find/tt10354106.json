@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10354106?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tOfJuyfEbUMSSyBK24CAehphKwD.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          80
+        ],
+        "id": 603204,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Stars at Noon",
+        "overview": "In present-day Nicaragua, a headstrong American journalist and a mysterious English businessman strike up a romance as they become embroiled in a dangerous labyrinth of lies and conspiracies and are forced to try and escape the country.",
+        "popularity": 3.3578,
+        "poster_path": "/viR50oQCs8ObciADFGWHUyChexZ.jpg",
+        "release_date": "2022-10-14",
+        "softcore": false,
+        "title": "Stars at Noon",
+        "video": false,
+        "vote_average": 5.824,
+        "vote_count": 146
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:50.539483+00:00",
+  "source": "TMDb"
+}

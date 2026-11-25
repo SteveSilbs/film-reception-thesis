@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4680980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aXBcJsY4amhsT0UxIjLiVqFbSuM.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 340584,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lavender",
+        "overview": "A photographer struggling with memory loss discovers her pictures may indicate something sinister is hitting close to home.",
+        "popularity": 2.5367,
+        "poster_path": "/tAPvkv0XTeLFqlvMgtlFB8mqk3L.jpg",
+        "release_date": "2016-11-04",
+        "softcore": false,
+        "title": "Lavender",
+        "video": false,
+        "vote_average": 5.64,
+        "vote_count": 361
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:12.423930+00:00",
+  "source": "TMDb"
+}

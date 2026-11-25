@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100666?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2z2A7LHAMF8t3ZfZoODfWQw2IgF.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          878
+        ],
+        "id": 34086,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spaced Invaders",
+        "overview": "A crew of Martians overhears a radio broadcast of Orson Welles' \"War of the Worlds\" coming from Earth, and, thinking the Martian fleet is attacking Earth, they land their broken-down ship in a backwater mid-American town. As luck would have it, they land on Halloween and get mistaken for trick-or-treaters. Comedy ensues as the Martians try to get taken seriously.",
+        "popularity": 2.6774,
+        "poster_path": "/vchyoV7mnaUd46meVO81yolXH2D.jpg",
+        "release_date": "1990-04-27",
+        "softcore": false,
+        "title": "Spaced Invaders",
+        "video": false,
+        "vote_average": 4.759,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:18.959806+00:00",
+  "source": "TMDb"
+}

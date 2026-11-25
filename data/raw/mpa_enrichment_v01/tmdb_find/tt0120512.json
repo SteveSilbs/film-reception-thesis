@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pQqDcWx07WDzDS0mRCfQ3XgffP.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751
+        ],
+        "id": 38225,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wild America",
+        "overview": "Three brothers - Marshall, Marty and Mark dream of becoming naturalists and portraying animal life of America. One summer their dream comes true, they travel through America, filming alligators, bears and moose.",
+        "popularity": 2.6313,
+        "poster_path": "/m9VIy9qtq49EDwgYFg07ganUYg.jpg",
+        "release_date": "1997-07-02",
+        "softcore": false,
+        "title": "Wild America",
+        "video": false,
+        "vote_average": 6.131,
+        "vote_count": 111
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:12.965240+00:00",
+  "source": "TMDb"
+}

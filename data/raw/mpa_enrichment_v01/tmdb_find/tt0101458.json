@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101458?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wF08MKJWgBIJqmTQXSWwXbQe0OU.jpg",
+        "genre_ids": [
+          18,
+          878,
+          12
+        ],
+        "id": 10341,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Bis ans Ende der Welt",
+        "overview": "In 1999, a woman's life is forever changed after she survives a car crash with two bank robbers, who enlist her help to take the money to a drop in Paris. On the way, she runs into another fugitive from the law — an American doctor on the run from the CIA. They want to confiscate his father's invention – a device which allows anyone to record their dreams and visions.",
+        "popularity": 2.8421,
+        "poster_path": "/sDpYWgYkBlrVnpySXQNsxVvDAAG.jpg",
+        "release_date": "1991-09-12",
+        "softcore": false,
+        "title": "Until the End of the World",
+        "video": false,
+        "vote_average": 6.695,
+        "vote_count": 251
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:39.716765+00:00",
+  "source": "TMDb"
+}

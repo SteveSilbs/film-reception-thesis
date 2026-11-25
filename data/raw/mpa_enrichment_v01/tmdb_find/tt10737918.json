@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10737918?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bW2R6PejAFk6FVCyLmTsgn8ETqZ.jpg",
+        "genre_ids": [
+          28,
+          878
+        ],
+        "id": 634429,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "シン・ウルトラマン",
+        "overview": "The Japanese government sets up a special task force to fight the giant creatures suddenly appearing across the country. Soon, the squad unexpectedly meets a giant silver humanoid who starts appearing every time a space monster attacks!",
+        "popularity": 4.3035,
+        "poster_path": "/8e4WjXrOY7WH94jlhBeoYCYUVwj.jpg",
+        "release_date": "2022-05-13",
+        "softcore": false,
+        "title": "Shin Ultraman",
+        "video": false,
+        "vote_average": 7.471,
+        "vote_count": 256
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:42.660099+00:00",
+  "source": "TMDb"
+}

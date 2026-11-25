@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094056?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7C2nS9ieQdtjcGQ5F5O00EbJjpA.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 60631,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Street Smart",
+        "overview": "A New York journalist lies when his fake story about a pimp describes a real pimp up for murder.",
+        "popularity": 2.7065,
+        "poster_path": "/7aPwpPjrEozWWBr4fZEwmFeTEh5.jpg",
+        "release_date": "1987-03-20",
+        "softcore": false,
+        "title": "Street Smart",
+        "video": false,
+        "vote_average": 5.934,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:51.466099+00:00",
+  "source": "TMDb"
+}

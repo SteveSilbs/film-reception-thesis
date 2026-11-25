@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085891?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z3SBKjtZ5lSqMAU78e66ueBAtPq.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 69928,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Man Who Loved Women",
+        "overview": "A womanizing sculptor seeks help from a psychiatrist to cure him of his obsession with women.",
+        "popularity": 1.593,
+        "poster_path": "/uO8atMbKAAbagLtAKhgjnsJqA0O.jpg",
+        "release_date": "1983-12-18",
+        "softcore": false,
+        "title": "The Man Who Loved Women",
+        "video": false,
+        "vote_average": 4.88,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:20.590069+00:00",
+  "source": "TMDb"
+}

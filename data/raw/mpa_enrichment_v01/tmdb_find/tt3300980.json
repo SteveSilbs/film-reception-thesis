@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3300980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u8IIXvpP12Njywuays2yP5v5mwP.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 435577,
+        "media_type": "movie",
+        "original_language": "no",
+        "original_title": "Den 12. mann",
+        "overview": "After a failed anti-Nazi sabotage mission leaves his eleven comrades dead, a Norwegian resistance fighter finds himself fleeing the Gestapo through the snowbound reaches of Scandinavia.",
+        "popularity": 7.2926,
+        "poster_path": "/dxZ8iGf5jQoLcNqBJL6uzNTivp.jpg",
+        "release_date": "2017-12-25",
+        "softcore": false,
+        "title": "The 12th Man",
+        "video": false,
+        "vote_average": 7.123,
+        "vote_count": 634
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:29.279286+00:00",
+  "source": "TMDb"
+}

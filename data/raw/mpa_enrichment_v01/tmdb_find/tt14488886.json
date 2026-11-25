@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14488886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qKrXTaq0VMw3gJKb8nd6M0r6S6K.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 820559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Paper & Glue",
+        "overview": "A documentary following JR's artwork giving a global voice to everyday people.",
+        "popularity": 2.4111,
+        "poster_path": "/k6xttPSwxO2oCXLZH0eFa4aLvyr.jpg",
+        "release_date": "2021-11-12",
+        "softcore": false,
+        "title": "Paper & Glue",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:48.129448+00:00",
+  "source": "TMDb"
+}

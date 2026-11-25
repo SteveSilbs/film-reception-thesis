@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097351?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 2323,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Field of Dreams",
+        "overview": "Ray Kinsella is an Iowa farmer who hears a mysterious voice telling him to turn his cornfield into a baseball diamond. He does, but the voice's directions don't stop -- even after the spirits of deceased ballplayers turn up to play.",
+        "popularity": 5.6198,
+        "poster_path": "/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
+        "release_date": "1989-04-21",
+        "softcore": false,
+        "title": "Field of Dreams",
+        "video": false,
+        "vote_average": 7.119,
+        "vote_count": 1751
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:41.143523+00:00",
+  "source": "TMDb"
+}

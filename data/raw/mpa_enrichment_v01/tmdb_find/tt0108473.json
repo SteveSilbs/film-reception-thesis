@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108473?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ker1eyGYk5eIIPiveZYGHaW9aZ5.jpg",
+        "genre_ids": [
+          53,
+          18,
+          9648,
+          27
+        ],
+        "id": 1644,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Vanishing",
+        "overview": "The boyfriend of an abducted woman never gives up the search as the abductor looks on.",
+        "popularity": 5.5831,
+        "poster_path": "/tlFUthtOMlRYDpRzYDBtyrNJJUU.jpg",
+        "release_date": "1993-02-05",
+        "softcore": false,
+        "title": "The Vanishing",
+        "video": false,
+        "vote_average": 6.17,
+        "vote_count": 583
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:34.206495+00:00",
+  "source": "TMDb"
+}

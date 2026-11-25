@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11908982?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4wVUvEljeoClD7oCI5iSv3dnprW.jpg",
+        "genre_ids": [
+          27,
+          53,
+          14
+        ],
+        "id": 786110,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jakob's Wife",
+        "overview": "After a chance encounter with \"The Master\", Anne discovers bite marks on her neck, a new sense of power, and an appetite to live bigger and bolder than ever.",
+        "popularity": 1.8546,
+        "poster_path": "/hsOSdY9ALwBLP41c6tAF5UXkpc0.jpg",
+        "release_date": "2021-04-16",
+        "softcore": false,
+        "title": "Jakob's Wife",
+        "video": false,
+        "vote_average": 5.767,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:22.296796+00:00",
+  "source": "TMDb"
+}

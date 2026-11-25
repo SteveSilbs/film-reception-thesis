@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1612246?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bVjilgs8P6joaQtun3D3YSUxl2Y.jpg",
+        "genre_ids": [
+          99,
+          35
+        ],
+        "id": 85593,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bag It",
+        "overview": "An average guy makes a resolution to stop using plastic bags at the grocery store. Little does he know that this simple decision will change his life completely. He comes to the conclusion that our consumptive use of plastic has finally caught up to us, and looks at what we can do about it. Today. Right now.",
+        "popularity": 1.5931,
+        "poster_path": "/nuGnoORLb9gtkggWSULKwMNzN0v.jpg",
+        "release_date": "2011-09-01",
+        "softcore": false,
+        "title": "Bag It",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:18.063567+00:00",
+  "source": "TMDb"
+}

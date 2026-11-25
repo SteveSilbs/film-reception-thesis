@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4120210?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bBl5kEyRs4YKAIn3lFa95hyhA1e.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 337107,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Valley of Love",
+        "overview": "A story of two famous actors who used to be a couple. They reunite after the son's death and receive a letter asking them to visit five places at Death Valley, which will make the son reappear.",
+        "popularity": 2.7385,
+        "poster_path": "/vQwKE2Y3mE8G6nNqqQnVnkuG90z.jpg",
+        "release_date": "2015-06-17",
+        "softcore": false,
+        "title": "Valley of Love",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 94
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:59.405285+00:00",
+  "source": "TMDb"
+}

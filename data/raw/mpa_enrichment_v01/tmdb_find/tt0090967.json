@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090967?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8kVPLOzuZ1G9EBYxcOrzaHbxCeC.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 1554,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Down by Law",
+        "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans.",
+        "popularity": 3.2908,
+        "poster_path": "/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg",
+        "release_date": "1986-09-20",
+        "softcore": false,
+        "title": "Down by Law",
+        "video": false,
+        "vote_average": 7.353,
+        "vote_count": 872
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:55.950087+00:00",
+  "source": "TMDb"
+}

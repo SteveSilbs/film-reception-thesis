@@ -1,0 +1,66 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/716156/release_dates",
+  "response": {
+    "id": 716156,
+    "results": [
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "GNT",
+            "release_date": "2022-07-11T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "12A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2021-06-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "{\"folded_name\"=>\"English\", \"english_name\"=>\"English\", \"iso_639_1\"=>\"en\", \"native_name\"=>\"English\"}",
+            "note": "2020 Frameline44 Pride Showcase",
+            "release_date": "2020-06-27T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2021-05-28T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2021-06-01T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:48.264424+00:00",
+  "source": "TMDb"
+}

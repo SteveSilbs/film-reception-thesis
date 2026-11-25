@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110722?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6bXAJ2pMeFaIs6YuajYlAgBf8m8.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 33633,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Oleanna",
+        "overview": "Carol, a college student, comes to John's office, her professor, to discuss the grade she has received for one of her papers.",
+        "popularity": 1.1627,
+        "poster_path": "/8WqNryGHUxtVqvQK7JZYy2jnpxA.jpg",
+        "release_date": "1994-11-04",
+        "softcore": false,
+        "title": "Oleanna",
+        "video": false,
+        "vote_average": 6.148,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:05.343428+00:00",
+  "source": "TMDb"
+}

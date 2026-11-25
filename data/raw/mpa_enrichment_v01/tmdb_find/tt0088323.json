@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088323?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rKmOe5pb5a6P1HmQAzpRw20gORp.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10751
+        ],
+        "id": 34584,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Die unendliche Geschichte",
+        "overview": "While hiding from bullies in his school's attic, a young boy discovers the extraordinary land of Fantasia, through a magical book called The Neverending Story. The book tells the tale of Atreyu, a young warrior who, with the help of a luck dragon named Falkor, must save Fantasia from the destruction of The Nothing.",
+        "popularity": 9.3836,
+        "poster_path": "/ddYCa91iDXfJCxaqSYzwi2fjfnl.jpg",
+        "release_date": "1984-04-06",
+        "softcore": false,
+        "title": "The NeverEnding Story",
+        "video": false,
+        "vote_average": 7.225,
+        "vote_count": 4496
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:00.957418+00:00",
+  "source": "TMDb"
+}

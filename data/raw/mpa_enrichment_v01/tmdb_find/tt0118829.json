@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118829?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lKdpaG0G9kXU1wXcZm21FLiyTTQ.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          10402
+        ],
+        "id": 24662,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cats Don't Dance",
+        "overview": "An ambitious singing and dancing cat in 1939 Hollywood overcomes several obstacles to fulfill his dream of becoming a movie star.",
+        "popularity": 4.3657,
+        "poster_path": "/6CrgfB0dNUsanaMWHTv0Y6AFeNd.jpg",
+        "release_date": "1997-03-26",
+        "softcore": false,
+        "title": "Cats Don't Dance",
+        "video": false,
+        "vote_average": 7.204,
+        "vote_count": 208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:40.098870+00:00",
+  "source": "TMDb"
+}

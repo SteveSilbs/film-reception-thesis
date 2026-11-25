@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/41973/release_dates",
+  "response": {
+    "id": 41973,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Los Angeles, California",
+            "release_date": "1988-10-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:46.958142+00:00",
+  "source": "TMDb"
+}

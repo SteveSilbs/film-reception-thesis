@@ -1,0 +1,59 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5275892?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a9jBEm8wb4XJIvAdFJlAVgVxbB5.jpg",
+        "genre_ids": [
+          99,
+          80,
+          36
+        ],
+        "id": 377462,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "O.J.: Made in America",
+        "overview": "A chronicle of the rise and fall of O.J. Simpson, whose high-profile murder trial exposed the extent of American racial tensions, revealing a fractured and divided nation.",
+        "popularity": 3.427,
+        "poster_path": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+        "release_date": "2016-05-20",
+        "softcore": false,
+        "title": "O.J.: Made in America",
+        "video": false,
+        "vote_average": 8.403,
+        "vote_count": 268
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i3NhOOReEd1cxlIetYvAlCnfvRO.jpg",
+        "first_air_date": "2016-06-11",
+        "genre_ids": [
+          99
+        ],
+        "id": 66738,
+        "media_type": "tv",
+        "name": "O.J.: Made in America",
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "O.J.: Made in America",
+        "overview": "The rise and fall of American football star, O.J. Simpson, from his days growing up in Los Angeles to his murder trial that polarized the country.",
+        "popularity": 6.4138,
+        "poster_path": "/fZ17ZtCsfKGKqkt835IVtRWGUt.jpg",
+        "softcore": false,
+        "vote_average": 8.061,
+        "vote_count": 57
+      }
+    ],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:06.249504+00:00",
+  "source": "TMDb"
+}

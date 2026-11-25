@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5131960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4y3xeguRWZrmFefqkjBFf4AeNZc.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 391581,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Off the Rails",
+        "overview": "The remarkable true story of Darius McCollum, a man with Asperger's syndrome whose overwhelming love of transit has landed him in jail 32 times for the criminal impersonation of NYC subway drivers, conductors, token booth clerks, and track repairmen.",
+        "popularity": 0.9559,
+        "poster_path": "/2pHe0e40BLdQs8IV7yZPCnMelxh.jpg",
+        "release_date": "2016-11-04",
+        "softcore": false,
+        "title": "Off the Rails",
+        "video": false,
+        "vote_average": 6.923,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:31.681897+00:00",
+  "source": "TMDb"
+}

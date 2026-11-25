@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113613?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3yLMuH0Xp5gp7Wls3LfcVn6lVU9.jpg",
+        "genre_ids": [
+          35,
+          53,
+          80,
+          18
+        ],
+        "id": 12520,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Supper",
+        "overview": "A group of idealistic but frustrated liberals succumb to the temptation of murdering right-wing pundits for their political beliefs.",
+        "popularity": 2.6619,
+        "poster_path": "/oIgPiiM0qD1mCo1SYG3Sd0vmKTa.jpg",
+        "release_date": "1995-09-08",
+        "softcore": false,
+        "title": "The Last Supper",
+        "video": false,
+        "vote_average": 6.523,
+        "vote_count": 303
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:08.228502+00:00",
+  "source": "TMDb"
+}

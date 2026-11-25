@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117001?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/co5cMl79r2Ech7jCsjdVg8dBDsw.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 244007,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mary Jane's Not a Virgin Anymore",
+        "overview": "A high schooler from suburbia gets in touch with her sexuality while working at a dingy movie theater in the city.",
+        "popularity": 1.0387,
+        "poster_path": "/jPxE2DiwFWQMN6EsEYFDD7TO26.jpg",
+        "release_date": "1998-03-22",
+        "softcore": false,
+        "title": "Mary Jane's Not a Virgin Anymore",
+        "video": false,
+        "vote_average": 7.227,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:56.366317+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067483?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1WU0h2ivjKXOlRke4DtGGn0CBKA.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          36
+        ],
+        "id": 38646,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nicholas and Alexandra",
+        "overview": "Tsar Nicholas II, the inept last monarch of Russia, insensitive to the needs of his people, is overthrown and exiled to Siberia with his family.",
+        "popularity": 2.8211,
+        "poster_path": "/66JQ2dtAQNjyVIppBqBDk7MAGKv.jpg",
+        "release_date": "1971-11-29",
+        "softcore": false,
+        "title": "Nicholas and Alexandra",
+        "video": false,
+        "vote_average": 6.944,
+        "vote_count": 81
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:51.246888+00:00",
+  "source": "TMDb"
+}

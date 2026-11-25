@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0133122?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9GXU40cPceT5L4AgQs4cl0yjA8l.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          878
+        ],
+        "id": 21430,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "New Rose Hotel",
+        "overview": "A corporate raider and his henchman use a chanteuse to lure a scientific genius away from his employer and family.",
+        "popularity": 2.6724,
+        "poster_path": "/pMk6iJSmbt5uovZ1LEhhBZdR5cz.jpg",
+        "release_date": "1999-03-19",
+        "softcore": false,
+        "title": "New Rose Hotel",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 156
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:24.643783+00:00",
+  "source": "TMDb"
+}

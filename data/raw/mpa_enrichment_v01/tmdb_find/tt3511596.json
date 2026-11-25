@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3511596?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lM2KRVmNgKaCwBdIuQcHIt8Z7NE.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 325173,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Close Range",
+        "overview": "A rogue soldier turned outlaw is thrust into a relentless fight with a corrupt sheriff, his obedient deputies, and a dangerous drug cartel in order to protect his sister and her young daughter.",
+        "popularity": 3.1806,
+        "poster_path": "/pzE3dfnmiNqjqLygS4HbMADFKa8.jpg",
+        "release_date": "2015-11-19",
+        "softcore": false,
+        "title": "Close Range",
+        "video": false,
+        "vote_average": 6.496,
+        "vote_count": 340
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:18.480307+00:00",
+  "source": "TMDb"
+}

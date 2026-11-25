@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066740?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sVCJjlVfoslaUQ19aU4XMgB2yVB.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 17965,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Abominable Dr. Phibes",
+        "overview": "After a team of surgeons botches his beloved wife's operation, the distraught Dr. Phibes unleashes a score of Old-Testament atrocities on his enemies.",
+        "popularity": 3.6638,
+        "poster_path": "/4853HMKlJl1RozE6OyHBKQemCE0.jpg",
+        "release_date": "1971-04-01",
+        "softcore": false,
+        "title": "The Abominable Dr. Phibes",
+        "video": false,
+        "vote_average": 6.957,
+        "vote_count": 345
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:24.344710+00:00",
+  "source": "TMDb"
+}

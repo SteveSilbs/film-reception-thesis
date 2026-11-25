@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084917?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/danXDS9yif7sG1giWcsgOEgTehX.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 11307,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The World According to Garp",
+        "overview": "A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.",
+        "popularity": 2.9775,
+        "poster_path": "/9ItRFdSCb7Sz3AC9LRxAzbH73kG.jpg",
+        "release_date": "1982-07-23",
+        "softcore": false,
+        "title": "The World According to Garp",
+        "video": false,
+        "vote_average": 6.672,
+        "vote_count": 398
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:45.974024+00:00",
+  "source": "TMDb"
+}

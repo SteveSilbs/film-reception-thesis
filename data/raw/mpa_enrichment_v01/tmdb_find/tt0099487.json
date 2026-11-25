@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099487?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+        "genre_ids": [
+          14,
+          18,
+          10749
+        ],
+        "id": 162,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Edward Scissorhands",
+        "overview": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+        "popularity": 15.7953,
+        "poster_path": "/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg",
+        "release_date": "1990-12-07",
+        "softcore": false,
+        "title": "Edward Scissorhands",
+        "video": false,
+        "vote_average": 7.721,
+        "vote_count": 14030
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:27.260349+00:00",
+  "source": "TMDb"
+}

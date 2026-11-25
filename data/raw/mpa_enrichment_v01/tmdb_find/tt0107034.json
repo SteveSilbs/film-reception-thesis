@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107034?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bBE2NdAjrbeRbTrcATvdaf1NeXp.jpg",
+        "genre_ids": [
+          18,
+          53,
+          27
+        ],
+        "id": 9272,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Good Son",
+        "overview": "A young boy stays with his aunt and uncle, and befriends his cousin who's the same age. But his cousin begins showing increasing signs of psychotic behavior.",
+        "popularity": 4.9121,
+        "poster_path": "/6jZ1eef6SCVSMb4o1pSHHq84Nyf.jpg",
+        "release_date": "1993-09-24",
+        "softcore": false,
+        "title": "The Good Son",
+        "video": false,
+        "vote_average": 6.779,
+        "vote_count": 1082
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:17.816320+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4082346?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xvqTPv7qD1tZcUplwwPU84JYDqZ.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 422178,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Uncondemned",
+        "overview": "In 1997, a group of lawyers and activists prosecuted rape as a crime against humanity. This is the story of their fight for the first conviction.",
+        "popularity": 0.7647,
+        "poster_path": "/qF7ft3XYYO6SX7tkDeZ4tGkH6k6.jpg",
+        "release_date": "2016-10-21",
+        "softcore": false,
+        "title": "The Uncondemned",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:45.991507+00:00",
+  "source": "TMDb"
+}

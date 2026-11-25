@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080360?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4iJQItnH2qmV7fZVDGvdE4XyxcO.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 11542,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Altered States",
+        "overview": "A research scientist explores the boundaries and frontiers of human consciousness. Using sensory deprivation and hallucinogenic mixtures from Native American shamans, he explores these altered states of cognizance and finds that memory, time, and reality itself are states of mind.",
+        "popularity": 5.1228,
+        "poster_path": "/fsoaPN5SWYgZ4B7GG9nRNj33so.jpg",
+        "release_date": "1980-12-25",
+        "softcore": false,
+        "title": "Altered States",
+        "video": false,
+        "vote_average": 6.721,
+        "vote_count": 794
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:25.050074+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094226?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i1oWUGVDNBhGBykcCRBlX326udb.jpg",
+        "genre_ids": [
+          80,
+          36,
+          53
+        ],
+        "id": 117,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Untouchables",
+        "overview": "Elliot Ness, an ambitious prohibition agent, is determined to take down Al Capone. In order to achieve this goal, he forms a group given the nickname “The Untouchables”.",
+        "popularity": 13.9241,
+        "poster_path": "/tPq0R4jTO4Ey8ZspFaWK9wGA4Ls.jpg",
+        "release_date": "1987-06-03",
+        "softcore": false,
+        "title": "The Untouchables",
+        "video": false,
+        "vote_average": 7.754,
+        "vote_count": 6319
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:58.326520+00:00",
+  "source": "TMDb"
+}

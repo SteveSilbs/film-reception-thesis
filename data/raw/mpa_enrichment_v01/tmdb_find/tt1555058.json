@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1555058?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6DZ0ZS0X0ucvTdDSLNCVmkDdFew.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 107753,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Collaborator",
+        "overview": "A playwright whose marriage and career are in a free fall has an explosive run-in with his former neighbor, a right-wing ex-con.",
+        "popularity": 1.3802,
+        "poster_path": "/to6PjgILski0i952q5N2epoUaD1.jpg",
+        "release_date": "2011-10-08",
+        "softcore": false,
+        "title": "Collaborator",
+        "video": false,
+        "vote_average": 4.765,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:40.277380+00:00",
+  "source": "TMDb"
+}

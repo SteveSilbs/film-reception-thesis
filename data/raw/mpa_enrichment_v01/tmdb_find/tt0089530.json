@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089530?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 9355,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mad Max Beyond Thunderdome",
+        "overview": "Mad Max becomes a pawn in a decadent oasis of a technological society, and when exiled, becomes the deliverer of a colony of children.",
+        "popularity": 7.2555,
+        "poster_path": "/jJlxcEVVUHnrUeEkQ0077VeHQpb.jpg",
+        "release_date": "1985-06-29",
+        "softcore": false,
+        "title": "Mad Max Beyond Thunderdome",
+        "video": false,
+        "vote_average": 6.219,
+        "vote_count": 3369
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:45.274024+00:00",
+  "source": "TMDb"
+}

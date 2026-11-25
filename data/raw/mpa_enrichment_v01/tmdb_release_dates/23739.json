@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/23739/release_dates",
+  "response": {
+    "id": 23739,
+    "results": [
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1978-07-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "New York City, New York",
+            "release_date": "1979-01-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:35.181433+00:00",
+  "source": "TMDb"
+}

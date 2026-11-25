@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12283036?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9HRuufyaDwTajlFpMKgki9cr2wQ.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 885121,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Room 203",
+        "overview": "Two female roommates were tormented by the vengeful spirits dwelling in their gothic-style, rented apartment, which contains an ornate centerpiece.",
+        "popularity": 1.8755,
+        "poster_path": "/t4M0n5kfToiU9TIf22bccSbNugG.jpg",
+        "release_date": "2022-04-15",
+        "softcore": false,
+        "title": "Room 203",
+        "video": false,
+        "vote_average": 5.34,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:53.836388+00:00",
+  "source": "TMDb"
+}

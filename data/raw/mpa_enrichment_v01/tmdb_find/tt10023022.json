@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10023022?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k0bZfbtwZvMtKazaabeLVGQLhGg.jpg",
+        "genre_ids": [
+          80,
+          28,
+          18
+        ],
+        "id": 689700,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Clean",
+        "overview": "Tormented by a past life, garbage man Clean attempts a life of quiet redemption. But when his good intentions mark him a target of a local crime boss, Clean is forced to reconcile with the violence of his past.",
+        "popularity": 2.98,
+        "poster_path": "/kRpKJstAW7DsoPAEBW2Kk1uD9Q6.jpg",
+        "release_date": "2022-01-28",
+        "softcore": false,
+        "title": "Clean",
+        "video": false,
+        "vote_average": 6.153,
+        "vote_count": 462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:05.289269+00:00",
+  "source": "TMDb"
+}

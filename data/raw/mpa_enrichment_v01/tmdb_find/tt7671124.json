@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7671124?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xZ3pqCvYKOjmq9dUGkUW9trPtHz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 688286,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cuban",
+        "overview": "When a young Afghan immigrant named Mina gets her first job in a nursing home, an unexpected friendship with Luis, a resident with dementia, reignites her love of music and changes her life forever.",
+        "popularity": 2.2443,
+        "poster_path": "/7fPL6fZ864lO2ZzdUoqYkyDWPVw.jpg",
+        "release_date": "2020-07-31",
+        "softcore": false,
+        "title": "The Cuban",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:06.581385+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119592?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/76STV6QPsVnYKX2HSEoTclAHIeQ.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 9770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mad City",
+        "overview": "A misguided museum guard who loses his job and then tries to get it back at gunpoint is thrown into the fierce world of ratings-driven TV gone mad.",
+        "popularity": 3.0423,
+        "poster_path": "/wXb9KGqxyrAHNygRRI1HW1BhcU.jpg",
+        "release_date": "1997-10-10",
+        "softcore": false,
+        "title": "Mad City",
+        "video": false,
+        "vote_average": 6.247,
+        "vote_count": 374
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:58.679898+00:00",
+  "source": "TMDb"
+}

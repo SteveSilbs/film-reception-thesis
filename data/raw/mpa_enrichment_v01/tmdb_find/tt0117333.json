@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117333?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/15JUzyooElSbMXXYl2gnHX62A7X.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          14
+        ],
+        "id": 9294,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Phenomenon",
+        "overview": "An ordinary man sees a bright light descend from the sky, and discovers he now has super-intelligence and telekinesis.",
+        "popularity": 7.2507,
+        "poster_path": "/5eK1HNf0Kl2vDPOeqf1kX4SKxrw.jpg",
+        "release_date": "1996-07-05",
+        "softcore": false,
+        "title": "Phenomenon",
+        "video": false,
+        "vote_average": 6.528,
+        "vote_count": 1413
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:18.076452+00:00",
+  "source": "TMDb"
+}

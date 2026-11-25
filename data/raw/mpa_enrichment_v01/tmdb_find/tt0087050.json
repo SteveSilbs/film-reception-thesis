@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087050?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1IKOtiErR3I4JMgK4LjCFc2DQ0d.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10823,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Children of the Corn",
+        "overview": "A traveling couple end up in an abandoned Nebraska town inhabited by a cult of murderous children who worship a demon that lives in the local cornfields.",
+        "popularity": 5.1236,
+        "poster_path": "/jJTrFHu3rjAgP1lryKGEsC9hqyM.jpg",
+        "release_date": "1984-03-09",
+        "softcore": false,
+        "title": "Children of the Corn",
+        "video": false,
+        "vote_average": 5.73,
+        "vote_count": 1165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:10.654567+00:00",
+  "source": "TMDb"
+}

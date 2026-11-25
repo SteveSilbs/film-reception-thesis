@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt21148018?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lY6RkqchljFAS7MrylH4l1nGXIU.jpg",
+        "genre_ids": [
+          9648,
+          35,
+          53,
+          36
+        ],
+        "id": 1066298,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "满江红",
+        "overview": "During China's Song Dynasty, a mysterious murder occurs at Chancellor Quin Hui's palace after meeting delegates from the neighboring Jin Dynasty. The members become embroiled not just in a murder mystery, but a larger conspiracy concerning the fate of the empire.",
+        "popularity": 2.6769,
+        "poster_path": "/kOoxkXTYTi4OipM5G97gK9jnYIk.jpg",
+        "release_date": "2023-01-22",
+        "softcore": false,
+        "title": "Full River Red",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 185
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:03.609936+00:00",
+  "source": "TMDb"
+}

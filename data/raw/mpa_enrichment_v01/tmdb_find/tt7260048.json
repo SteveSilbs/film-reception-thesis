@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7260048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i82rPPQ662aSbNg2aMC1s2HwESF.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 472805,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Outside In",
+        "overview": "An ex-con struggling to readjust to life in his small town forms an intense bond with his former high-school teacher.",
+        "popularity": 2.0624,
+        "poster_path": "/o8mGEiiEmR7yyoDqk9iSAeokYVZ.jpg",
+        "release_date": "2018-03-30",
+        "softcore": false,
+        "title": "Outside In",
+        "video": false,
+        "vote_average": 6.165,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:19.578417+00:00",
+  "source": "TMDb"
+}

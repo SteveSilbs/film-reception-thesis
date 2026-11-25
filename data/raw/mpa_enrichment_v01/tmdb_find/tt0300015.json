@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0300015?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5fzp2qAtmSdKWPk5YaeZ3WyBDcx.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 17920,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Capture the Castle",
+        "overview": "In 1930s England, 17-year-old Cassandra Mortmain and her eccentric family struggle to survive in a decaying English castle.",
+        "popularity": 1.9115,
+        "poster_path": "/fGV45q9gyysfp9SdoqrrReVxC9a.jpg",
+        "release_date": "2003-05-09",
+        "softcore": false,
+        "title": "I Capture the Castle",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:17.100868+00:00",
+  "source": "TMDb"
+}

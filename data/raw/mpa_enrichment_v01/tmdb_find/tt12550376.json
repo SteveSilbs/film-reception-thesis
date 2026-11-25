@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12550376?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dvHKdXijoN1OEzGcPhd0eRvkfMd.jpg",
+        "genre_ids": [
+          27,
+          53,
+          28,
+          12
+        ],
+        "id": 960258,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shark Bait",
+        "overview": "A group of friends enjoying a weekend steal a couple of jetskis racing them out to sea, ending up in a horrific head-on collision. They struggle to find a way home with a badly injured friend while from the waters below predators lurk.",
+        "popularity": 6.323,
+        "poster_path": "/mVVU9zC8snNHlcqYONY2HOsh9ob.jpg",
+        "release_date": "2022-05-13",
+        "softcore": false,
+        "title": "Shark Bait",
+        "video": false,
+        "vote_average": 5.619,
+        "vote_count": 374
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:20.051096+00:00",
+  "source": "TMDb"
+}

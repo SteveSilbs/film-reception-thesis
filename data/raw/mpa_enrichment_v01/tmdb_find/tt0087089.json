@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087089?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8vroa5RYUxD7Nv7vUGUoxZTyz7P.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 2148,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cotton Club",
+        "overview": "Harlem's legendary Cotton Club becomes a hotbed of passion and violence as the lives and loves of entertainers and gangsters collide.",
+        "popularity": 4.72,
+        "poster_path": "/jgCsLhIRLKlvUy1p1iImCi0nPnX.jpg",
+        "release_date": "1984-12-14",
+        "softcore": false,
+        "title": "The Cotton Club",
+        "video": false,
+        "vote_average": 6.472,
+        "vote_count": 454
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:08:53.385229+00:00",
+  "source": "TMDb"
+}

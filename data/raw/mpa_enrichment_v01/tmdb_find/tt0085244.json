@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085244?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rzaoRlc9xzopMvb464kFmotqsES.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Big Chill",
+        "overview": "Seven old college friends gather for a weekend reunion after the funeral of one of their own.",
+        "popularity": 4.0018,
+        "poster_path": "/rU8kjMEL5Mn0EWm3gOShPHBEZ4l.jpg",
+        "release_date": "1983-09-30",
+        "softcore": false,
+        "title": "The Big Chill",
+        "video": false,
+        "vote_average": 6.826,
+        "vote_count": 666
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:52.417900+00:00",
+  "source": "TMDb"
+}

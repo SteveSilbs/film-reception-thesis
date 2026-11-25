@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087188?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lg8qHPCrn3GUsxXHyMbZAprSDcq.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 5622,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "E la nave va",
+        "overview": "In 1914, a cruise ship sets sail from Naples to spread the ashes of beloved opera singer Edmea Tetua near Erimo, the isle of her birth. During the voyage, the eclectic array of passengers discovers a group of Serbian refugees aboard the vessel. Peace and camaraderie abound until the ship is descended upon by an Austrian flagship. The Serbians are forced to board it, but naturally they resist, igniting a skirmish that ends in destruction.",
+        "popularity": 1.9186,
+        "poster_path": "/kAJEaXgZ5sO0tBaB9By260JZUQg.jpg",
+        "release_date": "1983-10-07",
+        "softcore": false,
+        "title": "And the Ship Sails On",
+        "video": false,
+        "vote_average": 7.172,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:08:59.314342+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1557720?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 80597,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "My Perestroika",
+        "overview": "Tells the story of five people from the last generation of Soviet children who were brought up behind the Iron Curtain. Just coming of age when the USSR collapsed, they witnessed the world of their childhood crumble and change beyond recognition. Through the lives of these former schoolmates, this intimate film reveals how they have adjusted to their post-Soviet reality in today's Moscow.",
+        "popularity": 1.1696,
+        "poster_path": "/zrXkK62RAJwby1Re8j1VFpGyQkn.jpg",
+        "release_date": "2010-01-24",
+        "softcore": false,
+        "title": "My Perestroika",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:43.436342+00:00",
+  "source": "TMDb"
+}

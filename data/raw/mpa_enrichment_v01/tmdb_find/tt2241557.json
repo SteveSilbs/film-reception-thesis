@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2241557?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/usrnVc54jODnJJ8pdBPibthT4nw.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 426615,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shoplifters of the World",
+        "overview": "1987. Denver, Co. One crazy night in the life of four friends reeling from the sudden demise of iconic British band The Smiths, while the local airwaves are hijacked at gunpoint by an impassioned Smiths fan.",
+        "popularity": 2.7674,
+        "poster_path": "/nTPA9Dc5ocNpDP1bAn3XhlKYrsZ.jpg",
+        "release_date": "2021-03-26",
+        "softcore": false,
+        "title": "Shoplifters of the World",
+        "video": false,
+        "vote_average": 5.185,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:14.604302+00:00",
+  "source": "TMDb"
+}

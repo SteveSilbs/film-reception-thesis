@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6246534?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y9wDrq3aGAjtywQ9xSddP3FR00e.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 574950,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Miss Virginia",
+        "overview": "A struggling inner-city mother sacrifices everything to give her son a good education. Unwilling to allow her son to stay in a dangerous school, she launches a movement that could save his future - and that of thousands like him.",
+        "popularity": 1.8216,
+        "poster_path": "/vc6QS4YRYfhtd5C0cS07TxTPwiL.jpg",
+        "release_date": "2019-10-18",
+        "softcore": false,
+        "title": "Miss Virginia",
+        "video": false,
+        "vote_average": 7.75,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:13.982389+00:00",
+  "source": "TMDb"
+}

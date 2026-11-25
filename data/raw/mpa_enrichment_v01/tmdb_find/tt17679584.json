@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt17679584?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uVeWvMvaTy3zj8Z8oOJ04XGYhW6.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 958279,
+        "media_type": "movie",
+        "original_language": "ar",
+        "original_title": "أزرق القفطان",
+        "overview": "A middle-aged tailor and his wife find their relationship challenged by the arrival of a handsome new apprentice.",
+        "popularity": 3.4768,
+        "poster_path": "/a4ipoP8RnMsISuAkzupbZj4mTKI.jpg",
+        "release_date": "2023-02-10",
+        "softcore": false,
+        "title": "The Blue Caftan",
+        "video": false,
+        "vote_average": 7.222,
+        "vote_count": 194
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:48.771926+00:00",
+  "source": "TMDb"
+}

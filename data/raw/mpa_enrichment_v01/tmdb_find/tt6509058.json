@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6509058?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/huj4JSR6tJMuZkS7uho3gMeVfQl.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          53
+        ],
+        "id": 480853,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nancy",
+        "overview": "Nancy becomes increasingly convinced she was kidnapped as a child. When she meets a couple whose daughter went missing thirty years ago, reasonable doubts give way to willful belief.",
+        "popularity": 2.3504,
+        "poster_path": "/7QVEeeI6LBgaCJEFPK2mFvb6uhI.jpg",
+        "release_date": "2018-06-08",
+        "softcore": false,
+        "title": "Nancy",
+        "video": false,
+        "vote_average": 5.853,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:35.835910+00:00",
+  "source": "TMDb"
+}

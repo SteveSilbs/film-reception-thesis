@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101414?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
+        "genre_ids": [
+          10749,
+          10751,
+          16,
+          14
+        ],
+        "id": 10020,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beauty and the Beast",
+        "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+        "popularity": 16.3887,
+        "poster_path": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+        "release_date": "1991-10-22",
+        "softcore": false,
+        "title": "Beauty and the Beast",
+        "video": false,
+        "vote_average": 7.726,
+        "vote_count": 10884
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:38.904979+00:00",
+  "source": "TMDb"
+}

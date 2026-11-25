@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118586?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eC961epmTvph71l3f8Lxxr9TzCO.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 12793,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All Over Me",
+        "overview": "Claude and Ellen are best friends who live in a not-so-nice area of New York. They're involved in the subculture of 90s youth, complete with drugs, live music, and homophobia. All is changed one night when a violent and meaningless death rocks their lives.",
+        "popularity": 1.6667,
+        "poster_path": "/31bWsFSSxhy1BrW3PgjQLD74GEp.jpg",
+        "release_date": "1997-04-25",
+        "softcore": false,
+        "title": "All Over Me",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:11.331290+00:00",
+  "source": "TMDb"
+}

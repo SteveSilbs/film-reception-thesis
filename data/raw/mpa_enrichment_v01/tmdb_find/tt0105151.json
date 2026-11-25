@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105151?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tKyxF6ZyxF65CcJKBKId1VavpGP.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          53,
+          35,
+          80
+        ],
+        "id": 10403,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Player",
+        "overview": "A Hollywood studio executive is being sent death threats by a writer whose script he rejected - but which one?",
+        "popularity": 5.2852,
+        "poster_path": "/tZ3kDut2dhFVGkWNEn9xoCHCNAx.jpg",
+        "release_date": "1992-05-08",
+        "softcore": false,
+        "title": "The Player",
+        "video": false,
+        "vote_average": 7.189,
+        "vote_count": 985
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:05.793533+00:00",
+  "source": "TMDb"
+}

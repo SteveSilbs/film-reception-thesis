@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5278464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kJmC4MAA2BczYUJJE169QKKGnTk.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 373472,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Holy Hell",
+        "overview": "An inside look at a West Hollywood cult formed by a charismatic teacher in the 1980s that eventually imploded.",
+        "popularity": 1.4271,
+        "poster_path": "/qD85xZGbePSCJhlALzY1FR1xVm8.jpg",
+        "release_date": "2016-05-27",
+        "softcore": false,
+        "title": "Holy Hell",
+        "video": false,
+        "vote_average": 6.581,
+        "vote_count": 135
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:07.084859+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071970?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xpLfNYeICRtVPHPU2RN0a20c5zy.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 17365,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Parallax View",
+        "overview": "An ambitious reporter gets in trouble while investigating a senator's assassination which leads to a vast conspiracy involving a multinational corporation behind every event in the world's headlines.",
+        "popularity": 2.8206,
+        "poster_path": "/5ClPRox438lwK2Eze7X5xySDaYC.jpg",
+        "release_date": "1974-06-14",
+        "softcore": false,
+        "title": "The Parallax View",
+        "video": false,
+        "vote_average": 6.837,
+        "vote_count": 387
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:43.040035+00:00",
+  "source": "TMDb"
+}

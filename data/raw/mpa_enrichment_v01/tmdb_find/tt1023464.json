@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1023464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hqUa6sJjj52ZDVmlwcdakNALkG6.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 762006,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lost Girls",
+        "overview": "Inspired by the classic tale of Peter Pan, The Lost Girls chronicles four generations of Darling women as they struggle in the aftermath of their adventures with Peter Pan in Neverland. Like her grandmother and her mother Jane before her, Wendy must escape Pan’s hold on her and the promise he desperately wants her to keep. As her daughter Berry comes into Peter’s orbit, Wendy must fight to save her relationship with her daughter while reconciling her legacy.",
+        "popularity": 1.4545,
+        "poster_path": "/7EZn9mAaEHxKXZvxPqzr7ILpQy0.jpg",
+        "release_date": "2022-06-17",
+        "softcore": false,
+        "title": "The Lost Girls",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:28.834820+00:00",
+  "source": "TMDb"
+}

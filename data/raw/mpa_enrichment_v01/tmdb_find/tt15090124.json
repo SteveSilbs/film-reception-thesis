@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15090124?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eMDQdKeoWTrCm2wEs7I7OD3bTQl.jpg",
+        "genre_ids": [
+          16,
+          14,
+          27,
+          878
+        ],
+        "id": 846867,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mad God",
+        "overview": "A silent figure known as The Assassin travels through a nightmare underworld of tortured souls, ruined cities and wretched monstrosities forged from the primordial horrors of the unconscious mind of Phil Tippett, the world's preeminent stop-motion animator.",
+        "popularity": 4.4426,
+        "poster_path": "/105stT9GkiENXiYqvWYKoAuHKQL.jpg",
+        "release_date": "2021-09-17",
+        "softcore": false,
+        "title": "Mad God",
+        "video": false,
+        "vote_average": 6.799,
+        "vote_count": 593
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:44.450386+00:00",
+  "source": "TMDb"
+}

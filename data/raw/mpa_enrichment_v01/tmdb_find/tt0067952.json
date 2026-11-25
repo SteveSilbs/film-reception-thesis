@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rPEKFkSwxHPQq1oxTPSCJryB1sK.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 30341,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Villain",
+        "overview": "In 1970s London, Scotland Yard orchestrates the downfall of mob boss Vic Dakin after he crosses the line by blackmailing Members of Parliament.",
+        "popularity": 1.368,
+        "poster_path": "/45iFu2qhIDrRHfwEPRUsZUaqJlz.jpg",
+        "release_date": "1971-05-26",
+        "softcore": false,
+        "title": "Villain",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:14.682193+00:00",
+  "source": "TMDb"
+}

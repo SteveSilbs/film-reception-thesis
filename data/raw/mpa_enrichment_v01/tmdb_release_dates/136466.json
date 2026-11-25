@@ -1,0 +1,32 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/136466/release_dates",
+  "response": {
+    "id": 136466,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Hamptons International Film Festival",
+            "release_date": "2012-10-05T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-23T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:21.744535+00:00",
+  "source": "TMDb"
+}

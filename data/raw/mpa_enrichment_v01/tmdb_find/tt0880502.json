@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0880502?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s3kGgVwM946SWj3iXShDbeJALiT.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 2014,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Auf der anderen Seite",
+        "overview": "The lives of six German-Turkish immigrants are drawn together by circumstance: An old man and a prostitute forging a partnership, a young scholar reconciling his past, two young women falling in love, and a mother putting the shattered pieces of her life back together.",
+        "popularity": 2.085,
+        "poster_path": "/kqhVVpXFtOotSlK0npVaBHXUqxV.jpg",
+        "release_date": "2007-09-27",
+        "softcore": false,
+        "title": "The Edge of Heaven",
+        "video": false,
+        "vote_average": 7.234,
+        "vote_count": 368
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:19.623401+00:00",
+  "source": "TMDb"
+}

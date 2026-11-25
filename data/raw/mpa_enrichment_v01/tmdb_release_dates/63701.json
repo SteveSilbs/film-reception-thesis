@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/63701/release_dates",
+  "response": {
+    "id": 63701,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-03-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:38.736485+00:00",
+  "source": "TMDb"
+}

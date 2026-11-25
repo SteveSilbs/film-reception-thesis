@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085694?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eWtgW9vdFijpRyXwkcZbXg1Z13j.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 40229,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The House on Sorority Row",
+        "overview": "When the senior sorority sisters of Theta Pi decide to do in their demented house mother, someone seeks revenge, and begins a night of terror and madness.",
+        "popularity": 1.9288,
+        "poster_path": "/x2e22IVGkbCNCCDcw4gg5HezrSQ.jpg",
+        "release_date": "1982-11-19",
+        "softcore": false,
+        "title": "The House on Sorority Row",
+        "video": false,
+        "vote_average": 5.777,
+        "vote_count": 235
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:11.598964+00:00",
+  "source": "TMDb"
+}

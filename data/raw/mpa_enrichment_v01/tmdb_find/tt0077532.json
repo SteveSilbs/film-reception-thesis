@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077532?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xdfugns0rC3ynRrhGdTBlY5rvw4.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 42204,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "FM",
+        "overview": "When a liberal music station's owners decide to introduce army recruitment ads, despite the protests of its manager, the rebellious DJs are determined to fight back, no matter the cost.",
+        "popularity": 1.4295,
+        "poster_path": "/zp8PLcseuX2z7VAtMrxjF0VmJiz.jpg",
+        "release_date": "1978-04-28",
+        "softcore": false,
+        "title": "FM",
+        "video": false,
+        "vote_average": 6.761,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:39.783533+00:00",
+  "source": "TMDb"
+}

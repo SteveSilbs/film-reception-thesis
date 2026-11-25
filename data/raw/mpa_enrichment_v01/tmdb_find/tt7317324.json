@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7317324?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oiw3BhSgrtMNcK46HK2kfKgb55U.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 511577,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "EGG",
+        "overview": "Two couples and a surrogate lay bare the complications, contradictions, heartbreak, and absurdities implicit in how we think about motherhood.",
+        "popularity": 1.3924,
+        "poster_path": "/92g91UIBj6U5MlqWNQ7Mqlenn2h.jpg",
+        "release_date": "2019-01-18",
+        "softcore": false,
+        "title": "EGG",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:30.841710+00:00",
+  "source": "TMDb"
+}

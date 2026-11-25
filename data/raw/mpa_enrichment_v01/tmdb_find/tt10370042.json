@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10370042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u4Ek9W9LkMolLYIbo5cpQPrTOAY.jpg",
+        "genre_ids": [
+          9648,
+          878,
+          53
+        ],
+        "id": 624385,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ascendant",
+        "overview": "A young environmentalist wakes, trapped, kidnapped in the elevator of a super high rise building at the mercy of her tormentors.",
+        "popularity": 1.9496,
+        "poster_path": "/buxhP2BSIjM0dj6Hs8Pi45YP2Gh.jpg",
+        "release_date": "2021-04-08",
+        "softcore": false,
+        "title": "Ascendant",
+        "video": false,
+        "vote_average": 4.684,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:54.640605+00:00",
+  "source": "TMDb"
+}

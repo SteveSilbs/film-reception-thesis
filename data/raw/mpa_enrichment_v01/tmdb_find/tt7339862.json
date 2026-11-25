@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7339862?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/729a5iDNxr5l2Zbc8lcwndlJavN.jpg",
+        "genre_ids": [
+          27,
+          878,
+          9648
+        ],
+        "id": 844396,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Friendship Game",
+        "overview": "A group of teens in a small town come across a strange object that tests their loyalties to each other with increasingly destructive consequences the deeper into the game they go.",
+        "popularity": 1.6686,
+        "poster_path": "/qXaJkaVTNMhrOylFi6xrWnBQGE8.jpg",
+        "release_date": "2022-11-11",
+        "softcore": false,
+        "title": "The Friendship Game",
+        "video": false,
+        "vote_average": 4.684,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:37.908645+00:00",
+  "source": "TMDb"
+}

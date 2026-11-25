@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tRs8Kg3BhjFVMwdIX4zxN7r7Ydu.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 10163,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lawnmower Man",
+        "overview": "A simple man is turned into a genius through the application of computer science.",
+        "popularity": 4.8837,
+        "poster_path": "/1VLqWcel87oYVmN383FgSH0mCTY.jpg",
+        "release_date": "1992-03-05",
+        "softcore": false,
+        "title": "The Lawnmower Man",
+        "video": false,
+        "vote_average": 5.642,
+        "vote_count": 874
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:43.674905+00:00",
+  "source": "TMDb"
+}

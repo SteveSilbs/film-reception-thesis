@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117631?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2NU8w8djgX6SzLrg7rN6yMXWAzC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 7863,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shine",
+        "overview": "Pianist David Helfgott, driven by his father and teachers, has a breakdown. Years later he returns to the piano, to popular if not critical acclaim.",
+        "popularity": 10.7366,
+        "poster_path": "/cbmThowj2XAW7lKlMAXmnhZvjGI.jpg",
+        "release_date": "1996-08-15",
+        "softcore": false,
+        "title": "Shine",
+        "video": false,
+        "vote_average": 7.37,
+        "vote_count": 725
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:31.695613+00:00",
+  "source": "TMDb"
+}

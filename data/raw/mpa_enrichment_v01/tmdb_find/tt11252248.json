@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11252248?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cGnaZm6EQOJESde3Vv4v53Zk4gN.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 626735,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dog",
+        "overview": "An army ranger and his dog embark on a road trip along the Pacific Coast Highway to attend a friend's funeral.",
+        "popularity": 10.0059,
+        "poster_path": "/zHQy4h36WwuCetKS7C3wcT1hkgA.jpg",
+        "release_date": "2022-02-17",
+        "softcore": false,
+        "title": "Dog",
+        "video": false,
+        "vote_average": 7.28,
+        "vote_count": 1808
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:30.782269+00:00",
+  "source": "TMDb"
+}

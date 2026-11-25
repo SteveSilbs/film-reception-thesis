@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108065?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/swXvzkH1oSVHh4flmcthXnusbwc.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 14291,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Searching for Bobby Fischer",
+        "overview": "A seven-year-old chess prodigy refuses to harden himself in order to become a champion like the famous but unlikable Bobby Fischer.",
+        "popularity": 3.2546,
+        "poster_path": "/oAJpHkMpfXiFY9F3HocIz9fhHLc.jpg",
+        "release_date": "1993-08-13",
+        "softcore": false,
+        "title": "Searching for Bobby Fischer",
+        "video": false,
+        "vote_average": 7.07,
+        "vote_count": 670
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:13.184259+00:00",
+  "source": "TMDb"
+}

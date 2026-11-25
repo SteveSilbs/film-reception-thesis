@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074899?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2QCwYIcWkRcGMNSqHFrbdppZgX6.jpg",
+        "genre_ids": [
+          28,
+          18,
+          36,
+          10752
+        ],
+        "id": 11422,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Midway",
+        "overview": "This war drama depicts the U.S. and Japanese forces in the naval Battle of Midway, which became a turning point for Americans during World War II.",
+        "popularity": 8.2658,
+        "poster_path": "/vCzGV28YFmWubUn1jh8ytagYocR.jpg",
+        "release_date": "1976-06-18",
+        "softcore": false,
+        "title": "Midway",
+        "video": false,
+        "vote_average": 6.608,
+        "vote_count": 339
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:11.821743+00:00",
+  "source": "TMDb"
+}

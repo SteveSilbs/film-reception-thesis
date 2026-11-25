@@ -1,0 +1,89 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/293572/release_dates",
+  "response": {
+    "id": 293572,
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "{\"folded_name\"=>\"English\", \"english_name\"=>\"English\", \"iso_639_1\"=>\"en\", \"native_name\"=>\"English\"}",
+            "note": "(DVD premiere)",
+            "release_date": "2015-01-06T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "(DVD and Blu-ray premiere)",
+            "release_date": "2016-03-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "{\"folded_name\"=>\"English\", \"english_name\"=>\"English\", \"iso_639_1\"=>\"en\", \"native_name\"=>\"English\"}",
+            "note": "(DVD premiere)",
+            "release_date": "2016-10-27T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "{\"folded_name\"=>\"English\", \"english_name\"=>\"English\", \"iso_639_1\"=>\"en\", \"native_name\"=>\"English\"}",
+            "note": "(DVD premiere)",
+            "release_date": "2018-09-05T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "19",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2015-08-13T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-10-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:26.052257+00:00",
+  "source": "TMDb"
+}

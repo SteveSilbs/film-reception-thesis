@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2079512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 103734,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Herman's House",
+        "overview": "'What kind of house does a man who has been imprisoned in a six-foot-by-nine-foot cell for over 30 years dream of?' This film captures the remarkable creative journey and friendship of Herman Wallace, one of the Angola 3, and artist Jackie Sumell while examining the injustice of prolonged solitary confinement.",
+        "popularity": 0.9417,
+        "poster_path": "/6qUlCGHp1gtNQqd4ooFoJVSVqSb.jpg",
+        "release_date": "2012-10-12",
+        "softcore": false,
+        "title": "Herman's House",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:30.360543+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6053472?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Ld1Mu7xSWtp2BElI8M5HqPf4Po.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 516784,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Toybox",
+        "overview": "An estranged family take a trip to the desert in their used RV and become stranded and isolated in the scorching terrain. They soon learn their RV holds terrible, haunting secrets, and it starts killing them off one by one.",
+        "popularity": 2.4209,
+        "poster_path": "/f2m9g3Vhokis2fP6sufZo2esdC4.jpg",
+        "release_date": "2018-09-14",
+        "softcore": false,
+        "title": "The Toybox",
+        "video": false,
+        "vote_average": 4.179,
+        "vote_count": 109
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:23.194094+00:00",
+  "source": "TMDb"
+}

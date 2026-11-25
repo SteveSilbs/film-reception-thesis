@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2103227?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 105522,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Otter 501",
+        "overview": "A storm grows, a sea otter pup is separated from her mother, and a young woman bound for adventure blows in to town. On a wild and windswept beach these lives collide and an entire species' survival gets personal. Through Katie's eyes you will see our playful pup, otter number 501, get an amazing second chance at life in the wild.",
+        "popularity": 1.0203,
+        "poster_path": "/d5UhOdKZFTkpgt8bAebnVSsUx0n.jpg",
+        "release_date": "2012-05-11",
+        "softcore": false,
+        "title": "Otter 501",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:55.140640+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108187?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y2L5kW4SGseKH1XDL4c11qB21Xe.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 46828,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Son of the Pink Panther",
+        "overview": "The illegitimate son of Inspector Clouseau is on the case of the kidnapped Princess Yasmin.",
+        "popularity": 2.6717,
+        "poster_path": "/vSBzy0XtZvJQ4N9KLoWvblprZY2.jpg",
+        "release_date": "1993-08-27",
+        "softcore": false,
+        "title": "Son of the Pink Panther",
+        "video": false,
+        "vote_average": 4.619,
+        "vote_count": 253
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:21.918834+00:00",
+  "source": "TMDb"
+}

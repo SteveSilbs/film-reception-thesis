@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2980152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rXFe9rYsq4j1zEiOivJoUfdWsuR.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 880841,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Abandoned",
+        "overview": "After a young couple moves into a remote farmhouse with their infant son, the woman's struggles with postpartum psychosis begin to intensify... as the house reveals secrets of its own.",
+        "popularity": 3.7714,
+        "poster_path": "/cO9ywQ2AMHM9EoBJsJGH1Gl9U5L.jpg",
+        "release_date": "2022-06-17",
+        "softcore": false,
+        "title": "Abandoned",
+        "video": false,
+        "vote_average": 5.762,
+        "vote_count": 315
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:51.176415+00:00",
+  "source": "TMDb"
+}

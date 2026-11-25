@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120797?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9nFpMbSWebfdGlAxFyPHn9eyIvY.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12596,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pushing Tin",
+        "overview": "Two air traffic controllers who thrive on living dangerously compete to outdo each other on several levels.",
+        "popularity": 3.2276,
+        "poster_path": "/61FWajJNKeS27DO4KgvS5LUgcHh.jpg",
+        "release_date": "1999-04-23",
+        "softcore": false,
+        "title": "Pushing Tin",
+        "video": false,
+        "vote_average": 5.873,
+        "vote_count": 449
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:03.169415+00:00",
+  "source": "TMDb"
+}

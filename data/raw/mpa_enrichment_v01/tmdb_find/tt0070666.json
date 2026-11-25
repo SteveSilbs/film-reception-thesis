@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070666?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dXlO2Ri2RvVYWRtBsr6GsIVkleX.jpg",
+        "genre_ids": [
+          80,
+          18,
+          36
+        ],
+        "id": 9040,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Serpico",
+        "overview": "New York cop Frank Serpico blows the whistle on the rampant corruption in the force only to have his comrades turn against him.",
+        "popularity": 6.5646,
+        "poster_path": "/pRagfd10PPWryFRSzLPIivfAXHJ.jpg",
+        "release_date": "1973-12-18",
+        "softcore": false,
+        "title": "Serpico",
+        "video": false,
+        "vote_average": 7.527,
+        "vote_count": 2256
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:55.016735+00:00",
+  "source": "TMDb"
+}

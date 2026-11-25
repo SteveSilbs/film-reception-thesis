@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100054?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wQJnGGTqEDXzXbgic2T3kHt0I7a.jpg",
+        "genre_ids": [
+          12,
+          18,
+          53
+        ],
+        "id": 10847,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lord of the Flies",
+        "overview": "When their plane crashes, 25 schoolboys find themselves trapped on a tropical island, miles from civilization.",
+        "popularity": 4.0667,
+        "poster_path": "/xhxWsFgBYyDfRWfOhM1OrV88QDJ.jpg",
+        "release_date": "1990-03-16",
+        "softcore": false,
+        "title": "Lord of the Flies",
+        "video": false,
+        "vote_average": 6.392,
+        "vote_count": 663
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:50.655762+00:00",
+  "source": "TMDb"
+}

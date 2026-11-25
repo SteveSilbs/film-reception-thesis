@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120746?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fozyUa1Zl9kMb1CxDIR6tybw8Jt.jpg",
+        "genre_ids": [
+          28,
+          12
+        ],
+        "id": 9342,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mask of Zorro",
+        "overview": "It has been twenty years since Don Diego de la Vega fought Spanish oppression in Alta California as the legendary romantic hero, Zorro. Having escaped from prison he transforms troubled bandit Alejandro into his successor, in order to foil the plans of the tyrannical Don Rafael Montero who robbed him of his freedom, his wife and his precious daughter.",
+        "popularity": 11.1529,
+        "poster_path": "/bdMufwGDDzqu4kTSQwrKc5WR4bu.jpg",
+        "release_date": "1998-07-16",
+        "softcore": false,
+        "title": "The Mask of Zorro",
+        "video": false,
+        "vote_average": 6.581,
+        "vote_count": 4446
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:47.489109+00:00",
+  "source": "TMDb"
+}

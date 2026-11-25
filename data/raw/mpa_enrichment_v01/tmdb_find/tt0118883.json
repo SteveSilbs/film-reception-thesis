@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118883?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/70tmPOoCJCciWaM1vDvXAi4w3Bc.jpg",
+        "genre_ids": [
+          28,
+          18,
+          9648,
+          53
+        ],
+        "id": 8834,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Conspiracy Theory",
+        "overview": "A man obsessed with conspiracy theories becomes a target after one of his theories turns out to be true. Unfortunately, in order to save himself, he has to figure out which theory it is.",
+        "popularity": 8.5764,
+        "poster_path": "/sTyTKZVikQU6g50HE8HR1tBSRxj.jpg",
+        "release_date": "1997-08-08",
+        "softcore": false,
+        "title": "Conspiracy Theory",
+        "video": false,
+        "vote_average": 6.623,
+        "vote_count": 1717
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:48.188891+00:00",
+  "source": "TMDb"
+}

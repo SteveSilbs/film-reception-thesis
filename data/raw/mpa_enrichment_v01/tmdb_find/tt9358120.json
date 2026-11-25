@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9358120?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oFuAK9QQxj4hvAfAOaI0EXheZqZ.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 565357,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "WE ARE LITTLE ZOMBIES",
+        "overview": "Their parents are dead. They should be sad, but they can't cry. So they form a kick-ass band. This is the story of four 13-year-olds in search of their emotions.",
+        "popularity": 3.4526,
+        "poster_path": "/kdeVGrB2hc7wg4F36oG1CBQt2hU.jpg",
+        "release_date": "2019-03-24",
+        "softcore": false,
+        "title": "We Are Little Zombies",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:34.279907+00:00",
+  "source": "TMDb"
+}

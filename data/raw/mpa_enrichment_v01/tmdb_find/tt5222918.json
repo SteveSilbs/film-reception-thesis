@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5222918?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aTF8rfm7Q1nQX0CXNmS4iUk80Kw.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 429199,
+        "media_type": "movie",
+        "original_language": "fi",
+        "original_title": "Toivon tuolla puolen",
+        "overview": "A restaurateur befriends a Syrian refugee who  has recently arrived in Finland.",
+        "popularity": 3.1744,
+        "poster_path": "/spqAX6L4YtPaCj2dnc10Tku9AU7.jpg",
+        "release_date": "2017-02-03",
+        "softcore": false,
+        "title": "The Other Side of Hope",
+        "video": false,
+        "vote_average": 6.947,
+        "vote_count": 368
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:50.624882+00:00",
+  "source": "TMDb"
+}

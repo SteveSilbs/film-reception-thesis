@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094898?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vsCIw7ARCKQVPT2K2hkkFVl7yo5.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9602,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coming to America",
+        "overview": "An African prince decides it’s time for him to find a princess... and his mission leads him and his most loyal friend to Queens, New York. In disguise as an impoverished immigrant, the pampered prince quickly finds himself a new job, new friends, new digs, new enemies and lots of trouble.",
+        "popularity": 11.4166,
+        "poster_path": "/djRAvxyvvN2yqlJKDbT3uy4vOBw.jpg",
+        "release_date": "1988-06-29",
+        "softcore": false,
+        "title": "Coming to America",
+        "video": false,
+        "vote_average": 6.885,
+        "vote_count": 4873
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:31.826582+00:00",
+  "source": "TMDb"
+}

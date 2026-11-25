@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3131050?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nLDznZbtOaQULLwYiEvr1oejL7E.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 401732,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Delirium",
+        "overview": "A group of young men dare a classmate to reach the porch of a legendary old house, said to be haunted by the thirteen victims of a family massacre. In hopes of making a viral video they arm him with a video camera to prove he was there or to capture him fleeing in terror before even reaching the house, as others have. When he doesn't return, the guys must go in to get him. Inside they discover the truth about the house, the fate of their friend and their own fate as well.",
+        "popularity": 1.6071,
+        "poster_path": "/dm5fao26h6BcxbIxBFMF9XKvUre.jpg",
+        "release_date": "2018-01-19",
+        "softcore": false,
+        "title": "Delirium",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:31.146564+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077756?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wStMdZZys6rlAowsQiCrbwOmmeC.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 28155,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "It Lives Again",
+        "overview": "Maternity wards echo with the patter of tiny claws as more murderous baby-faced monsters are born. But rather than kill their monstrous offspring during delivery, cursed parents flee to secret incubation hideouts.",
+        "popularity": 1.6145,
+        "poster_path": "/kMQUMhYc6PipkMRsShYr0yGwi5a.jpg",
+        "release_date": "1978-05-10",
+        "softcore": false,
+        "title": "It Lives Again",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:54.424872+00:00",
+  "source": "TMDb"
+}

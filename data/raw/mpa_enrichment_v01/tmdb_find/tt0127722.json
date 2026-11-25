@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0127722?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hs03shmubfXKTeOl5g6MKGqyaRg.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 36136,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Another Day in Paradise",
+        "overview": "In the hope of a big score, two junkie couples team up to commit various drug robberies which go disastrously wrong, leading to dissent, violence, and murder.",
+        "popularity": 1.8399,
+        "poster_path": "/nDhm7xSYk1Touf977107SEGIjur.jpg",
+        "release_date": "1998-12-30",
+        "softcore": false,
+        "title": "Another Day in Paradise",
+        "video": false,
+        "vote_average": 6.224,
+        "vote_count": 154
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:57.944961+00:00",
+  "source": "TMDb"
+}

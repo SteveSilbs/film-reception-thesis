@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0185101?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nJdJqNZib638SRA7a1iFEwpvuXJ.jpg",
+        "genre_ids": [
+          53,
+          28,
+          18,
+          80
+        ],
+        "id": 54003,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pups",
+        "overview": "When troubled teen boy Stevie (Cameron Van Hoy) and his girlfriend, Rocky (Mischa Barton), attempt to rob a bank without any forethought, the situation rapidly deteriorates. Soon the young couple is holding bank customers and employees hostage, while law enforcement gathers outside. Daniel Bender (Burt Reynolds), a veteran negotiator for the FBI, is charged with assessing the crime scene and ending the standoff as quickly as possible, but Stevie's short fuse considerably complicates matters.",
+        "popularity": 0.9599,
+        "poster_path": "/wJFRrXEQmkZGcIzkvAsKrywAoht.jpg",
+        "release_date": "1999-04-18",
+        "softcore": false,
+        "title": "Pups",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:01.309669+00:00",
+  "source": "TMDb"
+}

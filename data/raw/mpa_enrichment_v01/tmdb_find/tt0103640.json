@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103640?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s3Es16YOSOsCxjFhlbp1iazGfKN.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 266525,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alan & Naomi",
+        "overview": "When Naomi, a young refugee from Nazi-occupied Paris, moves into Alan Silverman’s building in New York, he does his best to avoid her. But despite Naomi's strange behavior and the language barrier, they slowly develop a deep and touching friendship.",
+        "popularity": 1.14,
+        "poster_path": "/eGjtL1Ldpok6heuKksCZBEQ89qe.jpg",
+        "release_date": "1992-01-31",
+        "softcore": false,
+        "title": "Alan & Naomi",
+        "video": false,
+        "vote_average": 6.364,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:13.102379+00:00",
+  "source": "TMDb"
+}

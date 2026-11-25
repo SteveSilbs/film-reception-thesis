@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rd6IEzxIx3I066DeXPg4K861f4D.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 21711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Candidate",
+        "overview": "Bill McKay is a candidate for the U.S. Senate from California. He has no hope of winning, so he is willing to tweak the establishment.",
+        "popularity": 2.2286,
+        "poster_path": "/6zcDSOe1akUXsc2Q1APfchKcVaI.jpg",
+        "release_date": "1972-06-29",
+        "softcore": false,
+        "title": "The Candidate",
+        "video": false,
+        "vote_average": 6.534,
+        "vote_count": 193
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:28.589420+00:00",
+  "source": "TMDb"
+}

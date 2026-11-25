@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3004746?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uPT0OSTReNiI15Lo9bRv7bNUK9b.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 289191,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Am Here",
+        "overview": "Successful businesswoman Maria has achieved everything except what she wants the most - a baby of her own. She decides to deal with the matter by herself and embarks on a desperate and dangerous journey in order to make her dream come true.",
+        "popularity": 1.6791,
+        "poster_path": "/yA06Duc3TgvDvIJn72sOB0G19mH.jpg",
+        "release_date": "2015-06-12",
+        "softcore": false,
+        "title": "I Am Here",
+        "video": false,
+        "vote_average": 4.939,
+        "vote_count": 66
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:59.371392+00:00",
+  "source": "TMDb"
+}

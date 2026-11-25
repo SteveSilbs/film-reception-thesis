@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070726?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7dgMnjdRsxvzoZYejz9WiDsSJYs.jpg",
+        "genre_ids": [
+          28,
+          18,
+          80,
+          10752
+        ],
+        "id": 62330,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Spook Who Sat by the Door",
+        "overview": "A black man plays Uncle Tom in order to gain access to CIA training, then uses that knowledge to plot a new American Revolution.",
+        "popularity": 1.3265,
+        "poster_path": "/r0E4QfwxjuOvmpGlNuHgpNf9bSa.jpg",
+        "release_date": "1973-09-21",
+        "softcore": false,
+        "title": "The Spook Who Sat by the Door",
+        "video": false,
+        "vote_average": 6.353,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:57.472800+00:00",
+  "source": "TMDb"
+}

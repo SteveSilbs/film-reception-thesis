@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119109?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r6OIUKbFs92aDjaMa25EPaX1RaA.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 12499,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fathers' Day",
+        "overview": "A woman cons two old boyfriends into searching for her runaway son by convincing both that they are the boy's father.",
+        "popularity": 2.9653,
+        "poster_path": "/834wRxQRbbctFupf8AES7CCeTSM.jpg",
+        "release_date": "1997-05-09",
+        "softcore": false,
+        "title": "Fathers' Day",
+        "video": false,
+        "vote_average": 5.473,
+        "vote_count": 317
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:08.566163+00:00",
+  "source": "TMDb"
+}

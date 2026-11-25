@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073107?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6PM9BRYYrYTkj0Ez7btxf46t7o0.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 42257,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hester Street",
+        "overview": "A Russian emigre prides himself on the way he's molded himself into a real Yankee in the USA, though the world he lives in, New York's Lower East Side in the late 19th century, is almost exclusively populated by other Jewish immigrants. When his wife finally arrives in the New World, however, she has a lot of assimilating to do.",
+        "popularity": 1.2333,
+        "poster_path": "/sEYKnLShvnJuXzYWFI870F1hqZK.jpg",
+        "release_date": "1975-10-19",
+        "softcore": false,
+        "title": "Hester Street",
+        "video": false,
+        "vote_average": 6.256,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:17.037028+00:00",
+  "source": "TMDb"
+}

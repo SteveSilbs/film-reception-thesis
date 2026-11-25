@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082288?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wbNKvMdPgOjrsydymIXxHLqIlOZ.jpg",
+        "genre_ids": [
+          14,
+          12
+        ],
+        "id": 848,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dragonslayer",
+        "overview": "A sorcerer and his apprentice are on a mission to kill an evil dragon to save the King’s daughter from being sacrificed according to a pact that the King himself made with the dragon to protect his kingdom.",
+        "popularity": 3.0851,
+        "poster_path": "/92VXAEwbjebYqTeUa7uX5bBtDuD.jpg",
+        "release_date": "1981-06-26",
+        "softcore": false,
+        "title": "Dragonslayer",
+        "video": false,
+        "vote_average": 6.552,
+        "vote_count": 334
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:58.644545+00:00",
+  "source": "TMDb"
+}

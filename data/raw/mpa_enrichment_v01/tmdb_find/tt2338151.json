@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2338151?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gxfvtq5eYiClS2X7hxAAPBNrbWA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          878
+        ],
+        "id": 297222,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "पीके",
+        "overview": "A stranger in the city asks questions no one has asked before. Known only by his initials, the man's innocent questions and childlike curiosity take him on a journey of love, laughter and letting go.",
+        "popularity": 7.1924,
+        "poster_path": "/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
+        "release_date": "2014-12-18",
+        "softcore": false,
+        "title": "PK",
+        "video": false,
+        "vote_average": 7.701,
+        "vote_count": 1212
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:36:06.131628+00:00",
+  "source": "TMDb"
+}

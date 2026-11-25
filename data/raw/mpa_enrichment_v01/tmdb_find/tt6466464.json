@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6466464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xTtCwWkWY0sKgILdUFaWUhyRrQE.jpg",
+        "genre_ids": [
+          12,
+          14,
+          28,
+          10751
+        ],
+        "id": 437543,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "西游记·女儿国",
+        "overview": "The Monkey King and his friends try to break free from a ruler that takes them hostage. However, their exploits provoke the anger of a deity that decides to punish them for their actions.",
+        "popularity": 3.7592,
+        "poster_path": "/zMYnxPIkUVaRIuTpS77B8hLGkBB.jpg",
+        "release_date": "2018-02-16",
+        "softcore": false,
+        "title": "The Monkey King 3",
+        "video": false,
+        "vote_average": 5.746,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:14.805628+00:00",
+  "source": "TMDb"
+}

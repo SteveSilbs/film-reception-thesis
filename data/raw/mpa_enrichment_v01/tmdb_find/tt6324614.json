@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6324614?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zjVz2XCXKwb0FX8qge1LbTd80H.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 440626,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Собибор",
+        "overview": "The film is based on a real story that happened in 1943 in the Sobibor concentration camp in German-occupied Poland. The main character of the movie is the Soviet-Jewish soldier Alexander Pechersky, who at that time was serving in the Red Army as a lieutenant. In October 1943, he was captured by the Nazis and deported to the Sobibor concentration camp, where Jews were being exterminated in gas chambers. But, in just 3 weeks, Alexander was able to plan an international uprising of prisoners from Poland and Western Europe. This uprising resulted in being the only successful one throughout the war, which led to the largest escape of prisoners from a Nazi concentration camp.",
+        "popularity": 3.3209,
+        "poster_path": "/dnexT2if0lRTp8jsGSOY4JVAnnj.jpg",
+        "release_date": "2018-05-03",
+        "softcore": false,
+        "title": "Sobibor",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 336
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:37.293003+00:00",
+  "source": "TMDb"
+}

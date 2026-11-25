@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114296?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wK9YSkkosLx7cOePoNzeucg9jdB.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 161495,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Roommates",
+        "overview": "An elderly, yet young-at-heart man, moves in with his grandson, and both their lives turn upside-down.",
+        "popularity": 2.4319,
+        "poster_path": "/8MWrjbzAUTCrsbIlVuOq4AroqSG.jpg",
+        "release_date": "1995-03-03",
+        "softcore": false,
+        "title": "Roommates",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:44.986280+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1922645?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l9JOqJT4I0Bcj8wplLQ2GUgFaxE.jpg",
+        "genre_ids": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "id": 89287,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La fée",
+        "overview": "A hotel clerk searches all over Le Havre for the fairy who made two of his three wishes come true before disappearing.",
+        "popularity": 1.72,
+        "poster_path": "/8YhM5QAZLpcqDfFzWD42wWjTC4x.jpg",
+        "release_date": "2011-09-14",
+        "softcore": false,
+        "title": "The Fairy",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:11.613659+00:00",
+  "source": "TMDb"
+}

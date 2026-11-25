@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075359?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dUttBVsFoZCZaSKuFNK8wcyjf85.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 6883,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Two-Minute Warning",
+        "overview": "A psychotic sniper plans a massive killing spree in a Los Angeles football stadium during a major championship game. The police, led by Captain Peter Holly and the SWAT commander, learn of the plot and rush to the scene.",
+        "popularity": 1.897,
+        "poster_path": "/qrQ6Y0kWmW89jvWy6I58PsbGZen.jpg",
+        "release_date": "1976-11-12",
+        "softcore": false,
+        "title": "Two-Minute Warning",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:33.940121+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090180?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1asVOmgViSEn4yi0EylEdtlL5H9.jpg",
+        "genre_ids": [
+          80,
+          53,
+          28
+        ],
+        "id": 9846,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "To Live and Die in L.A.",
+        "overview": "When his longtime partner on the force is killed, reckless U.S. Secret Service agent Richard Chance vows revenge, setting out to nab dangerous counterfeit artist Eric Masters.",
+        "popularity": 4.6278,
+        "poster_path": "/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg",
+        "release_date": "1985-11-01",
+        "softcore": false,
+        "title": "To Live and Die in L.A.",
+        "video": false,
+        "vote_average": 7.123,
+        "vote_count": 839
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:20.009809+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072235?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3nNk0ll1uV5dTL3NAntsQLeMz5l.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 1559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sweet Movie",
+        "overview": "The winner of the Miss World Virginity contest marries, escapes from her masochistic husband and ends up involved in a world of debauchery.",
+        "popularity": 3.1699,
+        "poster_path": "/64SaF3kOOaLPUVflDhXZLrB0xjt.jpg",
+        "release_date": "1974-06-12",
+        "softcore": false,
+        "title": "Sweet Movie",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:46.419650+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4547194?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wqBBbzbJcQKFjmq79Vw1ixcO6Ga.jpg",
+        "genre_ids": [
+          14,
+          18
+        ],
+        "id": 419831,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Kill Giants",
+        "overview": "Sophia, a new high school student, tries to make friends with Barbara, who tells her that “she kills giants,” protecting this way her hometown and its inhabitants, who do not understand her strange behavior.",
+        "popularity": 6.6641,
+        "poster_path": "/cvit6HDbXHE6W5kGPd47jd0wthQ.jpg",
+        "release_date": "2017-11-15",
+        "softcore": false,
+        "title": "I Kill Giants",
+        "video": false,
+        "vote_average": 6.168,
+        "vote_count": 1287
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:44.161830+00:00",
+  "source": "TMDb"
+}

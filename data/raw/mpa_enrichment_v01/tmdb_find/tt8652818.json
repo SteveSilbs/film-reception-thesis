@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8652818?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wGwSWDG3LIQxchg2M8HV7bDqYKU.jpg",
+        "genre_ids": [
+          16,
+          18,
+          14,
+          10749
+        ],
+        "id": 533514,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "劇場版 ヴァイオレット・エヴァーガーデン",
+        "overview": "As the world moves on from the war and technological advances bring changes to her life, Violet still hopes to see her lost commanding officer again.",
+        "popularity": 9.4193,
+        "poster_path": "/bajajkoErDst0JxdFyBkABiF9rW.jpg",
+        "release_date": "2020-09-18",
+        "softcore": false,
+        "title": "Violet Evergarden: The Movie",
+        "video": false,
+        "vote_average": 8.298,
+        "vote_count": 544
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:18.056716+00:00",
+  "source": "TMDb"
+}

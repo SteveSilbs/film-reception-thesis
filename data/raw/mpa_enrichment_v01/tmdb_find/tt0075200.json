@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/msEC7qhaFwNf5WVqdb36Aehwsdy.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 15943,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Shaggy D.A.",
+        "overview": "Wilby Daniels, a successful lawyer running for District Attorney, suddenly finds himself being transformed into an English sheepdog. Somehow he has to keep his change a secret and find just what is causing it, all the while eluding the local dog catcher.",
+        "popularity": 2.1845,
+        "poster_path": "/cSVu5gGSelx2QOykeEG5lEuzD1L.jpg",
+        "release_date": "1976-12-17",
+        "softcore": false,
+        "title": "The Shaggy D.A.",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:24.825915+00:00",
+  "source": "TMDb"
+}

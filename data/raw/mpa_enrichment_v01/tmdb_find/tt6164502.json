@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6164502?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ueVnDMPdDDtAAjS8XniAiZkXes9.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10749,
+          27
+        ],
+        "id": 437583,
+        "media_type": "movie",
+        "original_language": "et",
+        "original_title": "November",
+        "overview": "In a poor Estonian village, a group of peasants use magic and folk remedies to survive the winter, and a young woman tries to get a young man to love her.",
+        "popularity": 2.7436,
+        "poster_path": "/yMqtCSzSAB9Aiw8yiuUKBoxEeAm.jpg",
+        "release_date": "2017-02-03",
+        "softcore": false,
+        "title": "November",
+        "video": false,
+        "vote_average": 7.073,
+        "vote_count": 192
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:50.633611+00:00",
+  "source": "TMDb"
+}

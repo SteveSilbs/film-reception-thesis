@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n7mI520idCPHVsqTljNDNtNiCL9.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 48259,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Crimes of the Heart",
+        "overview": "Three sisters try to come to grips with the meaning of their mother's suicide.",
+        "popularity": 1.7265,
+        "poster_path": "/lg8npIjYrO0f4UsuNwWwd1TQhW6.jpg",
+        "release_date": "1986-12-12",
+        "softcore": false,
+        "title": "Crimes of the Heart",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:52.396528+00:00",
+  "source": "TMDb"
+}

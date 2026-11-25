@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074483?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bAMxzr52aGwNOQrrxqYyIrvx9zk.jpg",
+        "genre_ids": [
+          80,
+          28,
+          53,
+          18
+        ],
+        "id": 10649,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Enforcer",
+        "overview": "Dirty Harry Callahan returns again, this time saddled with a rookie female partner. Together, they must stop a terrorist group consisting of angry Vietnam veterans.",
+        "popularity": 6.1411,
+        "poster_path": "/l0W85fpnsfnpLSSF3D6bKKlH1dD.jpg",
+        "release_date": "1976-12-16",
+        "softcore": false,
+        "title": "The Enforcer",
+        "video": false,
+        "vote_average": 6.725,
+        "vote_count": 1022
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:57.266433+00:00",
+  "source": "TMDb"
+}

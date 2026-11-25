@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3288948?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hdrUQZMK9QulWKhDRSjLvLuSOo6.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 253286,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Two Step",
+        "overview": "Two Step is a fast-paced Texas thriller in which the lives of James, a directionless college dropout, and Webb, a career criminal with his back against the wall, violently collide.",
+        "popularity": 1.2064,
+        "poster_path": "/dWGMJFVteerh8vVPWaZeh6GWbKU.jpg",
+        "release_date": "2015-07-31",
+        "softcore": false,
+        "title": "Two Step",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:25.285380+00:00",
+  "source": "TMDb"
+}

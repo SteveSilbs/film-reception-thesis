@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15837716?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i6RzHr1k6d8NvsvBz08ZowkIbAB.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 1076650,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stars Fell Again",
+        "overview": "Bryce is ready to propose to Madison while they visit her family for Christmas. However, the spontaneous wedding of Madison's sister Harper throws Bryce's perfect proposal plans into a tailspin.",
+        "popularity": 1.1335,
+        "poster_path": "/5RLfh21jmA01gG2cVO60GKg1dBR.jpg",
+        "release_date": "2023-02-03",
+        "softcore": false,
+        "title": "Stars Fell Again",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:01.804862+00:00",
+  "source": "TMDb"
+}

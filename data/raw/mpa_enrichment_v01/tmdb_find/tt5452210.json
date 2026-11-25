@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5452210?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dX1JLnuqUA7GfE4QYHwHOuTSoYK.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 818378,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Moby Doc",
+        "overview": "A surrealist biographical documentary about trailblazing electronic musician and animal rights activist Moby.",
+        "popularity": 1.6226,
+        "poster_path": "/4SVGyyEWu6VJXV36xmSK66kCdMR.jpg",
+        "release_date": "2021-05-28",
+        "softcore": false,
+        "title": "Moby Doc",
+        "video": false,
+        "vote_average": 6.176,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:27.999301+00:00",
+  "source": "TMDb"
+}

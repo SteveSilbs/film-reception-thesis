@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075936?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pPzl3ae97wcU72yDE9PDl4qq446.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 14262,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Desperate Living",
+        "overview": "After killing her husband, Peggy Gravel and her murderous maid Grizelda wind up in the crazy town of Mortville, where Queen Carlotta presides over a sleazy collection of misfits.",
+        "popularity": 3.737,
+        "poster_path": "/kqEZ1CbxtrXtpAT1jeYfo52um3s.jpg",
+        "release_date": "1977-05-27",
+        "softcore": false,
+        "title": "Desperate Living",
+        "video": false,
+        "vote_average": 6.378,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:45.254664+00:00",
+  "source": "TMDb"
+}

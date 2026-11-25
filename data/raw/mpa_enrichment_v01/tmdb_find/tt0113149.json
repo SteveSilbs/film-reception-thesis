@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113149?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eAexMnPNZG0Q9QNHNWWfr9iHLMf.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 4482,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Gazon maudit",
+        "overview": "After learning of her husband's infidelities, a housewife invites an itinerant lesbian to move in with them. None of their lives will ever be the same again.",
+        "popularity": 2.1761,
+        "poster_path": "/xlLnHizshGBwMiNrnop2kg2nYzE.jpg",
+        "release_date": "1995-01-18",
+        "softcore": false,
+        "title": "French Twist",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 337
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:41.907267+00:00",
+  "source": "TMDb"
+}

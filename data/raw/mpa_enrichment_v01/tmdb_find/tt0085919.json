@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085919?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1JiAfaorx2V6vaHWUuDpRa1gm5v.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 1793,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Max Dugan Returns",
+        "overview": "An English teacher and struggling single mother has her life disrupted when the father who abandoned her as a child comes back into her life.",
+        "popularity": 1.5687,
+        "poster_path": "/wYOmBIJwliiu43CwWqx79f8Zp8Z.jpg",
+        "release_date": "1983-03-25",
+        "softcore": false,
+        "title": "Max Dugan Returns",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:22.766421+00:00",
+  "source": "TMDb"
+}

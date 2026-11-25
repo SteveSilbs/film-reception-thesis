@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081529?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ahaPgkVmHIVMVVMtqhcvRT8QAXT.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 12705,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Smokey and the Bandit II",
+        "overview": "The Bandit goes on another cross-country run, transporting an elephant from Florida to Texas. And, once again, Sheriff Buford T. Justice is on his tail.",
+        "popularity": 3.9232,
+        "poster_path": "/cYNZM1xdhOH6NybMcX9E1LPOl3l.jpg",
+        "release_date": "1980-08-15",
+        "softcore": false,
+        "title": "Smokey and the Bandit II",
+        "video": false,
+        "vote_average": 5.55,
+        "vote_count": 323
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:25.773649+00:00",
+  "source": "TMDb"
+}

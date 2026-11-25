@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100201?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fey7Bj8CULtpAeuF76O17txzJ3z.jpg",
+        "genre_ids": [
+          14,
+          35,
+          878,
+          10749
+        ],
+        "id": 2612,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Destiny",
+        "overview": "Larry Burrows is unhappy and feels powerless over his life. He believes his entire life could have turned out differently had he not missed that shot in a baseball game when was a kid. One night he meets this mysterious man, who could change his fate by offering him that alternative life he always dreamed of. But as Burrows embarks on this journey of self discovery he realises that even this new life has its problems and drawbacks..",
+        "popularity": 2.3579,
+        "poster_path": "/zlYxDFP9l1YcUnspNzuIa8KVo4N.jpg",
+        "release_date": "1990-10-12",
+        "softcore": false,
+        "title": "Mr. Destiny",
+        "video": false,
+        "vote_average": 6.288,
+        "vote_count": 235
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:00.480236+00:00",
+  "source": "TMDb"
+}

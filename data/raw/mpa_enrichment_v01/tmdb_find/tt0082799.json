@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082799?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A35sjUDTng6fZsDjNARI6z4DQzY.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 33782,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "National Lampoon's Movie Madness",
+        "overview": "A parody of film genres composed of three shorts, spoofing personal growth films, glossy soap operas, and police stories.",
+        "popularity": 1.1763,
+        "poster_path": "/rvWZkYAo0MfFP0jmdLm1knDJmpk.jpg",
+        "release_date": "1982-04-23",
+        "softcore": false,
+        "title": "National Lampoon's Movie Madness",
+        "video": false,
+        "vote_average": 3.4,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:30.593204+00:00",
+  "source": "TMDb"
+}

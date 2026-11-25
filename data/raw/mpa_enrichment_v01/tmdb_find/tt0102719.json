@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102719?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eMQ8pdAgOQ3LHpyylkm5F51OChW.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 28597,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Problem Child 2",
+        "overview": "Junior and his father, Ben, move from Cold River to Mortville. Junior becomes threatened by Ben's desire to date again and find a new mother for Junior, and sabotages each of his dates.",
+        "popularity": 3.8276,
+        "poster_path": "/dnmw3F3rdbxb08zSdfHHMwfXMLI.jpg",
+        "release_date": "1991-07-03",
+        "softcore": false,
+        "title": "Problem Child 2",
+        "video": false,
+        "vote_average": 5.944,
+        "vote_count": 701
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:37.287469+00:00",
+  "source": "TMDb"
+}

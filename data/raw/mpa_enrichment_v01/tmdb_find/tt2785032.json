@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2785032?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/khvSmyqkTndJ39GH36phq0p8ncI.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 276844,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Little Death",
+        "overview": "A comedy film that looks into the loosely connected lives of people with strange sexual fantasies.",
+        "popularity": 5.3717,
+        "poster_path": "/wH15YYgBT9ZX37nFkSQ0OM8qjCE.jpg",
+        "release_date": "2014-06-13",
+        "softcore": false,
+        "title": "The Little Death",
+        "video": false,
+        "vote_average": 6.725,
+        "vote_count": 550
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:07.249373+00:00",
+  "source": "TMDb"
+}

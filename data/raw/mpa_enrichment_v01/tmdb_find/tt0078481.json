@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078481?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jZDD1orkxLkTBllVqV8IboeDi3v.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 45695,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Wedding",
+        "overview": "Muffin's wedding to Dino Corelli is to be a big affair. Except the ageing priest isn't too sure of the ceremony, only the families actually turn up as the Corelli Italian connection is suspect, security guards watch the gifts rather over-zealously, and Dino's grandma expires in bed just as the reception starts. Could be quite an occasion.",
+        "popularity": 1.941,
+        "poster_path": "/u7cs5RMLbnA6a0u87ychiyHdxbV.jpg",
+        "release_date": "1978-09-27",
+        "softcore": false,
+        "title": "A Wedding",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:13.372299+00:00",
+  "source": "TMDb"
+}

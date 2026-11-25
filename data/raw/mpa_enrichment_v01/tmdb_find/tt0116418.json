@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116418?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ez5CG9KKd0LwcvwFEipuls1W2Lu.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 110513,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Girls Town",
+        "overview": "The death of a friend galvanizes three high school young women to reassess their friendship and their lives.",
+        "popularity": 2.3848,
+        "poster_path": "/4Qyr7s8heJnMm0rM20YwtSvYI77.jpg",
+        "release_date": "1996-08-21",
+        "softcore": false,
+        "title": "Girls Town",
+        "video": false,
+        "vote_average": 5.682,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:16.123766+00:00",
+  "source": "TMDb"
+}

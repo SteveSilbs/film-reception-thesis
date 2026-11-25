@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120659?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k5wh6L3ZtMC1XPnVDYHK67AxBGk.jpg",
+        "genre_ids": [
+          18,
+          99
+        ],
+        "id": 122190,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Endurance",
+        "overview": "The gold medal for the men's 10,000-meter race in the 1996 Atlanta Olympics is won by Ethiopian Haile Gebrselassie.",
+        "popularity": 0.9779,
+        "poster_path": "/hGsUeyPzF59otWNdTYlnzvsfIKW.jpg",
+        "release_date": "1999-05-14",
+        "softcore": false,
+        "title": "Endurance",
+        "video": false,
+        "vote_average": 6.444,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:35.178688+00:00",
+  "source": "TMDb"
+}

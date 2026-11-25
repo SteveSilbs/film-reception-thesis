@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1105512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qRXBl8UONBwhjj2T8qQk5h80ZXW.jpg",
+        "genre_ids": [
+          35,
+          18,
+          9648,
+          53
+        ],
+        "id": 35219,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Missing Person",
+        "overview": "John Rosow drinks to forget.  He is a former New York City cop turned Chicago-based private investigator. At the last minute, he is hired by someone he's never met to follow a middle-aged male subject on the soon-departing California Zephyr train to Los Angeles.",
+        "popularity": 1.5867,
+        "poster_path": "/fwjX5pXrylMXtPCmYq7MzoTVJ5H.jpg",
+        "release_date": "2009-01-16",
+        "softcore": false,
+        "title": "The Missing Person",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:01.554722+00:00",
+  "source": "TMDb"
+}

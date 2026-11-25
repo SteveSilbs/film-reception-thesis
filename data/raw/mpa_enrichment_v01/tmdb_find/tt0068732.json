@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068732?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yL4nA0MtGqWQdqkquhEdQ3O0tBN.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          27
+        ],
+        "id": 29449,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Images",
+        "overview": "While holidaying in Ireland, a pregnant children's author finds her mental state becoming increasingly unstable, resulting in paranoia, hallucinations, and visions of a doppelgänger.",
+        "popularity": 2.3271,
+        "poster_path": "/d9EobHDOwYc1c59vgzEgtTDS1lM.jpg",
+        "release_date": "1972-12-18",
+        "softcore": false,
+        "title": "Images",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:50.912970+00:00",
+  "source": "TMDb"
+}

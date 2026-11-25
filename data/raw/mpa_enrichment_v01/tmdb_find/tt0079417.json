@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079417?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9pUh1fC8TqVtYPeKpdfNyVK0qnn.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 12102,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kramer vs. Kramer",
+        "overview": "Ted Kramer is a career man for whom his work comes before his family. His wife Joanna cannot take this anymore, so she decides to leave him. Ted is now faced with the tasks of housekeeping and taking care of himself and their young son Billy.",
+        "popularity": 6.264,
+        "poster_path": "/3CUP5V5SWfHSK4qvkZF7lMNyugY.jpg",
+        "release_date": "1979-12-07",
+        "softcore": false,
+        "title": "Kramer vs. Kramer",
+        "video": false,
+        "vote_average": 7.566,
+        "vote_count": 2533
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:47.059673+00:00",
+  "source": "TMDb"
+}

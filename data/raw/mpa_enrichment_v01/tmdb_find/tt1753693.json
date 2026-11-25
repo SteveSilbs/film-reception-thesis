@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1753693?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vmutfKWQRs3pnQo26aNbExWASqq.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 178603,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Detour",
+        "overview": "Trapped inside his car by a mudslide, smooth talking Jackson Alder suddenly finds himself in a situation he can't talk his way out of. With no hope of rescue, he must defy the odds; battling Mother Nature for his survival.",
+        "popularity": 1.9746,
+        "poster_path": "/dIwLGZ3LLL99Gfrr0zLgE0YOlQi.jpg",
+        "release_date": "2013-03-29",
+        "softcore": false,
+        "title": "Detour",
+        "video": false,
+        "vote_average": 5.313,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:38.634246+00:00",
+  "source": "TMDb"
+}

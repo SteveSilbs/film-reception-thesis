@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070653?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xxIudQBXqXXy5dcs4A9H9NR16JU.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 42738,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Scorpio",
+        "overview": "Cross is an old hand at the CIA who often teams up with Frenchman Jean “Scorpio” Laurier, a gifted freelance operative. After their last mission together, the CIA orders Scorpio to eliminate Cross, leaving him no choice but to obey.",
+        "popularity": 2.3129,
+        "poster_path": "/zqz1tkIEXP0gfm1ePRUDtVi6bu2.jpg",
+        "release_date": "1973-04-11",
+        "softcore": false,
+        "title": "Scorpio",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:53.273666+00:00",
+  "source": "TMDb"
+}

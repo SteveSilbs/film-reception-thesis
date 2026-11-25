@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4645358?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oOfaCY3zOTKUb0QvBhtwg8iSKsC.jpg",
+        "genre_ids": [
+          99,
+          36,
+          10752,
+          18
+        ],
+        "id": 552400,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Who Will Write Our History?",
+        "overview": "Documentary about a group of Jews, who collected and hid a lot of stories and documents about everyday  jewish life in the Warsaw Ghetto.",
+        "popularity": 1.6212,
+        "poster_path": "/u6U35acdDPPgoKEVWUYDdpaYMaH.jpg",
+        "release_date": "2018-07-21",
+        "softcore": false,
+        "title": "Who Will Write Our History?",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:00.341238+00:00",
+  "source": "TMDb"
+}

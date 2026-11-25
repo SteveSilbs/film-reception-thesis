@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106408?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9Nll0mqi0dOTyX7rRfFV5REaqL4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 14587,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bhaji on the Beach",
+        "overview": "A group of South Asian women try but cannot escape their problems on a day trip to a British beach resort.",
+        "popularity": 1.591,
+        "poster_path": "/jq27h7iCkqwBP3Dd9DQnWdgfGGV.jpg",
+        "release_date": "1993-09-11",
+        "softcore": false,
+        "title": "Bhaji on the Beach",
+        "video": false,
+        "vote_average": 5.293,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:48.123254+00:00",
+  "source": "TMDb"
+}

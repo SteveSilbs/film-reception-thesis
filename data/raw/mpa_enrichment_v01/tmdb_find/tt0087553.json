@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087553?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c7OeJd34rc9bI1DXqd4ucb1wVrf.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 625,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Killing Fields",
+        "overview": "New York Times reporter Sydney Schanberg is on assignment covering the Cambodian Civil War, with the help of local interpreter Dith Pran and American photojournalist Al Rockoff. When the U.S. Army pulls out amid escalating violence, Schanberg makes exit arrangements for Pran and his family. Pran, however, tells Schanberg he intends to stay in Cambodia to help cover the unfolding story — a decision he may regret as the Khmer Rouge rebels move in.",
+        "popularity": 4.0202,
+        "poster_path": "/cX6Bv7natnZwQjsV9bLL8mmWjkS.jpg",
+        "release_date": "1984-11-23",
+        "softcore": false,
+        "title": "The Killing Fields",
+        "video": false,
+        "vote_average": 7.466,
+        "vote_count": 861
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:12.624812+00:00",
+  "source": "TMDb"
+}

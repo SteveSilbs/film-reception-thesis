@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067128?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pRBCb6Hs6Xo4diXwpnBTcwMizE.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 1485,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Get Carter",
+        "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why.",
+        "popularity": 3.7114,
+        "poster_path": "/3AytAYzJuPmS4Wo8X3jcsaN4oM3.jpg",
+        "release_date": "1971-02-03",
+        "softcore": false,
+        "title": "Get Carter",
+        "video": false,
+        "vote_average": 6.956,
+        "vote_count": 586
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:44.415662+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0167925?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iM1yVDHn22U1DZ45SVjhKPLrCBW.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 78568,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Fin août, début septembre",
+        "overview": "A book editor juggles relationships with two women while coping with his best friend's terminal illness.",
+        "popularity": 1.2371,
+        "poster_path": "/pBIcJIwqKl9DpStlg5rL33yYTQe.jpg",
+        "release_date": "1999-02-10",
+        "softcore": false,
+        "title": "Late August, Early September",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:08.266472+00:00",
+  "source": "TMDb"
+}

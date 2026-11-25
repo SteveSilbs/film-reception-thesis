@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4314716?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ch4z1lSj2kJSnlzJTe5JHBQh5Ra.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 459068,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Darkness Rising",
+        "overview": "Nearly murdered as a child by her mother, a woman (Katrina Law) returns to the house where her mom went mad.",
+        "popularity": 1.4933,
+        "poster_path": "/jPUJ0kRIVDiY9E10r9AEcqKtqmC.jpg",
+        "release_date": "2017-06-30",
+        "softcore": false,
+        "title": "Darkness Rising",
+        "video": false,
+        "vote_average": 3.711,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:46.817019+00:00",
+  "source": "TMDb"
+}

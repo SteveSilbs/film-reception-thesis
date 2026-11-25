@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082474?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p5qPj9klS3IKXBbnWurZYlmSpHx.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10751,
+          9648,
+          10749
+        ],
+        "id": 14900,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Great Muppet Caper",
+        "overview": "Kermit and Fozzie are newspaper reporters sent to London to interview Lady Holiday, a wealthy fashion designer whose priceless diamond necklace is stolen. Kermit meets and falls in love with her secretary, Miss Piggy. The jewel thieves strike again, and this time frame Miss Piggy. It's up to Kermit and the rest of the Muppets to bring the real culprits to justice.",
+        "popularity": 3.1206,
+        "poster_path": "/lnJc4B4njeyNHWqG00ozuUIhtu5.jpg",
+        "release_date": "1981-06-26",
+        "softcore": false,
+        "title": "The Great Muppet Caper",
+        "video": false,
+        "vote_average": 6.945,
+        "vote_count": 352
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:15.028474+00:00",
+  "source": "TMDb"
+}

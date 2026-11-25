@@ -1,0 +1,45 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/555112/release_dates",
+  "response": {
+    "id": 555112,
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Hot Docs International Documentary Festival",
+            "release_date": "2019-05-01T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Tribeca Film Festival",
+            "release_date": "2019-04-25T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "PBS, Independent Lens",
+            "release_date": "2020-06-15T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:41.096448+00:00",
+  "source": "TMDb"
+}

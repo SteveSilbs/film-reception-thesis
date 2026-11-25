@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8811382?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rza0gAHK8KvsuqVyoSGj3duwP9V.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 541576,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Meeting Gorbachev",
+        "overview": "Mikhail Gorbachev, former president of the Soviet Union, sits down with filmmaker Werner Herzog to discuss his many achievements. Topics include the talks to reduce nuclear weapons, the reunification of Germany and the dissolution of his country.",
+        "popularity": 1.36,
+        "poster_path": "/9Xdr25dhbCVSeoht6SdZO2AKgMS.jpg",
+        "release_date": "2019-05-03",
+        "softcore": false,
+        "title": "Meeting Gorbachev",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:33.762388+00:00",
+  "source": "TMDb"
+}

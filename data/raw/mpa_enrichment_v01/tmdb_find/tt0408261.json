@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0408261?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o4TYVWUmfEbOp5TFptOMJroWOvK.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 59906,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "This Old Cub",
+        "overview": "Jeff Santo explores the life and career of his father, Chicago Cub great Ron Santo.",
+        "popularity": 1.5538,
+        "poster_path": "/kvSrWSJajSIuuBWj6pzcD8v0E22.jpg",
+        "release_date": "2004-08-25",
+        "softcore": false,
+        "title": "This Old Cub",
+        "video": false,
+        "vote_average": 6.667,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:24.584505+00:00",
+  "source": "TMDb"
+}

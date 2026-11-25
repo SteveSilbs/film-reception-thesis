@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091495?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sZPmrn6XRGoR8mtMCrASfEwn3gA.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 8047,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Matador",
+        "overview": "A conflicted youth confesses to crimes he didn't commit while a man and woman aroused by death become obsessed with each other.",
+        "popularity": 2.7352,
+        "poster_path": "/gdqyLupS8sQ8qQRuHutiaNAKyz3.jpg",
+        "release_date": "1986-03-07",
+        "softcore": false,
+        "title": "Matador",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 304
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:26.750681+00:00",
+  "source": "TMDb"
+}

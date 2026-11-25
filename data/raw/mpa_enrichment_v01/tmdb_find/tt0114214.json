@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114214?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wwdzmWC1Ra9SqPBrtCyRNJ4oYUO.jpg",
+        "genre_ids": [
+          37,
+          28,
+          18,
+          53
+        ],
+        "id": 12106,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Quick and the Dead",
+        "overview": "A mysterious woman comes to compete in a quick-draw elimination tournament, in a town taken over by a notorious gunman.",
+        "popularity": 11.904,
+        "poster_path": "/jhEmrXJpP6F3cqwyLjvgBgxxxFA.jpg",
+        "release_date": "1995-02-09",
+        "softcore": false,
+        "title": "The Quick and the Dead",
+        "video": false,
+        "vote_average": 6.554,
+        "vote_count": 2035
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:40.992377+00:00",
+  "source": "TMDb"
+}

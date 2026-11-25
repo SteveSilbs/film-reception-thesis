@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3896738?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oyD5D5QBoFXa68M5RsmrjPe83pU.jpg",
+        "genre_ids": [
+          80,
+          18,
+          27
+        ],
+        "id": 408439,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hounds of Love",
+        "overview": "When Vicki Maloney is randomly abducted from a suburban street by a disturbed couple, she soon observes the dynamic between her captors and quickly realises she must drive a wedge between them if she is to survive.",
+        "popularity": 3.3581,
+        "poster_path": "/b4niGo8hpxIpmAZsGkpZK4mXiDo.jpg",
+        "release_date": "2016-10-07",
+        "softcore": false,
+        "title": "Hounds of Love",
+        "video": false,
+        "vote_average": 6.121,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:00.419615+00:00",
+  "source": "TMDb"
+}

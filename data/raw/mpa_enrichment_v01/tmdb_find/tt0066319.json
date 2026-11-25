@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066319?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3247bXj6vbjPpMCMleiNUgoG89q.jpg",
+        "genre_ids": [
+          10749,
+          36,
+          18
+        ],
+        "id": 38953,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ryan's Daughter",
+        "overview": "In the wake of the 1916 Easter Rising, a married schoolteacher in a small Irish village has an affair with a troubled British officer.",
+        "popularity": 2.3072,
+        "poster_path": "/g5NAbtEK5bEAkBdXq6YM7a7tkZO.jpg",
+        "release_date": "1970-11-09",
+        "softcore": false,
+        "title": "Ryan's Daughter",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 182
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:09.290869+00:00",
+  "source": "TMDb"
+}

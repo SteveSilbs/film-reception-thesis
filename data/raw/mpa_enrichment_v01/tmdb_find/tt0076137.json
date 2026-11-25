@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076137?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rWJ1uWmdOQDzNl7y4nrigQ3XOfG.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          10751,
+          28,
+          12
+        ],
+        "id": 14140,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Herbie Goes to Monte Carlo",
+        "overview": "Herbie, the Volkswagen Beetle with a mind of its own, is racing in the Monte Carlo Rally. But thieves have hidden a cache of stolen diamonds in Herbie's gas tank, and are now trying to get them back.",
+        "popularity": 3.0187,
+        "poster_path": "/4gMplOTJWAj1oNrv0QJG6SGhBNQ.jpg",
+        "release_date": "1977-06-24",
+        "softcore": false,
+        "title": "Herbie Goes to Monte Carlo",
+        "video": false,
+        "vote_average": 5.932,
+        "vote_count": 361
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:51.040503+00:00",
+  "source": "TMDb"
+}

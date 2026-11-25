@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119987?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pv1XbQ7z6azYOK0Bj304UaWcHDE.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 29825,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Real Blonde",
+        "overview": "An aspiring actor and his girlfriend handle life's frustrations, while his friend seeks fulfillment with a blonde.",
+        "popularity": 1.9465,
+        "poster_path": "/kJucBNGwwTT4n4pSHU1b44nyju4.jpg",
+        "release_date": "1998-02-27",
+        "softcore": false,
+        "title": "The Real Blonde",
+        "video": false,
+        "vote_average": 5.333,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:30.009023+00:00",
+  "source": "TMDb"
+}

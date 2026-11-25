@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078736?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4YHUI1X2N2i39Sr2zY1CrAwkh33.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 31200,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Agatha",
+        "overview": "England, 1926. An American journalist looks for mystery writer Agatha Christie when she suddenly disappears without explanation, leaving no trace.",
+        "popularity": 1.8119,
+        "poster_path": "/rxjoGsAvcMUM23ciIYOERGZUxSE.jpg",
+        "release_date": "1979-02-09",
+        "softcore": false,
+        "title": "Agatha",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:18.688910+00:00",
+  "source": "TMDb"
+}

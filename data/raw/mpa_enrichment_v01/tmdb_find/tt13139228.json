@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13139228?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s5MLcxbdFqvIzTLNLU5yQFFYALR.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 744114,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Policeman",
+        "overview": "In the late 1990s, the arrival of elderly invalid Patrick into Marion and Tom’s home triggers the exploration of seismic events from 40 years previous: the passionate relationship between Tom and Patrick at a time when homosexuality was illegal.",
+        "popularity": 5.368,
+        "poster_path": "/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg",
+        "release_date": "2022-10-20",
+        "softcore": false,
+        "title": "My Policeman",
+        "video": false,
+        "vote_average": 7.503,
+        "vote_count": 789
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:17.293168+00:00",
+  "source": "TMDb"
+}

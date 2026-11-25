@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078405?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sdr6xFfj6HSTPvyA1WR9dKYHmZ1.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 27495,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Toolbox Murders",
+        "overview": "A ski-masked maniac kills apartment complex tenants with the contents of a toolbox.",
+        "popularity": 2.4119,
+        "poster_path": "/d9ghDjhGW5zQ0MYFFWG8ioH70uE.jpg",
+        "release_date": "1978-03-03",
+        "softcore": false,
+        "title": "The Toolbox Murders",
+        "video": false,
+        "vote_average": 5.573,
+        "vote_count": 124
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:09.899768+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082362?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lQgglLMrEmotBToWUmdIcdCUwwl.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 74899,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fan",
+        "overview": "A record store clerk is an obsessed fan of an actress of stage and screen. However, when faced with rejection, the fan strikes out in increasingly violent ways.",
+        "popularity": 1.8428,
+        "poster_path": "/uBUfrSpgQacEnjcMjpDszQTTqsL.jpg",
+        "release_date": "1981-05-15",
+        "softcore": false,
+        "title": "The Fan",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:03.149497+00:00",
+  "source": "TMDb"
+}

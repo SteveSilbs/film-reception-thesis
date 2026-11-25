@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090327?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oMKG9VmiPkOUR64Pp628CMkZwhw.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 17994,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Witchboard",
+        "overview": "Playing around with a Ouija board, a trio of friends succeeds in contacting the spirit of a young boy. Trouble begins when the evil spirit, Malfeitor, takes over one of their bodies.",
+        "popularity": 2.8527,
+        "poster_path": "/d5lDHBzEgBkgAarXpUl56u2vM8c.jpg",
+        "release_date": "1986-12-31",
+        "softcore": false,
+        "title": "Witchboard",
+        "video": false,
+        "vote_average": 5.701,
+        "vote_count": 214
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:32.909481+00:00",
+  "source": "TMDb"
+}

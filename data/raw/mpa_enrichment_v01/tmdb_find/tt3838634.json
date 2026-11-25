@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3838634?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qcWW1YNxwiZ0ZR9nDhJrZNc7GLh.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 360119,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "This Is Happening",
+        "overview": "THIS IS HAPPENING tells the story of an estranged brother and sister (played by James Wolk and Mickey Sumner) forced to go on the road together to track down their fugitive grandmother (Cloris Leachman). What begins as a comedic tale of a broken family forced to come together under the pressures of an absentee father (Judd Nelson) evolves into a journey about learning to find your family in order to find yourself.  Directed by:\tRyan Jaffe  Starring:  Cloris Leachman, Mickey Sumner, James Wolk, Judd Nelson",
+        "popularity": 1.0451,
+        "poster_path": "/etztBN5s5xcjk6PovDM0XvAsC6M.jpg",
+        "release_date": "2015-10-02",
+        "softcore": false,
+        "title": "This Is Happening",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:45.370043+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4935462?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2FT4Li1enVvQBaYSqvGji6vlvbE.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 356199,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Amazing Grace",
+        "overview": "A behind-the-scenes documentary about the recording of Aretha Franklin's best-selling album finally sees the light of day more than four decades after the original footage was shot.",
+        "popularity": 3.333,
+        "poster_path": "/eABsBr5TnW8FBSSSsAKFnwDW1BW.jpg",
+        "release_date": "2018-12-07",
+        "softcore": false,
+        "title": "Amazing Grace",
+        "video": false,
+        "vote_average": 7.094,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:49.462106+00:00",
+  "source": "TMDb"
+}

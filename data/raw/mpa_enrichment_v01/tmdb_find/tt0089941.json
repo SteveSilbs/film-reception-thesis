@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089941?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9GHsA3bt6MYW7Cpur91GeVBQKIC.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18,
+          12
+        ],
+        "id": 11893,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Runaway Train",
+        "overview": "A hardened convict and a younger prisoner escape from a brutal prison in the middle of winter only to find themselves on an out-of-control train with a female railway worker while being pursued by the vengeful head of security.",
+        "popularity": 4.4437,
+        "poster_path": "/yEvMuhIdwPhhEtikAihxUTM1u75.jpg",
+        "release_date": "1985-11-15",
+        "softcore": false,
+        "title": "Runaway Train",
+        "video": false,
+        "vote_average": 6.961,
+        "vote_count": 680
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:08.848814+00:00",
+  "source": "TMDb"
+}

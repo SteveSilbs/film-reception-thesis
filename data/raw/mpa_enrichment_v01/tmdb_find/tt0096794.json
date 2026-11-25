@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096794?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pIb1CLl08DxciZXJr7AK4qmkArA.jpg",
+        "genre_ids": [
+          10749,
+          14,
+          18
+        ],
+        "id": 11352,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Always",
+        "overview": "The spirit of a recently deceased expert pilot mentors a newer pilot while watching him fall in love with the girlfriend that he left behind.",
+        "popularity": 4.0263,
+        "poster_path": "/r7LTwkgqUPPABnHpxceVylMf8M0.jpg",
+        "release_date": "1989-12-22",
+        "softcore": false,
+        "title": "Always",
+        "video": false,
+        "vote_average": 6.217,
+        "vote_count": 688
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:09.296963+00:00",
+  "source": "TMDb"
+}

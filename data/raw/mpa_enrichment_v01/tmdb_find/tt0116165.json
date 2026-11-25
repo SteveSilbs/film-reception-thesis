@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116165?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2z5DyXsGhJhngSuE8IwQ4zEhhEM.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 32308,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ed",
+        "overview": "Jack Cooper could be a world-class baseball pitcher if he didn't keep buckling under the pressure. He tries to keep his spirits up after he's traded to a minor league team but loses all hope when he discovers that Ed, one of his teammates, is a chimp. Ed used to be the team mascot, but was promoted to third base when the owners realized he had a talent for baseball. As Jack struggles to get used to his new surroundings, Ed helps him regain his confidence on and off the field.",
+        "popularity": 2.1242,
+        "poster_path": "/oSNX3zyTpRMN0ExtOobt7eaJfPD.jpg",
+        "release_date": "1996-03-15",
+        "softcore": false,
+        "title": "Ed",
+        "video": false,
+        "vote_average": 4.129,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:51.520143+00:00",
+  "source": "TMDb"
+}

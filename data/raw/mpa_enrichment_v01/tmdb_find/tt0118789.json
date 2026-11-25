@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118789?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oCcRRoalUWy83x3gqhCIl6pPUAi.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 9464,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buffalo '66",
+        "overview": "Billy is released after five years in prison. In the next moment, he kidnaps teenage student Layla and visits his parents with her, pretending she is his girlfriend and they will soon marry.",
+        "popularity": 4.6895,
+        "poster_path": "/fxzXFzbSGNA52NHQCMqQiwzMIQw.jpg",
+        "release_date": "1998-01-20",
+        "softcore": false,
+        "title": "Buffalo '66",
+        "video": false,
+        "vote_average": 7.129,
+        "vote_count": 1087
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:35.081056+00:00",
+  "source": "TMDb"
+}

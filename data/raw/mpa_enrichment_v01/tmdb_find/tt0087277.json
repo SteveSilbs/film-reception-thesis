@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087277?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t8n5mvmnJUYJkyfOPWYEtvqePuM.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 1788,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Footloose",
+        "overview": "When teenager Ren and his family move from big-city Chicago to a small town in the West, he's in for a real case of culture shock after discovering he's living in a place where music and dancing are illegal.",
+        "popularity": 7.4125,
+        "poster_path": "/9JEDjBCXCx3eKTSkXwispf0UN3O.jpg",
+        "release_date": "1984-02-17",
+        "softcore": false,
+        "title": "Footloose",
+        "video": false,
+        "vote_average": 6.686,
+        "vote_count": 2260
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:01.565450+00:00",
+  "source": "TMDb"
+}

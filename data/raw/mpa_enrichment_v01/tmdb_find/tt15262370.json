@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15262370?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jHKNqz0LjM2dOUv5XDPmcSoYPEW.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27
+        ],
+        "id": 982620,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maneater",
+        "overview": "A group of friends on vacation in a seeming island paradise are stalked by an unrelenting great white after an accident leaves them stranded and left for dead.",
+        "popularity": 3.6594,
+        "poster_path": "/pwf3DGuWB1AptvIzHhlGxDUNnQX.jpg",
+        "release_date": "2022-08-26",
+        "softcore": false,
+        "title": "Maneater",
+        "video": false,
+        "vote_average": 4.609,
+        "vote_count": 128
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:04.408615+00:00",
+  "source": "TMDb"
+}

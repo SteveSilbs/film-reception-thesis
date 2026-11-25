@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12226872?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q1uvFLmL7lz0ofBRhal8DchBEaK.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 723377,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Scary of Sixty-First",
+        "overview": "Two roommates’ lives are upended after finding out that their new Manhattan apartment harbors a dark secret.",
+        "popularity": 2.2864,
+        "poster_path": "/iP2x1rjh6H2dKSm5eFxAo2e46Jb.jpg",
+        "release_date": "2021-12-03",
+        "softcore": false,
+        "title": "The Scary of Sixty-First",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:47.897467+00:00",
+  "source": "TMDb"
+}

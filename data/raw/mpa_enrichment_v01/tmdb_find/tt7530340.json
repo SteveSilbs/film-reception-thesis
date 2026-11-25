@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7530340?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hnzmdTG2ZKttPqGQjJcI8gU2vlq.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 655315,
+        "media_type": "movie",
+        "original_language": "ka",
+        "original_title": "მეოთხე ბრაიტონი",
+        "overview": "Follows Georgian ex-wrestler’s journey to Brooklyn, New York. His aim is to get his son out of a gambling debt. He meets people who help him and people who ignore him.",
+        "popularity": 1.4136,
+        "poster_path": "/iuZfw07s29Js54sm2gMt16xfDmn.jpg",
+        "release_date": "2022-01-28",
+        "softcore": false,
+        "title": "Brighton 4th",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:56.649092+00:00",
+  "source": "TMDb"
+}

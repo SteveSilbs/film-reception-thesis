@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6338476?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9fBH27NEiBFBC9Jn7z3Gm8xeM1N.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 435218,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lost in London",
+        "overview": "Within the course of a night, Woody Harrelson finds himself in a misadventure in London that winds him up in prison.",
+        "popularity": 3.5807,
+        "poster_path": "/sMZbWKHRzWDjzUsSkfhCnLlJxMx.jpg",
+        "release_date": "2017-01-19",
+        "softcore": false,
+        "title": "Lost in London",
+        "video": false,
+        "vote_average": 5.974,
+        "vote_count": 137
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:47.431782+00:00",
+  "source": "TMDb"
+}

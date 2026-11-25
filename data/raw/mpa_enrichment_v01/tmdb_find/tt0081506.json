@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081506?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/umvWI03KADbMJ9NxK8lCPmQKcwG.jpg",
+        "genre_ids": [
+          28,
+          12
+        ],
+        "id": 15119,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shogun Assassin",
+        "overview": "A Shogun who grew paranoid as he became senile sent his ninjas to kill his samurai. They failed but did kill the samurai’s wife. The samurai swore to avenge the death of his wife and roams the countryside with his toddler son in search of vengeance.",
+        "popularity": 5.1131,
+        "poster_path": "/t376p5q8zvhyQ2FOroytJsRvlL8.jpg",
+        "release_date": "1980-11-11",
+        "softcore": false,
+        "title": "Shogun Assassin",
+        "video": false,
+        "vote_average": 6.877,
+        "vote_count": 195
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:24.852378+00:00",
+  "source": "TMDb"
+}

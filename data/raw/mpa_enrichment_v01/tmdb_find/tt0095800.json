@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095800?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3wcDKBiMnCEZBIg5ADN1dZ7L44i.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751
+        ],
+        "id": 2383,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Ours",
+        "overview": "An orphan bear cub hooks up with an adult male as they try to dodge human hunters.",
+        "popularity": 3.2754,
+        "poster_path": "/ry4A1Y2udvqyDlVHLtSeP1u9qwJ.jpg",
+        "release_date": "1988-10-21",
+        "softcore": false,
+        "title": "The Bear",
+        "video": false,
+        "vote_average": 7.127,
+        "vote_count": 538
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:21.891278+00:00",
+  "source": "TMDb"
+}

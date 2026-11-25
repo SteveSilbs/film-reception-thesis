@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099700?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iR3tV8NXFls4UKzPA60D4zrI7Jh.jpg",
+        "genre_ids": [
+          35,
+          27,
+          14
+        ],
+        "id": 928,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gremlins 2: The New Batch",
+        "overview": "Young sweethearts Billy and Kate move to the Big Apple, land jobs in a high-tech office park and soon reunite with the friendly and lovable Gizmo. But a series of accidents creates a whole new generation of Gremlins. The situation worsens when the devilish green creatures invade a top-secret laboratory and develop genetically altered powers, making them even harder to destroy!",
+        "popularity": 7.0593,
+        "poster_path": "/35F5yD7MljvBE2AC0NHAVCoPGEi.jpg",
+        "release_date": "1990-06-15",
+        "softcore": false,
+        "title": "Gremlins 2: The New Batch",
+        "video": false,
+        "vote_average": 6.526,
+        "vote_count": 2994
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:35.271376+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085276?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xdCPiNCC9ERbc7XJ6z26cRyT9pq.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          28
+        ],
+        "id": 1058,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breathless",
+        "overview": "Jesse, a small-time criminal, high-tails it to Los Angeles to rendezvous with a French exchange student. Stealing a car and accidentally killing a highway patrolman, he becomes the most wanted fugitive in L.A.",
+        "popularity": 2.7828,
+        "poster_path": "/ipnsEbOsnQYO0HMrHTyqsO5osUV.jpg",
+        "release_date": "1983-05-13",
+        "softcore": false,
+        "title": "Breathless",
+        "video": false,
+        "vote_average": 5.886,
+        "vote_count": 277
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:54.598887+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0365109?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rtdGOcCW1vJYxk6uxk2VUV4Z0Q3.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 11019,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Deep Blue",
+        "overview": "Deep Blue is a major documentary feature film shot by the BBC Natural History Unit. An epic cinematic rollercoaster ride for all ages, Deep Blue uses amazing footage to tell us the story of our oceans and the life they support.",
+        "popularity": 3.0824,
+        "poster_path": "/lzKirFeKspU0PktaX5BfdhSofcT.jpg",
+        "release_date": "2003-05-18",
+        "softcore": false,
+        "title": "Deep Blue",
+        "video": false,
+        "vote_average": 6.883,
+        "vote_count": 90
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:57.255211+00:00",
+  "source": "TMDb"
+}

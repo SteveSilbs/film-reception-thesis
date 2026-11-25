@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4632440?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ki93pD6cBIvzFMw9wW7doZZRwxH.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 392794,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Danseuse",
+        "overview": "A young woman from the American Midwest, Loïe Fuller became the toast of the Folies Bergère at the turn of the 20th century and an icon of the Belle Epoque. Inventor of the breathtaking Serpentine Dance, she was a pioneer of modern dance and lighting techniques. It was her complicated relationship to her protégé - Isadora Duncan – that precipitated the downfall of this early 20th century icon.",
+        "popularity": 3.9714,
+        "poster_path": "/3EpquN12mGRHDtbTUt3UI4YVO4D.jpg",
+        "release_date": "2016-09-28",
+        "softcore": false,
+        "title": "The Dancer",
+        "video": false,
+        "vote_average": 6.546,
+        "vote_count": 207
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:58.293021+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073012?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zTHbv8qRzvBrlGuGCJh15H3eHtk.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          18
+        ],
+        "id": 12310,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Four Musketeers",
+        "overview": "The Four Musketeers defend the queen and her dressmaker from Cardinal Richelieu and Milady de Winter.",
+        "popularity": 3.075,
+        "poster_path": "/dm0ArEYWrrfyOkMUbKOE8ZnCc92.jpg",
+        "release_date": "1974-10-31",
+        "softcore": false,
+        "title": "The Four Musketeers",
+        "video": false,
+        "vote_average": 6.461,
+        "vote_count": 229
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:12.019442+00:00",
+  "source": "TMDb"
+}

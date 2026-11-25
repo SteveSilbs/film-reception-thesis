@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jcnqV2LS5z3XtecPragGCPB6Ajs.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 18498,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ghoulies",
+        "overview": "A young man and his girlfriend move into the man's old mansion home, where he becomes possessed by a need to control ancient demons.",
+        "popularity": 2.1676,
+        "poster_path": "/yV8z6deULhH4oJAUj2YdhITPwfc.jpg",
+        "release_date": "1984-11-16",
+        "softcore": false,
+        "title": "Ghoulies",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 303
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:29.732235+00:00",
+  "source": "TMDb"
+}

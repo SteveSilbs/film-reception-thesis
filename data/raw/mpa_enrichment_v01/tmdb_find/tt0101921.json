@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101921?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ApnB7gY4MrWoPqIw17lEMp1mXJD.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 1633,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fried Green Tomatoes",
+        "overview": "Amidst her own personality crisis, a southern housewife meets an outgoing old woman who tells her the story of Idgie Threadgoode and Ruth Jamison, two young women who experienced hardships and love in 1920s Whistle Stop, Alabama.",
+        "popularity": 6.6783,
+        "poster_path": "/g71l1vbJwyAAYk8zKCkIQQ58qcb.jpg",
+        "release_date": "1991-12-27",
+        "softcore": false,
+        "title": "Fried Green Tomatoes",
+        "video": false,
+        "vote_average": 7.664,
+        "vote_count": 1524
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:03.657468+00:00",
+  "source": "TMDb"
+}

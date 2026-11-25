@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uyqK9lqHmP4aYtu7DaK9HhIcfea.jpg",
+        "genre_ids": [
+          35,
+          27,
+          14
+        ],
+        "id": 12110,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dracula: Dead and Loving It",
+        "overview": "When a lawyer shows up at the vampire's doorstep, he falls prey to his charms and joins him in his search for fresh blood. Enter Professor Van Helsing, who may be the only one able to vanquish the Count.",
+        "popularity": 5.1532,
+        "poster_path": "/5QmMhHdKpJ2eQp5i8NqopzGbw9r.jpg",
+        "release_date": "1995-12-22",
+        "softcore": false,
+        "title": "Dracula: Dead and Loving It",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 1146
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:31.358314+00:00",
+  "source": "TMDb"
+}

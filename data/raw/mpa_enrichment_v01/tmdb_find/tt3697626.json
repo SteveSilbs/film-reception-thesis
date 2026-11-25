@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3697626?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u0os34ctKo55sx6krTbO381ohNR.jpg",
+        "genre_ids": [
+          80,
+          53,
+          9648,
+          28
+        ],
+        "id": 269494,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "끝까지 간다",
+        "overview": "After trying to cover up a car accident that left a man dead, a crooked homicide detective is stalked by a mysterious man claiming to have witnessed the event.",
+        "popularity": 3.3346,
+        "poster_path": "/aIkc5DwGPZIdImSudkUDQ799rq3.jpg",
+        "release_date": "2014-05-29",
+        "softcore": false,
+        "title": "A Hard Day",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 525
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:07.993586+00:00",
+  "source": "TMDb"
+}

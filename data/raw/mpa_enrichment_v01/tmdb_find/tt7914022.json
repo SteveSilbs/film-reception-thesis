@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7914022?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4dNv1W1KMSLdYGz0tCEaynF0E4Q.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 854467,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Indemnity",
+        "overview": "An ex-fireman with PTSD goes on the run when accused of a crime he doesn't even remember committing, leading him down a rabbit hole of conspiracy to the highest degree.",
+        "popularity": 3.4058,
+        "poster_path": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "release_date": "2022-02-11",
+        "softcore": false,
+        "title": "Indemnity",
+        "video": false,
+        "vote_average": 6.608,
+        "vote_count": 102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:18.561912+00:00",
+  "source": "TMDb"
+}

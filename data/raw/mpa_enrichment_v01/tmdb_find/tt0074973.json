@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074973?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nkrH3LsNjSvTYrKh7zk1Xsmjh44.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 91722,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Norman... Is That You?",
+        "overview": "Ben and Beatrice Chambers discover that their son Norman is gay and so Ben is intent on setting him right.",
+        "popularity": 0.8685,
+        "poster_path": "/bZcnDABBorrLtIe1NTMci1u09rc.jpg",
+        "release_date": "1976-09-29",
+        "softcore": false,
+        "title": "Norman... Is That You?",
+        "video": false,
+        "vote_average": 5.469,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:16.941429+00:00",
+  "source": "TMDb"
+}

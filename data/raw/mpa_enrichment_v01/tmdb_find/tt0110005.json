@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110005?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jHjOY9vgE7maH2HRk2fd9lOPg8.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 1024,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heavenly Creatures",
+        "overview": "Precocious teenager Juliet moves to New Zealand with her family and soon befriends the quiet, brooding Pauline through their shared love of fantasy and literature. This friendship gradually develops into an intense and obsessive bond.",
+        "popularity": 3.4038,
+        "poster_path": "/uvb86wVCIqD3Rlbr0GTNgWDF7Zo.jpg",
+        "release_date": "1994-09-12",
+        "softcore": false,
+        "title": "Heavenly Creatures",
+        "video": false,
+        "vote_average": 6.956,
+        "vote_count": 1062
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:28.069605+00:00",
+  "source": "TMDb"
+}

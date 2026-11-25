@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075249?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rJHudLEcfTMx3qNccYjGFmVL25c.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 21554,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sparkle",
+        "overview": "Three sisters start out singing in their church choir in Harlem in the late 1950s and become a successful girl group in the 1960s.",
+        "popularity": 1.1502,
+        "poster_path": "/46xUOWfkuR20CUZT6cPGr3N4fmZ.jpg",
+        "release_date": "1976-04-07",
+        "softcore": false,
+        "title": "Sparkle",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:28.102584+00:00",
+  "source": "TMDb"
+}

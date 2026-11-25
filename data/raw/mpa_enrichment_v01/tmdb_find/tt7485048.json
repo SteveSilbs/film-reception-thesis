@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7485048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sEACj18R38zDPhyU7xWmLByDcwq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 534075,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "सुपर 30",
+        "overview": "Based on life of Patna-based mathematician Anand Kumar who runs the famed Super 30 program for financially weak IIT aspirants in Patna.",
+        "popularity": 1.6741,
+        "poster_path": "/n0LdZvEqZjnSQSHzzwryFBYjXk1.jpg",
+        "release_date": "2019-07-12",
+        "softcore": false,
+        "title": "Super 30",
+        "video": false,
+        "vote_average": 7.275,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:53.576513+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2PYbXyHG4KDefiLsIq0Q9rID7M5.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 42045,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sweet Dreams",
+        "overview": "The story of Patsy Cline, the velvet-voiced country music singer who died in a tragic plane crash at the height of her fame.",
+        "popularity": 1.869,
+        "poster_path": "/3BuTH2W1s2AQTZAfiLoUMTx1PmM.jpg",
+        "release_date": "1985-10-02",
+        "softcore": false,
+        "title": "Sweet Dreams",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:17.860684+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118623?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/teVi7XIrQDKMsIMCcZeM42vTKvc.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 50512,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Anna Karenina",
+        "overview": "In Imperial Russia, Anna, wife of the officer Karenin, goes to Moscow to visit her brother. On the way, she meets charming cavalry officer Vronsky, to whom she's immediately attracted. But in St. Petersburg’s high society, a relationship like this could destroy a woman’s reputation.",
+        "popularity": 3.6169,
+        "poster_path": "/6YWh035E2jhiWs57A2LMg1c9mv4.jpg",
+        "release_date": "1997-04-04",
+        "softcore": false,
+        "title": "Anna Karenina",
+        "video": false,
+        "vote_average": 6.107,
+        "vote_count": 168
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:15.420754+00:00",
+  "source": "TMDb"
+}

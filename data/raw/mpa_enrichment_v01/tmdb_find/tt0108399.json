@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108399?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
+        "genre_ids": [
+          28,
+          80,
+          10749
+        ],
+        "id": 319,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "True Romance",
+        "overview": "Clarence marries hooker Alabama, steals cocaine from her pimp, and tries to sell it in Hollywood, while the owners of the coke try to reclaim it.",
+        "popularity": 11.2596,
+        "poster_path": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg",
+        "release_date": "1993-09-09",
+        "softcore": false,
+        "title": "True Romance",
+        "video": false,
+        "vote_average": 7.538,
+        "vote_count": 3171
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:31.342476+00:00",
+  "source": "TMDb"
+}

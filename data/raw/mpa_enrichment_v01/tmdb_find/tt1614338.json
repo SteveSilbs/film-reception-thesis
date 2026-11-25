@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1614338?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7NAXCZdBkO2uLnKOcp1w1b9J49i.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 193125,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fanny, Annie & Danny",
+        "overview": "The oldest of three children, Fanny has long been a source of strain and resentment within her family. When the three siblings are forced by their powerful mother to reunite for a holiday dinner, everyone's worst fears are realized.",
+        "popularity": 0.9614,
+        "poster_path": "/xdMoucKv7CK0HGVwgFtYMoElAGR.jpg",
+        "release_date": "2011-12-09",
+        "softcore": false,
+        "title": "Fanny, Annie & Danny",
+        "video": false,
+        "vote_average": 9.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:18.878268+00:00",
+  "source": "TMDb"
+}

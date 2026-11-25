@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090015?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bJolDsqM8vnlusFJdnCi9rg1nX7.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 42044,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Shoah",
+        "overview": "Director Claude Lanzmann spent 11 years on this sprawling documentary about the Holocaust, conducting his own interviews and refusing to use a single frame of archival footage. Dividing Holocaust witnesses into three categories – survivors, bystanders, and perpetrators – Lanzmann presents testimonies from survivors of the Chelmno concentration camp, an Auschwitz escapee, and witnesses of the Warsaw Ghetto Uprising, as well as a chilling report of gas chambers from an SS officer at Treblinka.",
+        "popularity": 2.4005,
+        "poster_path": "/yvwF7dfSCybFcBOklUzKpE46bHM.jpg",
+        "release_date": "1985-04-21",
+        "softcore": false,
+        "title": "Shoah",
+        "video": false,
+        "vote_average": 8.2,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:10.456857+00:00",
+  "source": "TMDb"
+}

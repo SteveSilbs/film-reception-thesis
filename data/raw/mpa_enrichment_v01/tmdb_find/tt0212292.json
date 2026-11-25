@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0212292?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tqr9ClfJLvRrhBsuz1pNh73Ctvn.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 88286,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kwik Stop",
+        "overview": "Two strangers discover you really can find anything at a convenience store -- even love. An aspiring actor stuck in a small town who has big plans of moving to Hollywood so he can strike it rich. One night, while on his way into a corner store, he meets Didi, a pretty but aimless girl hanging out in the parking lot. Mike and Didi strike up a conversation, and she discovers there's a big dose of self-doubt lurking beneath his confident exterior. Mike, on the other hand, finds that the longer he talks to Didi, the more he finds himself thinking she might be a good reason to stick around.",
+        "popularity": 1.0511,
+        "poster_path": "/olbY2nk07bwUX09GLQq0xm43990.jpg",
+        "release_date": "2001-04-21",
+        "softcore": false,
+        "title": "Kwik Stop",
+        "video": false,
+        "vote_average": 5.346,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:53.841110+00:00",
+  "source": "TMDb"
+}

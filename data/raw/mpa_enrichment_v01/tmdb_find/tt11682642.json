@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11682642?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sevJ78PgQvWcFYqAc4dYScuFJsx.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 818700,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sparkling: The Story Of Champagne",
+        "overview": "A love letter to the joys and pleasures of champagne.",
+        "popularity": 1.6564,
+        "poster_path": "/AaPVoC0S8mlhnjDZUGz6gVSJHLe.jpg",
+        "release_date": "2021-06-25",
+        "softcore": false,
+        "title": "Sparkling: The Story Of Champagne",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:39.185746+00:00",
+  "source": "TMDb"
+}

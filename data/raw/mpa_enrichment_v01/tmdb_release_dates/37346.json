@@ -1,0 +1,32 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/37346/release_dates",
+  "response": {
+    "id": 37346,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "CineVegas International Film Festival",
+            "release_date": "2007-06-08T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Woodstock Film Festival",
+            "release_date": "2007-10-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:13.157476+00:00",
+  "source": "TMDb"
+}

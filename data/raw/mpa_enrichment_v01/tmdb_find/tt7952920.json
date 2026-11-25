@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7952920?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uqwQfaSdhVX630LMnF1m2Prqi6I.jpg",
+        "genre_ids": [
+          14,
+          35
+        ],
+        "id": 502173,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Relaxer",
+        "overview": "Y2K is approaching fast, but Abbie can’t get off the couch until he beats an unbeatable level on Pac-Man.",
+        "popularity": 1.7465,
+        "poster_path": "/4eDFRVFPGFVyjlR5fIpVnn1xAOk.jpg",
+        "release_date": "2019-03-22",
+        "softcore": false,
+        "title": "Relaxer",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:25.730950+00:00",
+  "source": "TMDb"
+}

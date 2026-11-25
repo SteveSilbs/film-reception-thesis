@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0137201?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/up2T2KP54vxu89IbVKZUB28fWdj.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 33719,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rudolph the Red-Nosed Reindeer: The Movie",
+        "overview": "Young Rudolph suffers a childhood accident that sees his nose turn from the publicly accepted norm of black to a glowing red colour. His parents worry about him getting teased, and indeed he does in the end. When he is beaten in the reindeer games by his rival for a doe he fancies, Rudolph runs away and moves into a cave with Slyly the Fox. However can he overcome his fear and reach his true potential?",
+        "popularity": 2.4235,
+        "poster_path": "/pNwHtfMVcqmWat1MfMJ9XSVBBXR.jpg",
+        "release_date": "1998-10-16",
+        "softcore": false,
+        "title": "Rudolph the Red-Nosed Reindeer: The Movie",
+        "video": false,
+        "vote_average": 6.098,
+        "vote_count": 188
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:35.115551+00:00",
+  "source": "TMDb"
+}

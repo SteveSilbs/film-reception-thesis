@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13280054?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tNWZ1fyKYl2zWRWsyXTTH7OwuQr.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 746524,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blood",
+        "overview": "Jess, a newly separated mother and nurse, moves into her old family farmhouse with Tyler, her teenage daughter, and Owen, her eight-year-old son. One night, the family dog senses something in the woods and runs off to find it. He returns a couple of days later and attacks Owen, savagely biting him before Jess is able to intervene. Owen is rushed to the hospital. His condition worsens, and no one can figure out why... until Jess discovers a disturbing cure...",
+        "popularity": 3.6935,
+        "poster_path": "/gCUFtTvjK4gbmjVxhx8bhyOhAeW.jpg",
+        "release_date": "2023-01-12",
+        "softcore": false,
+        "title": "Blood",
+        "video": false,
+        "vote_average": 6.37,
+        "vote_count": 258
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:43.712252+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096054?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kNjnEqsEHNy58m9FgPevxm4wnkk.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 36739,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "School Daze",
+        "overview": "Fraternity and sorority members clash with other students at a historically black college during homecoming weekend.",
+        "popularity": 2.1448,
+        "poster_path": "/vnfjKHcmah7ReMxLNF18JMXFgSZ.jpg",
+        "release_date": "1988-02-12",
+        "softcore": false,
+        "title": "School Daze",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 116
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:37.961486+00:00",
+  "source": "TMDb"
+}

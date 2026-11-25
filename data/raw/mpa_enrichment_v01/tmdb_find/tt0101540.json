@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101540?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 1598,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cape Fear",
+        "overview": "Sam Bowden is a small-town corporate attorney. Max Cady is a tattooed, cigar-smoking, Bible-quoting, psychotic rapist. What do they have in common? 14 years ago, Sam was a public defender assigned to Max Cady's rape trial, and he made a serious error: he hid a document from his illiterate client that could have gotten him acquitted. Now, the cagey Cady has been released, and he intends to teach Sam Bowden and his family a thing or two about loss.",
+        "popularity": 8.7424,
+        "poster_path": "/meJZAAuVcjic2ipvbOPz5UlE4P9.jpg",
+        "release_date": "1991-11-13",
+        "softcore": false,
+        "title": "Cape Fear",
+        "video": false,
+        "vote_average": 7.261,
+        "vote_count": 4010
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:43.730232+00:00",
+  "source": "TMDb"
+}

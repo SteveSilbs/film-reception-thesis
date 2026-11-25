@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2084989?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s1DqTGJ96V0Q8YxL9GZVkJi48jZ.jpg",
+        "genre_ids": [
+          18,
+          878
+        ],
+        "id": 145197,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Upstream Color",
+        "overview": "A man and woman are drawn together, entangled in the lifecycle of an ageless organism. Identity becomes an illusion as they struggle to assemble the loose fragments of wrecked lives.",
+        "popularity": 2.651,
+        "poster_path": "/tQ4IWxSYIgZVWnQwLCG8r6sUraU.jpg",
+        "release_date": "2013-04-05",
+        "softcore": false,
+        "title": "Upstream Color",
+        "video": false,
+        "vote_average": 6.341,
+        "vote_count": 832
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:36.402420+00:00",
+  "source": "TMDb"
+}

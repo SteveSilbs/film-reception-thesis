@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1290138?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d4MvjYzuJQ8cI1wwzuCI29Vm6Em.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10749
+        ],
+        "id": 316021,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Frank & Lola",
+        "overview": "A talented Las Vegas chef falls in love with an aspiring fashion designer but turns violently jealous when he realizes that she's hiding dark secrets.",
+        "popularity": 3.1971,
+        "poster_path": "/fItgZrUw7iUAgQb4CGdSkfT3vlT.jpg",
+        "release_date": "2016-12-09",
+        "softcore": false,
+        "title": "Frank & Lola",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 194
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:55.993876+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6556576?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/33eANpz8fe47swg1RsGfy5Wl9K2.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 458969,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Monster Party",
+        "overview": "Three teenage thieves infiltrate a mansion dinner party, unaware that it is secretly being hosted by a serial killer cult for the social elite.",
+        "popularity": 4.1681,
+        "poster_path": "/fF650Hj5CvFyTOS6aDmPjjw7i4Q.jpg",
+        "release_date": "2018-11-02",
+        "softcore": false,
+        "title": "Monster Party",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:40.864244+00:00",
+  "source": "TMDb"
+}

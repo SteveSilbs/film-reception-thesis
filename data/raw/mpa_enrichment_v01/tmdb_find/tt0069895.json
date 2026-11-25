@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069895?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iCdtK81PavU2Tcm5nuuPipG0gHt.jpg",
+        "genre_ids": [
+          878,
+          27,
+          28
+        ],
+        "id": 29425,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Crazies",
+        "overview": "The military attempts to contain a manmade virus causing death and permanent insanity in those infected, as it overtakes a small Pennsylvania town.",
+        "popularity": 3.7142,
+        "poster_path": "/xSNgBJL9WKMHwl42gZXeRsQXFa1.jpg",
+        "release_date": "1973-03-16",
+        "softcore": false,
+        "title": "The Crazies",
+        "video": false,
+        "vote_average": 6.078,
+        "vote_count": 425
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:21.222305+00:00",
+  "source": "TMDb"
+}

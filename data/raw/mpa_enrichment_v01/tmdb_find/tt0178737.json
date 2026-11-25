@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0178737?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w3jB1liVZioKssQ9V18mEZaTG9V.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 10399,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mansfield Park",
+        "overview": "Fanny Price is sent to live with her wealthy relatives, the Bertrams, where she is treated poorly by most except her cousin Edmund. Her life is complicated by the arrival of the worldly Mary and Henry Crawford.",
+        "popularity": 2.4016,
+        "poster_path": "/4l6KP9BSU1QgSgj9cjpeS3Bfhsr.jpg",
+        "release_date": "1999-11-12",
+        "softcore": false,
+        "title": "Mansfield Park",
+        "video": false,
+        "vote_average": 6.695,
+        "vote_count": 347
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:45.540349+00:00",
+  "source": "TMDb"
+}

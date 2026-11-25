@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10980638?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qnrraeUQhRRvlZdB9DIFM5J6OYc.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          18,
+          80
+        ],
+        "id": 920654,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Devil's Peak",
+        "overview": "In North Carolina's Appalachian Mountains, eighteen-year-old Jacob McNeely is torn between appeasing his meth-dealing kingpin father and leaving the mountains forever with the girl he loves.",
+        "popularity": 2.5446,
+        "poster_path": "/rtlxPYO9zSSz5cv9a1UEna2RtQA.jpg",
+        "release_date": "2023-02-17",
+        "softcore": false,
+        "title": "Devil's Peak",
+        "video": false,
+        "vote_average": 5.459,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:59.044914+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1839482?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6TcLCR8UEWYIO8VzNpvUizgUgOg.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 240881,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Free Ride",
+        "overview": "A single mom in the 1970s raises her two daughters and becomes involved in illegal drug trade to make a better life.",
+        "popularity": 1.7345,
+        "poster_path": "/9vuDdLXgyjhiuqi0MiE66XvnbEg.jpg",
+        "release_date": "2013-10-10",
+        "softcore": false,
+        "title": "Free Ride",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:34.749874+00:00",
+  "source": "TMDb"
+}

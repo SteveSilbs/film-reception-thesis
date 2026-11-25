@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2659190?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5oe294sAF7lMW5aIaBSVHMmi8ta.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 173912,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Temps de l'aventure",
+        "overview": "In the short break between performances in Calais, stage actress Alix makes a quick escape to Paris. On the train she meets a mysterious English stranger and, for the most fleeting of afternoons, imagines what the future could hold down a different road.",
+        "popularity": 2.0667,
+        "poster_path": "/9AX5X090tdgFR4K7khvuBaAMmNx.jpg",
+        "release_date": "2013-04-10",
+        "softcore": false,
+        "title": "Just a Sigh",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:41.787746+00:00",
+  "source": "TMDb"
+}

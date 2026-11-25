@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078721?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rlu0VPvvRZWbcX4OTlv8C1lDorz.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9051,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "10",
+        "overview": "A Hollywood songwriter goes through a mid-life crisis and becomes infatuated with a sexy blonde newlywed.",
+        "popularity": 3.8962,
+        "poster_path": "/uUCr4WTogPnb7LOILL8opxSyxGw.jpg",
+        "release_date": "1979-10-05",
+        "softcore": false,
+        "title": "10",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 319
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:16.955182+00:00",
+  "source": "TMDb"
+}

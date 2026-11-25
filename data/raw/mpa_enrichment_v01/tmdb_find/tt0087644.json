@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087644?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gxo0Tw1MUy2eo3s1VLfdN5ebt8G.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 52109,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Love Streams",
+        "overview": "Two closely-bound, emotionally wounded siblings reunite after years apart.",
+        "popularity": 2.2523,
+        "poster_path": "/c5uyQfWvzCVsCHL13J5JBZ61SQJ.jpg",
+        "release_date": "1984-03-22",
+        "softcore": false,
+        "title": "Love Streams",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 150
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:16.823040+00:00",
+  "source": "TMDb"
+}

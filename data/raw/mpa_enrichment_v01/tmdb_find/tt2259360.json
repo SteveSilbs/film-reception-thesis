@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2259360?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aZSgDTIHOUazsaOgyhP5RRTaCNs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 121795,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "搜索",
+        "overview": "The story of three women whose worlds collide - a social commentary about the 'sound bite' society we are becoming, where perception becomes reality and judgments based on limited facts quickly spread, without regard for the truth or the damage they could cause.",
+        "popularity": 1.3089,
+        "poster_path": "/e5RhtyjcSEeS5NXmIJXo5k93RZH.jpg",
+        "release_date": "2012-07-06",
+        "softcore": false,
+        "title": "Caught in the Web",
+        "video": false,
+        "vote_average": 6.657,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:25.766064+00:00",
+  "source": "TMDb"
+}

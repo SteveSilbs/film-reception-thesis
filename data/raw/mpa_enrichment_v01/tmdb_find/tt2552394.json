@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2552394?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sOdx1Op30DjysmZEzOtsB65Avil.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 283596,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Legend of Barney Thomson",
+        "overview": "Barney Thomson, awkward, diffident, Glasgow barber, lives a life of desperate mediocrity and his uninteresting life is about to go from 0 to 60 in five seconds, as he enters the grotesque and comically absurd world of the serial killer.",
+        "popularity": 3.528,
+        "poster_path": "/33GSk2lz3V16Zq0vFx0MTmeu3tQ.jpg",
+        "release_date": "2015-07-24",
+        "softcore": false,
+        "title": "The Legend of Barney Thomson",
+        "video": false,
+        "vote_average": 6.092,
+        "vote_count": 211
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:15.538292+00:00",
+  "source": "TMDb"
+}

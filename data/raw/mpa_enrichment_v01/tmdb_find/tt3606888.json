@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3606888?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3YDuN1mhQpYtCym4QatX0gkHahL.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 404378,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Street Cat Named Bob",
+        "overview": "James Bowen, a homeless busker and recovering drug addict, has his life transformed when he meets a stray ginger cat.",
+        "popularity": 7.4272,
+        "poster_path": "/nBYG0D2FcbL1m926sIj7RN4m0sb.jpg",
+        "release_date": "2016-11-04",
+        "softcore": false,
+        "title": "A Street Cat Named Bob",
+        "video": false,
+        "vote_average": 7.881,
+        "vote_count": 1590
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:44.031912+00:00",
+  "source": "TMDb"
+}

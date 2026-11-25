@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112499?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bSE6JsSOvY350NhaT2nhUhl5hUE.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 26441,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Big Green",
+        "overview": "In a depressed Texas town, British foreign exchange teacher Anna attempts to inject some life into her hopeless kids by introducing them to soccer. They're terrible at first, but Anna and her football-hero assistant whip them into shape. As they work overtime, the pair help kids build their self-esteem and also get involved in solving family squabbles.",
+        "popularity": 2.8032,
+        "poster_path": "/nVHqIuBTcTLmAIrML7T704UwfNI.jpg",
+        "release_date": "1995-09-29",
+        "softcore": false,
+        "title": "The Big Green",
+        "video": false,
+        "vote_average": 5.633,
+        "vote_count": 210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:07.398626+00:00",
+  "source": "TMDb"
+}

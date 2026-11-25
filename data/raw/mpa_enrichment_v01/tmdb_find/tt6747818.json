@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6747818?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5vk4Xe1L1YvRjF4uIgUB4QB7txz.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 600751,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Room for Rent",
+        "overview": "Lonely widow Joyce rents out a room in her house and becomes dangerously obsessed with one of her guests.",
+        "popularity": 2.3988,
+        "poster_path": "/eEy7C8k1f4sMulW1Ca9s8EtFAhb.jpg",
+        "release_date": "2019-05-03",
+        "softcore": false,
+        "title": "Room for Rent",
+        "video": false,
+        "vote_average": 6.379,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:06.157818+00:00",
+  "source": "TMDb"
+}

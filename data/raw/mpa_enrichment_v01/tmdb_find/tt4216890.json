@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4216890?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uEMsWXOZQ5wiGyGuhy0KY3JARy6.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 340616,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Baden Baden",
+        "overview": "Charts the trials and tribulations of Ana, a free-spirited 26 year-old returning home to Strasbourg for the summer after living abroad for long enough to feel out of place everywhere.",
+        "popularity": 1.245,
+        "poster_path": "/9IePxWWLTN8FwJskhhgcZvOxA6M.jpg",
+        "release_date": "2016-05-04",
+        "softcore": false,
+        "title": "Baden Baden",
+        "video": false,
+        "vote_average": 5.868,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:21.455007+00:00",
+  "source": "TMDb"
+}

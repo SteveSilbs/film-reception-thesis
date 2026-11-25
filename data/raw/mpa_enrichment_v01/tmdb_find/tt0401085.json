@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0401085?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h34IJUeyuQqjHTMbHDKpycw2Eaq.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11421,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "C.R.A.Z.Y.",
+        "overview": "A young French Canadian, one of five boys in a conservative family in the 1960s and 1970s, struggles to reconcile his emerging identity with his father's values.",
+        "popularity": 3.1138,
+        "poster_path": "/AoFk3zmjnfSQC7LkE0aqkzZlOPZ.jpg",
+        "release_date": "2005-05-27",
+        "softcore": false,
+        "title": "C.R.A.Z.Y.",
+        "video": false,
+        "vote_average": 7.478,
+        "vote_count": 525
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:14.704092+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14905554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5cN21LPV6hyO7d8A1WmBJEzssmc.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 843898,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "She Came from the Woods",
+        "overview": "In 1987, a group of counselors accidentally unleashes a decades' old evil on the last night of summer camp.",
+        "popularity": 2.6955,
+        "poster_path": "/89uBJh6y1AQ7KE7bDO2u2mTU6N.jpg",
+        "release_date": "2023-02-10",
+        "softcore": false,
+        "title": "She Came from the Woods",
+        "video": false,
+        "vote_average": 5.492,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:27.042145+00:00",
+  "source": "TMDb"
+}

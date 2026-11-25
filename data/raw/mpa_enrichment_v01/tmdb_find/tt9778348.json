@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9778348?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lBFIPUWJdk4uRVuqm8wIZr2nv3L.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 655080,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Winter Lake",
+        "overview": "When Holly’s dark secret is accidentally uncovered by her new emotionally unstable neighbor Tom, they are pulled into a violent confrontation with her father, who will do anything to keep the secret hidden.",
+        "popularity": 2.0191,
+        "poster_path": "/wYr82hxQupve2okGR5msozlWEfa.jpg",
+        "release_date": "2020-10-01",
+        "softcore": false,
+        "title": "The Winter Lake",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:58.511791+00:00",
+  "source": "TMDb"
+}

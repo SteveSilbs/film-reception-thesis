@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6774212?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n6E3kXEHjrvaVBulBSKTrribmWa.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 493620,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "अय्यारी",
+        "overview": "An Indian Army officer is compelled to chase down his protege when the latter turns rogue and threatens to disrupt the country’s government and army.",
+        "popularity": 1.2759,
+        "poster_path": "/1lfpxWPKRN9GOCdad5XhdxWuS3U.jpg",
+        "release_date": "2018-02-16",
+        "softcore": false,
+        "title": "Aiyaary",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:11.072786+00:00",
+  "source": "TMDb"
+}

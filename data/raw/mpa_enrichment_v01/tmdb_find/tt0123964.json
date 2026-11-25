@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123964?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/GjoNCBnOdmKz7ZVG0IICfg1GKa.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 6522,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Life",
+        "overview": "Two men in 1930s Mississippi become friends after being sentenced to life in prison together for a crime they did not commit.",
+        "popularity": 5.5198,
+        "poster_path": "/saWYpX3ADdmdByQZVrSYUNbQ9GC.jpg",
+        "release_date": "1999-04-16",
+        "softcore": false,
+        "title": "Life",
+        "video": false,
+        "vote_average": 6.671,
+        "vote_count": 905
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:33.152584+00:00",
+  "source": "TMDb"
+}

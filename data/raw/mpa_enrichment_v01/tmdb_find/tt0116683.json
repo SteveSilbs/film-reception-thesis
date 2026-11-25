@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116683?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6kTLm7zfwKAgAcGnaVU0uT4QYug.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          12,
+          14
+        ],
+        "id": 10539,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "James and the Giant Peach",
+        "overview": "When the young orphan boy James spills a magic bag of crocodile tongues, he finds himself in possession of a giant peach that flies him away to strange lands.",
+        "popularity": 5.4729,
+        "poster_path": "/vNEGobe23vW43mSPYVaVaBLP6qV.jpg",
+        "release_date": "1996-04-12",
+        "softcore": false,
+        "title": "James and the Giant Peach",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 1477
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:34.555744+00:00",
+  "source": "TMDb"
+}

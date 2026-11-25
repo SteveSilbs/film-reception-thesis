@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2559458?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bXwQHQ5HbtmCNKGRj8TwFjRrLRJ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 285844,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Preggoland",
+        "overview": "A 35-year-old woman fakes being pregnant to fit in with her friends.",
+        "popularity": 2.9124,
+        "poster_path": "/kBgxv3uMwR3MVwHEvVtr5xujYtg.jpg",
+        "release_date": "2014-09-04",
+        "softcore": false,
+        "title": "Preggoland",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:19.940699+00:00",
+  "source": "TMDb"
+}

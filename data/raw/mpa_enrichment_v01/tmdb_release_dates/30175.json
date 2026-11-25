@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/30175/release_dates",
+  "response": {
+    "id": 30175,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1987-02-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:21.580937+00:00",
+  "source": "TMDb"
+}

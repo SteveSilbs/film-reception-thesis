@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104549?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dAWlWircXrlnMjsVZSyb7vgMlIo.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53
+        ],
+        "id": 10424,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jennifer Eight",
+        "overview": "John Berlin, a big-city cop from LA moves to a small-town police force and immediately finds himself investigating a murder. Using theories rejected by his colleagues, Berlin meets a young blind woman named Helena, whom he is attracted to. Meanwhile, a serial killer is on the loose—and only John knows it.",
+        "popularity": 4.2055,
+        "poster_path": "/pMlk8spEliRD6hr4ILs5ubHeBGT.jpg",
+        "release_date": "1992-11-06",
+        "softcore": false,
+        "title": "Jennifer Eight",
+        "video": false,
+        "vote_average": 6.072,
+        "vote_count": 421
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:52.237904+00:00",
+  "source": "TMDb"
+}

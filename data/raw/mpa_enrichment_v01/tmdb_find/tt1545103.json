@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1545103?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eUZHhgwv0zwR3LPadxeBNfh7VCw.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 41120,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rush: Beyond the Lighted Stage",
+        "overview": "An in-depth look at the Canadian rock band Rush, chronicling the band's musical evolution from their progressive rock sound of the '70s to their current heavy rock style.",
+        "popularity": 1.9227,
+        "poster_path": "/5su3xR3k0doJmUYIVk8O5QnXnxn.jpg",
+        "release_date": "2010-06-29",
+        "softcore": false,
+        "title": "Rush: Beyond the Lighted Stage",
+        "video": false,
+        "vote_average": 7.472,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:34.936167+00:00",
+  "source": "TMDb"
+}

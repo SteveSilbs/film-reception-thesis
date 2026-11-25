@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111070?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p89QeYRc2u0rX0eKKU4TLJStwHO.jpg",
+        "genre_ids": [
+          14,
+          18,
+          35,
+          10751
+        ],
+        "id": 11395,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Santa Clause",
+        "overview": "On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself.",
+        "popularity": 6.0773,
+        "poster_path": "/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg",
+        "release_date": "1994-11-11",
+        "softcore": false,
+        "title": "The Santa Clause",
+        "video": false,
+        "vote_average": 6.532,
+        "vote_count": 2364
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:22.137442+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5265960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2ZNCgEGtJFQjsyUinhDirqa7AcZ.jpg",
+        "genre_ids": [
+          878,
+          18,
+          53,
+          27
+        ],
+        "id": 387801,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "La región salvaje",
+        "overview": "A meteorite deposits an alien monster with strange powers near the home of an unhappy couple.",
+        "popularity": 3.6718,
+        "poster_path": "/oDuOKue0CCUPc3febMJmdFVysZR.jpg",
+        "release_date": "2016-05-15",
+        "softcore": false,
+        "title": "The Untamed",
+        "video": false,
+        "vote_average": 5.92,
+        "vote_count": 218
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:03.804862+00:00",
+  "source": "TMDb"
+}

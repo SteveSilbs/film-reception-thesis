@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095801?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xNZwsgmAt3aqjKZYWQmUzEij6XD.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 3543,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Out of Rosenheim",
+        "overview": "A German woman named Jasmin stumbles upon a dilapidated motel/diner in the middle of nowhere. Her unusual appearance and demeanor are at first suspicious to Brenda, the exasperated owner who has difficulty making ends meet. But when an unlikely magic sparks between the two women, this lonely desert outpost is transformed into a thriving and popular oasis.",
+        "popularity": 3.3281,
+        "poster_path": "/zeEa3jVkLE8C0KjOiiKqMbhHgaL.jpg",
+        "release_date": "1987-11-12",
+        "softcore": false,
+        "title": "Bagdad Cafe",
+        "video": false,
+        "vote_average": 7.176,
+        "vote_count": 448
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:22.891873+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107983?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bI6fptNOG0mS2pNNZgbZSxuVaPN.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 2088,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Romeo Is Bleeding",
+        "overview": "A corrupt cop gets in over his head when he tries to assassinate a beautiful Russian hit-woman.",
+        "popularity": 3.3546,
+        "poster_path": "/ojXNRpHMXU99UFmF9MKKiJCymKr.jpg",
+        "release_date": "1993-09-13",
+        "softcore": false,
+        "title": "Romeo Is Bleeding",
+        "video": false,
+        "vote_average": 6.215,
+        "vote_count": 219
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:07.278100+00:00",
+  "source": "TMDb"
+}

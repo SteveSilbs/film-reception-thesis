@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119528?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nuDMG0uTaiWFVD6XfHPruum5JOL.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 1624,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Liar Liar",
+        "overview": "Forced by his son's birthday wish, fast-talking attorney and habitual liar Fletcher Reede must tell the truth for the next 24 hours.",
+        "popularity": 9.7023,
+        "poster_path": "/p1habYSdC7oD3WygQ5lynU5G5rV.jpg",
+        "release_date": "1997-03-21",
+        "softcore": false,
+        "title": "Liar Liar",
+        "video": false,
+        "vote_average": 6.719,
+        "vote_count": 6403
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:51.224813+00:00",
+  "source": "TMDb"
+}

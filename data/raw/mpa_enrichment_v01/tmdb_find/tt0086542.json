@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086542?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mNZ0UKZi5cWa6lyGczGP0FKDfA0.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 63978,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La vie est un roman",
+        "overview": "In this whimsical fable, Resnais deftly interweaves three story lines: the creation of an early-20th-century utopia; romantic high jinks at a school conference; and a fantasy sparked by F/X pioneer Georges Méliès.",
+        "popularity": 2.0847,
+        "poster_path": "/vazCrUC6EbzgZnDGGse0Wyt7G56.jpg",
+        "release_date": "1983-04-20",
+        "softcore": false,
+        "title": "Life Is a Bed of Roses",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:50.395211+00:00",
+  "source": "TMDb"
+}

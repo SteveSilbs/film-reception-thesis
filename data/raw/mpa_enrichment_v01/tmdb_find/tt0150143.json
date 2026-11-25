@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0150143?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yEqJQSFCuUqQhFbpLIybegL4UZ9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 47186,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Claire Dolan",
+        "overview": "A high-priced call girl, shocked by her mother's death, decides to get out of the business and have a baby.",
+        "popularity": 1.9478,
+        "poster_path": "/3tTruxVJkXSgm0SdZhu7fTJZFZo.jpg",
+        "release_date": "1998-11-18",
+        "softcore": false,
+        "title": "Claire Dolan",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:44.097846+00:00",
+  "source": "TMDb"
+}

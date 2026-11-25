@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081375?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMWO0HQwfIe85CmXbWSI8Q6cCC2.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 10765,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Private Benjamin",
+        "overview": "A sheltered young high society woman joins the US Army on a whim and finds herself in a more difficult situation than she ever expected.",
+        "popularity": 3.0373,
+        "poster_path": "/maIiPNXddZXKHQCi0HyULd5kces.jpg",
+        "release_date": "1980-10-06",
+        "softcore": false,
+        "title": "Private Benjamin",
+        "video": false,
+        "vote_average": 5.952,
+        "vote_count": 426
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:17.684330+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098090?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aOeMR8hakZfkZ5aSw7Kkz7TxfIv.jpg",
+        "genre_ids": [
+          27,
+          10749
+        ],
+        "id": 86962,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Phantom of the Opera",
+        "overview": "An aspiring opera singer finds herself transported back to Victorian-era London -- and into the arms of a reclusive, disfigured maestro determined to make her a star.",
+        "popularity": 1.8417,
+        "poster_path": "/ie03D5WcIKW5AHXM59KTU6TRvmf.jpg",
+        "release_date": "1989-11-04",
+        "softcore": false,
+        "title": "The Phantom of the Opera",
+        "video": false,
+        "vote_average": 5.654,
+        "vote_count": 133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:26.921467+00:00",
+  "source": "TMDb"
+}

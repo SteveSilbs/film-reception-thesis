@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1043451?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/651jsqXQNA8VTweqOnyoWi0I2DY.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 20027,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "दिल्ली ६",
+        "overview": "Roshan, an NRI, arrives in Old Delhi with his ailing grandmother and starts to rediscover himself before getting caught in a religious dispute that shakes the once peaceful neighborhood.",
+        "popularity": 1.2982,
+        "poster_path": "/lTUCuZepDeM2DxOGRhdnFPsWoCJ.jpg",
+        "release_date": "2009-02-20",
+        "softcore": false,
+        "title": "Delhi-6",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:12.460940+00:00",
+  "source": "TMDb"
+}

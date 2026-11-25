@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10309552?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2LL1jHtNKJhTDc3tA1difsAnLui.jpg",
+        "genre_ids": [
+          35,
+          80,
+          27
+        ],
+        "id": 667141,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "12 Hour Shift",
+        "overview": "It's 1999 and over the course of one 12-hour shift at an Arkansas hospital, a junkie nurse, her scheming cousin and a group of black market organ-trading criminals start a heist that could lead to their collective demise.",
+        "popularity": 2.4605,
+        "poster_path": "/y40lD9qpKxnzsdKqAA1TiEKX5gb.jpg",
+        "release_date": "2020-10-02",
+        "softcore": false,
+        "title": "12 Hour Shift",
+        "video": false,
+        "vote_average": 5.508,
+        "vote_count": 252
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:42.141574+00:00",
+  "source": "TMDb"
+}

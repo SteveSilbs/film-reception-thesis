@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3424690?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8hzQZktto5Je6anxWFB1oweIi46.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 403368,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Havenhurst",
+        "overview": "A troubled young woman takes up residence in a gothic apartment building where she must confront a terrifying evil.",
+        "popularity": 2.1356,
+        "poster_path": "/1Q9IqznNP8fgwvdWXwvNhNP5qK5.jpg",
+        "release_date": "2016-08-22",
+        "softcore": false,
+        "title": "Havenhurst",
+        "video": false,
+        "vote_average": 5.107,
+        "vote_count": 135
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:54.271755+00:00",
+  "source": "TMDb"
+}

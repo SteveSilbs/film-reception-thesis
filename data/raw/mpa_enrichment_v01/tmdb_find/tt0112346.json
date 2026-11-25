@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112346?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hMc2fw8J56H6u4VRWHwLfeXnUCU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9087,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The American President",
+        "overview": "Widowed U.S. president Andrew Shepherd, one of the world's most powerful men, can have anything he wants -- and what he covets most is Sydney Ellen Wade, a Washington lobbyist. But Shepherd's attempts at courting her spark wild rumors and decimate his approval ratings.",
+        "popularity": 4.2507,
+        "poster_path": "/hudVVQa0jCspRPYGLJwUVsteKsk.jpg",
+        "release_date": "1995-11-17",
+        "softcore": false,
+        "title": "The American President",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 808
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:53.983922+00:00",
+  "source": "TMDb"
+}

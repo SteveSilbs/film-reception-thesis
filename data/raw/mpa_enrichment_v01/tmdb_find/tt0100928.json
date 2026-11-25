@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100928?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ae6AzOM7GjIlNSPjsujbUPavXh.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 28761,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "White Hunter, Black Heart",
+        "overview": "Renowned filmmaker John Wilson travels to Africa to direct a new movie, but constantly leaves to hunt elephants and other game, to the dismay of his cast and crew. He eventually becomes obsessed with hunting down and killing one specific elephant.",
+        "popularity": 2.4238,
+        "poster_path": "/ppO7yFEqxuYqauKKJy43BLmiKGs.jpg",
+        "release_date": "1990-05-16",
+        "softcore": false,
+        "title": "White Hunter, Black Heart",
+        "video": false,
+        "vote_average": 6.409,
+        "vote_count": 323
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:28.492659+00:00",
+  "source": "TMDb"
+}

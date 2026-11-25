@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11738830?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6IDpbCTxUrOlz61HJScgWXCnJxl.jpg",
+        "genre_ids": [
+          53,
+          27,
+          35
+        ],
+        "id": 749645,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beta Test",
+        "overview": "An engaged Hollywood agent receives a mysterious letter for an anonymous sexual encounter and becomes ensnared in a sinister world of lying, infidelity, and digital data.",
+        "popularity": 3.2301,
+        "poster_path": "/jSk3TkqPMWvzlwRBtejZ1UzMhgf.jpg",
+        "release_date": "2021-10-15",
+        "softcore": false,
+        "title": "The Beta Test",
+        "video": false,
+        "vote_average": 6.018,
+        "vote_count": 250
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:51.064433+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1390840?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 292052,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Walkaway",
+        "overview": "Four intersecting stories, each exploring different aspects of love and companionship, as four friends struggle to find their way through the meanders of Indian matrimony, in a bittersweet attempt to combine their deep-rooted tradition and 'modern' New York life in perfect harmony",
+        "popularity": 1.0163,
+        "poster_path": "/aZ1xsR4g1Xz4DQYktYZ8YyaIaIB.jpg",
+        "release_date": "2010-10-29",
+        "softcore": false,
+        "title": "Walkaway",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:00.103645+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1560720?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 85956,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The New Year",
+        "overview": "A young woman is forced to return to her hometown to take care of her ailing father and, in turn, finds herself living a life she never imagined for herself.",
+        "popularity": 1.0512,
+        "poster_path": "/kdlmCx8pc4dAreM6kmBxLJTtBxP.jpg",
+        "release_date": "2010-07-30",
+        "softcore": false,
+        "title": "The New Year",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:45.819082+00:00",
+  "source": "TMDb"
+}

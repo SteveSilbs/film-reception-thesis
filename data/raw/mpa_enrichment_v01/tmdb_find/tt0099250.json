@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j1JetMhzjfuZorQIi8gk4AjrdvH.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          80
+        ],
+        "id": 27450,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chicago Joe and the Showgirl",
+        "overview": "During World War II, an American serviceman in London decides to impress his English girlfriend by acting as an American gangster, which soon turns deadly.",
+        "popularity": 1.6574,
+        "poster_path": "/tSziSS7yfB26tEQF3CV4G7Asap2.jpg",
+        "release_date": "1990-03-16",
+        "softcore": false,
+        "title": "Chicago Joe and the Showgirl",
+        "video": false,
+        "vote_average": 5.105,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:14.488264+00:00",
+  "source": "TMDb"
+}

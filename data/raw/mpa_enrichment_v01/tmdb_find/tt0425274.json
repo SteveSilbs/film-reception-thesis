@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0425274?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 273983,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Music from the Inside Out",
+        "overview": "Filmmaker Daniel Anker spent five years with members of the Philadelphia Orchestra to craft this fascinating feature-length documentary uncovering the human side to the magic of making music.",
+        "popularity": 0.4861,
+        "poster_path": "/risAYn4PC2m80GdOcN32k3Kp9FC.jpg",
+        "release_date": "2004-04-01",
+        "softcore": false,
+        "title": "Music from the Inside Out",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:52.507095+00:00",
+  "source": "TMDb"
+}

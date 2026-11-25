@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2102502?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aBC5cVBBt2TP2gguvgUTPPT9hFR.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 220488,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "非常幸运",
+        "overview": "A bumbling amateur cartoonist tags along on a secret agent's mission to retrieve a priceless diamond.",
+        "popularity": 2.2582,
+        "poster_path": "/szLwgjHmmrDdFfDVnFnboNoex8v.jpg",
+        "release_date": "2013-09-17",
+        "softcore": false,
+        "title": "My Lucky Star",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:53.196203+00:00",
+  "source": "TMDb"
+}

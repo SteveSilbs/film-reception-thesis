@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114694?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/chJF1c4coUtVkQdv5u1YUn6H1Wm.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 11381,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tommy Boy",
+        "overview": "To save the family business, two ne’er-do-well traveling salesmen hit the road with disastrously funny consequences.",
+        "popularity": 4.1409,
+        "poster_path": "/jeEM8v1OA9u6F5NC2lzXD04Ls1U.jpg",
+        "release_date": "1995-03-31",
+        "softcore": false,
+        "title": "Tommy Boy",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 1095
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:02.087024+00:00",
+  "source": "TMDb"
+}

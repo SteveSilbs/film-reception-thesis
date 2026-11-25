@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099173?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6DePw8frw8aKunbYIbiXXz8v1Nl.jpg",
+        "genre_ids": [
+          53,
+          27,
+          878
+        ],
+        "id": 5898,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Brain Dead",
+        "overview": "In a battle of man versus machine, Martin, a top neurosurgeon who's studying brain malfunctions that cause mental illness, delves deep into his own mind to save himself from a megalomaniacal corporation.",
+        "popularity": 1.916,
+        "poster_path": "/eaoGvqROCuJTKKKRUze8ZUSlzba.jpg",
+        "release_date": "1990-01-16",
+        "softcore": false,
+        "title": "Brain Dead",
+        "video": false,
+        "vote_average": 5.652,
+        "vote_count": 139
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:12.904241+00:00",
+  "source": "TMDb"
+}

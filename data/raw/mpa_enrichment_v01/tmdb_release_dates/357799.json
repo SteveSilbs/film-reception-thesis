@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/357799/release_dates",
+  "response": {
+    "id": 357799,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2016-05-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:09.953212+00:00",
+  "source": "TMDb"
+}

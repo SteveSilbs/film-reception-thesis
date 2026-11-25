@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/46iMqI1qzAtnXJxGRNCFwYNYqOo.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 9343,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Fitzcarraldo",
+        "overview": "Fitzcarraldo is a dreamer who plans to build an opera house in Iquitos, in the Peruvian Amazon, so, in order to finance his project, he embarks on an epic adventure to collect rubber, a very profitable product, in a remote and unexplored region of the rainforest.",
+        "popularity": 4.0063,
+        "poster_path": "/oBCnYEKcg1rMhr5JjDnrRpilvDd.jpg",
+        "release_date": "1982-03-02",
+        "softcore": false,
+        "title": "Fitzcarraldo",
+        "video": false,
+        "vote_average": 7.589,
+        "vote_count": 917
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:19.437695+00:00",
+  "source": "TMDb"
+}

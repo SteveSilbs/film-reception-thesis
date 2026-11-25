@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070531?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qMxhl5NeeXj4Rs0stsGgC7GsB9C.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 59189,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Phase IV",
+        "overview": "Arizona ants mock the food chain on their way to a desert lab to get two scientists and a woman.",
+        "popularity": 2.1329,
+        "poster_path": "/x6fQtAmCD4JlAcUnTfYoinPp1zz.jpg",
+        "release_date": "1974-09-13",
+        "softcore": false,
+        "title": "Phase IV",
+        "video": false,
+        "vote_average": 6.322,
+        "vote_count": 307
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:49.997610+00:00",
+  "source": "TMDb"
+}

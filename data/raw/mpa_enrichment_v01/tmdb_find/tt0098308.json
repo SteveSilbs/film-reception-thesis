@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098308?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sS5DVCBBN59SC7SUbIl9KbwIUm4.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47045,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "She's Out of Control",
+        "overview": "A Los Angeles radio-station manager's girlfriend shows his teenage daughter how to be sexy.",
+        "popularity": 2.2585,
+        "poster_path": "/wTQ4FIz8D0YsSSpcgGjR6EWFvhs.jpg",
+        "release_date": "1989-04-14",
+        "softcore": false,
+        "title": "She's Out of Control",
+        "video": false,
+        "vote_average": 5.248,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:35.342180+00:00",
+  "source": "TMDb"
+}

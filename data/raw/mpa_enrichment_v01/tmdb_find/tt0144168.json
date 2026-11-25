@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0144168?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5WLdmRWfTpohU3aSbBgvF4zljfM.jpg",
+        "genre_ids": [
+          35,
+          12
+        ],
+        "id": 16406,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dick",
+        "overview": "Two high school girls wander off during a class trip to the White House and meet President Richard Nixon. They become the official dog walkers for Nixon's dog Checkers, and become his secret advisors during the Watergate scandal.",
+        "popularity": 2.8011,
+        "poster_path": "/aBG4XoK5xkujl4crloPs6bStl4m.jpg",
+        "release_date": "1999-08-04",
+        "softcore": false,
+        "title": "Dick",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 307
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:18.079714+00:00",
+  "source": "TMDb"
+}

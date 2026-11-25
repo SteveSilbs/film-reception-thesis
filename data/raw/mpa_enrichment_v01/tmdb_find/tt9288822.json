@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9288822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hJN3ZaueIDWFO5FfxoXdiP6Y4oH.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 823766,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wonder",
+        "overview": "Haunted by her past, a nurse travels from England to a remote Irish village in 1862 to investigate a young girl's supposedly miraculous fast.",
+        "popularity": 7.8057,
+        "poster_path": "/wZvZgA7IkDX78UilzqBGh0QTQvC.jpg",
+        "release_date": "2022-11-02",
+        "softcore": false,
+        "title": "The Wonder",
+        "video": false,
+        "vote_average": 6.593,
+        "vote_count": 1014
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:26.357678+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4167720?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fhOjL0ArVthQNUueMkfs2AfkAQe.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 344854,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Pack",
+        "overview": "Man’s best friend becomes his worst nightmare when a horde of bloodthirsty wild dogs descends upon a family’s farmhouse in a fang-bearing fight for survival.",
+        "popularity": 1.5281,
+        "poster_path": "/qe8Xue6kXAj4Cf42Phz7R165LAz.jpg",
+        "release_date": "2015-08-05",
+        "softcore": false,
+        "title": "The Pack",
+        "video": false,
+        "vote_average": 5.68,
+        "vote_count": 179
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:10.669773+00:00",
+  "source": "TMDb"
+}

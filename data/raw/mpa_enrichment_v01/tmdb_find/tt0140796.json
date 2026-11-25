@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0140796?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m2TPv8knmkinjLhU1Bl62C4zUQR.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 21661,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Air Bud: Golden Receiver",
+        "overview": "Josh and Buddy move from basketball to football in this first of several sequels to the original Air Bud.",
+        "popularity": 2.8937,
+        "poster_path": "/y3ohh9NyWx2oj2op1dfrkwJMeFE.jpg",
+        "release_date": "1998-08-14",
+        "softcore": false,
+        "title": "Air Bud: Golden Receiver",
+        "video": false,
+        "vote_average": 5.136,
+        "vote_count": 199
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:02.866671+00:00",
+  "source": "TMDb"
+}

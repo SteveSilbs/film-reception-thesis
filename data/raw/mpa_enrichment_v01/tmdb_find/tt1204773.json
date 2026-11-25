@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1204773?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/moMzzwovYkk5ZO1cawc1uznySaC.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 33809,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Alle Anderen",
+        "overview": "While on a Mediterranean vacation, a seemingly happy boyfriend and girlfriend find their connection to one another tested as they bond with another couple.",
+        "popularity": 1.6563,
+        "poster_path": "/zwncG9rCrVCoA20mGAx0TV31Kp6.jpg",
+        "release_date": "2009-03-26",
+        "softcore": false,
+        "title": "Everyone Else",
+        "video": false,
+        "vote_average": 6.023,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:38.170394+00:00",
+  "source": "TMDb"
+}

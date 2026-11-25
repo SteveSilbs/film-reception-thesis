@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xm2mmF7F1XprBZ9FoZOyWswMZ2o.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 26560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Continental Divide",
+        "overview": "A hard-nosed Chicago journalist has an unlikely love affair with an eagle researcher.",
+        "popularity": 2.1532,
+        "poster_path": "/jwLFNA10RJBcQ4Fe0SoySkSFr0V.jpg",
+        "release_date": "1981-09-18",
+        "softcore": false,
+        "title": "Continental Divide",
+        "video": false,
+        "vote_average": 6.095,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:53.421554+00:00",
+  "source": "TMDb"
+}

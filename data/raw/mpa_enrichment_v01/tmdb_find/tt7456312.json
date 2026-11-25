@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7456312?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cGUxPXVZF5n5P09dnlhWC8bLVp7.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 505225,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Thing He Wanted",
+        "overview": "At the turning point of the Iran-Contra affair, Elena McMahon, a fearless investigative journalist covering the 1984 US presidential campaign, puts herself in danger when she abandons her assigned task in order to fulfill the last wish of her ailing father, a mysterious man whose past activities she barely knows.",
+        "popularity": 5.5025,
+        "poster_path": "/4mDbGqi8mloDdxkviq13SKCfuFH.jpg",
+        "release_date": "2020-02-14",
+        "softcore": false,
+        "title": "The Last Thing He Wanted",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 547
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:50.611046+00:00",
+  "source": "TMDb"
+}

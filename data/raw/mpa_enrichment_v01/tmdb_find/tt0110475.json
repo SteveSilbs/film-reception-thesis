@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110475?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+        "genre_ids": [
+          35,
+          14,
+          80,
+          10749
+        ],
+        "id": 854,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mask",
+        "overview": "Timid bank clerk Stanley Ipkiss discovers a magical mask infused with the spirit of the Norse god Loki. Donning it transforms him into an unrestrained, green-faced, cartoon-like wild man. While the mask grants him the confidence to woo a local singer, it also makes him the target of a ruthless mobster.",
+        "popularity": 17.7348,
+        "poster_path": "/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+        "release_date": "1994-07-29",
+        "softcore": false,
+        "title": "The Mask",
+        "video": false,
+        "vote_average": 6.994,
+        "vote_count": 11577
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:53.204529+00:00",
+  "source": "TMDb"
+}

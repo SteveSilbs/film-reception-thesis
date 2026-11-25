@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/30VFInw6IUlMgKCYTxI3LgrNTqs.jpg",
+        "genre_ids": [
+          10402,
+          10749,
+          14
+        ],
+        "id": 44864,
+        "media_type": "movie",
+        "original_language": "sv",
+        "original_title": "Trollflöjten",
+        "overview": "The Queen of the Night enlists a handsome prince named Tamino to rescue her beautiful kidnapped daughter, Princess Pamina, in this screen adaptation of the beloved Mozart opera. Aided by the lovelorn bird hunter Papageno and a magical flute that holds the power to change the hearts of men, young Tamino embarks on a quest for true love, leading to the evil Sarastro's temple where Pamina is held captive.",
+        "popularity": 1.7826,
+        "poster_path": "/3N0L2ijwcVjRLJRSXbv3AKT2Vnt.jpg",
+        "release_date": "1975-10-04",
+        "softcore": false,
+        "title": "The Magic Flute",
+        "video": false,
+        "vote_average": 7.136,
+        "vote_count": 103
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:42.227228+00:00",
+  "source": "TMDb"
+}

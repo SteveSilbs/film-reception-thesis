@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116514?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8HFwBR7roggdQoFNbcVzR7tMfOY.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 8766,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hellraiser: Bloodline",
+        "overview": "Three generations of the same family deal with the consequences of unleashing the forces of hell.",
+        "popularity": 3.8501,
+        "poster_path": "/tCQsVackQil2fl5TzOYrCAI6All.jpg",
+        "release_date": "1996-03-08",
+        "softcore": false,
+        "title": "Hellraiser: Bloodline",
+        "video": false,
+        "vote_average": 5.286,
+        "vote_count": 625
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:23.291093+00:00",
+  "source": "TMDb"
+}

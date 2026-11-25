@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3517870?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n8dZ4T2Mv2uQ7q3ost8od5VhRhw.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 564898,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mine 9",
+        "overview": "Two miles into the earth, nine Appalachian miners struggle to survive after a methane explosion leaves them with one hour of oxygen.",
+        "popularity": 2.2032,
+        "poster_path": "/7hxM3HmO3vS8ZxPyFlXgI0tqXug.jpg",
+        "release_date": "2019-04-12",
+        "softcore": false,
+        "title": "Mine 9",
+        "video": false,
+        "vote_average": 5.475,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:20.160671+00:00",
+  "source": "TMDb"
+}

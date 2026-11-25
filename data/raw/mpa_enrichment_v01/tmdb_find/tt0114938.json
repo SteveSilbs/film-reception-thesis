@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114938?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yo8EUyqcVsrJbhUkvc3FCu3R8tl.jpg",
+        "genre_ids": [
+          37,
+          18,
+          36
+        ],
+        "id": 65796,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wild Bill",
+        "overview": "Biopic about famous gunslinger Wild Bill Hickock. The early career of legendary lawman is telescoped and culminates in his relocation in Deadwood and a reunion with Calamity Jane.",
+        "popularity": 2.5115,
+        "poster_path": "/g5sQTDwc4BcvRCBAhnujhBPIEO1.jpg",
+        "release_date": "1995-12-01",
+        "softcore": false,
+        "title": "Wild Bill",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 183
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:13.119603+00:00",
+  "source": "TMDb"
+}

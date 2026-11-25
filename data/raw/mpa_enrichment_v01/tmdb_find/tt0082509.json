@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082509?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/obApq0Prmf740t0b3QoxoSxjYW1.jpg",
+        "genre_ids": [
+          16,
+          878,
+          12,
+          14,
+          10402
+        ],
+        "id": 11827,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heavy Metal",
+        "overview": "The embodiment of ultimate evil, a glowing orb terrorizes a young girl with bizarre stories of dark fantasy, eroticism and horror.",
+        "popularity": 6.1521,
+        "poster_path": "/atUtWrDlLzT1yeVK2EoYtvbS963.jpg",
+        "release_date": "1981-08-07",
+        "softcore": false,
+        "title": "Heavy Metal",
+        "video": false,
+        "vote_average": 6.536,
+        "vote_count": 822
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:19.328752+00:00",
+  "source": "TMDb"
+}

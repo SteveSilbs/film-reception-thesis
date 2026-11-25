@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3190158?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yTQqN3ucCXRt1BWaOZJB6dx1BJ5.jpg",
+        "genre_ids": [
+          12,
+          99,
+          878
+        ],
+        "id": 399623,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Passage to Mars",
+        "overview": "A NASA Arctic expedition designed to be the first Martian road trip on Earth becomes an epic two-year odyssey of human adventure and survival.",
+        "popularity": 1.2879,
+        "poster_path": "/tOr2nwwxblkekkoyQKbSgpdukvs.jpg",
+        "release_date": "2016-05-31",
+        "softcore": false,
+        "title": "Passage to Mars",
+        "video": false,
+        "vote_average": 3.75,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:50.066093+00:00",
+  "source": "TMDb"
+}

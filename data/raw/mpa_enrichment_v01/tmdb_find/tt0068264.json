@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068264?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d1tL5FbQq7QfEaIYS2NqGa9Dsnx.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 42476,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ben",
+        "overview": "A lonely boy becomes good friends with Ben, a rat. This rat is also the leader of a pack of vicious killer rats, killing lots of people.",
+        "popularity": 2.2118,
+        "poster_path": "/LvTapjbjdg9bGzt79hZAp2idcn.jpg",
+        "release_date": "1972-06-23",
+        "softcore": false,
+        "title": "Ben",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 144
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:22.547153+00:00",
+  "source": "TMDb"
+}

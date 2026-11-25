@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3593046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r4QdvtKyjj0tk8ozI01oVnZHYn7.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 360203,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lost in the Sun",
+        "overview": "A small time crook and a newly-orphaned teenage boy team up to perform a string of robberies.",
+        "popularity": 3.3118,
+        "poster_path": "/hANP0oWUR1B0uiHB7no2jsjhsoN.jpg",
+        "release_date": "2015-11-06",
+        "softcore": false,
+        "title": "Lost in the Sun",
+        "video": false,
+        "vote_average": 5.909,
+        "vote_count": 115
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:38.911277+00:00",
+  "source": "TMDb"
+}

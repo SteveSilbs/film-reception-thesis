@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068537?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nGayQ5MnzzkftZhCmB0hoIDzebs.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 42482,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Elvis on Tour",
+        "overview": "This documentary captures Elvis Presley on his 1972 American tour and includes rehearsals, interviews, archival television appearances and backstage moments. With Elvis at his most flamboyant, the film features well-known hits and cover songs showcasing his country, gospel and rhythm-and-blues influences.",
+        "popularity": 1.2941,
+        "poster_path": "/hXxKJuQnkwFtWvOX161ppbaiaC2.jpg",
+        "release_date": "1972-11-01",
+        "softcore": false,
+        "title": "Elvis on Tour",
+        "video": false,
+        "vote_average": 7.384,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:38.317203+00:00",
+  "source": "TMDb"
+}

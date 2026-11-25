@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079759?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o5GFE1PdgnFhak7jGDjkUgppIEA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 47850,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Prova d'orchestra",
+        "overview": "An orchestra assembles for a rehearsal in an ancient chapel under the inquisitive eyes of a TV documentary crew, but an uprising breaks out.",
+        "popularity": 1.438,
+        "poster_path": "/rtspkCHNKoDJxJnozzfoPY1qAct.jpg",
+        "release_date": "1979-02-22",
+        "softcore": false,
+        "title": "Orchestra Rehearsal",
+        "video": false,
+        "vote_average": 6.649,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:04.672891+00:00",
+  "source": "TMDb"
+}

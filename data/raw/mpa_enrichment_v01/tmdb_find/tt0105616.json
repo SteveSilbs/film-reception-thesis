@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105616?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uDdt2h4Q1jZikmYphHRerKtjMgF.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 22582,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tom and Jerry: The Movie",
+        "overview": "The popular cartoon cat and mouse are thrown into a feature film. The story has the twosome trying to help an orphan girl who is being berated and exploited by a greedy guardian.",
+        "popularity": 4.9278,
+        "poster_path": "/k68ZB5trRKcEJSQdPiY6jtxVq14.jpg",
+        "release_date": "1992-10-01",
+        "softcore": false,
+        "title": "Tom and Jerry: The Movie",
+        "video": false,
+        "vote_average": 6.345,
+        "vote_count": 642
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:23.825935+00:00",
+  "source": "TMDb"
+}

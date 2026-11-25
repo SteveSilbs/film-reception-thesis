@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079576?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/goSQIulkk8E4VEV6MjKHJCLSlIg.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10752
+        ],
+        "id": 33258,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "More American Graffiti",
+        "overview": "College graduates deal with Vietnam and other issues of the late '60s.",
+        "popularity": 2.888,
+        "poster_path": "/dnHmQgxeHqgc1A78hE3AdzhlJsW.jpg",
+        "release_date": "1979-08-03",
+        "softcore": false,
+        "title": "More American Graffiti",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:55.867112+00:00",
+  "source": "TMDb"
+}

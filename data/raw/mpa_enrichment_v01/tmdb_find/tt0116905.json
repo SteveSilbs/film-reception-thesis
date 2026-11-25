@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116905?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vsxo1dkhRHd9YT9Um5IaxvnF8Yt.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          37
+        ],
+        "id": 26748,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lone Star",
+        "overview": "When the skeleton of his murdered predecessor is found, Sheriff Sam Deeds unearths many other long-buried secrets in his Texas border town.",
+        "popularity": 2.4659,
+        "poster_path": "/lBxY8znsRoqa9Dy2NCe8I6GPsRm.jpg",
+        "release_date": "1996-06-21",
+        "softcore": false,
+        "title": "Lone Star",
+        "video": false,
+        "vote_average": 7.047,
+        "vote_count": 433
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:49.199043+00:00",
+  "source": "TMDb"
+}

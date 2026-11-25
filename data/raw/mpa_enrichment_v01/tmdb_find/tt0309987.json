@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0309987?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vaRCS4CCFXcWz1j9GKd6rGLsQQ2.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 1278,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Dreamers",
+        "overview": "When Isabelle and Theo invite Matthew to stay with them, what begins as a casual friendship ripens into a sensual voyage of discovery and desire in which nothing is off limits and everything is possible.",
+        "popularity": 14.6181,
+        "poster_path": "/gBb7GGaFYPu7nEUYvC8G4LaJJN1.jpg",
+        "release_date": "2003-10-10",
+        "softcore": false,
+        "title": "The Dreamers",
+        "video": false,
+        "vote_average": 7.18,
+        "vote_count": 3165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:39.014525+00:00",
+  "source": "TMDb"
+}

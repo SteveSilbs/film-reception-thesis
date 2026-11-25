@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2443822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/seSEfSOzDSMC3FPivmiD7sVV8To.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 257444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Boy",
+        "overview": "An intimate portrait of a 9 year old sociopath as he discovers his taste for killing.",
+        "popularity": 3.1772,
+        "poster_path": "/vqHJ7mV2EmVSO7cxb4SN49vRWgu.jpg",
+        "release_date": "2015-08-14",
+        "softcore": false,
+        "title": "The Boy",
+        "video": false,
+        "vote_average": 5.778,
+        "vote_count": 221
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:26.589370+00:00",
+  "source": "TMDb"
+}

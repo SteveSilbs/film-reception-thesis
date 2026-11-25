@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0130121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7BUkUyHAijyZ8UpMxnn3TM5vHwg.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 10154,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mickey Blue Eyes",
+        "overview": "An English auctioneer proposes to the daughter of a mafia kingpin, only to realize that certain \"favors\" would be asked of him.",
+        "popularity": 3.1905,
+        "poster_path": "/gEnKsStQ27P0KCCIGtkYwvFQ0RX.jpg",
+        "release_date": "1999-08-16",
+        "softcore": false,
+        "title": "Mickey Blue Eyes",
+        "video": false,
+        "vote_average": 5.692,
+        "vote_count": 613
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:11.629829+00:00",
+  "source": "TMDb"
+}

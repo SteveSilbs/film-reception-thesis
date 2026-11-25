@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0150216?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9cKpfklF4CgMiNMOk53yDzfzF3q.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 32274,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cradle Will Rock",
+        "overview": "A true story of politics and art in the 1930s USA, centered around a leftist musical drama and attempts to stop its production.",
+        "popularity": 2.697,
+        "poster_path": "/d8LJWY8kaAIlfMiQLOGglL8VqVT.jpg",
+        "release_date": "1999-12-10",
+        "softcore": false,
+        "title": "Cradle Will Rock",
+        "video": false,
+        "vote_average": 6.49,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:46.141009+00:00",
+  "source": "TMDb"
+}

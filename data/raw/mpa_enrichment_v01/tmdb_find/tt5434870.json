@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5434870?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3lESlBa8dJECPLp23wvXR7UZstQ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 381069,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Sister",
+        "overview": "After returning to her childhood home, young nun Colleen finds her old room exactly how she left it: painted black and covered in goth and metal posters. Her parents are happy enough to see her, but her brother is living as a recluse in the guesthouse since returning home from the Iraq war.",
+        "popularity": 1.8055,
+        "poster_path": "/xsE4ApQf4by53uG7QOdypQRakp.jpg",
+        "release_date": "2016-10-06",
+        "softcore": false,
+        "title": "Little Sister",
+        "video": false,
+        "vote_average": 6.026,
+        "vote_count": 133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:23.596969+00:00",
+  "source": "TMDb"
+}

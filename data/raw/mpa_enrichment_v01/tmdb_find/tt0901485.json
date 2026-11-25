@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0901485?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dFHJB93XClheLwdUMCWqdmu1YL.jpg",
+        "genre_ids": [
+          35,
+          18,
+          53
+        ],
+        "id": 5592,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Fille coupée en deux",
+        "overview": "A TV weather girl is torn between an older man, a famous married author whom she loves but who won't leave his wife, and a semi-deranged young heir to an industrial fortune who loves her.",
+        "popularity": 1.7036,
+        "poster_path": "/z4WMZsWINlXbZmGZDgAoVa8Cd69.jpg",
+        "release_date": "2007-08-08",
+        "softcore": false,
+        "title": "A Girl Cut in Two",
+        "video": false,
+        "vote_average": 5.91,
+        "vote_count": 89
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:26.774372+00:00",
+  "source": "TMDb"
+}

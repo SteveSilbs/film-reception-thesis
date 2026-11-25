@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15040634?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/et3DJlE8oyeYpAjI3v1KIkkZ1Fz.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 858824,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alone with You",
+        "overview": "As a young woman painstakingly prepares a romantic homecoming for her girlfriend, their apartment begins to feel more like a tomb when voices, shadows, and hallucinations reveal a truth she has been unwilling to face.",
+        "popularity": 2.6972,
+        "poster_path": "/2bAc4UY1ek37He42fYOxqiJQ6WZ.jpg",
+        "release_date": "2022-02-04",
+        "softcore": false,
+        "title": "Alone with You",
+        "video": false,
+        "vote_average": 4.071,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:41.378317+00:00",
+  "source": "TMDb"
+}

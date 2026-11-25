@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120832?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2MvYDk1CzVOffa6IoFjVrTR3Ow4.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 8688,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Snake Eyes",
+        "overview": "All bets are off when shady homicide cop Rick Santoro witnesses a murder during a boxing match. Determined to solve the crime, he quickly learns that his search for answers will only uncover yet more questions in an ever-widening web of conspiracy, intrigue, and danger.",
+        "popularity": 5.627,
+        "poster_path": "/gsh9mQKRrr4M90XC9Rr0wxefc9u.jpg",
+        "release_date": "1998-08-07",
+        "softcore": false,
+        "title": "Snake Eyes",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 1566
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:08.108882+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2401807?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sg2ABfteLaTvYKe3LPPmQlZMrvN.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 242310,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rage",
+        "overview": "When the Russian mob kidnaps the daughter of a reformed criminal, he rounds up his old crew and seeks his own brand of justice.",
+        "popularity": 6.7032,
+        "poster_path": "/1pC6xTd15iLIs5De7JKQfrDmKyd.jpg",
+        "release_date": "2014-05-09",
+        "softcore": false,
+        "title": "Rage",
+        "video": false,
+        "vote_average": 5.254,
+        "vote_count": 823
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:55.355528+00:00",
+  "source": "TMDb"
+}

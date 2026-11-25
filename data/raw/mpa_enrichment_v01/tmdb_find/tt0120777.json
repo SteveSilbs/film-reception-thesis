@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120777?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fw4mgfiq01d0SQduEqKjnh3xzbs.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9844,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Opposite of Sex",
+        "overview": "A 16-year-old girl visits her gay half-brother and ends up seducing his boyfriend, thus wreaking havoc on all of their lives.",
+        "popularity": 2.5024,
+        "poster_path": "/e0rNtvIlcd8c0WChSsVC0W8Bvlf.jpg",
+        "release_date": "1998-05-22",
+        "softcore": false,
+        "title": "The Opposite of Sex",
+        "video": false,
+        "vote_average": 6.155,
+        "vote_count": 226
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:55.678884+00:00",
+  "source": "TMDb"
+}

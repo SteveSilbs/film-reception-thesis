@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2113822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fEktWV7ZgXThLAbmiNcT4nlZStG.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 139329,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "一九四二",
+        "overview": "In 1942, Henan Province was devastated by one of the most tragic famines in modern Chinese history, resulting in the deaths of at least three million men, women and children. Although the primary cause of the famine was a severe drought, it was exacerbated by locusts, windstorms, earthquakes, epidemic disease and the corruption of the ruling Kuomintang government.",
+        "popularity": 2.3891,
+        "poster_path": "/r3d9xf9a4xBmRSiQeaX2x2CAJQY.jpg",
+        "release_date": "2012-11-01",
+        "softcore": false,
+        "title": "Back to 1942",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:02.808264+00:00",
+  "source": "TMDb"
+}

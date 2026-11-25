@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3212026?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tOReewl4gQViSGqoFQe9q6hfxfz.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 426240,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Price",
+        "overview": "Seyi, a 24-year-old Nigerian-American, works on Wall Street. Desperate to succeed because of his outsider status-due to class and race-he commits a crime, insider trading, which brings his entire world crashing down on him. Seyi's troubled circumstances force him finally to confront his tumultuous relationship with his ailing father, his romantic relationship with his privileged white girlfriend, and his racial and immigrant backgrounds-with nothing less at stake for him than his soul.",
+        "popularity": 1.6783,
+        "poster_path": "/hOloGUlBOOhTVcUMpPWfZJIVo5Z.jpg",
+        "release_date": "2017-11-10",
+        "softcore": false,
+        "title": "The Price",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:54.477227+00:00",
+  "source": "TMDb"
+}

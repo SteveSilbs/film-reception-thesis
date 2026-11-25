@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5923026?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uaC3R0h5rnlvRblX7IBX0Q9XGJk.jpg",
+        "genre_ids": [
+          53,
+          18,
+          37
+        ],
+        "id": 453276,
+        "media_type": "movie",
+        "original_language": "id",
+        "original_title": "Marlina si Pembunuh dalam Empat Babak",
+        "overview": "After encountering a group of bandits with plans to rape and steal from her, a young widow ventures into the wilderness in search of justice.",
+        "popularity": 2.5113,
+        "poster_path": "/7pDpym7ix9dsB9a1KWVLN95X4z1.jpg",
+        "release_date": "2017-05-15",
+        "softcore": false,
+        "title": "Marlina the Murderer in Four Acts",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 84
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:52.782637+00:00",
+  "source": "TMDb"
+}

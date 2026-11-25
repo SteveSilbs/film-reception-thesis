@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vi24cJ9TCKYM9JNq0BGl4X4eOL1.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 42168,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chapter Two",
+        "overview": "George Schneider is an author whose wife had just died. His brother Leo gives him the number of Jennie Malone, and somehow they hit it off. And just when things are moving along, the memory of his first wife comes between them.",
+        "popularity": 1.2234,
+        "poster_path": "/xikReu6tBkPWrTHXUR9ldGWFHQq.jpg",
+        "release_date": "1979-12-14",
+        "softcore": false,
+        "title": "Chapter Two",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:33.236317+00:00",
+  "source": "TMDb"
+}

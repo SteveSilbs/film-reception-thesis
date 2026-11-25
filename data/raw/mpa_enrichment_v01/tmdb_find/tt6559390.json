@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6559390?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y64dXLCrhAYYBLJYdpCYyi2ETIv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 482712,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Apparition",
+        "overview": "Jacques Mayano, a French journalist who has lived a traumatic experience, is recruited by the Vatican to be part of a task force that must investigate the veracity of a supernatural apparition allegedly happened in a small French village.",
+        "popularity": 2.452,
+        "poster_path": "/l4TXhyNSipy6ZvkVI7BzzhYW675.jpg",
+        "release_date": "2018-02-14",
+        "softcore": false,
+        "title": "The Apparition",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 160
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:41.888423+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oSFshBf9Wrv5UcmZYAmy28BwSSh.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 378,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Raising Arizona",
+        "overview": "When a childless couple—an ex-con and an ex-cop—take one of a wealthy family’s quintuplets to raise as their own, their lives grow more complicated than anticipated.",
+        "popularity": 6.4105,
+        "poster_path": "/niKyjOqiB4XVl0BqgKTHIlHOCeF.jpg",
+        "release_date": "1987-03-13",
+        "softcore": false,
+        "title": "Raising Arizona",
+        "video": false,
+        "vote_average": 7.051,
+        "vote_count": 2409
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:34.979865+00:00",
+  "source": "TMDb"
+}

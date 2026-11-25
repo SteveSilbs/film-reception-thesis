@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111742?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dAFKnTzyOBbZyRCAb33F632ctva.jpg",
+        "genre_ids": [
+          27,
+          18,
+          10749
+        ],
+        "id": 10395,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wolf",
+        "overview": "An aging publisher becomes a demon wolf and, with this newfound youthful vigor, fights to keep his job.",
+        "popularity": 4.9362,
+        "poster_path": "/1nHVuNQ7gdMympgwnGavzkXkzXj.jpg",
+        "release_date": "1994-06-17",
+        "softcore": false,
+        "title": "Wolf",
+        "video": false,
+        "vote_average": 6.138,
+        "vote_count": 1047
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:46.717901+00:00",
+  "source": "TMDb"
+}

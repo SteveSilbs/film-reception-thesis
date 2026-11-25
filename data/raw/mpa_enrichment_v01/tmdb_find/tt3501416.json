@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3501416?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mctcKx0Co9qe821DQuAjhoH33lw.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18,
+          36
+        ],
+        "id": 291549,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "암살",
+        "overview": "In Japanese-occupied Korea, three freedom fighters are assigned a mission to assassinate a genocidal military leader and his top collaborator. But the plan goes completely awry amidst double-crossings, counter-assassinations, and a shocking revelation about one of the assassins' past.",
+        "popularity": 3.7984,
+        "poster_path": "/h4waWHgfIaqcFfMQ38aKDs6Pkw3.jpg",
+        "release_date": "2015-07-22",
+        "softcore": false,
+        "title": "Assassination",
+        "video": false,
+        "vote_average": 7.293,
+        "vote_count": 290
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:14.323326+00:00",
+  "source": "TMDb"
+}

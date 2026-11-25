@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6566624?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AmmKi9ldp2WCCxTXCzWkR4hqj77.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 439988,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Hitlers Hollywood",
+        "overview": "Film journalist and critic Rüdiger Suchsland examines German cinema from 1933, when the Nazis came into power, until 1945, when the Third Reich collapsed. (A sequel to From Caligari to Hitler, 2015.)",
+        "popularity": 1.4963,
+        "poster_path": "/YlFqWoN7VmWSRjXQJUHvSD2ikc.jpg",
+        "release_date": "2017-02-23",
+        "softcore": false,
+        "title": "Hitler's Hollywood",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:43.936265+00:00",
+  "source": "TMDb"
+}

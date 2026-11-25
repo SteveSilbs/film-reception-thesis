@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099348?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+        "genre_ids": [
+          12,
+          18,
+          37
+        ],
+        "id": 581,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dances with Wolves",
+        "overview": "Wounded Civil War soldier John Dunbar tries to commit suicide—and becomes a hero instead. As a reward, he's assigned to his dream post, a remote junction on the Western frontier, and soon makes unlikely friends with the local Sioux tribe.",
+        "popularity": 13.2262,
+        "poster_path": "/hw0ZEHAaTqTxSXGVwUFX7uvanSA.jpg",
+        "release_date": "1990-11-09",
+        "softcore": false,
+        "title": "Dances with Wolves",
+        "video": false,
+        "vote_average": 7.841,
+        "vote_count": 4821
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:20.029190+00:00",
+  "source": "TMDb"
+}

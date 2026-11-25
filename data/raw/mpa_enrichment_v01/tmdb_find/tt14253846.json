@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14253846?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lHhRU3jEnju4pKibOeYOgxaEw2y.jpg",
+        "genre_ids": [
+          27,
+          53,
+          18
+        ],
+        "id": 833339,
+        "media_type": "movie",
+        "original_language": "da",
+        "original_title": "Speak No Evil",
+        "overview": "A Danish family visits a Dutch family they met on a holiday. What was supposed to be an idyllic weekend slowly starts unraveling as the Danes try to stay polite in the face of unpleasantness.",
+        "popularity": 10.1,
+        "poster_path": "/ukYuuFzPTumN1QNpQyz863bcNvr.jpg",
+        "release_date": "2022-03-17",
+        "softcore": false,
+        "title": "Speak No Evil",
+        "video": false,
+        "vote_average": 6.636,
+        "vote_count": 1171
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:30.525747+00:00",
+  "source": "TMDb"
+}

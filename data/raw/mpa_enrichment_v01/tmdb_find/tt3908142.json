@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3908142?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zPzJ3DAUjpJoiBm4jODt50QEEr3.jpg",
+        "genre_ids": [
+          27,
+          35,
+          10749
+        ],
+        "id": 374052,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Love Witch",
+        "overview": "A modern-day witch uses spells and magic to get men to fall in love with her, with deadly consequences.",
+        "popularity": 5.4884,
+        "poster_path": "/q6mZjCwGn9KCTrStTRM88pui0is.jpg",
+        "release_date": "2016-11-11",
+        "softcore": false,
+        "title": "The Love Witch",
+        "video": false,
+        "vote_average": 6.431,
+        "vote_count": 654
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:05.440512+00:00",
+  "source": "TMDb"
+}

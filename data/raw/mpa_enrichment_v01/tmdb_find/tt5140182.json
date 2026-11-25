@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5140182?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yHsl5iMiQ1FNG1cygye53SxaMGy.jpg",
+        "genre_ids": [
+          18,
+          28,
+          80
+        ],
+        "id": 382751,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Junction 48",
+        "overview": "Set against a backdrop of the Israeli-Palestinian conflict, Palestinian rapper Kareem and his singer girlfriend Manar struggle, love and make music in their crime-ridden ghetto and Tel Aviv's hip-hop club scene.",
+        "popularity": 1.5933,
+        "poster_path": "/xoCa0btnQ5Y5MKZ0gAmeWQGmMo8.jpg",
+        "release_date": "2016-04-15",
+        "softcore": false,
+        "title": "Junction 48",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:33.729811+00:00",
+  "source": "TMDb"
+}

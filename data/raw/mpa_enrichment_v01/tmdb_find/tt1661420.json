@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1661420?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1nR9mCsJD02j13wet0yAnVhEG6Y.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 71157,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Polisse",
+        "overview": "Paris, France. Fred and his colleagues, members of the BPM, the Police Child Protection Unit, dedicated to pursuing all sorts of offenses committed against the weakest, must endure the scrutiny of Melissa, a photographer commissioned to graphically document the daily routine of the team.",
+        "popularity": 3.4902,
+        "poster_path": "/cKs3XSFVbFeZcH3g9geAvr6ApOl.jpg",
+        "release_date": "2011-10-06",
+        "softcore": false,
+        "title": "Polisse",
+        "video": false,
+        "vote_average": 7.756,
+        "vote_count": 1328
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:49.735783+00:00",
+  "source": "TMDb"
+}

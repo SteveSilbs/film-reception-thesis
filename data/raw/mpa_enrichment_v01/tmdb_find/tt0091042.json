@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jehzP4JKiFzgTWIaASLFOJocJke.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 9377,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ferris Bueller's Day Off",
+        "overview": "After high school slacker Ferris Bueller successfully fakes an illness in order to skip school for the day, he goes on a series of adventures throughout Chicago with his girlfriend Sloane and best friend Cameron, all the while trying to outwit his wily school principal and fed-up sister.",
+        "popularity": 9.445,
+        "poster_path": "/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg",
+        "release_date": "1986-06-11",
+        "softcore": false,
+        "title": "Ferris Bueller's Day Off",
+        "video": false,
+        "vote_average": 7.562,
+        "vote_count": 5564
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:58.592289+00:00",
+  "source": "TMDb"
+}

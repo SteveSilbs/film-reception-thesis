@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/113286/release_dates",
+  "response": {
+    "id": 113286,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-12-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:36.631253+00:00",
+  "source": "TMDb"
+}

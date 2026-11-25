@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120706?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2jY2PNtMalZbyZjQpGVzL7wP1AR.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 16885,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The General",
+        "overview": "The real-life story of Dublin folk hero and criminal Martin Cahill, who pulled off two daring robberies in Ireland with his team, but attracted unwanted attention from the police, the I.R.A., the U.V.F., and members of his own team.",
+        "popularity": 1.8614,
+        "poster_path": "/3UUR2Evm2JtC2odd2UMYgs9Yi1x.jpg",
+        "release_date": "1998-05-01",
+        "softcore": false,
+        "title": "The General",
+        "video": false,
+        "vote_average": 6.716,
+        "vote_count": 134
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:41.753398+00:00",
+  "source": "TMDb"
+}

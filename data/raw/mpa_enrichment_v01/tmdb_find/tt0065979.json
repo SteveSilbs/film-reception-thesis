@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065979?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eA7oF1ZxSnhTye0PpFiBtaYvMna.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 95556,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Liberation of L.B. Jones",
+        "overview": "A successful African American businessman has a quarrel with a white policeman, suspecting that he is having an affair with his wife. The policeman's colleagues are seeking to avoid publicity.",
+        "popularity": 1.2713,
+        "poster_path": "/nX4cm1sPtXMNC0LdofKADvCYwax.jpg",
+        "release_date": "1970-03-18",
+        "softcore": false,
+        "title": "The Liberation of L.B. Jones",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:56.287496+00:00",
+  "source": "TMDb"
+}

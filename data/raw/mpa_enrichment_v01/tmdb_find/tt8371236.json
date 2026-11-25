@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8371236?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tg67IZbB0SJsATNCp1mp9xcwgRC.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 717693,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Playing God",
+        "overview": "A brother and sister con-artist duo find themselves scamming a grieving billionaire by convincing him they can introduce him to God, face-to-face.",
+        "popularity": 3.0086,
+        "poster_path": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+        "release_date": "2021-08-06",
+        "softcore": false,
+        "title": "Playing God",
+        "video": false,
+        "vote_average": 6.007,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:07.100137+00:00",
+  "source": "TMDb"
+}

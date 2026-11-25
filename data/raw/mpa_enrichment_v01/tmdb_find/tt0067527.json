@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067527?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5tOMD50gvzerK4et7OhuSi7u8ae.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 29251,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "On Any Sunday",
+        "overview": "Documentary on motorcycle racing featuring stars of the sport, including film star Steve McQueen, a racer in his own right.",
+        "popularity": 0.7458,
+        "poster_path": "/pIzXpUuVRXxW2KdczbI6C5vZFeq.jpg",
+        "release_date": "1971-07-28",
+        "softcore": false,
+        "title": "On Any Sunday",
+        "video": false,
+        "vote_average": 6.907,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:52.957141+00:00",
+  "source": "TMDb"
+}

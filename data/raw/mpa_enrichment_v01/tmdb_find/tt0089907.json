@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089907?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1FrQyuhqvQm5G1SqTEgpZtrkitd.jpg",
+        "genre_ids": [
+          35,
+          27,
+          878
+        ],
+        "id": 10925,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Return of the Living Dead",
+        "overview": "Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.",
+        "popularity": 5.3654,
+        "poster_path": "/oNsV9BychAe4Sk6xFKp558Rlpyz.jpg",
+        "release_date": "1985-04-25",
+        "softcore": false,
+        "title": "The Return of the Living Dead",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 2354
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:05.677163+00:00",
+  "source": "TMDb"
+}

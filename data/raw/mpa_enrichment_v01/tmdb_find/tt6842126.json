@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6842126?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vfdkUySTAyjugOJ9LvgDfH3JpWg.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 502167,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Don't Leave Home",
+        "overview": "An American artist's obsession with a disturbing urban legend leads her to an investigation of the story's origins at the crumbling estate of a reclusive painter in Ireland.",
+        "popularity": 1.6448,
+        "poster_path": "/3Y296xLDoTOsts35P3dGErBrZbL.jpg",
+        "release_date": "2018-09-14",
+        "softcore": false,
+        "title": "Don't Leave Home",
+        "video": false,
+        "vote_average": 4.679,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:24.794066+00:00",
+  "source": "TMDb"
+}

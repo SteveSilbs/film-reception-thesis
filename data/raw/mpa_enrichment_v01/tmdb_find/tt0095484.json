@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095484?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tMNCR3JQ7AsjmQ9ovUU0Ohg3RPB.jpg",
+        "genre_ids": [
+          9648,
+          27,
+          53
+        ],
+        "id": 49365,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lady in White",
+        "overview": "Locked in a school closet during Halloween 1962, young Frank witnesses the ghost of a young girl and the man who murdered her years ago.",
+        "popularity": 2.4782,
+        "poster_path": "/AevfLQ5c0ZGtO3clHawg9L2XAQ2.jpg",
+        "release_date": "1988-04-22",
+        "softcore": false,
+        "title": "Lady in White",
+        "video": false,
+        "vote_average": 6.094,
+        "vote_count": 139
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:00.236411+00:00",
+  "source": "TMDb"
+}

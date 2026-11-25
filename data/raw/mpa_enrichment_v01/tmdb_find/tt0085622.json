@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085622?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5m3iuO5ACGuOE15Gv1TXmNweXRK.jpg",
+        "genre_ids": [
+          37,
+          36
+        ],
+        "id": 42136,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Grey Fox",
+        "overview": "Old West highwayman Bill Miner, known to Pinkertons as \"The Gentleman Bandit,\" is released in 1901 after 33 years in prison. A genial and charming old man, he re-enters a world unfamiliar to him, and returns to the only thing that gives him purpose — robbery.",
+        "popularity": 1.3148,
+        "poster_path": "/ycE2WBSczxBgM1vtRQ9KTtwGTMR.jpg",
+        "release_date": "1982-12-16",
+        "softcore": false,
+        "title": "The Grey Fox",
+        "video": false,
+        "vote_average": 6.888,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:08.609993+00:00",
+  "source": "TMDb"
+}

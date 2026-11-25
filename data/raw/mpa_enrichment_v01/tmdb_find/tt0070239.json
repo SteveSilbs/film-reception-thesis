@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070239?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xQRh7hSPdtEE0aUmuY8EdifrXPK.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 12545,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jesus Christ Superstar",
+        "overview": "As played out by a theatre troupe, the last days of Jesus Christ are depicted from the perspective of Judas Iscariot, his betrayer. As Jesus' following increases, Judas begins to worry that Jesus is falling for his own hype, forgetting the principles of his teachings and growing too close to the prostitute Mary Magdalene.",
+        "popularity": 3.5903,
+        "poster_path": "/2NQgIjHxYyMJZWeUFH5cuKhN4nh.jpg",
+        "release_date": "1973-08-15",
+        "softcore": false,
+        "title": "Jesus Christ Superstar",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 629
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:38.733809+00:00",
+  "source": "TMDb"
+}

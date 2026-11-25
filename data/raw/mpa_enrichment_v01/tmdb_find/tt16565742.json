@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt16565742?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kFnFKVplJsCuf14i82NTpw18r1P.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          36,
+          28
+        ],
+        "id": 855483,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "无名",
+        "overview": "Follows the story of underground workers who risked their lives to send intelligence and defend the motherland, set after Japan's attack on Pearl Harbor when the Wang Jingwei regime declared war on Britain and the U.S.",
+        "popularity": 2.8726,
+        "poster_path": "/urlS0qLRd2QJES0N8Fhp1n95Rni.jpg",
+        "release_date": "2023-01-22",
+        "softcore": false,
+        "title": "Hidden Blade",
+        "video": false,
+        "vote_average": 6.297,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:47.373111+00:00",
+  "source": "TMDb"
+}

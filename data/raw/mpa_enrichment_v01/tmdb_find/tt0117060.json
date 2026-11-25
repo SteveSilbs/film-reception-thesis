@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117060?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 954,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mission: Impossible",
+        "overview": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+        "popularity": 14.3851,
+        "poster_path": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+        "release_date": "1996-05-22",
+        "softcore": false,
+        "title": "Mission: Impossible",
+        "video": false,
+        "vote_average": 7.029,
+        "vote_count": 10254
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:02.613405+00:00",
+  "source": "TMDb"
+}

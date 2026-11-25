@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110216?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sK1IMe4yNH5Je1PBmcgw7aFA8HB.jpg",
+        "genre_ids": [
+          35,
+          878
+        ],
+        "id": 6280,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Junior",
+        "overview": "A research scientist becomes the world's first pregnant man in order to test a drug he and a colleague have designed for expectant women. To carry out the trial, he has an embryo implant, believing that he will only carry the baby for three months – hardly expecting to face the prospect of giving birth.",
+        "popularity": 4.5157,
+        "poster_path": "/swxxtzYc60qqnFhfWMFdmx9QXvY.jpg",
+        "release_date": "1994-11-22",
+        "softcore": false,
+        "title": "Junior",
+        "video": false,
+        "vote_average": 5.198,
+        "vote_count": 1701
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:39.794996+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1609479?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qnx8XZfvCNhRZCWThq2UW2BV5Gb.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 157099,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Better Living Through Chemistry",
+        "overview": "A straight-laced pharmacist's uneventful life spirals out of control when he starts an affair with a trophy wife customer who takes him on a joyride involving sex, drugs and possibly murder.",
+        "popularity": 4.6032,
+        "poster_path": "/9PpwTNDsXnuGHcwBdpgybVSwsFN.jpg",
+        "release_date": "2014-03-14",
+        "softcore": false,
+        "title": "Better Living Through Chemistry",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 326
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:16.420518+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1845849?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aQUs60e9hRlkLIefv0HGKB0epya.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 84323,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Price Check",
+        "overview": "A middle aged, middle class, former music industry executive with a stay-at-home wife and son toils away at a supermarket chain. When a new high energy boss enters the company, she increases his fortunes and responsibilities while also creating tension in both his professional and personal life.",
+        "popularity": 1.748,
+        "poster_path": "/xpgjWwyWaf1i9eNcdfYW7bEOoWI.jpg",
+        "release_date": "2012-11-16",
+        "softcore": false,
+        "title": "Price Check",
+        "video": false,
+        "vote_average": 5.28,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:37.820991+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077132?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8aad9uv6zD4D5f17ClfhNC29t6.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          27
+        ],
+        "id": 49096,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "愛の亡霊",
+        "overview": "A married woman and her lover murder her husband and dump his body into a well, but his ghost returns to haunt them as the local gossip intensifies.",
+        "popularity": 3.7335,
+        "poster_path": "/x7Kr9Q1riDmFzrNsacdXb68d6fZ.jpg",
+        "release_date": "1978-09-06",
+        "softcore": false,
+        "title": "Empire of Passion",
+        "video": false,
+        "vote_average": 6.846,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:21.248435+00:00",
+  "source": "TMDb"
+}

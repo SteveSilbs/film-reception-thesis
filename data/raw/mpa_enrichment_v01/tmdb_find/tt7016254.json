@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7016254?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qTH5puD1XDO8iL2uPcDmxnvO6jJ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 501590,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Synonymes",
+        "overview": "A young Israeli man absconds to Paris to flee his nationality, aided by his trusty Franco-Israeli dictionary.",
+        "popularity": 3.3335,
+        "poster_path": "/4Jh2h0XsUBFxxeRgDUdfrDjVgFz.jpg",
+        "release_date": "2019-02-28",
+        "softcore": false,
+        "title": "Synonyms",
+        "video": false,
+        "vote_average": 5.745,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:51.453270+00:00",
+  "source": "TMDb"
+}

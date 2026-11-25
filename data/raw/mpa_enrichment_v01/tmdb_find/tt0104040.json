@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104040?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pNGrPhlOt76pkC5VAPR76mQrgin.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 16562,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cutting Edge",
+        "overview": "Two former Olympians, one a figure skater and the other a hockey player, pin their hopes of one last shot at Olympic glory on one another. That is, of course, if they can keep from killing each other in the process...",
+        "popularity": 3.1084,
+        "poster_path": "/sx4qf2XoW0xaLITQLpajsYc4mcj.jpg",
+        "release_date": "1992-03-27",
+        "softcore": false,
+        "title": "The Cutting Edge",
+        "video": false,
+        "vote_average": 7.287,
+        "vote_count": 438
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:33.582862+00:00",
+  "source": "TMDb"
+}

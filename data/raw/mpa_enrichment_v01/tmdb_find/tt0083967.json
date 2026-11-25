@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083967?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gPpgjFsSBc9hWHvxyK40GppUcNE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 3526,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Frances",
+        "overview": "The true story of Frances Farmer's meteoric rise to fame in Hollywood and the tragic turn her life took when she was blacklisted.",
+        "popularity": 2.4274,
+        "poster_path": "/eyUq8VBgoHncr0cXFTKgg3VPyfi.jpg",
+        "release_date": "1982-12-03",
+        "softcore": false,
+        "title": "Frances",
+        "video": false,
+        "vote_average": 6.893,
+        "vote_count": 126
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:21.999727+00:00",
+  "source": "TMDb"
+}

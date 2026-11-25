@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119738?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/naA6aqGYh8D8x2pODBAvFiqwuJh.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 8874,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Best Friend's Wedding",
+        "overview": "When she receives word that her longtime platonic pal Michael O'Neal is getting married to debutante Kimberly Wallace, food critic Julianne Potter realizes her true feelings for Michael -- and sets out to sabotage the wedding.",
+        "popularity": 21.423,
+        "poster_path": "/b5g4bp8gS5ovMyR5439AII6zQ3n.jpg",
+        "release_date": "1997-06-19",
+        "softcore": false,
+        "title": "My Best Friend's Wedding",
+        "video": false,
+        "vote_average": 6.561,
+        "vote_count": 2960
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:11.992729+00:00",
+  "source": "TMDb"
+}

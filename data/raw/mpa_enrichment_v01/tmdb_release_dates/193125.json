@@ -1,0 +1,32 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/193125/release_dates",
+  "response": {
+    "id": 193125,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Kansas City FilmFest",
+            "release_date": "2010-04-16T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "NY",
+            "release_date": "2011-12-09T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:19.097499+00:00",
+  "source": "TMDb"
+}

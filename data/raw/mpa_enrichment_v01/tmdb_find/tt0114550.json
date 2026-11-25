@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114550?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8513UQR6ZYUUT3fKJgaoFQu4EEU.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35,
+          36
+        ],
+        "id": 28628,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stonewall",
+        "overview": "A group of gay friends try to live with dignity and self-respect while events build to the opening battle in the major gay rights movement.",
+        "popularity": 1.4201,
+        "poster_path": "/5MkwQ3CCabrDZlD1nHceDTLCPiv.jpg",
+        "release_date": "1995-12-26",
+        "softcore": false,
+        "title": "Stonewall",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:53.075252+00:00",
+  "source": "TMDb"
+}

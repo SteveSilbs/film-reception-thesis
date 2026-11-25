@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109836?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qhZgRQB6ExVcbFXXGL3ISvshfJm.jpg",
+        "genre_ids": [
+          18,
+          27,
+          878,
+          10749
+        ],
+        "id": 3036,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mary Shelley's Frankenstein",
+        "overview": "Victor Frankenstein is a promising young doctor who, devastated by the death of his mother during childbirth, becomes obsessed with bringing the dead back to life. His experiments lead to the creation of a monster, which Frankenstein has put together with the remains of corpses. It's not long before Frankenstein regrets his actions.",
+        "popularity": 4.7976,
+        "poster_path": "/bOwCAQsZlEKrwhPi1ejY6BS8jpL.jpg",
+        "release_date": "1994-11-04",
+        "softcore": false,
+        "title": "Mary Shelley's Frankenstein",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 1409
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:21.932049+00:00",
+  "source": "TMDb"
+}

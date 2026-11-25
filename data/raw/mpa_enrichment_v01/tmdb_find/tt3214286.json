@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3214286?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oAiqaBzPB3wsfvplA4PHpaNpB9n.jpg",
+        "genre_ids": [
+          99,
+          10751
+        ],
+        "id": 251471,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beyond the Brick: A LEGO® Brickumentary",
+        "overview": "A look at the global culture and appeal of the LEGO building-block toys.",
+        "popularity": 2.9816,
+        "poster_path": "/ojBg3yJfsqzi1maypHV7sW7COcn.jpg",
+        "release_date": "2014-11-09",
+        "softcore": false,
+        "title": "A LEGO Brickumentary",
+        "video": false,
+        "vote_average": 5.911,
+        "vote_count": 141
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:57.227963+00:00",
+  "source": "TMDb"
+}

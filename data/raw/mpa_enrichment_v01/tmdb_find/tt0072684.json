@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072684?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ef6SvWbSfCFlKodJZqpIaTvsRRP.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 3175,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Barry Lyndon",
+        "overview": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+        "popularity": 9.5233,
+        "poster_path": "/znfLskGQnXYB2xcOGM9eInRHPAV.jpg",
+        "release_date": "1975-12-16",
+        "softcore": false,
+        "title": "Barry Lyndon",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 3276
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:59.014507+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108551?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bNZsRKtsfQAc7LZ7k8RnTK6H5n6.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          36
+        ],
+        "id": 15765,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "What's Love Got to Do with It",
+        "overview": "Singer Tina Turner rises to stardom while mustering the courage to break free from her abusive husband Ike.",
+        "popularity": 4.2323,
+        "poster_path": "/btC4819GhihmkCELqO3qgepNGos.jpg",
+        "release_date": "1993-06-09",
+        "softcore": false,
+        "title": "What's Love Got to Do with It",
+        "video": false,
+        "vote_average": 7.06,
+        "vote_count": 384
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:41.064845+00:00",
+  "source": "TMDb"
+}

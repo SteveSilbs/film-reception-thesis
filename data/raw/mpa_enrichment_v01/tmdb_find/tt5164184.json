@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5164184?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uxWFYm8pTzaUARJZMZGigkObqmn.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 417643,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "In Darkness",
+        "overview": "A blind musician hears a murder committed in the apartment upstairs from hers that sends her down a dark path into London's gritty criminal underworld.",
+        "popularity": 4.3957,
+        "poster_path": "/A4gJEE1zpImXE8MYkeq4sB69mfZ.jpg",
+        "release_date": "2018-05-25",
+        "softcore": false,
+        "title": "In Darkness",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 530
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:38.143339+00:00",
+  "source": "TMDb"
+}

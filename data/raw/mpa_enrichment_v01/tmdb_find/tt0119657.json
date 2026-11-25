@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119657?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tSS4RTrD9sOsgYMUXZG6K0pV36E.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 44641,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Men with Guns",
+        "overview": "Dr. Fuentes is a medical professor approaching his retirement and journeys to find old students, with sometimes disturbing results.",
+        "popularity": 1.2243,
+        "poster_path": "/xdjOvVfG6lhRi1U1qBLW1s6CdFj.jpg",
+        "release_date": "1998-03-27",
+        "softcore": false,
+        "title": "Men with Guns",
+        "video": false,
+        "vote_average": 6.283,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:03.668253+00:00",
+  "source": "TMDb"
+}

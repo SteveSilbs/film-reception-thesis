@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9133378?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gz8eQ8ysCcHIImHRvLr1mgx6Eot.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 565379,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Premature",
+        "overview": "The summer before she leaves for college, Ayanna meets handsome and mysterious outsider Isaiah; her entire world is turned upside down as she navigates the demanding terrain of young love against a changing Harlem landscape.",
+        "popularity": 3.1624,
+        "poster_path": "/4J6RxvVCdgu7xRflDNsD492nsfi.jpg",
+        "release_date": "2020-02-21",
+        "softcore": false,
+        "title": "Premature",
+        "video": false,
+        "vote_average": 6.222,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:11.638637+00:00",
+  "source": "TMDb"
+}

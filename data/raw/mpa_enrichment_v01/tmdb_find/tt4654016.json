@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4654016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nCrXWuYFoBJ9kfAlizNbh2XjEY2.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 474002,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bernard and Huey",
+        "overview": "Two old friends reunite, which causes complications.",
+        "popularity": 1.5882,
+        "poster_path": "/g90YFaNK8DswOyn0seI7Apjt79p.jpg",
+        "release_date": "2018-01-23",
+        "softcore": false,
+        "title": "Bernard and Huey",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:02.388358+00:00",
+  "source": "TMDb"
+}

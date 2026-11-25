@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067402?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/64TQeLz7f5N0F7NQEzEFTAtuHvK.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 46067,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mary, Queen of Scots",
+        "overview": "Mary Stuart, who was named Queen of Scotland when she was only six days old, is the last Roman Catholic ruler of Scotland. She is imprisoned at the age of 23 by her cousin Elizabeth Tudor, the English Queen and her arch adversary. Nineteen years later the life of Mary is to be ended on the scaffold and with her execution the last threat to Elizabeth's throne has been removed. The two Queens with their contrasting personalities make a dramatic counterpoint to history.",
+        "popularity": 1.705,
+        "poster_path": "/7YJtMIkpxK83qVOT8nasQIZ1LTZ.jpg",
+        "release_date": "1971-12-22",
+        "softcore": false,
+        "title": "Mary, Queen of Scots",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:47.117125+00:00",
+  "source": "TMDb"
+}

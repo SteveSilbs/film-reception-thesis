@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103919?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l0JgqFNxeMb1OoHq1CzdYC3Y5J8.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 9529,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Candyman",
+        "overview": "The Candyman, a murderous soul with a hook for a hand, is accidentally summoned to reality by a skeptic grad student researching the monster's myth.",
+        "popularity": 6.2517,
+        "poster_path": "/jQtgkgDZE7egMq532sOt83DnT83.jpg",
+        "release_date": "1992-10-16",
+        "softcore": false,
+        "title": "Candyman",
+        "video": false,
+        "vote_average": 6.668,
+        "vote_count": 1862
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:26.512184+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085859?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tfiFC0pw1ccJFBkYkhP9uWeQ1S1.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11235,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Local Hero",
+        "overview": "An American oil company sends a man to Scotland to buy up an entire village where they want to build a refinery. But things don't go as expected.",
+        "popularity": 2.8741,
+        "poster_path": "/jqxD0H9a1rg5bXftsm6gsNOjt4n.jpg",
+        "release_date": "1983-02-17",
+        "softcore": false,
+        "title": "Local Hero",
+        "video": false,
+        "vote_average": 6.801,
+        "vote_count": 417
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:16.903315+00:00",
+  "source": "TMDb"
+}

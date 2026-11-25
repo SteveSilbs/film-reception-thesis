@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11285908?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2TgMAAstOJjRywwmPeBnpyDiQMw.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 581387,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "백두산",
+        "overview": "A group of unlikely heroes from across the Korean peninsula try to save the day after a volcano erupts on the mythical and majestic Baekdu Mountain.",
+        "popularity": 6.3163,
+        "poster_path": "/gCZ0RHifBxZGedde7WPWSgjpyZt.jpg",
+        "release_date": "2019-12-19",
+        "softcore": false,
+        "title": "Ashfall",
+        "video": false,
+        "vote_average": 6.891,
+        "vote_count": 653
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:38.871804+00:00",
+  "source": "TMDb"
+}

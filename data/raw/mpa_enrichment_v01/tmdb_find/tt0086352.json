@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086352?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dLe6IQl35xSuLbGhdAFWpf19HG6.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 21148,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spring Break",
+        "overview": "Two sets of two college guys spend a spring break together in Fort Lauderdale, Florida. There they have lots of fun in and out of the sun.",
+        "popularity": 2.0163,
+        "poster_path": "/pC12FUSDIYIraix7BTjtW5ewNU9.jpg",
+        "release_date": "1983-03-25",
+        "softcore": false,
+        "title": "Spring Break",
+        "video": false,
+        "vote_average": 4.941,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:37.086282+00:00",
+  "source": "TMDb"
+}

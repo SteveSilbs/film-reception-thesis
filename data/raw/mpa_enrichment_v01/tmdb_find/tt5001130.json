@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5001130?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dDZg86gjhV2XATO2h4bqQVYydrK.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 370662,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Time to Choose",
+        "overview": "Academy Award® winning director Charles Ferguson's new film investigates global climate change villains and heroes, and reveals practical solutions to act on.",
+        "popularity": 1.2165,
+        "poster_path": "/ak6Bl7WnbzFTuBONiey2BgVGqPn.jpg",
+        "release_date": "2015-09-04",
+        "softcore": false,
+        "title": "Time to Choose",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:06.286526+00:00",
+  "source": "TMDb"
+}

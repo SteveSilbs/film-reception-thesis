@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097138?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lUHhwf9VRcdnP5gQjnqa337L33M.jpg",
+        "genre_ids": [
+          878,
+          28,
+          53,
+          12
+        ],
+        "id": 10134,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cyborg",
+        "overview": "A martial artist hunts a killer in a plague-infested urban dump of the future.",
+        "popularity": 6.0021,
+        "poster_path": "/nOspcG8HP6KPdMvzezavRbzYCEw.jpg",
+        "release_date": "1989-04-07",
+        "softcore": false,
+        "title": "Cyborg",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 857
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:22.812650+00:00",
+  "source": "TMDb"
+}

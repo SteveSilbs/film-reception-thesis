@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081747?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Fidu8BXXpngo6qLwjfcbTCqdAD.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          53
+        ],
+        "id": 47942,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "When Time Ran Out...",
+        "overview": "An active volcano threatens a south Pacific island resort and its guests as a power struggle ensues between the property's developer and a drilling foreman.",
+        "popularity": 2.0589,
+        "poster_path": "/p2aOR5JZYJbhweEnvgwXaZaGdKF.jpg",
+        "release_date": "1980-03-28",
+        "softcore": false,
+        "title": "When Time Ran Out...",
+        "video": false,
+        "vote_average": 5.341,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:37.140252+00:00",
+  "source": "TMDb"
+}

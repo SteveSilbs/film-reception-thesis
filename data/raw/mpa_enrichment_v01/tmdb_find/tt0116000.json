@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116000?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7vSYjecvEFW0wSUxyBAD5ou5BGj.jpg",
+        "genre_ids": [
+          35,
+          28,
+          10751,
+          18
+        ],
+        "id": 10680,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "D3: The Mighty Ducks",
+        "overview": "The Ducks are offered scholarships at Eden Hall Academy but struggle with their new coach's methods and come under pressure from the board to retain their scholarships before their big game against the Varsity team.",
+        "popularity": 3.6186,
+        "poster_path": "/wltMr1loUKSCaEV4EDgh21eCRI3.jpg",
+        "release_date": "1996-10-04",
+        "softcore": false,
+        "title": "D3: The Mighty Ducks",
+        "video": false,
+        "vote_average": 5.97,
+        "vote_count": 510
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:43.559911+00:00",
+  "source": "TMDb"
+}

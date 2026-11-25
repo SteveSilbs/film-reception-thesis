@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1654829?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mRLJecPWRDVpV59jannENBmTioG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 110323,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Thérèse Desqueyroux",
+        "overview": "An unhappily married woman struggles to break free from social pressures and her boring suburban setting.",
+        "popularity": 3.3004,
+        "poster_path": "/qEkaDeQLkslKcGStIWUPOTtEqP7.jpg",
+        "release_date": "2012-05-27",
+        "softcore": false,
+        "title": "Thérèse",
+        "video": false,
+        "vote_average": 5.836,
+        "vote_count": 116
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:45.784584+00:00",
+  "source": "TMDb"
+}

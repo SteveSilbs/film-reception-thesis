@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1763280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18,
+          9648
+        ],
+        "id": 54598,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Septien",
+        "overview": "A reclusive sports hustler returns home to his family farm after years of absence to reunite with his two eccentric, unhinged and emotionally damaged brothers.",
+        "popularity": 2.3157,
+        "poster_path": "/Owdg2PFIkwhUZCARxIQo5Fo4t5.jpg",
+        "release_date": "2011-07-06",
+        "softcore": false,
+        "title": "Septien",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:44.675912+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2076298?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jZDudPPIV4lSxEVgzfK9Z6nHdhi.jpg",
+        "genre_ids": [
+          28,
+          36,
+          18
+        ],
+        "id": 449924,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "葉問4",
+        "overview": "Following the death of his wife, Ip Man travels to San Francisco to ease tensions between the local kung fu masters and his star student, Bruce Lee, while searching for a better future for his son.",
+        "popularity": 3.9467,
+        "poster_path": "/b5cz6BoyHrgBnhfDHOW5hXRWbln.jpg",
+        "release_date": "2019-12-19",
+        "softcore": false,
+        "title": "Ip Man 4: The Finale",
+        "video": false,
+        "vote_average": 7.266,
+        "vote_count": 2181
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:26.263920+00:00",
+  "source": "TMDb"
+}

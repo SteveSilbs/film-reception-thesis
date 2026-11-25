@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067866?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xkfXO0Zswvvlbs0FlxH3TA4qji3.jpg",
+        "genre_ids": [
+          12,
+          18,
+          37
+        ],
+        "id": 13041,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El Topo",
+        "overview": "El Topo decides to confront warrior Masters on a trans-formative desert journey he begins with his 6 year old son, who must bury his childhood totems to become a man.",
+        "popularity": 3.938,
+        "poster_path": "/fKoNBTATc94rUYLq8VyypS24LUw.jpg",
+        "release_date": "1970-12-18",
+        "softcore": false,
+        "title": "El Topo",
+        "video": false,
+        "vote_average": 7.054,
+        "vote_count": 688
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:11.283373+00:00",
+  "source": "TMDb"
+}

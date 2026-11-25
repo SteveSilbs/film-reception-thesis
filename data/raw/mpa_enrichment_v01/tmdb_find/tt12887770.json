@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12887770?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vGrdFTKvrI5tBpfE2n24NITA6aq.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 730769,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Barbaque",
+        "overview": "Sophie and Vincent’s small butcher shop is on the brink of bankruptcy and their marriage is falling apart. Their lives are turned upside down when Vincent accidentally kills a vegan activist who vandalized their shop. Overwhelmed and terrified of being accused of murder, their only solution is to get rid of the body by turning it into ham. To their surprise the ham is so popular that it may save their business… that is if they’re ready to keep “hunting\"!",
+        "popularity": 4.8256,
+        "poster_path": "/p8phJ1JPAe0xSNBRwLyXE6KgKzX.jpg",
+        "release_date": "2021-09-10",
+        "softcore": false,
+        "title": "Some Like It Rare",
+        "video": false,
+        "vote_average": 6.446,
+        "vote_count": 541
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:54.969633+00:00",
+  "source": "TMDb"
+}

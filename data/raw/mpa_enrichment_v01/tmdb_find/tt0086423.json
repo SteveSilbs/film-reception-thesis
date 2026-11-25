@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086423?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hPIcRAdwsIb3UhHJ3RuyCcDL4qK.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 42121,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tender Mercies",
+        "overview": "Alcoholic former country singer Mac Sledge makes friends with a young widow and her son. The friendship enables him to find inspiration to resume his career.",
+        "popularity": 2.7699,
+        "poster_path": "/fBP6uK0K4EnV8dtt4SJQrMdX0wb.jpg",
+        "release_date": "1983-03-04",
+        "softcore": false,
+        "title": "Tender Mercies",
+        "video": false,
+        "vote_average": 6.796,
+        "vote_count": 159
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:44.344259+00:00",
+  "source": "TMDb"
+}

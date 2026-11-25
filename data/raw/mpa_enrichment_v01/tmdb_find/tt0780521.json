@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0780521?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y5tad0a4yRbxYgOHGllEIEeCCKt.jpg",
+        "genre_ids": [
+          16,
+          10749,
+          14,
+          10751
+        ],
+        "id": 10198,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Princess and the Frog",
+        "overview": "A waitress, desperate to fulfill her dreams as a restaurant owner, is set on a journey to turn a frog prince back into a human being, but she has to face the same problem after she kisses him.",
+        "popularity": 16.0223,
+        "poster_path": "/yprv5PbnEksoVj2v6XEnDBg9joR.jpg",
+        "release_date": "2009-12-08",
+        "softcore": false,
+        "title": "The Princess and the Frog",
+        "video": false,
+        "vote_average": 7.237,
+        "vote_count": 6277
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:28.323600+00:00",
+  "source": "TMDb"
+}

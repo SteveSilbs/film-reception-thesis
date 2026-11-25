@@ -1,0 +1,32 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/27404/release_dates",
+  "response": {
+    "id": 27404,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Cinequest Film Festival",
+            "release_date": "2005-03-04T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2005-09-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:00.126399+00:00",
+  "source": "TMDb"
+}

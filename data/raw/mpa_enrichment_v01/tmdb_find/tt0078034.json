@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078034?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e6Uczz05IMeTRlO1IOMHXnbsc5g.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47901,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The One and Only",
+        "overview": "Andy Schmidt manages to win fellow student Mary’s heart, but getting a job after college turns out much harder than expected. Desperate and dreaming of stardom, he tries wrestling.",
+        "popularity": 1.6583,
+        "poster_path": "/a8zrgfHe7iun7oX5NcAzhTe45KY.jpg",
+        "release_date": "1978-02-03",
+        "softcore": false,
+        "title": "The One and Only",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:58.604711+00:00",
+  "source": "TMDb"
+}

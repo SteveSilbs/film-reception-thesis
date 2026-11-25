@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5705058?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gDSao0L7OoVlFNAfxVeiUu0Xz56.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 412204,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Marie Curie",
+        "overview": "The most turbulent five years in the life of a genius woman: Between 1905, where Maria Skłodowska-Curie comes with Pierre Curie to Stockholm to be awarded the Nobel Prize for the discovery of the radioactivity, and 1911, where she receives her second Nobel Prize, after challenging France's male-dominated academic establishment both as a scientist and a woman.",
+        "popularity": 2.5855,
+        "poster_path": "/wA2IsvqX3VoLF6rymPWk95gaBXB.jpg",
+        "release_date": "2016-12-01",
+        "softcore": false,
+        "title": "Marie Curie",
+        "video": false,
+        "vote_average": 5.115,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:13.238699+00:00",
+  "source": "TMDb"
+}

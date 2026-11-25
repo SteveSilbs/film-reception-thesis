@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119434?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s8fZ4iQcqdV9awB3eGaOAQJCQDe.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 163869,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Just Write",
+        "overview": "A Hollywood tour bus driver poses as a screenwriter to romance an up-and-coming young actress.",
+        "popularity": 1.637,
+        "poster_path": "/hjv22AGIfmnEQ20pDb0oQr9eUkX.jpg",
+        "release_date": "1997-03-01",
+        "softcore": false,
+        "title": "Just Write",
+        "video": false,
+        "vote_average": 5.571,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:44.495005+00:00",
+  "source": "TMDb"
+}

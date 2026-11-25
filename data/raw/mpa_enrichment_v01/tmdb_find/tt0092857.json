@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092857?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/be8hrZ0W2OiJ2WAag4SMnxGkUpz.jpg",
+        "genre_ids": [
+          80,
+          28,
+          53,
+          18
+        ],
+        "id": 26263,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Death Wish 4: The Crackdown",
+        "overview": "After the death of his girlfriend's daughter from a drug overdose, Paul Kersey takes on the local drug cartel.",
+        "popularity": 3.3776,
+        "poster_path": "/r8HwJQJyKRyJ2JypwiVR5p0ZV84.jpg",
+        "release_date": "1987-06-11",
+        "softcore": false,
+        "title": "Death Wish 4: The Crackdown",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 363
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:32.313250+00:00",
+  "source": "TMDb"
+}

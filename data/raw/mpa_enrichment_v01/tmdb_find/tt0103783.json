@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103783?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j8zu86NqJSr7QhatgJT8vJzxpnz.jpg",
+        "genre_ids": [
+          16,
+          35
+        ],
+        "id": 36616,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bebe's Kids",
+        "overview": "When Robin meets the lovely Jamika he thinks he's in heaven. But when he meets her friend Bebe's children, whom she is looking after, he knows he's in hell.",
+        "popularity": 1.9544,
+        "poster_path": "/uuUHtdsxLqr79QlCCnJNwPkOTTB.jpg",
+        "release_date": "1992-07-31",
+        "softcore": false,
+        "title": "Bebe's Kids",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:19.056585+00:00",
+  "source": "TMDb"
+}

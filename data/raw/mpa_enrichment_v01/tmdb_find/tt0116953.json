@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116953?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uuPB4j1O4lz44SPpM9un8QygZym.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 66034,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mad Dog Time",
+        "overview": "With his boss in the madhouse, a mobster is temporary boss of the criminal empire just as vicious rivals threaten the control of the empire.",
+        "popularity": 2.059,
+        "poster_path": "/z5WQce58yyNCdKFLFWmxfmL6gtA.jpg",
+        "release_date": "1996-11-08",
+        "softcore": false,
+        "title": "Mad Dog Time",
+        "video": false,
+        "vote_average": 5.196,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:51.246519+00:00",
+  "source": "TMDb"
+}

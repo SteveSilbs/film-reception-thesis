@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1653911?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hsuevoO8gSBTdG3cNSo7oRIt5xt.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 62116,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Nannerl, la soeur de Mozart",
+        "overview": "A re-imagined account of the early life of Maria Anna 'Nannerl' Mozart, five years older than Wolfgang and a musical prodigy in her own right.",
+        "popularity": 1.9447,
+        "poster_path": "/7x9fUNPUbT726OkR23lG7tzEG5b.jpg",
+        "release_date": "2010-06-09",
+        "softcore": false,
+        "title": "Mozart's Sister",
+        "video": false,
+        "vote_average": 6.278,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:45.000531+00:00",
+  "source": "TMDb"
+}

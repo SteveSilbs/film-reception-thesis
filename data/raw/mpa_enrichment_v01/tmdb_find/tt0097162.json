@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097162?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/obUtKEx6Eb8Rib330c30BbckF1W.jpg",
+        "genre_ids": [
+          53,
+          18,
+          27
+        ],
+        "id": 10493,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dead Calm",
+        "overview": "An Australian couple takes a sailing trip in the Pacific to get over the recent loss of their son. While on the open sea, they come across a sinking ship with one survivor who is not at all what he seems.",
+        "popularity": 5.3857,
+        "poster_path": "/hXpav86ZX5N1YIfVfVtzuZLNrjW.jpg",
+        "release_date": "1989-04-07",
+        "softcore": false,
+        "title": "Dead Calm",
+        "video": false,
+        "vote_average": 6.557,
+        "vote_count": 856
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:23.835747+00:00",
+  "source": "TMDb"
+}

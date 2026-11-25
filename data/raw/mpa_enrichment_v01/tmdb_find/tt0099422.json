@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099422?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zW4vA16M8h8GPPmJFosTY6MUhBR.jpg",
+        "genre_ids": [
+          12,
+          35,
+          80
+        ],
+        "id": 8592,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dick Tracy",
+        "overview": "The comic strip detective finds his life vastly complicated when Breathless Mahoney makes advances towards him while he is trying to battle Big Boy Caprice's united mob.",
+        "popularity": 4.9117,
+        "poster_path": "/sjeP4bpgsUvAGE8oFcICy2GaHxw.jpg",
+        "release_date": "1990-06-15",
+        "softcore": false,
+        "title": "Dick Tracy",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 1087
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:24.022256+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067647?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zOnb0WKYSrXI1GiIkHdC8qt4PT9.jpg",
+        "genre_ids": [
+          35,
+          36,
+          18
+        ],
+        "id": 5691,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "I racconti di Canterbury",
+        "overview": "Glimpses of Chaucer penning his famous work are sprinkled through this re-enactment of several of his stories.",
+        "popularity": 2.559,
+        "poster_path": "/6mAUGtIc0PjvL1EhDwX6WMkUQpp.jpg",
+        "release_date": "1972-09-02",
+        "softcore": false,
+        "title": "The Canterbury Tales",
+        "video": false,
+        "vote_average": 6.103,
+        "vote_count": 237
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:57.152268+00:00",
+  "source": "TMDb"
+}

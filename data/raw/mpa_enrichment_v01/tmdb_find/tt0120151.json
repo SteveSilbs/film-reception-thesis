@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120151?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5K3PLsbumQ99e9mAnnDnYtFOgl.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 33657,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Smile Like Yours",
+        "overview": "Danny and Jennifer Robertson are happily married, except for one major issue – he's doubtful about having children, and she desperately wants a baby. Soon, both are tempted to stray from their marriage as their baby conception woes mount.",
+        "popularity": 1.2,
+        "poster_path": "/x18HBMhlxCbaWv95VktUavib0Rv.jpg",
+        "release_date": "1997-08-27",
+        "softcore": false,
+        "title": "A Smile Like Yours",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:42.278599+00:00",
+  "source": "TMDb"
+}

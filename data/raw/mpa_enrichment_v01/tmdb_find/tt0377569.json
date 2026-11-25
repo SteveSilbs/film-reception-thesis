@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0377569?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z5E3p3YAzV3SvOdvTplgr6Y6NrG.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 24164,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Buongiorno, notte",
+        "overview": "The 1978 kidnapping and murder of Aldo Moro, president of the most important political party in Italy at the time, Democrazia Cristiana, as seen from the perspective of one of his assailants -- a conflicted young woman in the ranks of the Red Brigade.",
+        "popularity": 1.5593,
+        "poster_path": "/5r6JAD9E6BUCfpN8At52a0TJbaR.jpg",
+        "release_date": "2003-09-05",
+        "softcore": false,
+        "title": "Good Morning, Night",
+        "video": false,
+        "vote_average": 7.053,
+        "vote_count": 219
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:38.112934+00:00",
+  "source": "TMDb"
+}

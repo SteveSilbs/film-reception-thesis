@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0315850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3FVxe8whMRvxVxDBOeJQ4poz7XU.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 83505,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El bonaerense",
+        "overview": "Zapa is a locksmith in a remote and quiet little town, lost somewhere deep in the province of Buenos Aires. After getting involved in a crime, his uncle, a retired policeman, bails him out and gets him a spot to join the Provincial Police as an aspiring officer in the thick urban sprawl of Greater Buenos Aires' West Zone. Soon he will get involved in a new type of corruption.",
+        "popularity": 1.1734,
+        "poster_path": "/AeLZROGOpgJZS0HP6vuA9hj01Ju.jpg",
+        "release_date": "2002-09-19",
+        "softcore": false,
+        "title": "El bonaerense",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:57.614666+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099615?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xbYDtVWOOL84KaZjM5JnQ5QYAuX.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 10168,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Freshman",
+        "overview": "After a film student gets his belongings stolen, he meets a mobster bearing a startling resemblance to a certain cinematic godfather. Soon, he finds himself caught up in a caper involving endangered species and fine dining.",
+        "popularity": 3.5015,
+        "poster_path": "/tKeZDE3Hbne5w43k7ASFolDKroC.jpg",
+        "release_date": "1990-07-20",
+        "softcore": false,
+        "title": "The Freshman",
+        "video": false,
+        "vote_average": 6.307,
+        "vote_count": 319
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:31.266429+00:00",
+  "source": "TMDb"
+}

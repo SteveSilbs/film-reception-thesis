@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120728?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fUsBSXkii0e4sEyEkXiPWXIpnuT.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 16980,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Days of Disco",
+        "overview": "Two young women and their friends spend spare time at an exclusive nightclub in 1980s New York.",
+        "popularity": 2.6745,
+        "poster_path": "/lReaAZCsA0GXvJrxzSMsFxwgh6F.jpg",
+        "release_date": "1998-05-29",
+        "softcore": false,
+        "title": "The Last Days of Disco",
+        "video": false,
+        "vote_average": 6.279,
+        "vote_count": 222
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:45.865391+00:00",
+  "source": "TMDb"
+}

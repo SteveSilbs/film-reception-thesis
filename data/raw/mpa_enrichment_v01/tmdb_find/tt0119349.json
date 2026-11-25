@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119349?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r700X6U2hVX0haLRItATSVn5Rj4.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 68924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ice Storm",
+        "overview": "In the weekend after thanksgiving 1973 the Hood family is skidding out of control. Then an ice storm hits, the worst in a century.",
+        "popularity": 7.1536,
+        "poster_path": "/3a6uLta7K8Dzojps4RoJAPHD0km.jpg",
+        "release_date": "1997-09-27",
+        "softcore": false,
+        "title": "The Ice Storm",
+        "video": false,
+        "vote_average": 6.88,
+        "vote_count": 765
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:39.345832+00:00",
+  "source": "TMDb"
+}

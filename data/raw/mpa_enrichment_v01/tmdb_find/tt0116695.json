@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116695?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a66PKC32YVZISoqZtRQyz8c9Vx6.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 9390,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jerry Maguire",
+        "overview": "Jerry Maguire used to be a typical sports agent: willing to do just about anything he could to get the biggest possible contracts for his clients, plus a nice commission for himself. Then, one day, he suddenly has second thoughts about what he's really doing. When he voices these doubts, he ends up losing his job and all of his clients, save Rod Tidwell, an egomaniacal football player.",
+        "popularity": 10.7821,
+        "poster_path": "/lABvGN7fDk5ifnwZoxij6G96t2w.jpg",
+        "release_date": "1996-12-13",
+        "softcore": false,
+        "title": "Jerry Maguire",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 3875
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:35.579192+00:00",
+  "source": "TMDb"
+}

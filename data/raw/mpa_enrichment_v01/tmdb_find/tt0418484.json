@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0418484?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1loZ8YJt775nISPVBJ0OdHFeqI2.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 203139,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Un año sin amor",
+        "overview": "A writer dying of AIDS searches for a cure and human interaction in the hospitals and sex clubs of Buenos Aires.",
+        "popularity": 0.9337,
+        "poster_path": "/tsV2kIPbNO3WI6SeBLkAthh38hC.jpg",
+        "release_date": "2005-02-11",
+        "softcore": false,
+        "title": "A Year Without Love",
+        "video": false,
+        "vote_average": 6.674,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:37.750917+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071790?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a3rzGlFc6UmdWShekSzGbOLWUWk.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 28715,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Madhouse",
+        "overview": "A horror movie star returns to his famous role after spending years in a mental institution, but the character seems to be committing murders independent of his will.",
+        "popularity": 2.6139,
+        "poster_path": "/uGvbgGotNIr24wyMrrfgYcSuH1r.jpg",
+        "release_date": "1974-03-28",
+        "softcore": false,
+        "title": "Madhouse",
+        "video": false,
+        "vote_average": 6.203,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:37.204054+00:00",
+  "source": "TMDb"
+}

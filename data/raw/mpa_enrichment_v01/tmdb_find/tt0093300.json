@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093300?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/grIaRfJJz7VrMSpFxTTdD5GEbE4.jpg",
+        "genre_ids": [
+          12,
+          53,
+          27
+        ],
+        "id": 580,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jaws: The Revenge",
+        "overview": "After another deadly shark attack, Ellen Brody decides she has had enough of New England's Amity Island and moves to the Caribbean to join her son, Michael, and his family. But a great white shark has followed her there, hungry for more lives.",
+        "popularity": 4.6951,
+        "poster_path": "/ebYw9tR0iqBzDGA6HVBhtd2xJM3.jpg",
+        "release_date": "1987-07-17",
+        "softcore": false,
+        "title": "Jaws: The Revenge",
+        "video": false,
+        "vote_average": 4.094,
+        "vote_count": 1210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:03.135470+00:00",
+  "source": "TMDb"
+}

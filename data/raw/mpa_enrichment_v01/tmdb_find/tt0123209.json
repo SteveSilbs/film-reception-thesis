@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123209?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7aI6KiuTkvliEs3jVKWPV7Np4oC.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 18417,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Other Sister",
+        "overview": "A mentally challenged girl proves herself to be every bit as capable as her \"perfect\" sister when she moves into an apartment and begins going to college.",
+        "popularity": 2.2159,
+        "poster_path": "/4rBrYRkB7btGex5Bs0yOpqBZgsR.jpg",
+        "release_date": "1999-02-26",
+        "softcore": false,
+        "title": "The Other Sister",
+        "video": false,
+        "vote_average": 6.426,
+        "vote_count": 182
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:28.965303+00:00",
+  "source": "TMDb"
+}

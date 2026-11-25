@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083590?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yDrAyZMQpEKAK2HiK5NujvutilM.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 26851,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Atomic Cafe",
+        "overview": "A disturbing collection of 1940s and 1950s United States government-issued propaganda films designed to reassure Americans that the atomic bomb was not a threat to their safety.",
+        "popularity": 1.4908,
+        "poster_path": "/9kTkv6o25fuWVSRu1AgOsF0cwz.jpg",
+        "release_date": "1982-03-17",
+        "softcore": false,
+        "title": "The Atomic Cafe",
+        "video": false,
+        "vote_average": 7.329,
+        "vote_count": 76
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:04.078987+00:00",
+  "source": "TMDb"
+}

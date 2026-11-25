@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7089878?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mG3CYBXgCPi0yYHSygKNtqGpEkd.jpg",
+        "genre_ids": [
+          16,
+          18,
+          10402
+        ],
+        "id": 482150,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "リズと青い鳥",
+        "overview": "In their last year of high school, two girls in the brass band club perform a song inspired by a fairy tale that parallels their friendship.",
+        "popularity": 4.3012,
+        "poster_path": "/7xRIkqWJy4cNpUxPo5aZ24O0Tyx.jpg",
+        "release_date": "2018-04-21",
+        "softcore": false,
+        "title": "Liz and the Blue Bird",
+        "video": false,
+        "vote_average": 7.546,
+        "vote_count": 164
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:59.673056+00:00",
+  "source": "TMDb"
+}

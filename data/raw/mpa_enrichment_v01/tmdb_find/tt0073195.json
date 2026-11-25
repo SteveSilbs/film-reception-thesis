@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073195?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+        "genre_ids": [
+          27,
+          53,
+          12
+        ],
+        "id": 578,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jaws",
+        "overview": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+        "popularity": 20.9884,
+        "poster_path": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+        "release_date": "1975-06-20",
+        "softcore": false,
+        "title": "Jaws",
+        "video": false,
+        "vote_average": 7.685,
+        "vote_count": 11838
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:19.801793+00:00",
+  "source": "TMDb"
+}

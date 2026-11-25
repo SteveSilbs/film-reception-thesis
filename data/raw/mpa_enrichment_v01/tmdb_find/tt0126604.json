@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0126604?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vOxIhxV5D578Cmm7JEptJsyeBxB.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11855,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pecker",
+        "overview": "A Baltimore teenager who picks up a second-hand camera starts snapping his way to stardom, soon turning into a nationwide sensation, with a fateful choice between his life and his art.",
+        "popularity": 2.5828,
+        "poster_path": "/ox6Myr2r36zr7aqnisQGZp2EW33.jpg",
+        "release_date": "1998-09-25",
+        "softcore": false,
+        "title": "Pecker",
+        "video": false,
+        "vote_average": 6.06,
+        "vote_count": 215
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:50.000861+00:00",
+  "source": "TMDb"
+}

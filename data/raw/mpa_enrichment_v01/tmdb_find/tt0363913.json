@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0363913?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 100977,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "King of the Corner",
+        "overview": "Leo Spivak is drifting through life without a compass. His father is aging fast, his teenage daughter is rebelling, his protégé is after his job and his wife is losing her patience. A twist of fate and some bizarre wisdom from a \"freelance rabbi\" help Leo navigate the murky waters of his life and turn his crisis into a second-chance.",
+        "popularity": 1.245,
+        "poster_path": "/AaHfLGAtTfSI1nqVtB7JUzLz8gI.jpg",
+        "release_date": "2004-06-08",
+        "softcore": false,
+        "title": "King of the Corner",
+        "video": false,
+        "vote_average": 5.857,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:54.183580+00:00",
+  "source": "TMDb"
+}

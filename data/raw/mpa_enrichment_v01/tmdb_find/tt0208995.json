@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0208995?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rojr0vsJSxcxaDmnPja4Adm5e4P.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 45043,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "거짓말",
+        "overview": "A Korean high school student and a married sculptor embark on a sexual odyssey soaked in sadomasochism and love.",
+        "popularity": 2.3752,
+        "poster_path": "/tq7ow02nirK4UgBy84KPEA7P4DC.jpg",
+        "release_date": "2000-01-08",
+        "softcore": false,
+        "title": "Lies",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:43.601102+00:00",
+  "source": "TMDb"
+}

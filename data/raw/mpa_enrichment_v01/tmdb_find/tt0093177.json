@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093177?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jInJNDIyzlYBV79nx8Qb5s2xjfM.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 9003,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hellraiser",
+        "overview": "A hedonistic man finds a mysterious puzzle box that summons a group of gruesome beings known as the Cenobites. These otherworldly entities open the doors to a dominion where pain and pleasure are indivisible.",
+        "popularity": 8.3138,
+        "poster_path": "/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+        "release_date": "1987-09-11",
+        "softcore": false,
+        "title": "Hellraiser",
+        "video": false,
+        "vote_average": 6.89,
+        "vote_count": 2987
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:49.105407+00:00",
+  "source": "TMDb"
+}

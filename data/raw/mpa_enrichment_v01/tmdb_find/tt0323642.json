@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0323642?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yrIL6TukQ3m2KLf9oFoLMF7kDnz.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 13691,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Piglet's Big Movie",
+        "overview": "When the gang from the Hundred Acre Wood begin a honey harvest, young Piglet is excluded and told that he is too small to help. Feeling inferior, Piglet disappears and his pals Eeyore, Rabbit, Tigger, Roo and Winnie the Pooh must use Piglet's scrapbook as a map to find him. In the process they discover that this very small animal has been a big hero in a lot of ways.",
+        "popularity": 4.6966,
+        "poster_path": "/cytspPjtacOInHroA6h2dIekDrp.jpg",
+        "release_date": "2003-03-16",
+        "softcore": false,
+        "title": "Piglet's Big Movie",
+        "video": false,
+        "vote_average": 6.682,
+        "vote_count": 418
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:17.521876+00:00",
+  "source": "TMDb"
+}

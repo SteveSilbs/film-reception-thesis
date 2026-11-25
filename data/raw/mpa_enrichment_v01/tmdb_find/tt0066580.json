@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066580?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/50tOx2lJXuszVjwCjNYHEXnPMWx.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 9459,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Woodstock",
+        "overview": "An intimate look at the Woodstock Music & Art Festival held in Bethel, NY in 1969, from preparation through cleanup, with historic access to insiders, blistering concert footage, and portraits of the concertgoers; negative and positive aspects are shown, from drug use by performers to naked fans sliding in the mud, from the collapse of the fences by the unexpected hordes to the surreal arrival of National Guard helicopters with food and medical assistance for the impromptu city of 500,000.",
+        "popularity": 2.027,
+        "poster_path": "/AapH8Qx4kUZoO7F4aK5cUnHjtdg.jpg",
+        "release_date": "1970-03-26",
+        "softcore": false,
+        "title": "Woodstock",
+        "video": false,
+        "vote_average": 7.553,
+        "vote_count": 301
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:21.887261+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6379314?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jIrlyDQEqJGMRI29Ji4i6BVMCPB.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 451974,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Let It Fall: Los Angeles 1982-1992",
+        "overview": "An in-depth look at the culture of Los Angeles in the ten years leading up to the 1992 uprising that erupted after the verdict of police officers cleared of beating Rodney King.",
+        "popularity": 1.5571,
+        "poster_path": "/sfMHsRoO64j6yfZCPosfQWi5y5y.jpg",
+        "release_date": "2017-04-21",
+        "softcore": false,
+        "title": "Let It Fall: Los Angeles 1982-1992",
+        "video": false,
+        "vote_average": 7.619,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:54.531738+00:00",
+  "source": "TMDb"
+}

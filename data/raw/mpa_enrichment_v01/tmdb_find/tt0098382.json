@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098382?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y0klN15XPVyYtd4P7HYecgJXSsZ.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12,
+          53
+        ],
+        "id": 172,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Star Trek V: The Final Frontier",
+        "overview": "A renegade Vulcan with a startling secret hijacks the U.S.S. Enterprise in order to find a mythical planet.",
+        "popularity": 6.7559,
+        "poster_path": "/uiXr41VLYsuug3CZbFrKLSNahuZ.jpg",
+        "release_date": "1989-06-09",
+        "softcore": false,
+        "title": "Star Trek V: The Final Frontier",
+        "video": false,
+        "vote_average": 5.73,
+        "vote_count": 1353
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:42.599618+00:00",
+  "source": "TMDb"
+}

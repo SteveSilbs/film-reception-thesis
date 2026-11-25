@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069279?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z8HBS853iRUYjK9p3plmmayiCtE.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 56535,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Slaughter",
+        "overview": "Slaughter, a former Green Beret, avenges the killing of loved ones by the Mob, and after being blackmailed by the feds, is forced to head to South America to finish the mobsters off.",
+        "popularity": 1.3225,
+        "poster_path": "/vVwOhNDw0GLvxXTgOVzrUBD49Mx.jpg",
+        "release_date": "1972-08-16",
+        "softcore": false,
+        "title": "Slaughter",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:02.074211+00:00",
+  "source": "TMDb"
+}

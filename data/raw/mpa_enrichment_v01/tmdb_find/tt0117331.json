@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117331?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jeVion38tN3JVaAB44EhiBSbXC1.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 9826,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Phantom",
+        "overview": "The 21st successor to the role of Bengalla's resident superhero must travel to New York to prevent a rich madman from obtaining three magic skulls that would give him the secret to ultimate power.",
+        "popularity": 5.229,
+        "poster_path": "/8k8RSMkmGR9Lp6FbKtithM3KIQb.jpg",
+        "release_date": "1996-06-06",
+        "softcore": false,
+        "title": "The Phantom",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 647
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:17.154625+00:00",
+  "source": "TMDb"
+}

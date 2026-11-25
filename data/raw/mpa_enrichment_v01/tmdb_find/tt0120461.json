@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120461?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lYpScP0hkba0X3HY1VrKZ7LOMxS.jpg",
+        "genre_ids": [
+          878,
+          28,
+          18,
+          53
+        ],
+        "id": 10357,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Volcano",
+        "overview": "An earthquake shatters a peaceful Los Angeles morning and opens a fissure deep into the earth, causing lava to start bubbling up. As a volcano begins forming in the La Brea Tar Pits, the director of the city's emergency management service, working with a geologist, must then use every resource in the city to try and stop the volcano from consuming LA.",
+        "popularity": 6.9531,
+        "poster_path": "/5xIjktjXuro7anZ6AR58t5ZYWjQ.jpg",
+        "release_date": "1997-04-25",
+        "softcore": false,
+        "title": "Volcano",
+        "video": false,
+        "vote_average": 5.982,
+        "vote_count": 1757
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:06.330442+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112342?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1fZlLZxYI2kmsymlrOrGXHyWkXS.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751
+        ],
+        "id": 30765,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Amazing Panda Adventure",
+        "overview": "Far from home in the lush bamboo forests of China, ten-year-old Ryan Tyler, with the help of a young girl, goes on a wonderful journey to rescue a baby panda taken by poachers.",
+        "popularity": 2.0396,
+        "poster_path": "/tIK40vCE9i8g4VhyJ3LLr5y1ROJ.jpg",
+        "release_date": "1995-08-25",
+        "softcore": false,
+        "title": "The Amazing Panda Adventure",
+        "video": false,
+        "vote_average": 5.684,
+        "vote_count": 103
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:52.857125+00:00",
+  "source": "TMDb"
+}

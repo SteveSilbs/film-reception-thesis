@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt16377862?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j2V5P9I56CMrhB7KRGk6J1bPvly.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 913838,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All That Breathes",
+        "overview": "Against the darkening backdrop of New Delhi's apocalyptic air and escalating violence, two brothers devote their lives to protecting one casualty of the turbulent times: the bird known as the black kite.",
+        "popularity": 1.9352,
+        "poster_path": "/xgTyGlmOYnDwUugITwd8MY5AQ5F.jpg",
+        "release_date": "2022-10-21",
+        "softcore": false,
+        "title": "All That Breathes",
+        "video": false,
+        "vote_average": 6.925,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:32.348057+00:00",
+  "source": "TMDb"
+}

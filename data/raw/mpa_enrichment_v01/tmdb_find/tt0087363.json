@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087363?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+        "genre_ids": [
+          14,
+          27,
+          35
+        ],
+        "id": 927,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gremlins",
+        "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+        "popularity": 13.0779,
+        "poster_path": "/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+        "release_date": "1984-06-08",
+        "softcore": false,
+        "title": "Gremlins",
+        "video": false,
+        "vote_average": 7.145,
+        "vote_count": 7146
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:06.114466+00:00",
+  "source": "TMDb"
+}

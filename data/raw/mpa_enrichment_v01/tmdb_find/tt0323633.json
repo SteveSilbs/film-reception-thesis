@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0323633?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uefhJ3kVYrU5oW0VBJMuCAXlTzH.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 34681,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Melvin Goes to Dinner",
+        "overview": "Four thirtysomethings convene for a wine-fueled dinner party that turns increasingly intimate as they discuss everything from religion and ghosts to relationships and sexual fetishes.",
+        "popularity": 1.1192,
+        "poster_path": "/nH2RvmUq4c2R4GN4GRzlVV3dHMx.jpg",
+        "release_date": "2003-12-04",
+        "softcore": false,
+        "title": "Melvin Goes to Dinner",
+        "video": false,
+        "vote_average": 5.351,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:16.680209+00:00",
+  "source": "TMDb"
+}

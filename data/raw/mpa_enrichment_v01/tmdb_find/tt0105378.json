@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105378?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mcSeT9VDT4OnSR3E2dxl6knE9YG.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          80
+        ],
+        "id": 19200,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shadows and Fog",
+        "overview": "With a serial strangler on the loose, a bookkeeper wanders around town searching for the vigilante group intent on catching the killer.",
+        "popularity": 3.4086,
+        "poster_path": "/6Ybi2u1TSOTpAocZAGJl2WThq11.jpg",
+        "release_date": "1991-12-05",
+        "softcore": false,
+        "title": "Shadows and Fog",
+        "video": false,
+        "vote_average": 6.724,
+        "vote_count": 414
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:13.059390+00:00",
+  "source": "TMDb"
+}

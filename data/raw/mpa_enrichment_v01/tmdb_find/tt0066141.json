@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066141?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Afk7j9MnIRPzNhIY2hM3y8E9TLn.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          27
+        ],
+        "id": 72086,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Night Visitor",
+        "overview": "An insane Swedish farmer escapes from an asylum to get revenge on his sister, her husband and others.",
+        "popularity": 1.3645,
+        "poster_path": "/bOKz7uhdjuLC9MNNY2874T5h6pX.jpg",
+        "release_date": "1971-02-10",
+        "softcore": false,
+        "title": "The Night Visitor",
+        "video": false,
+        "vote_average": 6.474,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:03.250875+00:00",
+  "source": "TMDb"
+}

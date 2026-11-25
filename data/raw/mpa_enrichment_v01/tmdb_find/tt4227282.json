@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4227282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tUVNB5SLlgvnqKuqbLnpQPGTReH.jpg",
+        "genre_ids": [
+          53,
+          28,
+          27
+        ],
+        "id": 365805,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wrecker",
+        "overview": "Best friends Emily and Lesley go on a road trip to the desert. When Emily decides to get off the highway and take a \"short cut,\" they become the target of a relentless and psychotic trucker who forces them to play a deadly game of cat and mouse.",
+        "popularity": 2.0173,
+        "poster_path": "/bFYMEhWEBo3UYaU28n7g1nWqTgc.jpg",
+        "release_date": "2015-11-06",
+        "softcore": false,
+        "title": "Wrecker",
+        "video": false,
+        "vote_average": 4.032,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:25.517397+00:00",
+  "source": "TMDb"
+}

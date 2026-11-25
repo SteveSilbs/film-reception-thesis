@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102802?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9iqygVCxucOpxL4hpHTn4D5BUQR.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          16,
+          14,
+          10402
+        ],
+        "id": 20421,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rock-A-Doodle",
+        "overview": "Chanticleer is a foolhardy farm rooster who believes his crows can actually make the sun come up and shine. When the sun rises one morning without Chanticleer's crow, he leaves the farm in disgrace and runs off to become a rock 'n' roll singer. But in his absence, a sinister, sunshine-hating owl prepares to take over.",
+        "popularity": 2.8881,
+        "poster_path": "/q5xSS8MNmrwR3em6VB6OC3992d6.jpg",
+        "release_date": "1991-08-02",
+        "softcore": false,
+        "title": "Rock-A-Doodle",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 325
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:46.085729+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103639?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nenJjvfe2Eq8uBMXFJnWj5mw4bi.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          14,
+          10749
+        ],
+        "id": 812,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Aladdin",
+        "overview": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+        "popularity": 17.9035,
+        "poster_path": "/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+        "release_date": "1992-11-25",
+        "softcore": false,
+        "title": "Aladdin",
+        "video": false,
+        "vote_average": 7.658,
+        "vote_count": 12251
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:12.092890+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6964844?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qkHnOaWFSs7sOkraKeU1gY0DSFi.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 560412,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hospitality",
+        "overview": "A woman with a checkered past must protect her son when a man brings trouble to her isolated bed and breakfast.",
+        "popularity": 2.0191,
+        "poster_path": "/hJuKwfBYhxUBmHxYuGwMlvM9WVF.jpg",
+        "release_date": "2018-12-07",
+        "softcore": false,
+        "title": "Hospitality",
+        "video": false,
+        "vote_average": 5.775,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:45.582612+00:00",
+  "source": "TMDb"
+}

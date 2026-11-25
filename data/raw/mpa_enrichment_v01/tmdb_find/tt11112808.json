@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11112808?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jfbN09FuWw5cQNl248pL5KAyjZ7.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 755045,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "सर्कस",
+        "overview": "Two sets of identical twins are accidentally separated at birth. Several years later, when they are coincidentally in the same town, there is a lot of confusion and misunderstanding when people mistake them for each other.",
+        "popularity": 1.2764,
+        "poster_path": "/if1EDRozDB2LJ8IO2d7lzt46Ahh.jpg",
+        "release_date": "2022-12-23",
+        "softcore": false,
+        "title": "Cirkus",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:06.411434+00:00",
+  "source": "TMDb"
+}

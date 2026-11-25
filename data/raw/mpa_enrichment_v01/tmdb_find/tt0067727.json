@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067727?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nQLlDysqzBRa3FO6UD82BDqAdSW.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 39859,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "See No Evil",
+        "overview": "In the English countryside, Sarah Rexton, recently blinded in a horse riding accident, moves in with her uncle's family and gallantly adjusts to her new condition, unaware that a killer stalks them.",
+        "popularity": 3.8937,
+        "poster_path": "/gR2xs6S9F2zjPrmzWsgMXSdVX2C.jpg",
+        "release_date": "1971-09-02",
+        "softcore": false,
+        "title": "See No Evil",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:00.633800+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0210070?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7GAgYVK29A4NADWhPbqC9c44X7P.jpg",
+        "genre_ids": [
+          27,
+          14
+        ],
+        "id": 9871,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ginger Snaps",
+        "overview": "The story of two outcast sisters, Ginger and Brigitte, in the mindless suburban town of Bailey Downs. On the night of Ginger's first period, she is savagely attacked by a wild creature. Ginger's wounds miraculously heal but something is not quite right. Now Brigitte must save her sister and save herself.",
+        "popularity": 4.1323,
+        "poster_path": "/ozohDiJd7Oi65NEf8B0ya7lR9Fr.jpg",
+        "release_date": "2000-12-11",
+        "softcore": false,
+        "title": "Ginger Snaps",
+        "video": false,
+        "vote_average": 6.933,
+        "vote_count": 1031
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:46.775499+00:00",
+  "source": "TMDb"
+}

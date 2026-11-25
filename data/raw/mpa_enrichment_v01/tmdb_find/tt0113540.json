@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113540?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3gmreIMvzQgd1q4hsiUN5ADV88W.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 9344,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kids",
+        "overview": "A group of bored, disaffected New York City teenagers spend a day skating, smoking, drinking, partying, deflowering virgins, and getting into fights.",
+        "popularity": 6.2468,
+        "poster_path": "/8qV8hUVCUnFIQKewzlhaFWhdszK.jpg",
+        "release_date": "1995-07-21",
+        "softcore": false,
+        "title": "Kids",
+        "video": false,
+        "vote_average": 6.876,
+        "vote_count": 1350
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:05.255168+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077269?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3sjEoFwtHHlX6kdqJ8ZAUvt3kq6.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          878
+        ],
+        "id": 16241,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Boys from Brazil",
+        "overview": "Nazi hunter Ezra Lieberman discovers a sinister and bizarre plot, masterminded by Dr. Josef Mengele, to rekindle the Third Reich.",
+        "popularity": 3.8426,
+        "poster_path": "/w7IZT1HJNmWcEj3Axwlwhya02OX.jpg",
+        "release_date": "1978-10-05",
+        "softcore": false,
+        "title": "The Boys from Brazil",
+        "video": false,
+        "vote_average": 6.726,
+        "vote_count": 462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:26.778511+00:00",
+  "source": "TMDb"
+}

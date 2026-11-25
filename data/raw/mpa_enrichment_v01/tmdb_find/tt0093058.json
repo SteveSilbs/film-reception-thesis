@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093058?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 600,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Full Metal Jacket",
+        "overview": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+        "popularity": 14.9675,
+        "poster_path": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+        "release_date": "1987-06-26",
+        "softcore": false,
+        "title": "Full Metal Jacket",
+        "video": false,
+        "vote_average": 8.119,
+        "vote_count": 11743
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:41.122267+00:00",
+  "source": "TMDb"
+}

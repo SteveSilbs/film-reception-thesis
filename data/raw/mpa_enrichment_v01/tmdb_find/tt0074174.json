@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074174?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jsMViXpdIBm7HY6XkInbQ1PU1OC.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          18
+        ],
+        "id": 23479,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bad News Bears",
+        "overview": "An aging, down-on-his-luck ex-minor leaguer coaches a team of misfits in an ultra-competitive California little league.",
+        "popularity": 2.6318,
+        "poster_path": "/kJNXMni0ObOXLth6v9xpUhWbtrp.jpg",
+        "release_date": "1976-04-06",
+        "softcore": false,
+        "title": "The Bad News Bears",
+        "video": false,
+        "vote_average": 6.916,
+        "vote_count": 353
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:49.497958+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081573?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e77VeVcrXhxfCdJWD9rameYn7Qn.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 8536,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Superman II",
+        "overview": "Three Kryptonian criminals led by General Zod team up with Lex Luthor to conquer Earth, forcing a depowered Superman to regain his strength and stop them.",
+        "popularity": 9.3775,
+        "poster_path": "/3xk5cno9BHcnwc97XO9k21aI1Zi.jpg",
+        "release_date": "1980-12-04",
+        "softcore": false,
+        "title": "Superman II",
+        "video": false,
+        "vote_average": 6.761,
+        "vote_count": 2604
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:30.177402+00:00",
+  "source": "TMDb"
+}

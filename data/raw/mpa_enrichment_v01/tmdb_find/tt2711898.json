@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2711898?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gpspruXYu8zZu822wF63KEj0KBq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 320003,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Journal d'une femme de chambre",
+        "overview": "In the late 19th century, a chambermaid from Paris relocates to a remote household in Provence, engages in trysts and finds herself enraptured with a coach driver.",
+        "popularity": 3.7548,
+        "poster_path": "/imQp5gncyqgwWygmD4lWDmBrBIw.jpg",
+        "release_date": "2015-04-01",
+        "softcore": false,
+        "title": "Diary of a Chambermaid",
+        "video": false,
+        "vote_average": 5.197,
+        "vote_count": 173
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:50.295826+00:00",
+  "source": "TMDb"
+}

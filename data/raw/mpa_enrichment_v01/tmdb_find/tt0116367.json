@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116367?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/phiRQhfwZZeMMn3osvQUmGYmJbp.jpg",
+        "genre_ids": [
+          27,
+          28,
+          80
+        ],
+        "id": 755,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "From Dusk Till Dawn",
+        "overview": "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+        "popularity": 12.5207,
+        "poster_path": "/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+        "release_date": "1996-01-19",
+        "softcore": false,
+        "title": "From Dusk Till Dawn",
+        "video": false,
+        "vote_average": 7.05,
+        "vote_count": 6696
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:09.877255+00:00",
+  "source": "TMDb"
+}

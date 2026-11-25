@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089537?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4hShA64zX3yz3CdPUG63Nb1d7KF.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 383,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mala Noche",
+        "overview": "Walt is a lonely convenience store clerk who has fallen in love with a Mexican migrant worker named Johnny. Though Walt has little in common with the object of his affections — including a shared language — his desire to possess Johnny prompts a sexual awakening that results in a tangled love triangle.",
+        "popularity": 1.5963,
+        "poster_path": "/gAtkeNjk054tEl3jCHtF1wOFCx1.jpg",
+        "release_date": "1987-06-19",
+        "softcore": false,
+        "title": "Mala Noche",
+        "video": false,
+        "vote_average": 6.081,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:46.064558+00:00",
+  "source": "TMDb"
+}

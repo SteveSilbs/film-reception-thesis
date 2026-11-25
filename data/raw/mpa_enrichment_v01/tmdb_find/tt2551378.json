@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2551378?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dAT8ts6mZ0z26nM4MuE4tyraipn.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 220495,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Bullett Raja",
+        "overview": "A common man who transforms into a gangster revolts against the very system he once obediently followed by declaring war on the police, the government, and the industrialists.",
+        "popularity": 1.097,
+        "poster_path": "/9IkcVLgAdDvbycaOkb0t6PCIYbd.jpg",
+        "release_date": "2013-11-29",
+        "softcore": false,
+        "title": "Bullett Raja",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:14.593578+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080130?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3dK12SaczU7Tf8btq7K2F5HQg6F.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 45964,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "When a Stranger Calls",
+        "overview": "A student babysitter has her evening disturbed when the phone rings. So begins a series of increasingly terrifying and threatening calls that lead to a shocking revelation.",
+        "popularity": 1.9913,
+        "poster_path": "/mdhpKVuuNZcc9noZzYXruxeIxdJ.jpg",
+        "release_date": "1979-08-24",
+        "softcore": false,
+        "title": "When a Stranger Calls",
+        "video": false,
+        "vote_average": 6.219,
+        "vote_count": 306
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:18.189522+00:00",
+  "source": "TMDb"
+}

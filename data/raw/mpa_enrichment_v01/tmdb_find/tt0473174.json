@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0473174?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/saP3SGw1lSV5aTkLUm1O38va4yl.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 40922,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coffee Date",
+        "overview": "Todd's life takes a turn when his friendship with a homosexual causes everyone in his life to start questioning his sexuality.",
+        "popularity": 1.8315,
+        "poster_path": "/1UANBKExOnOGgutmvZO3lBNa5NG.jpg",
+        "release_date": "2006-11-10",
+        "softcore": false,
+        "title": "Coffee Date",
+        "video": false,
+        "vote_average": 5.019,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:48.556604+00:00",
+  "source": "TMDb"
+}

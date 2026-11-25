@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0210149?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/styptVH76Jhvv2BkAXqfYyzsQ1x.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 196280,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lakeboat",
+        "overview": "A college student befriends various crew members while working a summer internship at sea.",
+        "popularity": 1.9981,
+        "poster_path": "/1OksNeNaSNUrPGuwNuunvnH0v4f.jpg",
+        "release_date": "2000-04-13",
+        "softcore": false,
+        "title": "Lakeboat",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:47.697179+00:00",
+  "source": "TMDb"
+}

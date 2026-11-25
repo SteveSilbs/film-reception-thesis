@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11317142?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/feQvRl67oc4AOWN4LhAwkrMWdX4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 664300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shiva Baby",
+        "overview": "College student Danielle must cover her tracks when she unexpectedly runs into her sugar daddy at a shiva - with her parents, ex-girlfriend and family friends also in attendance.",
+        "popularity": 4.3251,
+        "poster_path": "/4sdqVsT6SHqtbCYZS7bhVoEftlL.jpg",
+        "release_date": "2021-03-26",
+        "softcore": false,
+        "title": "Shiva Baby",
+        "video": false,
+        "vote_average": 7.09,
+        "vote_count": 819
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:43.991868+00:00",
+  "source": "TMDb"
+}

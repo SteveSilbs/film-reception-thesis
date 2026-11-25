@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100594?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 24016,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Sheltering Sky",
+        "overview": "An American couple drift toward emptiness in postwar North Africa.",
+        "popularity": 2.2838,
+        "poster_path": "/mcaypmWykltQMLjjSuD2vxylZHV.jpg",
+        "release_date": "1990-10-25",
+        "softcore": false,
+        "title": "The Sheltering Sky",
+        "video": false,
+        "vote_average": 6.505,
+        "vote_count": 304
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:17.285189+00:00",
+  "source": "TMDb"
+}

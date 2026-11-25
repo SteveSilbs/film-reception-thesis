@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083767?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8aqTmCHLkktH7RZNALeaOMneHSl.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 16281,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Creepshow",
+        "overview": "Five grisly tales from a 1950s-style comic, including a murdered father rising from beyond, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
+        "popularity": 5.4209,
+        "poster_path": "/4SoyTCEpsgLjX6yAyMsx3AsAyRQ.jpg",
+        "release_date": "1982-11-10",
+        "softcore": false,
+        "title": "Creepshow",
+        "video": false,
+        "vote_average": 6.897,
+        "vote_count": 1187
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:12.662945+00:00",
+  "source": "TMDb"
+}

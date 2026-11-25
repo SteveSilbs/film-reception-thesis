@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2400463?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/UT0FaX3djSmvphvDopomPNWXIQ.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 306947,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Invitation",
+        "overview": "Will and his new girlfriend Kira are invited to a dinner with old friends at the house of Will’s ex Eden and her new partner David. Although the evening appears to be relaxed, Will soon gets a creeping suspicion that their charming host David is up to something.",
+        "popularity": 8.4441,
+        "poster_path": "/esubm23z8N5JUA1wQ5yLSjLicDx.jpg",
+        "release_date": "2016-04-08",
+        "softcore": false,
+        "title": "The Invitation",
+        "video": false,
+        "vote_average": 6.424,
+        "vote_count": 2954
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:52.796851+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt22494914?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6JRVzEY5p9XZTnSQMnRZQHlUWUg.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 1035654,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Apology",
+        "overview": "Twenty years after the disappearance of her daughter, a recovering alcoholic is preparing to host her family's Christmas celebration when her estranged ex-brother-in-law arrives unannounced, bearing nostalgic gifts and a heavy secret.",
+        "popularity": 2.7659,
+        "poster_path": "/gUFHThondPpmjqeh3XI1yXnCRDa.jpg",
+        "release_date": "2022-12-16",
+        "softcore": false,
+        "title": "The Apology",
+        "video": false,
+        "vote_average": 5.822,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:21.670731+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9685342?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vnH8IHc0202E8h2UtdpEe2ILjF0.jpg",
+        "genre_ids": [
+          14,
+          28,
+          12,
+          18
+        ],
+        "id": 611698,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "刺杀小说家",
+        "overview": "Lu Kongwen is the author of a fantasy novel series following a heroic teenager, also named Kongwen, on a quest to end the tyrannical rule of Lord Redmane, under the guidance of a Black Armor. But through a strange twist of fate, the fantasy world of the novel begins to impact life in the real world, leading Guan Ning to accept a mission from Tu Ling to kill the author.",
+        "popularity": 6.0515,
+        "poster_path": "/7hEhhmAF8Tr7g95fkbuxDpeR27b.jpg",
+        "release_date": "2021-02-12",
+        "softcore": false,
+        "title": "A Writer's Odyssey",
+        "video": false,
+        "vote_average": 7.13,
+        "vote_count": 387
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:48.579448+00:00",
+  "source": "TMDb"
+}

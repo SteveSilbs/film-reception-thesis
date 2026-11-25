@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0405469?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mT3nr5RtXV50vxh6b8L8VgNAcp3.jpg",
+        "genre_ids": [
+          28,
+          12,
+          16,
+          35,
+          10751
+        ],
+        "id": 9904,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wild",
+        "overview": "An adolescent lion is accidentally shipped from the New York Zoo to Africa. Now running free, his zoo pals must put aside their differences to help bring him back.",
+        "popularity": 6.6196,
+        "poster_path": "/sxqzaOto1qyUseSg6YpIP9Su5lp.jpg",
+        "release_date": "2006-04-06",
+        "softcore": false,
+        "title": "The Wild",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 1166
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:17.977959+00:00",
+  "source": "TMDb"
+}

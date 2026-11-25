@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118799?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 637,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "La vita è bella",
+        "overview": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
+        "popularity": 20.5304,
+        "poster_path": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+        "release_date": "1997-12-20",
+        "softcore": false,
+        "title": "Life Is Beautiful",
+        "video": false,
+        "vote_average": 8.436,
+        "vote_count": 14242
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:37.134965+00:00",
+  "source": "TMDb"
+}

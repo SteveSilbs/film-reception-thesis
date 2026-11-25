@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117038?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f50cssF1I4Mxr6s1Z6HO4wPOrmY.jpg",
+        "genre_ids": [
+          35,
+          18,
+          14
+        ],
+        "id": 2928,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Michael",
+        "overview": "Tabloid reporters are sent by their editor to investigate after the paper recieves a letter from a woman claiming an angel is living with her.",
+        "popularity": 3.3427,
+        "poster_path": "/3XdsHncNxOSMOITeQBC8ML9ADky.jpg",
+        "release_date": "1996-12-25",
+        "softcore": false,
+        "title": "Michael",
+        "video": false,
+        "vote_average": 5.712,
+        "vote_count": 704
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:58.414953+00:00",
+  "source": "TMDb"
+}

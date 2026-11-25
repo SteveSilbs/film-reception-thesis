@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0213203?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4JbPQv5OiEhDypNFlF6jCvhdzWq.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751,
+          10749
+        ],
+        "id": 16340,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rugrats in Paris: The Movie",
+        "overview": "A group of rambunctious toddlers travel a trip to Paris. As they journey from the Eiffel Tower to Notre Dame, they learn new lessons about trust, loyalty and love.",
+        "popularity": 3.887,
+        "poster_path": "/grIL8mvfLznaWsv7EEEPhCpkH81.jpg",
+        "release_date": "2000-11-17",
+        "softcore": false,
+        "title": "Rugrats in Paris: The Movie",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 498
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:58.039999+00:00",
+  "source": "TMDb"
+}

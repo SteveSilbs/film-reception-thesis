@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089908?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p6zh3jTuuhNfsUhUCEajEizDC9K.jpg",
+        "genre_ids": [
+          12,
+          10751,
+          14
+        ],
+        "id": 13155,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Return to Oz",
+        "overview": "Dorothy, saved from a psychiatric experiment by a mysterious girl, finds herself back in the land of her dreams, and makes delightful new friends, and dangerous new enemies.",
+        "popularity": 4.6888,
+        "poster_path": "/dyMwaXA9nVhPiA5wYHsvfUAnbaB.jpg",
+        "release_date": "1985-06-21",
+        "softcore": false,
+        "title": "Return to Oz",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 1089
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:06.700172+00:00",
+  "source": "TMDb"
+}

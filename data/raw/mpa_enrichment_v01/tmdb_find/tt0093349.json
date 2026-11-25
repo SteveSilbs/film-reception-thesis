@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093349?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jTE51uGW3YT9ghnhbRcZx5OUfbS.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 50012,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "King Lear",
+        "overview": "A descendant of Shakespeare tries to restore his plays in a world rebuilding itself after the Chernobyl catastrophe obliterates most of human civilization.",
+        "popularity": 1.6124,
+        "poster_path": "/qWTubgW7ehbdsHbnd3iCYtaQ18W.jpg",
+        "release_date": "1988-01-22",
+        "softcore": false,
+        "title": "King Lear",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:04.159863+00:00",
+  "source": "TMDb"
+}

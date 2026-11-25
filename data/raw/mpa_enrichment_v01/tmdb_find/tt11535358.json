@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11535358?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sNvMfjRApaGhi1hMyGrPLrppQCN.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 846528,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Family Camp",
+        "overview": "When workaholic Tommy's wife insists that he spend more time with his family, he agrees to sign up for Family Camp. What Tommy didn't count on was being forced to share a yurt at camp with the larger-than-life Sanders family.",
+        "popularity": 2.0784,
+        "poster_path": "/kbldvA34IVNwfKv8aUumZBg0D5E.jpg",
+        "release_date": "2022-05-13",
+        "softcore": false,
+        "title": "Family Camp",
+        "video": false,
+        "vote_average": 5.178,
+        "vote_count": 45
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:15.941240+00:00",
+  "source": "TMDb"
+}

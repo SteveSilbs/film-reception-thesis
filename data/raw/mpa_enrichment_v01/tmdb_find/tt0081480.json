@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081480?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wqtK1JgJ1n5BB1cWu8PzOuBcrXn.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 28124,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Seems Like Old Times",
+        "overview": "After being falsely accused of robbing a bank, a writer seeks the help of his lawyer ex-wife to clear his name. However, hilarity ensues when he must hide from her husband, who’s throwing a party for law enforcement officials.",
+        "popularity": 1.8414,
+        "poster_path": "/5gslMsppM01WafyogPpHevrMeGg.jpg",
+        "release_date": "1980-12-19",
+        "softcore": false,
+        "title": "Seems Like Old Times",
+        "video": false,
+        "vote_average": 6.27,
+        "vote_count": 165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:22.175204+00:00",
+  "source": "TMDb"
+}

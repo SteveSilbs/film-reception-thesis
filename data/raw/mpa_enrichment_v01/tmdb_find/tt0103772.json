@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103772?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7FRraud59N3s10bbf9bfYjvwx3v.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 402,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Basic Instinct",
+        "overview": "Catherine, a novelist with an insatiable sexual appetite, becomes a prime suspect when her boyfriend is brutally murdered -- a crime she had described in her latest story.",
+        "popularity": 16.0828,
+        "poster_path": "/76Ts0yoHk8kVQj9MMnoMixhRWoh.jpg",
+        "release_date": "1992-03-20",
+        "softcore": false,
+        "title": "Basic Instinct",
+        "video": false,
+        "vote_average": 6.949,
+        "vote_count": 4530
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:17.110209+00:00",
+  "source": "TMDb"
+}

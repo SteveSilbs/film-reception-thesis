@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0185937?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ghPJw3XfhELokIf6V5QL0VpsXtK.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 2667,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Blair Witch Project",
+        "overview": "In October of 1994 three student filmmakers disappeared in the woods near Burkittsville, Maryland, while shooting a documentary. A year later their footage was found.",
+        "popularity": 10.675,
+        "poster_path": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+        "release_date": "1999-07-14",
+        "softcore": false,
+        "title": "The Blair Witch Project",
+        "video": false,
+        "vote_average": 6.371,
+        "vote_count": 5655
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:03.290688+00:00",
+  "source": "TMDb"
+}

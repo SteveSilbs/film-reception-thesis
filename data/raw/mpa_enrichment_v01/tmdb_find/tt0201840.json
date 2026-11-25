@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0201840?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4AN0soSKwkQGff4sa2JcsrKLbb3.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 14521,
+        "media_type": "movie",
+        "original_language": "bo",
+        "original_title": "ཕོར་པ།",
+        "overview": "While the World Cup is being played in France, two young Tibetan refugees arrive at a monastery in India. The atmosphere of serene contemplation is soon disrupted by soccer fever, as the two students desperately seek a TV to watch the final.",
+        "popularity": 1.2907,
+        "poster_path": "/8yh2Pj4o92sF4ceTvzB5qP9szUy.jpg",
+        "release_date": "1999-10-28",
+        "softcore": false,
+        "title": "The Cup",
+        "video": false,
+        "vote_average": 6.552,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:27.729027+00:00",
+  "source": "TMDb"
+}

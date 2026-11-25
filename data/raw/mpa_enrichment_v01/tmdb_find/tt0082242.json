@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082242?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zqNOCCVhZRjryQ7BcvpIHTY10Uf.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 24274,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dead & Buried",
+        "overview": "After a series of gory murders commited by mobs of townspeople against visiting tourists, the corpses appear to be coming back to life and living normally as locals in the small town.",
+        "popularity": 3.8023,
+        "poster_path": "/aMZD57u1M9TQAKf12OYUUcv9hjn.jpg",
+        "release_date": "1981-05-29",
+        "softcore": false,
+        "title": "Dead & Buried",
+        "video": false,
+        "vote_average": 6.371,
+        "vote_count": 340
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:55.086883+00:00",
+  "source": "TMDb"
+}

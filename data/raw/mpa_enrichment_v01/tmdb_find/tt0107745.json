@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cYtqxGTbUJzhtSp62eVA7fiuPZ6.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12
+        ],
+        "id": 33539,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Once Upon a Forest",
+        "overview": "A young mouse, mole and hedgehog risk their lives to find a cure for their badger friend, who's been poisoned by men.",
+        "popularity": 2.4655,
+        "poster_path": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "release_date": "1993-06-18",
+        "softcore": false,
+        "title": "Once Upon a Forest",
+        "video": false,
+        "vote_average": 6.538,
+        "vote_count": 143
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:55.396655+00:00",
+  "source": "TMDb"
+}

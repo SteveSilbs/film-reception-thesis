@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5639446?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dCSmuAoO7NMkDkkuMQA0J48Ba9E.jpg",
+        "genre_ids": [
+          18,
+          878
+        ],
+        "id": 422619,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jonathan",
+        "overview": "Jonathan is a young man with a strange condition that only his brother understands.  But when he begins to yearn for a different life, their unique bond becomes increasingly tested.",
+        "popularity": 2.5425,
+        "poster_path": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "release_date": "2018-11-08",
+        "softcore": false,
+        "title": "Jonathan",
+        "video": false,
+        "vote_average": 5.902,
+        "vote_count": 219
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:01.994730+00:00",
+  "source": "TMDb"
+}

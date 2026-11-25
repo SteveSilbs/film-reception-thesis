@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5985672?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dnaWoxLbqyCVfy9soBSARdSw7Xx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 551395,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Maestro",
+        "overview": "After the Second World War, budding film composer Jerry Herst moves to Hollywood to study with infamous master teacher Mario Castelnuovo-Tedesco.",
+        "popularity": 1.688,
+        "poster_path": "/3s9fCk37kQk2uPN9FaPwBZitwRh.jpg",
+        "release_date": "2018-12-08",
+        "softcore": false,
+        "title": "The Maestro",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:07.834942+00:00",
+  "source": "TMDb"
+}

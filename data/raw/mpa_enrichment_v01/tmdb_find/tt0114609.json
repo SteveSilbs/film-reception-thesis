@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114609?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bfoOP1RN7N6FzF0MQYx3v5yi3WU.jpg",
+        "genre_ids": [
+          27,
+          80,
+          53,
+          18,
+          14
+        ],
+        "id": 25066,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tales from the Hood",
+        "overview": "A strange mortician tells four horrific tales to three drug dealers that he traps in a local funeral parlor.",
+        "popularity": 2.6727,
+        "poster_path": "/glPNCcI7V8zTTI3BG0iIUJJcwXN.jpg",
+        "release_date": "1995-05-24",
+        "softcore": false,
+        "title": "Tales from the Hood",
+        "video": false,
+        "vote_average": 6.265,
+        "vote_count": 198
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:56.970029+00:00",
+  "source": "TMDb"
+}

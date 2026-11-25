@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0430779?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tcFFMP25n6zoB8R12ulx3lKgRzs.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751
+        ],
+        "id": 15213,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Everyone's Hero",
+        "overview": "A boy begins a grand journey to return Babe Ruth's baseball bat before the deciding game of the 1932 World Series comes to a close.",
+        "popularity": 4.506,
+        "poster_path": "/zevMhG4AIAJpOKLqtUCxzC5T3JA.jpg",
+        "release_date": "2006-08-04",
+        "softcore": false,
+        "title": "Everyone's Hero",
+        "video": false,
+        "vote_average": 6.086,
+        "vote_count": 355
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:00.695170+00:00",
+  "source": "TMDb"
+}

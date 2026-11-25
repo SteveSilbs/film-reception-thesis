@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1877688?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i47OnMHp1wuwROe6WD7lrCorW4u.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 241071,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Brightest Star",
+        "overview": "A recent college graduate sets out to win back the girl of his dreams.",
+        "popularity": 1.3695,
+        "poster_path": "/4YpVVVdLmL8ZxM7JxcyQehP5gqa.jpg",
+        "release_date": "2013-10-26",
+        "softcore": false,
+        "title": "Brightest Star",
+        "video": false,
+        "vote_average": 4.271,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:53.079142+00:00",
+  "source": "TMDb"
+}

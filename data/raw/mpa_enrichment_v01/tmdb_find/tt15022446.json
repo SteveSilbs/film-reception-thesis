@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15022446?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vCZrPwYkAwJkRPwQMSoKar9EwWx.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 955871,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Petit mal",
+        "overview": "Three charismatic women living in an intimate, passionate partnership must learn to navigate the shift in their dynamic when one lover is called away for a long-term project.",
+        "popularity": 2.4264,
+        "poster_path": "/kep70QHsWAV3ayS4nHKbwvdr9nc.jpg",
+        "release_date": "2023-01-27",
+        "softcore": false,
+        "title": "Petit mal",
+        "video": false,
+        "vote_average": 4.286,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:36.258202+00:00",
+  "source": "TMDb"
+}

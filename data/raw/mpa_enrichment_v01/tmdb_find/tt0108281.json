@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108281?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cLRa56dXsd6MTydEJrx4fGLOYNS.jpg",
+        "genre_ids": [
+          28,
+          35,
+          18,
+          53
+        ],
+        "id": 11143,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "太极张三丰",
+        "overview": "Falsely accused for cheating in a martial arts competition, two boyhood friends are banished from their Shaolin Temple and go their separate ways. As adults, they join opposing sides in a civil war. When one betrays the other, they settle their differences mano-a-mano.",
+        "popularity": 2.9654,
+        "poster_path": "/vzodCpQ3xBaVuFLUl0w0iYp4V7G.jpg",
+        "release_date": "1993-11-18",
+        "softcore": false,
+        "title": "Tai-Chi Master",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 281
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:23.966380+00:00",
+  "source": "TMDb"
+}

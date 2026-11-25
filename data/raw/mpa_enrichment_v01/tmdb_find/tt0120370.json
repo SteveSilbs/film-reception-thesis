@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120370?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7ueORrKG1Mf4ZpDFVsR83YslKR9.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 15800,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trekkies",
+        "overview": "Denise Crosby takes a first look at the huge fans of \"Star Trek\" from around America and how the series has affected and shaped their lives.",
+        "popularity": 2.0922,
+        "poster_path": "/o6MYZAcI2A7VfJkcIvCDbFPISLP.jpg",
+        "release_date": "1997-10-18",
+        "softcore": false,
+        "title": "Trekkies",
+        "video": false,
+        "vote_average": 6.346,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:58.904291+00:00",
+  "source": "TMDb"
+}

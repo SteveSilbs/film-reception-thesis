@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0383648?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kOZWjotmignexEk0JGuehKzE7gI.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 127711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sueño",
+        "overview": "A Mexican immigrant new to Los Angeles enters into a love triangle with two very different women.",
+        "popularity": 2.4991,
+        "poster_path": "/huJxYV08PB3uxrBNbhE2e5msT4f.jpg",
+        "release_date": "2005-09-30",
+        "softcore": false,
+        "title": "Sueno",
+        "video": false,
+        "vote_average": 4.538,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:56.647628+00:00",
+  "source": "TMDb"
+}

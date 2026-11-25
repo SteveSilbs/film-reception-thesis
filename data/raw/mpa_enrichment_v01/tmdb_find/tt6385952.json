@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6385952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/99iNZEZypFc9Qz92wxGLKFDQLth.jpg",
+        "genre_ids": [
+          878,
+          53
+        ],
+        "id": 600348,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Volition",
+        "overview": "A man afflicted with clairvoyance tries to change his fate when a series of events leads to a vision of his own imminent murder.",
+        "popularity": 3.1707,
+        "poster_path": "/cttGxFQt5nRROFZYC3nJbs3dPE1.jpg",
+        "release_date": "2019-03-15",
+        "softcore": false,
+        "title": "Volition",
+        "video": false,
+        "vote_average": 5.483,
+        "vote_count": 89
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:55.546430+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1541160?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i5RVI7UeGXB0DsuQndwogr6Gzu9.jpg",
+        "genre_ids": [
+          9648,
+          35,
+          80
+        ],
+        "id": 62046,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flypaper",
+        "overview": "A man caught in the middle of two simultaneous robberies at a bank desperately tries to protect the teller with whom he's secretly in love.",
+        "popularity": 3.7343,
+        "poster_path": "/uJcxUKIy2GXDODT2pDl0q9XvByq.jpg",
+        "release_date": "2011-08-19",
+        "softcore": false,
+        "title": "Flypaper",
+        "video": false,
+        "vote_average": 6.371,
+        "vote_count": 817
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:23.976772+00:00",
+  "source": "TMDb"
+}

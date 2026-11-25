@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097428?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tgHO1DdnaS0xHcRxBHxE4kOQeIm.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 2978,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ghostbusters II",
+        "overview": "The discovery of a massive river of ectoplasm and a resurgence of spectral activity allows the staff of Ghostbusters to revive the business.",
+        "popularity": 13.0722,
+        "poster_path": "/iUZPi31KDP0n5ycpycEsvl51BdV.jpg",
+        "release_date": "1989-06-16",
+        "softcore": false,
+        "title": "Ghostbusters II",
+        "video": false,
+        "vote_average": 6.605,
+        "vote_count": 4987
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:45.296892+00:00",
+  "source": "TMDb"
+}

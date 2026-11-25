@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2222206?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ErIkAECU5wgMVYihoQzp0CMudm.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 184846,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dear Mr. Watterson",
+        "overview": "20 years after Calvin and Hobbes stopped appearing in daily newspapers, filmmaker Joel Allen Schroeder has set out to explore the reasons behind the comic strip's loyal and devoted following.",
+        "popularity": 1.0685,
+        "poster_path": "/gg1JaYaeYZh4L75UMSWOEqFnaHy.jpg",
+        "release_date": "2013-11-15",
+        "softcore": false,
+        "title": "Dear Mr. Watterson",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:04.358179+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3186946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8Hcip8wcH3SIv8z5Dqfyo8P4aAW.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 266061,
+        "media_type": "movie",
+        "original_language": "el",
+        "original_title": "Xenia",
+        "overview": "Strangers in their own birthplace, 16-year-old Danny and 18-year-old Odysseus cross the entire country in search of their Greek father, after their Albanian mother passes away.",
+        "popularity": 1.9565,
+        "poster_path": "/plCXgcDPlxo07ZQDKTNWw7gfOZg.jpg",
+        "release_date": "2014-06-18",
+        "softcore": false,
+        "title": "Xenia",
+        "video": false,
+        "vote_average": 6.027,
+        "vote_count": 75
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:49.238156+00:00",
+  "source": "TMDb"
+}

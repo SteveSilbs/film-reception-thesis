@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0180093?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fAGYRJCujRBMw7TCuTp893eSG8e.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 641,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Requiem for a Dream",
+        "overview": "The drug-induced utopias of four Coney Island residents are shattered when their addictions run deep.",
+        "popularity": 8.8006,
+        "poster_path": "/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg",
+        "release_date": "2000-10-06",
+        "softcore": false,
+        "title": "Requiem for a Dream",
+        "video": false,
+        "vote_average": 8.007,
+        "vote_count": 11292
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:49.534918+00:00",
+  "source": "TMDb"
+}

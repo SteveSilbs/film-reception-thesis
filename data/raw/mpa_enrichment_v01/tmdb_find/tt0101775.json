@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101775?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h8EZTu4ZqzTsXWo7N14t8qEj3gN.jpg",
+        "genre_ids": [
+          35,
+          14,
+          10751,
+          18
+        ],
+        "id": 10379,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Drop Dead Fred",
+        "overview": "An unhappy housewife gets a lift from the return of her imaginary childhood friend, Drop Dead Fred.",
+        "popularity": 3.6547,
+        "poster_path": "/v2kadCRcRdq8a0aRbQg4yVk3Xmd.jpg",
+        "release_date": "1991-04-19",
+        "softcore": false,
+        "title": "Drop Dead Fred",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 420
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:57.354497+00:00",
+  "source": "TMDb"
+}

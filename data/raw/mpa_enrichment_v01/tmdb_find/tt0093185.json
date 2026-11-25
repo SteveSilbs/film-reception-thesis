@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093185?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2NmdN2nUxoxRtZWa0qa2b9etoKy.jpg",
+        "genre_ids": [
+          28,
+          878,
+          27
+        ],
+        "id": 12476,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hidden",
+        "overview": "When average, law-abiding citizens suddenly turn to a life of hedonistic behavior and violent crime, Detective Tom Beck is tasked with helping young FBI agent Lloyd Gallagher determine the cause.",
+        "popularity": 5.2452,
+        "poster_path": "/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
+        "release_date": "1987-10-30",
+        "softcore": false,
+        "title": "The Hidden",
+        "video": false,
+        "vote_average": 6.891,
+        "vote_count": 513
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:50.129526+00:00",
+  "source": "TMDb"
+}

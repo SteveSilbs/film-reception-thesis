@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093278?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lrGiV89QtomvweMugwAhwKpJkeV.jpg",
+        "genre_ids": [
+          35,
+          12
+        ],
+        "id": 12704,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ishtar",
+        "overview": "Two terrible lounge singers get booked to play a gig in a Moroccan hotel but somehow become pawns in an international power play between the CIA, the Emir of Ishtar, and the rebels trying to overthrow his regime.",
+        "popularity": 1.9093,
+        "poster_path": "/2n6cDGd84I1KvCeYlTju7MBC9sN.jpg",
+        "release_date": "1987-05-15",
+        "softcore": false,
+        "title": "Ishtar",
+        "video": false,
+        "vote_average": 4.561,
+        "vote_count": 171
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:01.085992+00:00",
+  "source": "TMDb"
+}

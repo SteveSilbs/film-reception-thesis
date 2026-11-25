@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115641?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5B7idCmnzk4tdAc6tR8VgihZaMz.jpg",
+        "genre_ids": [
+          16,
+          35,
+          12,
+          80,
+          10402
+        ],
+        "id": 3179,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beavis and Butt-Head Do America",
+        "overview": "Slacker duo Beavis and Butt-Head wake to discover their TV has been stolen. Their search for a new one takes them on a clueless adventure across America, during which they manage to accidentally become America's most wanted.",
+        "popularity": 4.428,
+        "poster_path": "/vqdgQiRCSzgpFXLlbxbybfkleBM.jpg",
+        "release_date": "1996-12-20",
+        "softcore": false,
+        "title": "Beavis and Butt-Head Do America",
+        "video": false,
+        "vote_average": 6.643,
+        "vote_count": 804
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:22.095192+00:00",
+  "source": "TMDb"
+}

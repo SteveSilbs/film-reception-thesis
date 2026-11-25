@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1820488?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hnkdrpKqANChFKvwTRYlw2Y6xZt.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 98205,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Rebelle",
+        "overview": "Somewhere in Sub-Saharan Africa, Komona a 14-year-old girl tells her unborn child growing inside her the story of her life since she has been at war. Everything started when she was abducted by the rebel army at the age of 12.",
+        "popularity": 3.4097,
+        "poster_path": "/78Yi8mzd1S04ANbdlxI1FkMl4Vx.jpg",
+        "release_date": "2012-02-17",
+        "softcore": false,
+        "title": "War Witch",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 114
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:16.215461+00:00",
+  "source": "TMDb"
+}

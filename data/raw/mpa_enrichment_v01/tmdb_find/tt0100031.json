@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100031?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMjQLYTuJQLlyzlncc1pFdg7vjA.jpg",
+        "genre_ids": [
+          53,
+          18,
+          27,
+          10749
+        ],
+        "id": 95730,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lisa",
+        "overview": "A teenage girl becomes infatuated with a stranger who is, unbeknownst to her, a serial killer.",
+        "popularity": 1.9156,
+        "poster_path": "/oUx58fFzQE1bIFjURE4FlxMpbsz.jpg",
+        "release_date": "1990-04-20",
+        "softcore": false,
+        "title": "Lisa",
+        "video": false,
+        "vote_average": 5.587,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:49.043808+00:00",
+  "source": "TMDb"
+}

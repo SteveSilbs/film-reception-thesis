@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0124179?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lauOVXEeFSCvCMTwSbR0ybAjElN.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 32456,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Two Girls and a Guy",
+        "overview": "Two women confront their boyfriend, a two-timing actor who professed eternal love to each.",
+        "popularity": 1.9095,
+        "poster_path": "/9Hj90OgXLBReJCAGqOOzzxjZfCh.jpg",
+        "release_date": "1998-04-24",
+        "softcore": false,
+        "title": "Two Girls and a Guy",
+        "video": false,
+        "vote_average": 5.209,
+        "vote_count": 111
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:36.645127+00:00",
+  "source": "TMDb"
+}

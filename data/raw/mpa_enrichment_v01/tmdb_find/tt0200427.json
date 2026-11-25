@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0200427?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          53,
+          9648
+        ],
+        "id": 34714,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Diamond Men",
+        "overview": "After 30 years on the road, a veteran jewellery salesman is forced to show his young replacement the tricks of the trade. But when the kid introduces him to the ladies of the \"Altoona Riding Club,\" the old dog is introduced to a whole new set of \"tricks.\"",
+        "popularity": 1.0634,
+        "poster_path": "/v1BlkCqb2wtA5dJrae4pzpRfoHQ.jpg",
+        "release_date": "2000-10-11",
+        "softcore": false,
+        "title": "Diamond Men",
+        "video": false,
+        "vote_average": 5.897,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:25.681467+00:00",
+  "source": "TMDb"
+}

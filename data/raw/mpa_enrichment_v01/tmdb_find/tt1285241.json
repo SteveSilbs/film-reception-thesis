@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1285241?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tbavvYay6BvqEyz0iBgsPUy3oE1.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 41109,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Don 2",
+        "overview": "Having conquered the Asian underworld, crime boss Don sets in motion a plan that will give him dominion over Europe.",
+        "popularity": 2.5427,
+        "poster_path": "/2gBM8c36HIwn4vc2UuMeliqiCKY.jpg",
+        "release_date": "2011-12-23",
+        "softcore": false,
+        "title": "Don 2",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 276
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:48.825670+00:00",
+  "source": "TMDb"
+}

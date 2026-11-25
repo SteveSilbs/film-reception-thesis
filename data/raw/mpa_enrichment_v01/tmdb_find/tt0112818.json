@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112818?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gwRWQeHfPuA8mg73kydQsM8rdXq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 687,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dead Man Walking",
+        "overview": "A death row inmate turns for spiritual guidance to a local nun in the days leading up to his scheduled execution for the murders of a young couple.",
+        "popularity": 4.9835,
+        "poster_path": "/eShxyjhWoFl3BwsuEmVsr4nLaMZ.jpg",
+        "release_date": "1995-12-29",
+        "softcore": false,
+        "title": "Dead Man Walking",
+        "video": false,
+        "vote_average": 7.31,
+        "vote_count": 1539
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:26.137545+00:00",
+  "source": "TMDb"
+}

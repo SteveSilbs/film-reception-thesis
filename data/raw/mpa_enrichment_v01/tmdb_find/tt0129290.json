@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0129290?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sPGgJ0w1oCVPBOW41dN0hpMouhI.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10312,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Patch Adams",
+        "overview": "The true story of Dr. Hunter \"Patch\" Adams, who in the 1970s found that humor is the best medicine, and was willing to do just anything to make his patients laugh—even if it meant risking his own career.",
+        "popularity": 6.2278,
+        "poster_path": "/xN1aKur5ddWQSXTqvzDPJD2TCxe.jpg",
+        "release_date": "1998-12-25",
+        "softcore": false,
+        "title": "Patch Adams",
+        "video": false,
+        "vote_average": 7.313,
+        "vote_count": 3523
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:07.365059+00:00",
+  "source": "TMDb"
+}

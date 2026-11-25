@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120836?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rOldSefEDKQWDRhvcDfIalOVl4.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 39964,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lost & Found",
+        "overview": "In order to impress his beautiful French neighbor, Dylan Ramsey dognaps her pet pooch so he can return him and become a hero.",
+        "popularity": 2.0329,
+        "poster_path": "/jaylLo7TsJrJriNVGf72Asen1Fr.jpg",
+        "release_date": "1999-04-23",
+        "softcore": false,
+        "title": "Lost & Found",
+        "video": false,
+        "vote_average": 5.054,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:09.757300+00:00",
+  "source": "TMDb"
+}

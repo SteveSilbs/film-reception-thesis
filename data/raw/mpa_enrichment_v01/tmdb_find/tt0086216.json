@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086216?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g2SvOk7ZEgV1VyOfJB2CwFyqgmF.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 232,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rumble Fish",
+        "overview": "Absent-minded street thug Rusty James struggles to live up to his legendary older brother's reputation, and longs for the days of gang warfare.",
+        "popularity": 5.7015,
+        "poster_path": "/nwIUWs7cexC8Wk9c6ey8nFltAZd.jpg",
+        "release_date": "1983-10-09",
+        "softcore": false,
+        "title": "Rumble Fish",
+        "video": false,
+        "vote_average": 6.967,
+        "vote_count": 783
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:33.297320+00:00",
+  "source": "TMDb"
+}

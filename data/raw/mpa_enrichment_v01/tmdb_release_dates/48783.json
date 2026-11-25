@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/48783/release_dates",
+  "response": {
+    "id": 48783,
+    "results": [
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Visa CNC 105384",
+            "release_date": "2002-07-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-03-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:38.304074+00:00",
+  "source": "TMDb"
+}

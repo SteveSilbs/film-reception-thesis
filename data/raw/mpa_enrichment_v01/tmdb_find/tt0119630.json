@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119630?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cN4qq4B8JR4ekuKAIKGVa4bBssl.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          53
+        ],
+        "id": 25224,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Masterminds",
+        "overview": "A rebellious computer engineering prodigy uses his talent for pranks to outwit the security consultant who has taken the students at his prestigious private school hostage.",
+        "popularity": 2.144,
+        "poster_path": "/ejI1ANa8nu2hYN7iVBWJfpaaJoe.jpg",
+        "release_date": "1997-08-22",
+        "softcore": false,
+        "title": "Masterminds",
+        "video": false,
+        "vote_average": 5.34,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:00.316090+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118604?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3umSuaSibCcNGAnsWYUyauLTZwE.jpg",
+        "genre_ids": [
+          27,
+          35,
+          14
+        ],
+        "id": 9406,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "An American Werewolf in Paris",
+        "overview": "An American man unwittingly gets involved with werewolves who have developed a serum allowing them to transform at will.",
+        "popularity": 3.6147,
+        "poster_path": "/1NUOprbP7LLfKPArLJY7wziUiHT.jpg",
+        "release_date": "1997-05-29",
+        "softcore": false,
+        "title": "An American Werewolf in Paris",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 795
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:12.357526+00:00",
+  "source": "TMDb"
+}

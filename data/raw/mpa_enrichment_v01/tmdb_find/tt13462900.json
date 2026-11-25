@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13462900?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dwNeWkccTWJCgfc6yqpkuH93nSu.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 779029,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "长津湖",
+        "overview": "Korean War, winter 1950. In the frozen and snowy area of Changjin Lake, a bloody battle is about to begin between the elite troops of the United States and China.",
+        "popularity": 4.1056,
+        "poster_path": "/iXvAlIo4DPLBiraC2KLu4977Wo2.jpg",
+        "release_date": "2021-09-30",
+        "softcore": false,
+        "title": "The Battle at Lake Changjin",
+        "video": false,
+        "vote_average": 6.343,
+        "vote_count": 159
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:05.424929+00:00",
+  "source": "TMDb"
+}

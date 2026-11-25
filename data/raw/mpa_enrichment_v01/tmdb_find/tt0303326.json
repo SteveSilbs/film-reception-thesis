@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0303326?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mQOtX2CJI8AEZoExWrxtunIhaKp.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 35935,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Derrida",
+        "overview": "Documentary about French philosopher (and author of deconstructionism) Jacques Derrida, who sparked fierce debate throughout American academia.",
+        "popularity": 1.3973,
+        "poster_path": "/juB1ZOUpZ7YMkEctFiJUB52SFFE.jpg",
+        "release_date": "2002-03-12",
+        "softcore": false,
+        "title": "Derrida",
+        "video": false,
+        "vote_average": 6.714,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:24.166377+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4733640?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x9Jogr7lAtiAMyZH2sj6LECfeb6.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 369300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Limehouse Golem",
+        "overview": "A series of murders has shaken the community to the point where people believe that only a legendary creature from dark times – the mythical Golem – must be responsible.",
+        "popularity": 3.8842,
+        "poster_path": "/u9NnEq4Be7hhwSvkNf6dOAD8ppi.jpg",
+        "release_date": "2016-10-18",
+        "softcore": false,
+        "title": "The Limehouse Golem",
+        "video": false,
+        "vote_average": 6.249,
+        "vote_count": 754
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:26.695012+00:00",
+  "source": "TMDb"
+}

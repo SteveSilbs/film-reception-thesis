@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1b3GHjn2ecFvYxFd0rXo0uYlwP8.jpg",
+        "genre_ids": [
+          10402,
+          18,
+          10749
+        ],
+        "id": 15259,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breakin'",
+        "overview": "A struggling young dancer joins forces with two breakdancers and together they become a street sensation.",
+        "popularity": 3.4389,
+        "poster_path": "/kwIqaI4yXKDlRurc9zTrgavMrFF.jpg",
+        "release_date": "1984-05-04",
+        "softcore": false,
+        "title": "Breakin'",
+        "video": false,
+        "vote_average": 6.742,
+        "vote_count": 180
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:07.589881+00:00",
+  "source": "TMDb"
+}

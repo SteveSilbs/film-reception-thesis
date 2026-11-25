@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10550884?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4MDYpCwqSVO5RcTiZ4GEfePzDdl.jpg",
+        "genre_ids": [
+          28,
+          27,
+          53
+        ],
+        "id": 571627,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "사자",
+        "overview": "After waking up with mysterious wounds on his hands, a champion fighter finds himself in an otherworldly battle against evil forces that wreak havoc in the human world.",
+        "popularity": 2.4387,
+        "poster_path": "/9Z2qT9iZYLzzsCSYu7A4SEQsKX0.jpg",
+        "release_date": "2019-07-31",
+        "softcore": false,
+        "title": "The Divine Fury",
+        "video": false,
+        "vote_average": 6.717,
+        "vote_count": 295
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:26.890864+00:00",
+  "source": "TMDb"
+}

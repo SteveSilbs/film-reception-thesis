@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070328?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hzmmXx6UeYQeylioNbliFKjSbV7.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 253,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Live and Let Die",
+        "overview": "James Bond must investigate a mysterious murder case of a British agent in New Orleans. Soon he finds himself up against a gangster boss named Mr. Big.",
+        "popularity": 7.4057,
+        "poster_path": "/39qkrjqMZs6utwNmihVImC3ghas.jpg",
+        "release_date": "1973-06-27",
+        "softcore": false,
+        "title": "Live and Let Die",
+        "video": false,
+        "vote_average": 6.504,
+        "vote_count": 2359
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:40.372215+00:00",
+  "source": "TMDb"
+}

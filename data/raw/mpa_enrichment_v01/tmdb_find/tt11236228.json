@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11236228?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ub4jt1vFlcqOPUWMdKW56nM5yPU.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 681478,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Peace by Chocolate",
+        "overview": "After the bombing of his father's chocolate factory, a young Syrian refugee struggles to settle into his new Canadian small-town life, caught between following his dream and preserving his family's chocolate-making legacy. Based on the incredible true story.",
+        "popularity": 1.9845,
+        "poster_path": "/7SXPnOYZscdtyCwH8h2lInnSpGs.jpg",
+        "release_date": "2021-06-17",
+        "softcore": false,
+        "title": "Peace by Chocolate",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:27.710075+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101761?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p4XrrXZqxeqXKH7zBeP6wRkDbhc.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 10537,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Doors",
+        "overview": "The story of the famous and influential 1960s rock band and its lead singer and composer, Jim Morrison.",
+        "popularity": 5.7086,
+        "poster_path": "/x1LM3dzGuG6xOz0aT2e71o11vhu.jpg",
+        "release_date": "1991-03-01",
+        "softcore": false,
+        "title": "The Doors",
+        "video": false,
+        "vote_average": 7.107,
+        "vote_count": 1653
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:55.750057+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065462?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gxz2lWaekGbVu8ODCi2qeZyBX1g.jpg",
+        "genre_ids": [
+          12,
+          878,
+          9648
+        ],
+        "id": 1685,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beneath the Planet of the Apes",
+        "overview": "The sole survivor of an interplanetary rescue mission lands on the planet of the apes, and uncovers a horrible secret beneath the surface.",
+        "popularity": 7.0379,
+        "poster_path": "/szHCeYwi4ubewuYnlnz0YGqWnQC.jpg",
+        "release_date": "1970-04-23",
+        "softcore": false,
+        "title": "Beneath the Planet of the Apes",
+        "video": false,
+        "vote_average": 6.151,
+        "vote_count": 1521
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:34.992240+00:00",
+  "source": "TMDb"
+}

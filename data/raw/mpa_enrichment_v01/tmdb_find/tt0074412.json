@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074412?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5i32ShPbzn09S4vPJfEcHum9hfu.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          18,
+          53
+        ],
+        "id": 77403,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Disco Godfather",
+        "overview": "Retired cop and celebrity DJ Tucker Williams (aka The Disco Godfather) takes to the streets as a dangerous hallucinogenic drug called Angel Dust begins to take hold of the neighborhood.",
+        "popularity": 0.9908,
+        "poster_path": "/1vqv7Pqooiis8PCpRZXikE3j3UN.jpg",
+        "release_date": "1979-09-04",
+        "softcore": false,
+        "title": "Disco Godfather",
+        "video": false,
+        "vote_average": 5.566,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:54.512730+00:00",
+  "source": "TMDb"
+}

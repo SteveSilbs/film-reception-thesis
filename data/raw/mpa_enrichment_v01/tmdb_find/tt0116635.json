@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116635?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AGT1GHGfNFgtpELarEk8Xpy0zC.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 2033,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Infinity",
+        "overview": "Story of the early life of genius and Nobel Prize-winning physicist Richard Feynman.",
+        "popularity": 2.1843,
+        "poster_path": "/45cU6BNyRGKhDQZKzVSll4eTgwh.jpg",
+        "release_date": "1996-10-04",
+        "softcore": false,
+        "title": "Infinity",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:31.585374+00:00",
+  "source": "TMDb"
+}

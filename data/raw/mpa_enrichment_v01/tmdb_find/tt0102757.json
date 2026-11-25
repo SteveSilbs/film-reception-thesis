@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102757?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ylXFsNIhzq8A5nEqLhPdDYPOnVo.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          14,
+          53
+        ],
+        "id": 1411,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rapture",
+        "overview": "A lonely telephone operator leading an empty, amoral life finds God – only to have her faith continually tested in ways beyond what she could have imagined.",
+        "popularity": 2.534,
+        "poster_path": "/4EkFm13ecqO0eszr7OKT8vf1YjJ.jpg",
+        "release_date": "1991-10-04",
+        "softcore": false,
+        "title": "The Rapture",
+        "video": false,
+        "vote_average": 5.729,
+        "vote_count": 94
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:42.908521+00:00",
+  "source": "TMDb"
+}

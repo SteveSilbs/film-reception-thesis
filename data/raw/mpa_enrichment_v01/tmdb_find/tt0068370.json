@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068370?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A3ZszCrmyJraa6h4HCgMSzg3nK8.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 20842,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Children Shouldn't Play with Dead Things",
+        "overview": "Six actors go to a graveyard on a remote island to act out a necromantic ritual. The ceremony works, and soon the dead are walking about and chowing down on human flesh.",
+        "popularity": 1.3779,
+        "poster_path": "/bLWtAzj3zlqVBjv07v9KcGOLpiv.jpg",
+        "release_date": "1972-06-09",
+        "softcore": false,
+        "title": "Children Shouldn't Play with Dead Things",
+        "video": false,
+        "vote_average": 5.349,
+        "vote_count": 109
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:31.415572+00:00",
+  "source": "TMDb"
+}

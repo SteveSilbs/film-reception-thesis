@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111408?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kBzZR5wIY7ThPAVIZU0oISHc1v7.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 77448,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "That's Entertainment! III",
+        "overview": "Some of MGM's musical stars review the studio's history of musicals. From The Hollywood Revue of 1929 to Brigadoon, from the first musical talkies to Gene Kelly in Singin' in the Rain.",
+        "popularity": 1.5705,
+        "poster_path": "/g6urKxs7CnXe3TNcKGkS8VVFlxh.jpg",
+        "release_date": "1994-07-01",
+        "softcore": false,
+        "title": "That's Entertainment! III",
+        "video": false,
+        "vote_average": 7.119,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:35.552068+00:00",
+  "source": "TMDb"
+}

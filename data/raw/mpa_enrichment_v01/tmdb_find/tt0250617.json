@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0250617?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 55249,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night at the Golden Eagle",
+        "overview": "Two elderly criminals spend their final night in Los Angeles, California at the Golden Eagle Hotel prior to their departure to Las Vegas, Nevada, to lead a life without crime. Unfortunately, on the hottest night of the summer, these two ex-criminals seemingly get caught in the malice of prostitutes, pimps, drunken bums, fighting monkeys, and young runaways.",
+        "popularity": 1.0107,
+        "poster_path": "/mWDwuXdDZBk2VB5sfYEr0Wf0oGW.jpg",
+        "release_date": "2002-05-17",
+        "softcore": false,
+        "title": "Night at the Golden Eagle",
+        "video": false,
+        "vote_average": 4.824,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:53.029005+00:00",
+  "source": "TMDb"
+}

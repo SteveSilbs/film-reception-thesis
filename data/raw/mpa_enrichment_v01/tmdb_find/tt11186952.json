@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11186952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qQWR4f765vp8uRKaY39R8W47wLX.jpg",
+        "genre_ids": [
+          37,
+          27,
+          9648
+        ],
+        "id": 888257,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ghosts of the Ozarks",
+        "overview": "In 1866, a young doctor is summoned by his uncle to a remote town in the Ozarks only to discover upon his arrival that the utopian paradise is not all that it seems to be.",
+        "popularity": 1.9356,
+        "poster_path": "/5KgBwcelQoxWgplfJhY46Urz3Cf.jpg",
+        "release_date": "2022-02-04",
+        "softcore": false,
+        "title": "Ghosts of the Ozarks",
+        "video": false,
+        "vote_average": 5.407,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:21.566728+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098577?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rrmavNBz1aKSY11jbGGnj1Q5CTo.jpg",
+        "genre_ids": [
+          35,
+          27,
+          14
+        ],
+        "id": 7091,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vampire's Kiss",
+        "overview": "A publishing executive is visited and bitten by a vampire and starts exhibiting erratic behavior. He pushes his secretary to extremes as he tries to come to terms with his affliction.",
+        "popularity": 4.3742,
+        "poster_path": "/bEwvlXvvrVLPFwCOND5E38qly01.jpg",
+        "release_date": "1989-06-02",
+        "softcore": false,
+        "title": "Vampire's Kiss",
+        "video": false,
+        "vote_average": 5.949,
+        "vote_count": 502
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:54.973945+00:00",
+  "source": "TMDb"
+}

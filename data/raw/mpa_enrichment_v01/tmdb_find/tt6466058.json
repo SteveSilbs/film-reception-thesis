@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6466058?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ebqDsnJTfrf8S2ncY1p2egK6FBC.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 495748,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ask for Jane",
+        "overview": "A group of college students develop an underground network that helps women get abortions in the pre-Roe vs. Wade Chicago.",
+        "popularity": 1.4266,
+        "poster_path": "/3XsIhwleMWvaaxGvltMmnxybjjN.jpg",
+        "release_date": "2019-05-17",
+        "softcore": false,
+        "title": "Ask for Jane",
+        "video": false,
+        "vote_average": 6.563,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:13.825567+00:00",
+  "source": "TMDb"
+}

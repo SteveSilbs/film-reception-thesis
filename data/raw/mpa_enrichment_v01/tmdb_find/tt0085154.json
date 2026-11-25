@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085154?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5OAgCNzFS1dgIQ9jtAlbn2v4dvV.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 18172,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All the Right Moves",
+        "overview": "Sensitive study of a headstrong high school football star who dreams of getting out of his small Western Pennsylvania steel town with a football scholarship. His equally ambitious coach aims at a college position, resulting in a clash which could crush the player's dreams.",
+        "popularity": 4.0081,
+        "poster_path": "/y8OSutSNEi84ROcqyV7Tu7p8xYg.jpg",
+        "release_date": "1983-10-21",
+        "softcore": false,
+        "title": "All the Right Moves",
+        "video": false,
+        "vote_average": 5.756,
+        "vote_count": 303
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:48.127327+00:00",
+  "source": "TMDb"
+}

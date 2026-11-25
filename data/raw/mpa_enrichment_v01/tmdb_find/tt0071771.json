@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071771?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tIXJy1WbgtILBrD1HALZiBhlfAD.jpg",
+        "genre_ids": [
+          35,
+          18,
+          80
+        ],
+        "id": 4985,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Longest Yard",
+        "overview": "A football player-turned-convict organizes a team of inmates to play against a team of prison guards. His dilemma is that the warden asks him to throw the game in return for an early release, but he is also concerned about the inmates' lack of self-esteem.",
+        "popularity": 5.9177,
+        "poster_path": "/2qtpPGRpMEnwhRRoq3iqyQm238V.jpg",
+        "release_date": "1974-08-21",
+        "softcore": false,
+        "title": "The Longest Yard",
+        "video": false,
+        "vote_average": 6.745,
+        "vote_count": 335
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:35.667533+00:00",
+  "source": "TMDb"
+}

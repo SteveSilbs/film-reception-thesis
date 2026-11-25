@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3136112?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pHSTy4aFEcBnslMACAawkr6oum5.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 287426,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shelter",
+        "overview": "Hannah and Tahir fall in love while homeless on the streets of New York. Shelter explores how they got there, and as we learn about their pasts we realize they need each other to build a future.",
+        "popularity": 2.6917,
+        "poster_path": "/1EtMTtKDLp2MGhddZuLgeGZVbRk.jpg",
+        "release_date": "2014-09-12",
+        "softcore": false,
+        "title": "Shelter",
+        "video": false,
+        "vote_average": 5.904,
+        "vote_count": 114
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:32.780484+00:00",
+  "source": "TMDb"
+}

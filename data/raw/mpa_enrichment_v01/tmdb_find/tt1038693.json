@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1038693?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2OnV8ULU0GVsRvXX0BvpUiD5wdc.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 176088,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Story of Luke",
+        "overview": "Sheltered by his grandparents, Luke, a young man with autism, is thrust into a world that doesn't expect anything from him. But Luke is on a quest for a job and true love. And he isn't taking no for an answer.",
+        "popularity": 1.41,
+        "poster_path": "/dSXad96zPtphKHnDNiOD34EhcA0.jpg",
+        "release_date": "2013-04-05",
+        "softcore": false,
+        "title": "The Story of Luke",
+        "video": false,
+        "vote_average": 6.818,
+        "vote_count": 55
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:00.678373+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085995?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rBL73dGfdEqTr7Xj0HytF9s9SbM.jpg",
+        "genre_ids": [
+          35,
+          12
+        ],
+        "id": 11153,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "National Lampoon's Vacation",
+        "overview": "Clark Griswold is on a quest to take his family to the Walley World theme park for a vacation, but things don't go exactly as planned.",
+        "popularity": 9.7597,
+        "poster_path": "/q3DvoqY06yZnRp9faH6uge7n7VP.jpg",
+        "release_date": "1983-07-29",
+        "softcore": false,
+        "title": "National Lampoon's Vacation",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 1801
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:26.594048+00:00",
+  "source": "TMDb"
+}

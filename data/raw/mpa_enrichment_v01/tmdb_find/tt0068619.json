@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068619?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2BiBj49zY1mwj9rOMLkDMyPYpLs.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 83096,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ganja & Hess",
+        "overview": "After being stabbed with an ancient, germ-infested knife, a doctor finds himself with an insatiable desire for blood.",
+        "popularity": 1.2619,
+        "poster_path": "/gXH43R5Avru4YPUF7WoQLrxPUP2.jpg",
+        "release_date": "1973-04-20",
+        "softcore": false,
+        "title": "Ganja & Hess",
+        "video": false,
+        "vote_average": 5.764,
+        "vote_count": 72
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:43.436688+00:00",
+  "source": "TMDb"
+}

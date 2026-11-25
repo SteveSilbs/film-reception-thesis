@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065832?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f2xl46NFbO0OUhskA75F1qgV6Ds.jpg",
+        "genre_ids": [
+          35,
+          12,
+          14
+        ],
+        "id": 5227,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hercules in New York",
+        "overview": "Hercules is sent from Mount Olympus to modern-day Manhattan, where he takes up professional wrestling before getting mixed up with a gang of mobsters.",
+        "popularity": 2.5309,
+        "poster_path": "/2Rad0CXcWSyjp6vidmz08QriYNZ.jpg",
+        "release_date": "1970-02-23",
+        "softcore": false,
+        "title": "Hercules in New York",
+        "video": false,
+        "vote_average": 4.089,
+        "vote_count": 360
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:49.631530+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,61 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/985709/release_dates",
+  "response": {
+    "id": 985709,
+    "results": [
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Showcase Cinemas",
+            "release_date": "2022-07-15T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Paramount+",
+            "release_date": "2022-07-19T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "New York City / Los Angeles",
+            "release_date": "2022-07-08T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Showcase Cinemas",
+            "release_date": "2022-07-14T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Paramount+",
+            "release_date": "2022-07-19T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:02.343303+00:00",
+  "source": "TMDb"
+}

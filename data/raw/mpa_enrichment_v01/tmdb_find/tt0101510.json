@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101510?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cfG6wV1ckM4RJkh29t5vzuo7jXN.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 95590,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bright Angel",
+        "overview": "In Montana, naive teenager George longs to escape from his broken home before his dysfunctional parents push him over the edge. When George meets pretty drifter Lucy, she easily convinces him and his friend Claude to join her on a road trip to Montana in hopes of breaking her brother out of jail.",
+        "popularity": 1.4708,
+        "poster_path": "/354LhIvDd2rCG0EBUZF0YNVaWov.jpg",
+        "release_date": "1990-11-01",
+        "softcore": false,
+        "title": "Bright Angel",
+        "video": false,
+        "vote_average": 4.765,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:41.329170+00:00",
+  "source": "TMDb"
+}

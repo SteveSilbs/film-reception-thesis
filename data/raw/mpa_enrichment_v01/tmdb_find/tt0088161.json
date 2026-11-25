@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088161?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nvz6Bu17ipOHGHpWRm3ezpE76j2.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          14
+        ],
+        "id": 2619,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Splash",
+        "overview": "A successful businessman falls in love with the girl of his dreams. There's one big complication though; he's fallen hook, line and sinker for a mermaid.",
+        "popularity": 5.9849,
+        "poster_path": "/7FutTsMWBwVhjk1Ujf1wtndUVZh.jpg",
+        "release_date": "1984-03-09",
+        "softcore": false,
+        "title": "Splash",
+        "video": false,
+        "vote_average": 6.266,
+        "vote_count": 1534
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:47.289453+00:00",
+  "source": "TMDb"
+}

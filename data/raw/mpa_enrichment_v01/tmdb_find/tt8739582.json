@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8739582?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tebOMjb80qqFjWDthgEu08BMGi8.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 598586,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Almost Love",
+        "overview": "Adam and Marklin’s 5-year relationship has gone from a passionate flame to a simmer, forcing them to reconcile with each other’s shortcomings while their friends endlessly search for love in New York City.",
+        "popularity": 2.4942,
+        "poster_path": "/poT702txRhohpQ6sZfOxu7OIxMQ.jpg",
+        "release_date": "2019-06-26",
+        "softcore": false,
+        "title": "Almost Love",
+        "video": false,
+        "vote_average": 6.05,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:24.848229+00:00",
+  "source": "TMDb"
+}

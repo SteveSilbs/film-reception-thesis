@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081617?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9ubeYrQk84ABGQQ8Ka43Ukn3awz.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 40969,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Terror Train",
+        "overview": "A masked killer targets six college kids responsible for a prank gone wrong three years earlier and who are currently throwing a large New Year's Eve costume party aboard a moving train.",
+        "popularity": 2.6065,
+        "poster_path": "/jeDVKkeCk9U75a0TZ4mezylXy3j.jpg",
+        "release_date": "1980-09-22",
+        "softcore": false,
+        "title": "Terror Train",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 319
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:31.917722+00:00",
+  "source": "TMDb"
+}

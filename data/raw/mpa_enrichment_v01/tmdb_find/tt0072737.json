@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072737?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xje0XsHtR3TEZ1B8oujXHj59P6X.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 31671,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breakout",
+        "overview": "A bush pilot is hired for $50,000 to go to Mexico to free an innocent prisoner.",
+        "popularity": 2.7034,
+        "poster_path": "/lrpXrpmnOtFT0gJEQ5vVBL8tIlh.jpg",
+        "release_date": "1975-05-01",
+        "softcore": false,
+        "title": "Breakout",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:03.315390+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0171359?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u8Wix09R2qIsT3nPcmJPS1y89j.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 10688,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hamlet",
+        "overview": "Modern day adaptation of Shakespeare's immortal story about Hamlet's plight to avenge his father's murder in New York City.",
+        "popularity": 1.3713,
+        "poster_path": "/yL1rYMHlqZtZVESxEWLsaneXq86.jpg",
+        "release_date": "2000-05-12",
+        "softcore": false,
+        "title": "Hamlet",
+        "video": false,
+        "vote_average": 5.824,
+        "vote_count": 145
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:22.599021+00:00",
+  "source": "TMDb"
+}

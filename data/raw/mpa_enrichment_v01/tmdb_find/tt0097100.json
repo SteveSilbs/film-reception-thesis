@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097100?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vb7hke97pbAsZcCG1C7vhDtAiMk.jpg",
+        "genre_ids": [
+          18,
+          27,
+          878,
+          53
+        ],
+        "id": 28774,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Communion",
+        "overview": "A novelist's wife and son see him changed by an apparent encounter with aliens in the mountains.",
+        "popularity": 2.0114,
+        "poster_path": "/unDk9honWK30AMUTwSknhplFI5G.jpg",
+        "release_date": "1989-11-10",
+        "softcore": false,
+        "title": "Communion",
+        "video": false,
+        "vote_average": 5.35,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:19.024524+00:00",
+  "source": "TMDb"
+}

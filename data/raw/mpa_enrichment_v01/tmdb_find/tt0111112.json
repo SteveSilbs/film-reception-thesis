@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111112?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4kdjUgayHYUgsQlr2TsMzDHC2At.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10751,
+          18
+        ],
+        "id": 14334,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Secret of Roan Inish",
+        "overview": "Ten-year-old Fiona is sent to live with her grandparents in a small fishing village in Donegal, Ireland. She soon learns the local legend that an ancestor of hers married a Selkie – a seal who can turn into a human. Years earlier, her baby brother was washed out to sea and never seen again, so when Fiona spies a naked little boy on the abandoned Isle of Roan Inish, she is compelled to investigate.",
+        "popularity": 1.9211,
+        "poster_path": "/2FFcEEMMrnXh3CFz3aON92sLkXP.jpg",
+        "release_date": "1994-05-14",
+        "softcore": false,
+        "title": "The Secret of Roan Inish",
+        "video": false,
+        "vote_average": 6.718,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:24.390037+00:00",
+  "source": "TMDb"
+}

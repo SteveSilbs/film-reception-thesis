@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069995?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8qi3gplNf48uLZnne09iiL4OvFG.jpg",
+        "genre_ids": [
+          53,
+          18,
+          27
+        ],
+        "id": 931,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Don't Look Now",
+        "overview": "While grieving a terrible loss, a married couple meet two mysterious sisters, one of whom gives them a message sent from the afterlife.",
+        "popularity": 5.0678,
+        "poster_path": "/ivWsU3QtcstImCTOjItsH0SAbNn.jpg",
+        "release_date": "1973-10-11",
+        "softcore": false,
+        "title": "Don't Look Now",
+        "video": false,
+        "vote_average": 6.924,
+        "vote_count": 1215
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:26.343036+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3707104?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vZ0TD8nM7Yi53c6UTIbUyYiiegL.jpg",
+        "genre_ids": [
+          10752,
+          53
+        ],
+        "id": 345009,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mine",
+        "overview": "After a failed assassination attempt, a soldier finds himself stranded in the desert. Exposed to the elements, he must survive the dangers of the desert and battle the psychological and physical toll of the treacherous conditions.",
+        "popularity": 5.4556,
+        "poster_path": "/dYmkd3azwbamZ3wsIsMXQY5evjH.jpg",
+        "release_date": "2016-10-06",
+        "softcore": false,
+        "title": "Mine",
+        "video": false,
+        "vote_average": 6.586,
+        "vote_count": 1367
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:13.113818+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2980554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xw9B2Wsz1RiPQt9dWrG4tjJxEu7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 339145,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Girl in the Book",
+        "overview": "The story of a young writer's transformation when her past invades her present.",
+        "popularity": 3.4506,
+        "poster_path": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "release_date": "2015-06-13",
+        "softcore": false,
+        "title": "The Girl in the Book",
+        "video": false,
+        "vote_average": 5.827,
+        "vote_count": 162
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:52.203566+00:00",
+  "source": "TMDb"
+}

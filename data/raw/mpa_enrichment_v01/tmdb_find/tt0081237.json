@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081237?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rflNo8MqOQnkyA4aplRweprlwwe.jpg",
+        "genre_ids": [
+          18,
+          35,
+          27,
+          9648,
+          53
+        ],
+        "id": 18910,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ninth Configuration",
+        "overview": "Army psychiatrist Colonel Kane is posted to a secluded gothic castle housing a military asylum. With a reserved calm, he indulges the inmates' delusions, allowing them free rein to express their fantasies.",
+        "popularity": 2.7181,
+        "poster_path": "/jlQMBckfnLhiCusar62sJ7WCKBv.jpg",
+        "release_date": "1980-02-29",
+        "softcore": false,
+        "title": "The Ninth Configuration",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 175
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:11.744639+00:00",
+  "source": "TMDb"
+}

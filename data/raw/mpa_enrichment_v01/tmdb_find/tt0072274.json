@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072274?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jq4cu54lwJY2A2yCH51mrLPHcRc.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 31656,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thieves Like Us",
+        "overview": "Three criminals escape from prison and embark on a robbery spree across USA. Along the way, one of them falls in love while they plan a final heist before going their separate ways.",
+        "popularity": 2.6696,
+        "poster_path": "/tENE8l8PHPX8S2bEMIb4WhpDKAt.jpg",
+        "release_date": "1974-02-11",
+        "softcore": false,
+        "title": "Thieves Like Us",
+        "video": false,
+        "vote_average": 6.505,
+        "vote_count": 92
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:49.798792+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6598626?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mbvoECA6NHERvTZ80ZzL7lRvpJ6.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 426272,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Take Me",
+        "overview": "Ray is a fledgling entrepreneur who specializes in high-end simulated abductions. He jumps at the chance when a mysterious client contracts him for a weekend kidnapping with a handsome payday at the end. But the job isn't all that it seems.",
+        "popularity": 2.2083,
+        "poster_path": "/eocEgzrD6bBQj3ly4CsF1zjZpUN.jpg",
+        "release_date": "2017-05-05",
+        "softcore": false,
+        "title": "Take Me",
+        "video": false,
+        "vote_average": 5.835,
+        "vote_count": 224
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:48.544468+00:00",
+  "source": "TMDb"
+}

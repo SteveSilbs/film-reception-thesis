@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0204700?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/urnjWgyzMA6vz7irUqzfNqgqdMU.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 40723,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Trouble Every Day",
+        "overview": "Newlyweds Shane and June arrive in Paris for their honeymoon. In the process of trying to find a cure for his strange, bloodthirsty disease, Shane stumbles upon the story of a doctor and his flesh eating wife.",
+        "popularity": 2.2856,
+        "poster_path": "/jn4799m6uB5P6ZUarlnxvZEZDFp.jpg",
+        "release_date": "2001-07-11",
+        "softcore": false,
+        "title": "Trouble Every Day",
+        "video": false,
+        "vote_average": 5.752,
+        "vote_count": 244
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:30.776114+00:00",
+  "source": "TMDb"
+}

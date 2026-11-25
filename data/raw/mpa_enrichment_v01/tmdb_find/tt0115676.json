@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115676?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tYGxW8kkZD8sCOIDi5je9Vk2Wjx.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 36929,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Big Bully",
+        "overview": "A writer returns to his hometown where he faces the childhood nemesis whose life he ultimately ruined, only the bully wants to relive their painful past by torturing him once again.",
+        "popularity": 2.7959,
+        "poster_path": "/dws3JR4Yi325Tz33XnuXEB6XjGr.jpg",
+        "release_date": "1996-01-26",
+        "softcore": false,
+        "title": "Big Bully",
+        "video": false,
+        "vote_average": 4.705,
+        "vote_count": 83
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:23.782251+00:00",
+  "source": "TMDb"
+}

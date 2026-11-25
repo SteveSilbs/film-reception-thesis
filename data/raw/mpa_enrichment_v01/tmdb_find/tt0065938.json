@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065938?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eSEhPsuIiKEGdZRrBsAJbEH6AGk.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10752
+        ],
+        "id": 11589,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kelly's Heroes",
+        "overview": "A misfit group of World War II American soldiers goes AWOL to rob a bank behind German lines.",
+        "popularity": 5.7201,
+        "poster_path": "/hleMxFKSC42yT0TClS4G29HV11n.jpg",
+        "release_date": "1970-06-22",
+        "softcore": false,
+        "title": "Kelly's Heroes",
+        "video": false,
+        "vote_average": 7.397,
+        "vote_count": 852
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:54.649474+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0217287?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q6mdSZcH51V0j4Rq0WGJTBxSDi9.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 207731,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Boricua's Bond",
+        "overview": "Tommy, a talented Puerto Rican painter living in the South Bronx, befriends Allen, a white kid who's faced constant harassment since moving to the neighborhood with his single mother, Susan.",
+        "popularity": 0.9641,
+        "poster_path": "/v5rsFgCfeVg58a0jC7a1EDYmqPb.jpg",
+        "release_date": "2000-06-21",
+        "softcore": false,
+        "title": "Boricua's Bond",
+        "video": false,
+        "vote_average": 3.333,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:04.232584+00:00",
+  "source": "TMDb"
+}

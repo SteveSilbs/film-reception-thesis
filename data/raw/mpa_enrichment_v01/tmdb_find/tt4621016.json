@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4621016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fq4w8753YDfrDvCRAYhya7sqkOu.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 341106,
+        "media_type": "movie",
+        "original_language": "sv",
+        "original_title": "Jag är Ingrid",
+        "overview": "A personal and captivating account of the extraordinary life and work of Ingrid Bergman (1915-82), a young Swedish woman who became one of the most celebrated actresses in world cinema.",
+        "popularity": 2.7353,
+        "poster_path": "/xQRyGiCQijS9m2nObo9He9mzSZx.jpg",
+        "release_date": "2015-08-27",
+        "softcore": false,
+        "title": "Ingrid Bergman: In Her Own Words",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:53.073700+00:00",
+  "source": "TMDb"
+}

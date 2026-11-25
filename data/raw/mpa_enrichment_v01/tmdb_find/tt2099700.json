@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2099700?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 83730,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Re:Generation Music Project",
+        "overview": "This documentary feature, produced in association with The Grammy's, looks at the history, songwriting, and recording process of five different genres of music through the eyes of 5 of the most influential producers/DJ's in the world as they create new music tracks with influential collaborators from rock, country, classical, R&B and jazz.",
+        "popularity": 1.0424,
+        "poster_path": null,
+        "release_date": "2012-02-16",
+        "softcore": false,
+        "title": "Re:Generation Music Project",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:50.455985+00:00",
+  "source": "TMDb"
+}

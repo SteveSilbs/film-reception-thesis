@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113247?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/viGCwLxupyoaLsa6hrnu1gYrB0B.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 406,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Haine",
+        "overview": "After a chaotic night of rioting in a marginal suburb of Paris, three young friends, Vinz, Hubert and Saïd, wander around unoccupied waiting for news about the state of health of a mutual friend who has been seriously injured when confronting the police.",
+        "popularity": 8.5651,
+        "poster_path": "/hY4exng4s29RzDbtQInjx9MA3PZ.jpg",
+        "release_date": "1995-05-31",
+        "softcore": false,
+        "title": "La Haine",
+        "video": false,
+        "vote_average": 8.082,
+        "vote_count": 4695
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:49.894840+00:00",
+  "source": "TMDb"
+}

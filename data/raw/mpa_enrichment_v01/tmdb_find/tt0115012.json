@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115012?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gHG1OogmvDJldyi1tjqncjoblKV.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 37557,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "摇啊摇，摇到外婆桥",
+        "overview": "Shanghai, China, 1930. When young Shuisheng arrives from the countryside, his uncle Liushu puts him at the service of Bijou, the mistress of Laoda, supreme boss of the Tang Triad, constantly threatened by his enemies, both those he knows and those lurking in the shadows.",
+        "popularity": 2.551,
+        "poster_path": "/tzG1UxUSfPACREjgBrsPDRUvneH.jpg",
+        "release_date": "1995-09-14",
+        "softcore": false,
+        "title": "Shanghai Triad",
+        "video": false,
+        "vote_average": 6.769,
+        "vote_count": 117
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:14.068390+00:00",
+  "source": "TMDb"
+}

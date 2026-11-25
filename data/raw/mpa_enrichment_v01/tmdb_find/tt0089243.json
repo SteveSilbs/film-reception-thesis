@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089243?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hxvH7VQxAIGdrOQEJYx6MzwQECY.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 14570,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gymkata",
+        "overview": "U.S. agents send a gymnastic martial artist to secure a missile-base site in the savage country of Parmistan.",
+        "popularity": 1.3157,
+        "poster_path": "/y8RhLH1TTJppX0sr4pHGLdKFbc9.jpg",
+        "release_date": "1985-05-03",
+        "softcore": false,
+        "title": "Gymkata",
+        "video": false,
+        "vote_average": 5.346,
+        "vote_count": 81
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:31.792526+00:00",
+  "source": "TMDb"
+}

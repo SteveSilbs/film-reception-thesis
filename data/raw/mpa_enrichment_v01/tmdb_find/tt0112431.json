@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112431?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/agkZziO4ZPAsVfKUrJD68lys08P.jpg",
+        "genre_ids": [
+          14,
+          18,
+          35,
+          10751
+        ],
+        "id": 9598,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Babe",
+        "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be.",
+        "popularity": 7.1759,
+        "poster_path": "/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
+        "release_date": "1995-07-18",
+        "softcore": false,
+        "title": "Babe",
+        "video": false,
+        "vote_average": 6.296,
+        "vote_count": 3205
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:59.104704+00:00",
+  "source": "TMDb"
+}

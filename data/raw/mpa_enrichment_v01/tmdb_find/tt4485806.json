@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4485806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oGQAMOaFmn7bs75v5mvDrUini5q.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 436972,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Caught",
+        "overview": "While on an afternoon walk with their children, two small town reporters notice the military camped on a hilltop. Debating the possible significance of this activity, they answer their door when two unusual strangers come knocking and find themselves held hostage in their own home.",
+        "popularity": 1.5107,
+        "poster_path": "/sRRDSeg1wHgiq4aEGKjlgQLiauX.jpg",
+        "release_date": "2018-03-30",
+        "softcore": false,
+        "title": "Caught",
+        "video": false,
+        "vote_average": 5.122,
+        "vote_count": 45
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:33.000024+00:00",
+  "source": "TMDb"
+}

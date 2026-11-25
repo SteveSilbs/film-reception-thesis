@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12862516?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pznOdTATDsYSRspLpOCVCulcksx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 756942,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Adopting Audrey",
+        "overview": "An adult woman puts herself up for adoption and forms a bond with the misanthropic patriarch of her adoptive family.",
+        "popularity": 1.3595,
+        "poster_path": "/hSh50U0UDgiDZJI9qoPvfQs5eQf.jpg",
+        "release_date": "2022-08-26",
+        "softcore": false,
+        "title": "Adopting Audrey",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:49.849379+00:00",
+  "source": "TMDb"
+}

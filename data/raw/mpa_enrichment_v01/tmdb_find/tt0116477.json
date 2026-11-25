@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116477?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9kkzRKwGKTVWNFBMruCT3RKUrzx.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10549,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hamlet",
+        "overview": "Hamlet, Prince of Denmark, returns home to find his father murdered and his mother now marrying the murderer... his uncle. Meanwhile, war is brewing.",
+        "popularity": 12.9127,
+        "poster_path": "/ilurgUOp6SCl4cuhfjctj1qxlfZ.jpg",
+        "release_date": "1996-12-25",
+        "softcore": false,
+        "title": "Hamlet",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 528
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:19.298183+00:00",
+  "source": "TMDb"
+}

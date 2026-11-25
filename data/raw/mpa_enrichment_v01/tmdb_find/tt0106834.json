@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106834?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bR54Rc8r3voUdxX5RkzBOpQGtFc.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749,
+          37
+        ],
+        "id": 34444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Even Cowgirls Get the Blues",
+        "overview": "A girl born with enormous thumbs in the repressive era of the 1950s learns to turn her quirks into assets.",
+        "popularity": 1.7448,
+        "poster_path": "/20x8nm0nPXkYv04COAHFA2AHyAl.jpg",
+        "release_date": "1994-05-13",
+        "softcore": false,
+        "title": "Even Cowgirls Get the Blues",
+        "video": false,
+        "vote_average": 4.349,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:03.172091+00:00",
+  "source": "TMDb"
+}

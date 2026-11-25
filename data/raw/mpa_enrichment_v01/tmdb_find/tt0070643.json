@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070643?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jFUhMdZuEISfCGCm9lrI441Cw5j.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 31587,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Scarecrow",
+        "overview": "Two drifters bum around, visit earthy women and discuss opening a car wash in Pittsburgh.",
+        "popularity": 2.53,
+        "poster_path": "/jK0e8jLl0pp59yX6AYMyyJPnMVJ.jpg",
+        "release_date": "1973-04-11",
+        "softcore": false,
+        "title": "Scarecrow",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 358
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:52.454640+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095159?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nNLOEK9HGhhZIOgdVUO9F7ndTIw.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 623,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Fish Called Wanda",
+        "overview": "While a diamond advocate attempts to steal a collection of diamonds, troubles arise when he realises he’s not the only one after the collection.",
+        "popularity": 6.6169,
+        "poster_path": "/hkSGFNVfEEUXFCxRZDITFHVhUlu.jpg",
+        "release_date": "1988-07-15",
+        "softcore": false,
+        "title": "A Fish Called Wanda",
+        "video": false,
+        "vote_average": 7.217,
+        "vote_count": 2511
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:45.100794+00:00",
+  "source": "TMDb"
+}

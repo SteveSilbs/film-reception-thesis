@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lyGRyMxIYwvPObfOYWYDivMQUqh.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 13122,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The People Under the Stairs",
+        "overview": "Trapped inside a fortified home owned by a mysterious couple, a young boy quickly learns the true nature of the homicidal inhabitants, and secret creatures hidden deep within the walls.",
+        "popularity": 4.5549,
+        "poster_path": "/8OWDBVmGdM7HwaDtbDsdn6Rlzqj.jpg",
+        "release_date": "1991-11-01",
+        "softcore": false,
+        "title": "The People Under the Stairs",
+        "video": false,
+        "vote_average": 6.564,
+        "vote_count": 795
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:04.669079+00:00",
+  "source": "TMDb"
+}

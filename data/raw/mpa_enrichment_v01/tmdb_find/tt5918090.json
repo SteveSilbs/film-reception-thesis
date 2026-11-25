@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5918090?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/323R1b3D2WS17JXgdAfmPGNpMkJ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 400114,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "我不是潘金莲",
+        "overview": "Li Xuelian, a woman from the countryside is falsely accused by her husband of having an affair. To defend herself, Li moves from her small town to the big city until she reached the capital.",
+        "popularity": 2.4697,
+        "poster_path": "/oDuRRD2p0NVKP1gDPvGNjY7K6fl.jpg",
+        "release_date": "2016-09-29",
+        "softcore": false,
+        "title": "I Am Not Madame Bovary",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:51.794354+00:00",
+  "source": "TMDb"
+}

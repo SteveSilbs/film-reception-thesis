@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099480?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4Wq0tma1Gd7p84PqH8cVfmcUKo6.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 41811,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Eating",
+        "overview": "A group of women gather for the birthday party of a friend and discuss their lives and associations with food.",
+        "popularity": 0.9748,
+        "poster_path": "/9U0MuCe7jT4PfEz9FsB5yn8YeE1.jpg",
+        "release_date": "1990-11-30",
+        "softcore": false,
+        "title": "Eating",
+        "video": false,
+        "vote_average": 3.4,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:26.455391+00:00",
+  "source": "TMDb"
+}

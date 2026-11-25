@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0220726?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dZs8GUwoyFjzCHN9QgNfdfUaC7c.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 46831,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Ressources humaines",
+        "overview": "\"Good son\" Franck returns to his hometown to do a trainee managerial internship in the Human Resources department of the factory where his anxious, taciturn father has worked for 23 years.",
+        "popularity": 1.8448,
+        "poster_path": "/i2BdbtsCeRCHhczCDEV3mFt4uF0.jpg",
+        "release_date": "1999-11-20",
+        "softcore": false,
+        "title": "Human Resources",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:11.863805+00:00",
+  "source": "TMDb"
+}

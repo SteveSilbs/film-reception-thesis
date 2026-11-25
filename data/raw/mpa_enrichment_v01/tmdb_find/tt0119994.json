@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lCczq2kw7PzHgwpwGfuXAK946lm.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 9407,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Red Corner",
+        "overview": "An American attorney on business in China, ends up wrongfully on trial for murder and his only key to innocence is a female defense lawyer from the country.",
+        "popularity": 6.0533,
+        "poster_path": "/xsIbKOO1CacqTagyJmEGGf4kOnn.jpg",
+        "release_date": "1997-10-30",
+        "softcore": false,
+        "title": "Red Corner",
+        "video": false,
+        "vote_average": 6.34,
+        "vote_count": 418
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:30.814646+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aCkZhP45uUKSBgbBmWqqczzdkbo.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          10402
+        ],
+        "id": 43158,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Godspell",
+        "overview": "In modern-day New York City, John the Baptist calls out to a group of young men and women to learn from the teachings of Jesus. Through song and dance, they relive Christ's crucifixion.",
+        "popularity": 2.5915,
+        "poster_path": "/qhjcjiLcPhB0kniRlQfIoGiILbn.jpg",
+        "release_date": "1973-03-21",
+        "softcore": false,
+        "title": "Godspell",
+        "video": false,
+        "vote_average": 6.564,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:32.691754+00:00",
+  "source": "TMDb"
+}

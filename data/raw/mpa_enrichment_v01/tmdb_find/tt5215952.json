@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5215952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9qxBNfI1QFbiZS62fsgaUd563t2.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 293670,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "곡성",
+        "overview": "A stranger arrives in a little village and soon after a mysterious sickness starts spreading. A policeman is drawn into the incident and is forced to solve the mystery in order to save his daughter.",
+        "popularity": 12.3065,
+        "poster_path": "/lWE9ih9qgjx8HatYboP7fG0nri.jpg",
+        "release_date": "2016-05-12",
+        "softcore": false,
+        "title": "The Wailing",
+        "video": false,
+        "vote_average": 7.386,
+        "vote_count": 2163
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:47.552900+00:00",
+  "source": "TMDb"
+}

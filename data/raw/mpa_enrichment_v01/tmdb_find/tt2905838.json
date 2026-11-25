@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2905838?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rIm7D7PrQoEmnCx9YSPTdSYr35g.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10749,
+          53
+        ],
+        "id": 283589,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "बैंग बैंग",
+        "overview": "A young bank receptionist gets mixed up with Rajveer Nanda, a man who has a mysterious background.",
+        "popularity": 2.3148,
+        "poster_path": "/ixX899bXT1pMXWOXJW4s7JmrEZh.jpg",
+        "release_date": "2014-10-02",
+        "softcore": false,
+        "title": "Bang Bang!",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 261
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:27.831214+00:00",
+  "source": "TMDb"
+}

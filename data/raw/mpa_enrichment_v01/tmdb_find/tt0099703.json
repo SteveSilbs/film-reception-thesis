@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099703?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i8vHWue4YFBQPI4wsnnBJq2RQV9.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 18129,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Grifters",
+        "overview": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play.",
+        "popularity": 3.5845,
+        "poster_path": "/zMpGfkiDIdg5bB7WGcAT3Fdrfpt.jpg",
+        "release_date": "1990-08-08",
+        "softcore": false,
+        "title": "The Grifters",
+        "video": false,
+        "vote_average": 6.508,
+        "vote_count": 496
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:36.067701+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100477?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nOAmKHegzi3uXZ8tkYiiZWBdUl5.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          28,
+          35
+        ],
+        "id": 11135,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rescuers Down Under",
+        "overview": "A lawless poacher wants to capture a majestic and rare golden eagle, so he kidnaps the boy who knows where to find the bird. Not to worry -- the Rescue Aid Society's top agents, heroic mice Miss Bianca and Bernard, fly to Australia to save the day. Accompanying the fearless duo are bumbling albatross Wilbur and local field operative Jake the Kangaroo Rat.",
+        "popularity": 1.8235,
+        "poster_path": "/5koTDBmMAkJOgAe4PL4163UKjvG.jpg",
+        "release_date": "1990-11-16",
+        "softcore": false,
+        "title": "The Rescuers Down Under",
+        "video": false,
+        "vote_average": 6.65,
+        "vote_count": 1431
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:13.315045+00:00",
+  "source": "TMDb"
+}

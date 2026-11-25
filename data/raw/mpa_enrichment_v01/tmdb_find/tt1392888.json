@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1392888?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xlEwMw3GB7NWmk75v1uwOwmAY4m.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 112631,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Daniel & Ana",
+        "overview": "Being kidnapped shatters a brother and sister's harmony, forcing them to confront their desires.",
+        "popularity": 3.827,
+        "poster_path": "/9qdUuckSL6OAwp6aUpbMY6513YB.jpg",
+        "release_date": "2009-10-14",
+        "softcore": false,
+        "title": "Daniel & Ana",
+        "video": false,
+        "vote_average": 6.718,
+        "vote_count": 117
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:02.049351+00:00",
+  "source": "TMDb"
+}

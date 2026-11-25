@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2332579?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/peH8u8aGZlvMXQXI7HwzE2F76Sj.jpg",
+        "genre_ids": [
+          35,
+          12,
+          18,
+          10749
+        ],
+        "id": 157409,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Crystal Fairy y el cactus mágico",
+        "overview": "Jamie is a boorish, insensitive American twentysomething traveling in Chile, who somehow manages to create chaos at every turn. He and his friends are planning on taking a road trip north to experience a legendary shamanistic hallucinogen called the San Pedro cactus. In a fit of drunkenness at a wild party, Jamie invites an eccentric woman—a radical spirit named Crystal Fairy—to come along.",
+        "popularity": 1.9901,
+        "poster_path": "/jX34ccG13P66S4qVqLRRyR0hZLS.jpg",
+        "release_date": "2013-07-12",
+        "softcore": false,
+        "title": "Crystal Fairy & the Magical Cactus",
+        "video": false,
+        "vote_average": 5.934,
+        "vote_count": 174
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:36:04.167497+00:00",
+  "source": "TMDb"
+}

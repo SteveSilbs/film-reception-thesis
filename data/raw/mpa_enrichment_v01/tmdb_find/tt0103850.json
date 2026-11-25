@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lyTh10IP4bNVYp3G7cWBac76OYb.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10608,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bob Roberts",
+        "overview": "Millionaire conservative Bob Roberts launches an insurgent campaign against incumbent senator Brickley Paiste, firing up crowds at his rallies by singing '60s-style acoustic folk songs with lyrics espousing far-right conservative social and economic views.",
+        "popularity": 1.639,
+        "poster_path": "/j4PokuSIrmbN5oCR54D8kiI0U6a.jpg",
+        "release_date": "1992-09-04",
+        "softcore": false,
+        "title": "Bob Roberts",
+        "video": false,
+        "vote_average": 6.564,
+        "vote_count": 179
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:21.106260+00:00",
+  "source": "TMDb"
+}

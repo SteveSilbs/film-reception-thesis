@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8639136?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/niZPYxb9Vy96pxAZ1FgdZhCIcoI.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          53,
+          36
+        ],
+        "id": 633503,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "De Oost",
+        "overview": "A young Dutch soldier deployed to suppress post-WWII independence efforts in the Netherlands’ colony of Indonesia finds himself torn between duty and conscience when he joins an increasingly ruthless commander’s elite squad.",
+        "popularity": 2.7009,
+        "poster_path": "/lcn9tfKLfvDGpZgUJw48eN0XCCA.jpg",
+        "release_date": "2021-08-13",
+        "softcore": false,
+        "title": "The East",
+        "video": false,
+        "vote_average": 6.013,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:16.110497+00:00",
+  "source": "TMDb"
+}

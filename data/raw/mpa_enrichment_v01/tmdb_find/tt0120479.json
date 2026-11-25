@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120479?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fmlKLVNNL62XJ28fhU2SjlozJl.jpg",
+        "genre_ids": [
+          14,
+          10751,
+          28
+        ],
+        "id": 49478,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Warriors of Virtue",
+        "overview": "A young boy is whisked away to the mythical land of Tao where he becomes the center of a conflict between an evil lord and a group of animal warriors.",
+        "popularity": 1.7815,
+        "poster_path": "/8fT8cttGyXx36P24W0tum2QxsLf.jpg",
+        "release_date": "1997-05-02",
+        "softcore": false,
+        "title": "Warriors of Virtue",
+        "video": false,
+        "vote_average": 4.753,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:08.870821+00:00",
+  "source": "TMDb"
+}

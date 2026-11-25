@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0775482?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 61916,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Highwater",
+        "overview": "\"High Water\" is an action-packed adventure centered around surfing's Triple Crown competitions,the professional surfing tour's final three competitions held each year on the North Shore of Oahu.",
+        "popularity": 0.8808,
+        "poster_path": "/sQgBrw1yIES5dy8vMjCC8NJKrAT.jpg",
+        "release_date": "2009-07-24",
+        "softcore": false,
+        "title": "Highwater",
+        "video": false,
+        "vote_average": 6.875,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:27.514332+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086508?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/guytolQfVbQbDkaWLat3f34W79n.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          28
+        ],
+        "id": 9967,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncommon Valor",
+        "overview": "A group of Vietnam War veterans re-unite to rescue one of their own left behind and taken prisoner by the Vietnamese.",
+        "popularity": 5.0364,
+        "poster_path": "/92gPncxWevFlPLOz0a0uoob7jFL.jpg",
+        "release_date": "1983-12-16",
+        "softcore": false,
+        "title": "Uncommon Valor",
+        "video": false,
+        "vote_average": 6.257,
+        "vote_count": 228
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:47.523277+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0425308?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2Jef5u8tRHZCNC3wPhbwljoPGzs.jpg",
+        "genre_ids": [
+          35,
+          18,
+          53
+        ],
+        "id": 15661,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Noise",
+        "overview": "A man who is being driven crazy by the noise in New York City decides to take vigilante action against it.",
+        "popularity": 1.8413,
+        "poster_path": "/gQJIimohAmY7oYXwMaxH1LVTzIq.jpg",
+        "release_date": "2007-11-06",
+        "softcore": false,
+        "title": "Noise",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 84
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:53.320200+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081568?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kT0cqJ4XAhXRJKqx4ljVBg5LUl9.jpg",
+        "genre_ids": [
+          28,
+          35,
+          18,
+          53,
+          10749
+        ],
+        "id": 42160,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Stunt Man",
+        "overview": "A fugitive stumbles onto a movie set just when they need a new stunt man, takes the job as a way to hide out and falls for the leading lady while facing off with his manipulative director.",
+        "popularity": 2.4963,
+        "poster_path": "/yk7sVvXxAOO2oncDkjaon4C7ErX.jpg",
+        "release_date": "1980-11-03",
+        "softcore": false,
+        "title": "The Stunt Man",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 173
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:29.357846+00:00",
+  "source": "TMDb"
+}

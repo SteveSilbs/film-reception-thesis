@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083833?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/teiop9EWCTTlQ833jrhUPKkK5fs.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 13776,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Diner",
+        "overview": "Set in 1959, Diner shows how five young men resist their adulthood and seek refuge in their beloved Diner. The mundane, childish, and titillating details of their lives are shared. But the golden moments pass, and the men shoulder their responsibilities, leaving the Diner behind.",
+        "popularity": 1.9133,
+        "poster_path": "/2vKIdZ6JkFIzcQeaHg3xtdvOyRO.jpg",
+        "release_date": "1982-03-05",
+        "softcore": false,
+        "title": "Diner",
+        "video": false,
+        "vote_average": 6.827,
+        "vote_count": 312
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:15.239926+00:00",
+  "source": "TMDb"
+}

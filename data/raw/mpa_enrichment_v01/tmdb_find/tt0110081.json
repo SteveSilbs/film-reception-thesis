@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110081?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s7xVB5OPWw6GO40VBeEJcX9EwNt.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 31439,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "活着",
+        "overview": "Married couple Fugui and Jiazhen endure tumultuous events in mid-20th century mainland China as their personal fortunes move from wealthy landownership to peasantry.",
+        "popularity": 8.1776,
+        "poster_path": "/bv0qREWTw8TPAtgt22ELp1UlKVl.jpg",
+        "release_date": "1994-05-18",
+        "softcore": false,
+        "title": "To Live",
+        "video": false,
+        "vote_average": 8.08,
+        "vote_count": 394
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:33.087224+00:00",
+  "source": "TMDb"
+}

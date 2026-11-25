@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107614?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f9X91dUckoRzOZlw4XBUOfkN9FC.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 788,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mrs. Doubtfire",
+        "overview": "Loving but irresponsible dad Daniel Hillard, estranged from his exasperated spouse, is crushed by a court order allowing only weekly visits with his kids. When Daniel learns his ex needs a housekeeper, he gets the job -- disguised as a British nanny. Soon he becomes not only his children's best pal but the kind of parent he should have been from the start.",
+        "popularity": 16.3654,
+        "poster_path": "/shHrSmXS5140o6sQzgzXxn3KqSm.jpg",
+        "release_date": "1993-11-24",
+        "softcore": false,
+        "title": "Mrs. Doubtfire",
+        "video": false,
+        "vote_average": 7.196,
+        "vote_count": 6790
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:48.024419+00:00",
+  "source": "TMDb"
+}

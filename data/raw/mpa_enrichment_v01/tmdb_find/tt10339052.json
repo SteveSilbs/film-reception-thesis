@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10339052?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oqtAlHqntNqjzDXbwu2KCkSkKxz.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 669659,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Best Sellers",
+        "overview": "A cranky, retired author reluctantly embarks on a final book tour to help out a young publisher.",
+        "popularity": 3.5644,
+        "poster_path": "/7UQ01PyC4OCo9uFKn6EidomQybd.jpg",
+        "release_date": "2021-09-09",
+        "softcore": false,
+        "title": "Best Sellers",
+        "video": false,
+        "vote_average": 6.351,
+        "vote_count": 164
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:46.134761+00:00",
+  "source": "TMDb"
+}

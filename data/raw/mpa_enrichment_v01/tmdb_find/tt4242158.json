@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4242158?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AgZuokxo8EQ8n0EeehoWNxeoY4k.jpg",
+        "genre_ids": [
+          28,
+          12,
+          80,
+          35,
+          10749
+        ],
+        "id": 361613,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "港囧",
+        "overview": "When Xu Lai goes on vacation with his wife and extended family, he gets a chance to meet his former lover. However, his brother-in-law foils his plans and he becomes a suspect in a murder case.",
+        "popularity": 1.9451,
+        "poster_path": "/5hXxdYsFdKIFe5jp2uHiGOITlmx.jpg",
+        "release_date": "2015-09-25",
+        "softcore": false,
+        "title": "Lost in Hong Kong",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:32.686008+00:00",
+  "source": "TMDb"
+}

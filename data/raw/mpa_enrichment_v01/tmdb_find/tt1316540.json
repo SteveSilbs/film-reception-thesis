@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1316540?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eMgNa5dbU34qyF0KA9DMA4TrEzn.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 81401,
+        "media_type": "movie",
+        "original_language": "hu",
+        "original_title": "A torinói ló",
+        "overview": "A look at the monotonous daily struggle of a father and daughter in a windswept, desolate landscape. Over six days, their routine of eating boiled potatoes and tending a failing horse crumbles, symbolizing a slow descent into darkness, emptiness, and the end of existence.",
+        "popularity": 3.4638,
+        "poster_path": "/2kSElneXSKmMsGL55k0CbPGqLbu.jpg",
+        "release_date": "2011-03-31",
+        "softcore": false,
+        "title": "The Turin Horse",
+        "video": false,
+        "vote_average": 7.572,
+        "vote_count": 432
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:22.310889+00:00",
+  "source": "TMDb"
+}

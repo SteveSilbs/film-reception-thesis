@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114697?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kfFCe3TFBTMK91LEnDmaBbMIOhJ.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10751,
+          53
+        ],
+        "id": 36278,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Top Dog",
+        "overview": "With his cop companion shot and killed by terrorists, Reno The Dog pairs up with tough cop Jake in thwarting the criminal organization.",
+        "popularity": 2.1672,
+        "poster_path": "/vjPtpVxbXj8QJD2mJHXHxuVDzf.jpg",
+        "release_date": "1995-04-28",
+        "softcore": false,
+        "title": "Top Dog",
+        "video": false,
+        "vote_average": 4.267,
+        "vote_count": 118
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:03.114602+00:00",
+  "source": "TMDb"
+}

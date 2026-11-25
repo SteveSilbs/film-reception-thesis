@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3487994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sQmmdVLzY0eVUSSZikvnUSRKLi8.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 317981,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bloodsucking Bastards",
+        "overview": "A down on his luck cubicle worker and his slacker best friend discover their new boss is a vampire who is turning their coworkers into the un-dead.",
+        "popularity": 1.8406,
+        "poster_path": "/ymDJQsmDSgQ4IGZAxW4aR0WpVAr.jpg",
+        "release_date": "2015-08-28",
+        "softcore": false,
+        "title": "Bloodsucking Bastards",
+        "video": false,
+        "vote_average": 5.566,
+        "vote_count": 211
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:09.522899+00:00",
+  "source": "TMDb"
+}

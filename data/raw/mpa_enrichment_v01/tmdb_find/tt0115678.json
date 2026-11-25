@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115678?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/79EyItsEl7pnIO0jFi5HDMhsiON.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 18203,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Big Night",
+        "overview": "Primo and Secondo, two immigrant brothers, pin their hopes on a banquet honoring Louis Prima to save their struggling restaurant.",
+        "popularity": 3.7313,
+        "poster_path": "/8AJGSDyrj3Dz2B57n1ZB4qNPbmJ.jpg",
+        "release_date": "1996-09-20",
+        "softcore": false,
+        "title": "Big Night",
+        "video": false,
+        "vote_average": 6.982,
+        "vote_count": 281
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:24.590627+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068661?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pWAvPsDWe9EGzhnxhD4XO4o87ga.jpg",
+        "genre_ids": [
+          18,
+          37
+        ],
+        "id": 27349,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Great Northfield Minnesota Raid",
+        "overview": "The gangs of Jesse James and Cole Younger join forces to rob the First National Bank in Northfield, Minnesota, but things do not go as planned.",
+        "popularity": 2.0187,
+        "poster_path": "/i2QM8wbCYWKB0E4wnmgnQwbghDK.jpg",
+        "release_date": "1972-05-12",
+        "softcore": false,
+        "title": "The Great Northfield Minnesota Raid",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:45.807455+00:00",
+  "source": "TMDb"
+}

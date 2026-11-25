@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082783?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r3zwnGMmRb7LaDNQluHVXAkZNoY.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 25468,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Dinner with Andre",
+        "overview": "Wally, a struggling playwright and actor, reluctantly agrees to catch up with his old friend Andre, a theater director who disappeared several years prior in order to travel the world. Meeting at a posh Manhattan restaurant, the two share life stories, anecdotes and philosophical musings over the course of an evening meal.",
+        "popularity": 2.0961,
+        "poster_path": "/lakuk8UpDUBrO5c8uoWbKxy5j0e.jpg",
+        "release_date": "1981-10-11",
+        "softcore": false,
+        "title": "My Dinner with Andre",
+        "video": false,
+        "vote_average": 7.498,
+        "vote_count": 477
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:29.611493+00:00",
+  "source": "TMDb"
+}

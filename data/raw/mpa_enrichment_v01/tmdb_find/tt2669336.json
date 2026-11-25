@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2669336?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmiyWvFdoId9CJ0fCLQRKruRkBt.jpg",
+        "genre_ids": [
+          53,
+          878,
+          9648,
+          27
+        ],
+        "id": 273271,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Time Lapse",
+        "overview": "Three friends discover a mysterious machine that takes pictures 24 hours into the future and conspire to use it for personal gain, until disturbing and dangerous images begin to develop.",
+        "popularity": 5.2831,
+        "poster_path": "/wzdtagMTNao7l4zuJ1i8usSfEwz.jpg",
+        "release_date": "2014-05-18",
+        "softcore": false,
+        "title": "Time Lapse",
+        "video": false,
+        "vote_average": 6.539,
+        "vote_count": 1446
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:44.468076+00:00",
+  "source": "TMDb"
+}

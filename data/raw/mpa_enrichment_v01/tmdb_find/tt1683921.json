@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1683921?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1VHobAE5Kc9BwJ7nvnHuhdHeGsx.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 79070,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Nuit blanche",
+        "overview": "Vincent, a police officer, and his partner Manuel steal a large amount of cocaine from José Marciano, a ruthless crime lord who is quick to seek revenge, endangering Vincent's life, career and family.",
+        "popularity": 4.6528,
+        "poster_path": "/tuqivhp6bF6hEqrBtTBi1QYX9dP.jpg",
+        "release_date": "2011-11-16",
+        "softcore": false,
+        "title": "Sleepless Night",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 167
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:59.944147+00:00",
+  "source": "TMDb"
+}

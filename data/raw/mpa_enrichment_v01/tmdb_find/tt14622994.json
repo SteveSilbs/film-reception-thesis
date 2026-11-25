@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14622994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/15DEjXzd73QRZeTUavrfaAPoH50.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 822079,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Conductor",
+        "overview": "Leonard Bernstein’s protégée Marin Alsop reveals how she smashed the glass ceiling to become an internationally renowned conductor.",
+        "popularity": 1.692,
+        "poster_path": "/nfiZKppLmuE7zxloWZ7G0wIyw62.jpg",
+        "release_date": "2022-01-28",
+        "softcore": false,
+        "title": "The Conductor",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:02.158286+00:00",
+  "source": "TMDb"
+}

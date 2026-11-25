@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119177?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hPsCR1ny6GnctJkWqeJwihTDD7T.jpg",
+        "genre_ids": [
+          878,
+          18
+        ],
+        "id": 782,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gattaca",
+        "overview": "Vincent is an all-too-human man who dares to defy a system obsessed with genetic perfection. He is an \"In-Valid\" who assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation.",
+        "popularity": 10.0423,
+        "poster_path": "/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg",
+        "release_date": "1997-07-09",
+        "softcore": false,
+        "title": "Gattaca",
+        "video": false,
+        "vote_average": 7.568,
+        "vote_count": 7139
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:16.348835+00:00",
+  "source": "TMDb"
+}

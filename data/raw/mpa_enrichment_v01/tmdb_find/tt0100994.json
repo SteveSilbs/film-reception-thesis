@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sQNPWOTzl5kkZTW5ogSu0uSnreB.jpg",
+        "genre_ids": [
+          37,
+          12
+        ],
+        "id": 9086,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Young Guns II",
+        "overview": "Three of the original five \"young guns\" — Billy the Kid, Jose Chavez y Chavez, and Doc Scurlock — return in Young Guns, Part 2, which is the story of Billy the Kid and his race to safety in Old Mexico while being trailed by a group of government agents led by Pat Garrett.",
+        "popularity": 5.6555,
+        "poster_path": "/7kMjla98srGHlFzAEmoGRcr6GN1.jpg",
+        "release_date": "1990-08-01",
+        "softcore": false,
+        "title": "Young Guns II",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 616
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:30.850582+00:00",
+  "source": "TMDb"
+}

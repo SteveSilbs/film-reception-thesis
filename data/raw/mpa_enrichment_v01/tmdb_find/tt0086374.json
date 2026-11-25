@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086374?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lLeevvUQFFmw91R5vnrDWnSAkfq.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          878
+        ],
+        "id": 47892,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Strange Invaders",
+        "overview": "Alien beings, who settle in a small midwestern town, are disturbed by a young professor determined to rescue his daughter from their clutches.",
+        "popularity": 2.0214,
+        "poster_path": "/aFeucuLcWHEiaITxJyT79fo8SUx.jpg",
+        "release_date": "1983-09-16",
+        "softcore": false,
+        "title": "Strange Invaders",
+        "video": false,
+        "vote_average": 4.872,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:42.182754+00:00",
+  "source": "TMDb"
+}

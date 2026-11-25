@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1900908?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8KYeWl8P1KS8f9aNdbVeIPCieBz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 95775,
+        "media_type": "movie",
+        "original_language": "sr",
+        "original_title": "Klip",
+        "overview": "Jasna, a beautiful teenager, leads a crude life in post-war Serbia. She goes on a spree of sex, drugs and partying until she finds love and tenderness in a harsh environment.",
+        "popularity": 2.4292,
+        "poster_path": "/9HMdSbpIv2ro6bAPDBXeKhUZRlO.jpg",
+        "release_date": "2012-04-12",
+        "softcore": false,
+        "title": "Clip",
+        "video": false,
+        "vote_average": 5.377,
+        "vote_count": 134
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:01.514785+00:00",
+  "source": "TMDb"
+}

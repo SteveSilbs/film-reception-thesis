@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4351684?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A3EBN5riC92jlW4jN37YdvCvnuO.jpg",
+        "genre_ids": [
+          27,
+          12,
+          53
+        ],
+        "id": 515466,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tar",
+        "overview": "In the murky depths of Los Angeles' world-famous La Brea Tar Pits there lies an ancient secret - a creature that, awakened by underground construction, turns a night of somber packing for Barry Greenwood and his co-workers into a desperate fight for survival.",
+        "popularity": 1.6338,
+        "poster_path": "/gmfT9dZRhcZ4RpzhCQ1IXNKvGJt.jpg",
+        "release_date": "2020-10-02",
+        "softcore": false,
+        "title": "Tar",
+        "video": false,
+        "vote_average": 4.917,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:01.050752+00:00",
+  "source": "TMDb"
+}

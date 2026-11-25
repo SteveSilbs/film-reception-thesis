@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084591?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/66fSPNuzWxvqaboYAoWhUkEdQOX.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 31944,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Reuben, Reuben",
+        "overview": "A drunken Scottish poet who has not written a word in years feels compelled to regain control of his life and work after meeting a beautiful young woman.",
+        "popularity": 0.9239,
+        "poster_path": "/bFSkGEkFuJQ8wl09xLVEDY6FEqU.jpg",
+        "release_date": "1983-12-19",
+        "softcore": false,
+        "title": "Reuben, Reuben",
+        "video": false,
+        "vote_average": 6.36,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:40.532348+00:00",
+  "source": "TMDb"
+}

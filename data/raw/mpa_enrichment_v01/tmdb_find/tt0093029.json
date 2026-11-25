@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093029?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8N5ryumaXkftZtiPsCn0bXetxel.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 71881,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Five Corners",
+        "overview": "A psychotic young man returns to his old neighborhood after release from prison. He seeks out the woman he previously tried to rape and the man who protected her, with twisted ideas of love for her and hate for him.",
+        "popularity": 2.0451,
+        "poster_path": "/sjCavnds8Yfk57fG5GGtBhnNjrt.jpg",
+        "release_date": "1987-09-11",
+        "softcore": false,
+        "title": "Five Corners",
+        "video": false,
+        "vote_average": 5.881,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:39.405195+00:00",
+  "source": "TMDb"
+}

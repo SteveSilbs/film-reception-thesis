@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11649338?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pinPGZW5r9SOFNlSLugpdLwvdyD.jpg",
+        "genre_ids": [
+          27,
+          35,
+          878
+        ],
+        "id": 765869,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Black Friday",
+        "overview": "A group of toy store employees must protect each other from a horde of parasite infected shoppers.",
+        "popularity": 3.5612,
+        "poster_path": "/vf9Ex4EwSPlwbva4ZJdljsQQOML.jpg",
+        "release_date": "2021-11-19",
+        "softcore": false,
+        "title": "Black Friday",
+        "video": false,
+        "vote_average": 4.948,
+        "vote_count": 287
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:35.090059+00:00",
+  "source": "TMDb"
+}

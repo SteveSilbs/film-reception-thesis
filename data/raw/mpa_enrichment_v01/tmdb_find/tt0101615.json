@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101615?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/omIwEChfCzIfN4g6mIYaknKIB5s.jpg",
+        "genre_ids": [
+          10749,
+          10402,
+          35
+        ],
+        "id": 1496,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cool as Ice",
+        "overview": "Freewheeling, motorcycle-riding musician Johnny rolls into a small town with his band, and meets Kathy, an honor student who catches his eye. Meanwhile, Kathy's father, after being in the Witness Protection Program, is finally tracked down by two corrupt cops he escaped from years ago, who want the money he owes them.",
+        "popularity": 3.0206,
+        "poster_path": "/fO0YbAJiMPFMquixdZgbC98I3MP.jpg",
+        "release_date": "1991-10-18",
+        "softcore": false,
+        "title": "Cool as Ice",
+        "video": false,
+        "vote_average": 5.125,
+        "vote_count": 208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:47.766070+00:00",
+  "source": "TMDb"
+}

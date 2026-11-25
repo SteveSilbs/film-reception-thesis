@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115963?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yAaAsbossCADVFdiqm8qAhd2gL0.jpg",
+        "genre_ids": [
+          27,
+          18,
+          14
+        ],
+        "id": 9100,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Craft",
+        "overview": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+        "popularity": 9.4294,
+        "poster_path": "/8bW2RdRkloYtEPhbQZN4wcdmJP4.jpg",
+        "release_date": "1996-05-03",
+        "softcore": false,
+        "title": "The Craft",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 2123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:40.488522+00:00",
+  "source": "TMDb"
+}

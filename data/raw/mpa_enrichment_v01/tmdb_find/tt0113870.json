@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113870?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8uw6OCa4ofQ6A9xz5ldtgnEVPDr.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 8438,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Murder in the First",
+        "overview": "A young, inexperienced public defender is assigned to defend an inmate accused of committing murder while behind bars.",
+        "popularity": 4.8428,
+        "poster_path": "/1S3xY4HKAXLNvvKXRECMrbVnGQR.jpg",
+        "release_date": "1995-01-20",
+        "softcore": false,
+        "title": "Murder in the First",
+        "video": false,
+        "vote_average": 7.139,
+        "vote_count": 631
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:24.549961+00:00",
+  "source": "TMDb"
+}

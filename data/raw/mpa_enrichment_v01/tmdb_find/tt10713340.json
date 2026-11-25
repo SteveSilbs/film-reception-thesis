@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10713340?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1a8iiHGZ43kKAsVLQAl9lvBi9Hg.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 744750,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Held",
+        "overview": "A couple's ailing marriage is put to the test when they are held hostage in an isolated vacation rental by an unseen Voice that commands their every move and threatens harm if they don’t obey.",
+        "popularity": 1.6409,
+        "poster_path": "/c8NqVX14i0d9gmKsZFcTRa8xuac.jpg",
+        "release_date": "2020-10-21",
+        "softcore": false,
+        "title": "Held",
+        "video": false,
+        "vote_average": 5.493,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:39.588147+00:00",
+  "source": "TMDb"
+}

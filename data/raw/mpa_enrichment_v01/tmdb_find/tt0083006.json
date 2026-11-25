@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083006?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rcJFPsBPPGa0KfK03sX9VlQZ00o.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10749,
+          53
+        ],
+        "id": 47888,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rollover",
+        "overview": "The wife of a murdered petrochemical company chairman and a banker investigating the liquidity of his new bank stumble upon an international financial scheme that could lead to global economic collapse.",
+        "popularity": 1.4252,
+        "poster_path": "/nKHS1gqfZL0imDyN4CLqloYXDWr.jpg",
+        "release_date": "1981-10-11",
+        "softcore": false,
+        "title": "Rollover",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:47.181821+00:00",
+  "source": "TMDb"
+}

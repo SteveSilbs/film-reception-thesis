@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11394332?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2wKOO39vOvWK1vBDb72NuNfkE55.jpg",
+        "genre_ids": [
+          35,
+          27,
+          53
+        ],
+        "id": 653598,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spree",
+        "overview": "Desperate for an online following, a rideshare driver has figured out a deadly plan to go viral and he will stop at nothing to get his five minutes of fame.",
+        "popularity": 3.6067,
+        "poster_path": "/tbYvzpy4QFhUHRBHe4VeUKJst96.jpg",
+        "release_date": "2020-08-14",
+        "softcore": false,
+        "title": "Spree",
+        "video": false,
+        "vote_average": 6.378,
+        "vote_count": 576
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:58.123271+00:00",
+  "source": "TMDb"
+}

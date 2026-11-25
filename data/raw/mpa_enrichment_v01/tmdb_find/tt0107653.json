@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107653?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uIh3mW3AuSM7ww7NYtvSWDQ1zc7.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 21450,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Naked",
+        "overview": "An unemployed Brit vents his rage on unsuspecting strangers as he embarks on a nocturnal London odyssey.",
+        "popularity": 3.4787,
+        "poster_path": "/xMYP4uaNeyPmX4FQ2xxWk2eIN6K.jpg",
+        "release_date": "1993-08-06",
+        "softcore": false,
+        "title": "Naked",
+        "video": false,
+        "vote_average": 7.281,
+        "vote_count": 696
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:52.492092+00:00",
+  "source": "TMDb"
+}

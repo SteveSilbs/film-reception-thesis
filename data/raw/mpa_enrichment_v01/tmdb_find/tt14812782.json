@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14812782?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tjp0zRqvbseghJ8rtJwmfFh2oN0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 838154,
+        "media_type": "movie",
+        "original_language": "fa",
+        "original_title": "جاده خاکی",
+        "overview": "A chaotic family is on a road trip across a rugged landscape. In the back seat, Dad has a broken leg, Mom tries to laugh when she's not holding back tears, and the youngest keeps exploding into car karaoke. Only the older brother is quiet.",
+        "popularity": 1.8132,
+        "poster_path": "/vJziqfgyEmY1kimb1vbMqEJdYKI.jpg",
+        "release_date": "2021-10-29",
+        "softcore": false,
+        "title": "Hit the Road",
+        "video": false,
+        "vote_average": 6.723,
+        "vote_count": 155
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:19.933176+00:00",
+  "source": "TMDb"
+}

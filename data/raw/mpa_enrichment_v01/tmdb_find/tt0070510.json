@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070510?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2Cf8V0iQx0c52IxeLdxOvjI2bBf.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 11293,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Paper Moon",
+        "overview": "During the Great Depression, a con man finds himself saddled with a young girl who may or may not be his daughter, and the two forge an unlikely partnership.",
+        "popularity": 4.0721,
+        "poster_path": "/3GHG0kTcBWHKdXjj3RdK8GjBCd6.jpg",
+        "release_date": "1973-05-09",
+        "softcore": false,
+        "title": "Paper Moon",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 864
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:47.437415+00:00",
+  "source": "TMDb"
+}

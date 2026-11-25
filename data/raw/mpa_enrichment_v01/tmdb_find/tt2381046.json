@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2381046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oTEnEJaqSLC70oZVWHEHdEr8bBC.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 244562,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jamie Marks Is Dead",
+        "overview": "No one seemed to care about Jamie Marks until after his death. Hoping to find the love and friendship he never had in life, Jamie’s ghost visits former classmate Adam McCormick, drawing him into the bleak world between the living and the dead.",
+        "popularity": 2.4133,
+        "poster_path": "/q2hTW172Q7CSC0A5Lp6HAJ41XQr.jpg",
+        "release_date": "2014-07-28",
+        "softcore": false,
+        "title": "Jamie Marks Is Dead",
+        "video": false,
+        "vote_average": 5.553,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:41.001145+00:00",
+  "source": "TMDb"
+}

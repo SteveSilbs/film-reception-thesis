@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119934?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i1E2K8gPSkrWAf2ZwO3dvSlseNG.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 22256,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Without Limits",
+        "overview": "The life of renowned runner Steve Prefontaine and his relationship with legendary coach Bill Bowerman.",
+        "popularity": 1.9625,
+        "poster_path": "/2HoKVqCzVOez7DEwHApc73bKobg.jpg",
+        "release_date": "1998-09-11",
+        "softcore": false,
+        "title": "Without Limits",
+        "video": false,
+        "vote_average": 6.665,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:27.551278+00:00",
+  "source": "TMDb"
+}

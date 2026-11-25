@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094721?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yRKyJJYIzfeiVDHBe4LXguPQCvD.jpg",
+        "genre_ids": [
+          14,
+          35
+        ],
+        "id": 4011,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beetlejuice",
+        "overview": "A newly dead New England couple seeks help from a deranged demon exorcist to scare an affluent New York family out of their home.",
+        "popularity": 13.0689,
+        "poster_path": "/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg",
+        "release_date": "1988-03-30",
+        "softcore": false,
+        "title": "Beetlejuice",
+        "video": false,
+        "vote_average": 7.369,
+        "vote_count": 8668
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:13.580799+00:00",
+  "source": "TMDb"
+}

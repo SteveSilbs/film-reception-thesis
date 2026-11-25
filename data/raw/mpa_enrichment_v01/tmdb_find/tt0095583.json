@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095583?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9GYvt6C9hzoW7tS4kaz00omOTb5.jpg",
+        "genre_ids": [
+          28,
+          27,
+          9648,
+          80
+        ],
+        "id": 14240,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maniac Cop",
+        "overview": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City.",
+        "popularity": 3.4778,
+        "poster_path": "/YS4Q7xHZLjZ5HvffqVDmJLjxce.jpg",
+        "release_date": "1988-05-13",
+        "softcore": false,
+        "title": "Maniac Cop",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 546
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:05.297210+00:00",
+  "source": "TMDb"
+}

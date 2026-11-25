@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065854?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4tHdqUlbfmNAmOqIlnDzcBxeU7R.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 39261,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The House That Dripped Blood",
+        "overview": "A Scotland Yard investigator looks into four mysterious cases involving an unoccupied house.",
+        "popularity": 2.2941,
+        "poster_path": "/jP0G5M0MNEPKkcnjaMerO6AxelQ.jpg",
+        "release_date": "1971-02-22",
+        "softcore": false,
+        "title": "The House That Dripped Blood",
+        "video": false,
+        "vote_average": 6.391,
+        "vote_count": 183
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:51.372115+00:00",
+  "source": "TMDb"
+}

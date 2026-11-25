@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0064806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9S49TBx6VhoLcBkjWDEBWjqYGK6.jpg",
+        "genre_ids": [
+          16,
+          12,
+          35,
+          14,
+          10751
+        ],
+        "id": 28476,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Phantom Tollbooth",
+        "overview": "A young boy named Milo unexpectedly receives a magic tollbooth and, out of boredom, drives through it and enters a fantastical, animated kingdom in turmoil following the loss of its princesses, Rhyme and Reason.",
+        "popularity": 1.2233,
+        "poster_path": "/totkDxL4QApB4xFr7gc1EdGkz7J.jpg",
+        "release_date": "1970-11-07",
+        "softcore": false,
+        "title": "The Phantom Tollbooth",
+        "video": false,
+        "vote_average": 6.919,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:29.971395+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0420332?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tID8mHaMGDwh9sNydvSo3U1fdxb.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 4251,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "वीर-ज़ारा",
+        "overview": "Squadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound.",
+        "popularity": 3.438,
+        "poster_path": "/j267YqLvKAHeyykTflxzpgVgviQ.jpg",
+        "release_date": "2004-11-12",
+        "softcore": false,
+        "title": "Veer-Zaara",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 318
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:41.864218+00:00",
+  "source": "TMDb"
+}

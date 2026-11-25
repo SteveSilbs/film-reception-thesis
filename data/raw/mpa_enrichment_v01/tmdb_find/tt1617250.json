@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1617250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9SDq0wlpEUWF5kI1D8cdmdJvklo.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          80
+        ],
+        "id": 79456,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gone with the Pope",
+        "overview": "\"Gone With The Pope\" was filmed entirely in 1976, but left unedited with large amounts of what was believed to be lost footage until 2010 due to Duke Mitchell's untimely death. Duke Mitchell stars as Paul, a gangster who's just been released from prison and is offered 100,000 dollars from the mafia to take out seven men. He reluctantly agrees, in order to give himself and his friends a better, clean life outside of prison, but he can't seem to leave his old ways behind, resulting in a plot to kidnap the Pope for a ransom of fifty cents from every Catholic in the world.",
+        "popularity": 1.1645,
+        "poster_path": "/y6xA1jo69QVDWx4VEgd48bDTAYR.jpg",
+        "release_date": "2010-03-12",
+        "softcore": false,
+        "title": "Gone with the Pope",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:21.263354+00:00",
+  "source": "TMDb"
+}

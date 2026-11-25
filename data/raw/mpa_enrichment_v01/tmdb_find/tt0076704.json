@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076704?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dRaoGQbXnb3MGo7CxJgVHwGpZOP.jpg",
+        "genre_ids": [
+          27,
+          878,
+          10752
+        ],
+        "id": 26680,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shock Waves",
+        "overview": "Visitors to a remote island discover that a reclusive Nazi commandant has been breeding a group of zombie soldiers.",
+        "popularity": 3.6378,
+        "poster_path": "/ApYarwDS09ll1I1zZV9XFUe6aGe.jpg",
+        "release_date": "1977-07-15",
+        "softcore": false,
+        "title": "Shock Waves",
+        "video": false,
+        "vote_average": 4.853,
+        "vote_count": 139
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:09.985025+00:00",
+  "source": "TMDb"
+}

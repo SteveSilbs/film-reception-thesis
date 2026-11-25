@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1865425?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 98886,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kumaré",
+        "overview": "A documentary about a man who impersonates a wise Indian Guru and builds a following in Arizona. At the height of his popularity, the Guru Kumaré must reveal his true identity to his disciples and unveil his greatest teaching of all.",
+        "popularity": 3.1505,
+        "poster_path": "/6XzJ4RAqNKI4V3K3UarK4MthJA8.jpg",
+        "release_date": "2012-06-20",
+        "softcore": false,
+        "title": "Kumaré",
+        "video": false,
+        "vote_average": 6.828,
+        "vote_count": 90
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:48.060912+00:00",
+  "source": "TMDb"
+}

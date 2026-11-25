@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6220290?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          35
+        ],
+        "id": 491938,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Poop Talk",
+        "overview": "Comedians take a hilariously uncensored look at a taboo topic, sharing their most embarrassing stories about an act that everyone can relate to.",
+        "popularity": 1.2519,
+        "poster_path": "/orlVZkJjUQt5jSEzxlvAqEpT1hz.jpg",
+        "release_date": "2018-02-16",
+        "softcore": false,
+        "title": "Poop Talk",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:09.886919+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10084752?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hY5zrr7hLTmvlFR1Oj82H8hwmam.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 594529,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "American Relapse",
+        "overview": "Recovering addicts Frankie and Allie spend their lives helping other addicts but can they stay clean themselves?",
+        "popularity": 1.7853,
+        "poster_path": "/wo6PoS4Hm7rJueOs27UJbQjM55m.jpg",
+        "release_date": "2019-03-29",
+        "softcore": false,
+        "title": "American Relapse",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:13.366741+00:00",
+  "source": "TMDb"
+}

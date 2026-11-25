@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11394340?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/290KSkMot01u58yCCa6lFqtpXaq.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 653715,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Summertime",
+        "overview": "Over the course of a hot summer day in Los Angeles, the lives of 25 young Angelinos intersect. A skating guitarist, a tagger, two wannabe rappers, an exasperated fast-food worker, a limo driver—they all weave in and out of each other's stories. Through poetry they express life, love, heartache, family, home, and fear. One of them just wants to find someplace that still serves good cheeseburgers.",
+        "popularity": 1.0411,
+        "poster_path": "/2ynlG6QRywGyeZxlVkIQDOhMolg.jpg",
+        "release_date": "2021-07-09",
+        "softcore": false,
+        "title": "Summertime",
+        "video": false,
+        "vote_average": 6.391,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:59.147196+00:00",
+  "source": "TMDb"
+}

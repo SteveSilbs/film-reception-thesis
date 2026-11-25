@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4156152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6fL4XlguD7R47Os6kCLG8EsuhGn.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 351097,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El apóstata",
+        "overview": "A young man navigates the bureaucracy of the Catholic Church when he tries to renounce his faith.",
+        "popularity": 2.9769,
+        "poster_path": "/j8dZaY6s42DDdXVwVq6PdTZR0XZ.jpg",
+        "release_date": "2015-10-02",
+        "softcore": false,
+        "title": "The Apostate",
+        "video": false,
+        "vote_average": 5.355,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:06.573437+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5342650?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f2fWG89GPSe31ymp6pqJANfjbit.jpg",
+        "genre_ids": [
+          28,
+          878
+        ],
+        "id": 457832,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "逆时营救",
+        "overview": "In 2025, a scientist on the verge of making a major discovery related to time travel is suddenly put in peril when a rival kidnaps her young son and demands a hefty ransom: her entire research.",
+        "popularity": 2.0415,
+        "poster_path": "/zwTonDtQstoMQHYEBCz8x8RvBJJ.jpg",
+        "release_date": "2017-06-28",
+        "softcore": false,
+        "title": "Reset",
+        "video": false,
+        "vote_average": 6.904,
+        "vote_count": 114
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:16.634146+00:00",
+  "source": "TMDb"
+}

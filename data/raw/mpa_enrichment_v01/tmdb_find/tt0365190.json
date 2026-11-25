@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0365190?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gugMbmic9XHhMnQyWx9JZMaBth6.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          80
+        ],
+        "id": 25500,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Feux rouges",
+        "overview": "A cross-country trip turns out to be a nightmare for a troubled couple.",
+        "popularity": 1.4561,
+        "poster_path": "/68FX0iIQVqtRotg4RqxTYTEZNN4.jpg",
+        "release_date": "2004-03-03",
+        "softcore": false,
+        "title": "Red Lights",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:00.326929+00:00",
+  "source": "TMDb"
+}

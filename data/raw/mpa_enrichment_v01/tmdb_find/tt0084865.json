@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084865?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tcMG8GQ0m61PWIWkdJfOERrl1sJ.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          10749
+        ],
+        "id": 12614,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Victor/Victoria",
+        "overview": "A struggling female soprano finds work playing a male female impersonator, but it complicates her personal life.",
+        "popularity": 3.4545,
+        "poster_path": "/mCjXcPRM3Rc7gOCGeVrBdPvF2bk.jpg",
+        "release_date": "1982-04-25",
+        "softcore": false,
+        "title": "Victor/Victoria",
+        "video": false,
+        "vote_average": 7.273,
+        "vote_count": 465
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:43.633106+00:00",
+  "source": "TMDb"
+}

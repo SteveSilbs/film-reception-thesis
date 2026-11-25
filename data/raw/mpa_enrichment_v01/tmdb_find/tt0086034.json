@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086034?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xTS1qCmhzH3vq7cuextO5vQA6eW.jpg",
+        "genre_ids": [
+          12,
+          28,
+          53
+        ],
+        "id": 700,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Octopussy",
+        "overview": "James Bond is sent to investigate after a fellow “00” agent is found dead with a priceless Fabergé egg. Bond follows the mystery and uncovers a smuggling scandal and a Russian General who wants to provoke a new World War.",
+        "popularity": 7.5658,
+        "poster_path": "/yoosZitM9igSk3Sd0sBXIhKlAh1.jpg",
+        "release_date": "1983-06-05",
+        "softcore": false,
+        "title": "Octopussy",
+        "video": false,
+        "vote_average": 6.36,
+        "vote_count": 2284
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:27.352385+00:00",
+  "source": "TMDb"
+}

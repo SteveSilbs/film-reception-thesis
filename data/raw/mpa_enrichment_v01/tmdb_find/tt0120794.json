@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120794?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
+        "genre_ids": [
+          12,
+          16,
+          18,
+          10751
+        ],
+        "id": 9837,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Prince of Egypt",
+        "overview": "The strong bond between two Royal Egyptian brothers is challenged when their chosen responsibilities set them at odds, with extraordinary consequences.",
+        "popularity": 13.5454,
+        "poster_path": "/2xUjYwL6Ol7TLJPPKs7sYW5PWLX.jpg",
+        "release_date": "1998-12-16",
+        "softcore": false,
+        "title": "The Prince of Egypt",
+        "video": false,
+        "vote_average": 7.324,
+        "vote_count": 4431
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:02.360758+00:00",
+  "source": "TMDb"
+}

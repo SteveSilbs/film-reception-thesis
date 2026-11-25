@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vH5aUXmiQ5bs7slbbwxmMhz31H9.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          80,
+          10749
+        ],
+        "id": 52471,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "American Dreamer",
+        "overview": "American housewife Cathy Palmer loses her memory on a trip to Paris after being hit by a car. She wakes up in the hospital believing she's the fictional international spy, Rebecca Ryan.",
+        "popularity": 1.4056,
+        "poster_path": "/6ktp34gT3sohJrS1Vby70e5GDpl.jpg",
+        "release_date": "1984-10-26",
+        "softcore": false,
+        "title": "American Dreamer",
+        "video": false,
+        "vote_average": 6.338,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:59.502827+00:00",
+  "source": "TMDb"
+}

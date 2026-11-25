@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0986233?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/34N9iKlR8FdXiu8r8pSpKcyFUVh.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 10360,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hunger",
+        "overview": "The story of Bobby Sands, the IRA member who led the 1981 hunger strike during The Troubles in which Irish Republican prisoners tried to win political status.",
+        "popularity": 3.563,
+        "poster_path": "/84HdTM39G2MzyTl8N9R0wVU9I5b.jpg",
+        "release_date": "2008-05-15",
+        "softcore": false,
+        "title": "Hunger",
+        "video": false,
+        "vote_average": 7.232,
+        "vote_count": 1255
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:55.446389+00:00",
+  "source": "TMDb"
+}

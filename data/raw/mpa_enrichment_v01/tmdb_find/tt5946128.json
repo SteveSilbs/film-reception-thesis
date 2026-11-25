@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5946128?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d2plahqbICvNTAvhk2lM0HojJGG.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 413543,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Dear Zindagi",
+        "overview": "Kaira, a young girl, faces problems in her relationships. She meets Dr Jehangir, who helps her resolve her issues with her parents and get a new perspective on life, which leads to her following her passion and an improvement in her love life.",
+        "popularity": 4.2581,
+        "poster_path": "/oUg0N2isgZ5rrxdXnsemcKolfKZ.jpg",
+        "release_date": "2016-11-23",
+        "softcore": false,
+        "title": "Dear Zindagi",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 267
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:59.830951+00:00",
+  "source": "TMDb"
+}

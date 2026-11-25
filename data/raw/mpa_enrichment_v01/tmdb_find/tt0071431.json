@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071431?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9xxF1MBsXJ3Y2EJQsqU61StzcNU.jpg",
+        "genre_ids": [
+          27,
+          878,
+          18
+        ],
+        "id": 25627,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Non si deve profanare il sonno dei morti",
+        "overview": "When a series of murders hit the remote English countryside, a detective suspects a pair of travelers when it is actually the work of the undead, jarred back to life by an experimental ultra-sonic radiation machine used by the Ministry of Agriculture to kill insects.",
+        "popularity": 1.9825,
+        "poster_path": "/jfa3HmGdq1MZSLaJKtj1st1MDF7.jpg",
+        "release_date": "1974-11-28",
+        "softcore": false,
+        "title": "The Living Dead at Manchester Morgue",
+        "video": false,
+        "vote_average": 6.396,
+        "vote_count": 241
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:21.433592+00:00",
+  "source": "TMDb"
+}

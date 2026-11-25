@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4726636?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1pPTG1UeVeoLNGNUfYshiSoyoen.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 371865,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Ma Loute",
+        "overview": "Summer, 1910. Inspectors Machin and Malfoy investigate the mysterious disappearances of several tourists on the beautiful beaches of Slack Bay, where a strange community of fishermen lives.",
+        "popularity": 4.314,
+        "poster_path": "/7P1fgJAuKxzFCgEU3B3YS9c4Oz.jpg",
+        "release_date": "2016-05-13",
+        "softcore": false,
+        "title": "Slack Bay",
+        "video": false,
+        "vote_average": 5.534,
+        "vote_count": 283
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:24.207395+00:00",
+  "source": "TMDb"
+}

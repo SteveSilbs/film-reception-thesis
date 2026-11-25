@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5754850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1POn0t9rrkdDNuNGjFPKpLuebNq.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 541184,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cubby",
+        "overview": "A misanthropic 20-something gay visual artist, Mark, finds himself unwittingly in New York City after he lies to his mother about a job at a prestigious art gallery. He then takes a survival job babysitting for 6-year-old Milo, whose faith in Mark is empowering and ultimately, transformative.",
+        "popularity": 2.3055,
+        "poster_path": "/4etLBO39SazkRfPnbKn9gE8YwIs.jpg",
+        "release_date": "2019-11-01",
+        "softcore": false,
+        "title": "Cubby",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:21.244597+00:00",
+  "source": "TMDb"
+}

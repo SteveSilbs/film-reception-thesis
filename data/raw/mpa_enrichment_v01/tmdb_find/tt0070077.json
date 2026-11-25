@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070077?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mRRFX4LHJTEEnIfYI7dMCRvAdD3.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 25680,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Friends of Eddie Coyle",
+        "overview": "An aging hood is about to go back to prison. Hoping to escape his fate, he supplies information on stolen guns to the feds, while simultaneously supplying arms to his bank robbing chums.",
+        "popularity": 2.3421,
+        "poster_path": "/tyV8Bgf2huCIbGUxTdGgnzdIRKZ.jpg",
+        "release_date": "1973-06-26",
+        "softcore": false,
+        "title": "The Friends of Eddie Coyle",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 218
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:29.926470+00:00",
+  "source": "TMDb"
+}

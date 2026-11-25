@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083717?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4pgCm4Z8vH4NVyxB8fDMnhiViUk.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 25297,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cannery Row",
+        "overview": "Doc, who has just moved to Cannery Row, realizes that the only entertainment is the brothel. There he meets the spunky Suzy and they fall in love, giving them both a renewed chance at life.",
+        "popularity": 1.3871,
+        "poster_path": "/4U0NCom1slWMgGL9dCKsQdq82fP.jpg",
+        "release_date": "1982-02-12",
+        "softcore": false,
+        "title": "Cannery Row",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:10.837263+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075406?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/BGuZ49lKLHPh7tcFXmmLzp4M7X.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 75641,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Voyage of the Damned",
+        "overview": "A luxury liner carries Jewish refugees from Hitler's Germany in a desperate fight for survival.",
+        "popularity": 2.9824,
+        "poster_path": "/zXIAI4nLLHyFzLJz3fTmtd4yErF.jpg",
+        "release_date": "1976-12-22",
+        "softcore": false,
+        "title": "Voyage of the Damned",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:34.861720+00:00",
+  "source": "TMDb"
+}

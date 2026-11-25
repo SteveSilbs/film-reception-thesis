@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120197?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jcXdQqttGuYHaylBoLx8xdDDJnT.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 108401,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Star Maps",
+        "overview": "Carlos wants to be an actor. But his father, Pepe, wants him to work in the family business, that is, male prostitution. Carlos decides that he will be one of his father's boys until he can get his foot in the door in Hollywood.",
+        "popularity": 2.0108,
+        "poster_path": "/jXt9Ww1pMKcS1n1uGg7QuGFVaCT.jpg",
+        "release_date": "1997-07-23",
+        "softcore": false,
+        "title": "Star Maps",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:46.398247+00:00",
+  "source": "TMDb"
+}

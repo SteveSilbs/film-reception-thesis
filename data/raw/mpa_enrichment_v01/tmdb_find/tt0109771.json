@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109771?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mYWxd7i6qsFK6TyDjMquSGwjo69.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10402
+        ],
+        "id": 10954,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Farinelli",
+        "overview": "The life and career of Italian opera singer Farinelli, considered one of the greatest castrato singers of all time.",
+        "popularity": 2.4306,
+        "poster_path": "/i5h0ZjYobco5HRPaAU6QTlrMYw0.jpg",
+        "release_date": "1994-12-01",
+        "softcore": false,
+        "title": "Farinelli",
+        "video": false,
+        "vote_average": 6.548,
+        "vote_count": 199
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:18.341957+00:00",
+  "source": "TMDb"
+}

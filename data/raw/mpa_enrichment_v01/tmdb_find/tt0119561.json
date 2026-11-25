@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119561?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xhJWiIsNh7oGE8iw0z6WgEAZJIY.jpg",
+        "genre_ids": [
+          99,
+          36,
+          10752
+        ],
+        "id": 113290,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Long Way Home",
+        "overview": "The story of the post World War II Jewish refugee situation from liberation to the establishment of the modern state of Israel.",
+        "popularity": 1.4571,
+        "poster_path": "/inb3aRpo10mOpGxBzwE0v1OF53c.jpg",
+        "release_date": "1997-09-19",
+        "softcore": false,
+        "title": "The Long Way Home",
+        "video": false,
+        "vote_average": 7.071,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:53.702991+00:00",
+  "source": "TMDb"
+}

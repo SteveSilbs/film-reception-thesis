@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1728239?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l2j2o5pD10i7sU5ZuQkjvhYa4Cb.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 68029,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "डबल धमाल",
+        "overview": "Four slackers decide to avenge their humiliation at the hands of a con-man.",
+        "popularity": 1.4216,
+        "poster_path": "/ysGYrjeAdIXZULLVdGzwliqGHyU.jpg",
+        "release_date": "2011-06-24",
+        "softcore": false,
+        "title": "Double Dhamaal",
+        "video": false,
+        "vote_average": 4.655,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:23.376242+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113199?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9vzENEEun6X2do2qWbNkPOSRaKL.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          14
+        ],
+        "id": 47867,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gordy",
+        "overview": "A talking pig named Gordy becomes involved in a quest to save his family from the slaughterhouse.",
+        "popularity": 1.1225,
+        "poster_path": "/4sLmghaiAIYXh320qCvZWY4avVT.jpg",
+        "release_date": "1995-05-12",
+        "softcore": false,
+        "title": "Gordy",
+        "video": false,
+        "vote_average": 5.368,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:46.925043+00:00",
+  "source": "TMDb"
+}

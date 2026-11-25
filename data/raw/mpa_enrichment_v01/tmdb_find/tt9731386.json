@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9731386?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xlZM7eymDabtzi3SMW3QGpLKDXx.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 846956,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rogue Agent",
+        "overview": "Conman Robert Freegard poses as an undercover MI5 agent and kidnaps countless victims amidst a high-stakes manhunt, until the woman who fell for him brings him to justice.",
+        "popularity": 7.0565,
+        "poster_path": "/4tOaGR6mzUAEQzIgWCeVoneRIkp.jpg",
+        "release_date": "2022-08-12",
+        "softcore": false,
+        "title": "Rogue Agent",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 284
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:53.493445+00:00",
+  "source": "TMDb"
+}

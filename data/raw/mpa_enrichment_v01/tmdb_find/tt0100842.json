@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100842?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sKE6dfuO56T0xq88xuiHahuDDNA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 38545,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Unbelievable Truth",
+        "overview": "After serving time for murder, Josh Hutton returns to his home town where he meets Audry Hugo. No one can remember exactly what Josh did...",
+        "popularity": 1.5561,
+        "poster_path": "/36Gqgyh1nOguvnIH8RBfhj7EpjH.jpg",
+        "release_date": "1990-07-20",
+        "softcore": false,
+        "title": "The Unbelievable Truth",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 132
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:26.938250+00:00",
+  "source": "TMDb"
+}

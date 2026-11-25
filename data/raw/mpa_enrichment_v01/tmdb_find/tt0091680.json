@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091680?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iqVTYYKbmfKJLtOnR77dTWG0WkH.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          10751
+        ],
+        "id": 18282,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "One Crazy Summer",
+        "overview": "An aspiring teenage cartoonist and his friends come to the aid of a singer trying to save her family property from developers.",
+        "popularity": 2.3745,
+        "poster_path": "/hwrMVPwGFB3fouqD5PhhmbafB7G.jpg",
+        "release_date": "1986-08-08",
+        "softcore": false,
+        "title": "One Crazy Summer",
+        "video": false,
+        "vote_average": 6.023,
+        "vote_count": 221
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:37.068908+00:00",
+  "source": "TMDb"
+}

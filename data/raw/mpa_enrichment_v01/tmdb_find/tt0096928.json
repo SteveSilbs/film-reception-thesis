@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096928?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aMASmAmkn7NT0nEq8PBZEgwBfGN.jpg",
+        "genre_ids": [
+          12,
+          35,
+          878
+        ],
+        "id": 1648,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bill & Ted's Excellent Adventure",
+        "overview": "Two rock-'n-rolling teens, on the verge of failing their class, set out on a quest to make the ultimate school history report after being presented with a time machine.",
+        "popularity": 5.9142,
+        "poster_path": "/tV25lGWGWGEqUe3U0xjQTBgilSx.jpg",
+        "release_date": "1989-02-17",
+        "softcore": false,
+        "title": "Bill & Ted's Excellent Adventure",
+        "video": false,
+        "vote_average": 6.85,
+        "vote_count": 2184
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:12.547349+00:00",
+  "source": "TMDb"
+}

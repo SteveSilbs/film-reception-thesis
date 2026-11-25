@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14921570?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pVgjxcKmplPkzNqsQMIMv1b8VMB.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 844547,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Taurus",
+        "overview": "A rising but troubled musician searches for the inspiration to record one last song, pushing himself deep into the void.",
+        "popularity": 2.5108,
+        "poster_path": "/bWH1s160oYX1vybg3zPnL4ygMpw.jpg",
+        "release_date": "2022-11-18",
+        "softcore": false,
+        "title": "Taurus",
+        "video": false,
+        "vote_average": 5.897,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:28.066005+00:00",
+  "source": "TMDb"
+}

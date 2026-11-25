@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14726510?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3PIF0u6ulHX9Se0DED4TCGXG4U2.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 834742,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "First Love",
+        "overview": "A young man’s difficult entry into adulthood, who experiences the highs and lows of his first love, while dealing with the familial fallout spurred by the financial crisis of 2008.",
+        "popularity": 4.191,
+        "poster_path": "/hqwSUWQcnd1cxpc6Gdx1X3t5v2O.jpg",
+        "release_date": "2022-06-17",
+        "softcore": false,
+        "title": "First Love",
+        "video": false,
+        "vote_average": 5.703,
+        "vote_count": 148
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:11.169869+00:00",
+  "source": "TMDb"
+}

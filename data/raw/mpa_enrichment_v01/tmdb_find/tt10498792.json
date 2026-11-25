@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10498792?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/78tiriBN6MDSsodtUfsiHIqpw2h.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 810024,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Too Late",
+        "overview": "A lonely assistant finally finds love and must escape her monster of a boss before she and her new love become his next meal.",
+        "popularity": 1.6775,
+        "poster_path": "/xhI2CoCkWMZ08eN3Mwcryw80OfD.jpg",
+        "release_date": "2021-04-08",
+        "softcore": false,
+        "title": "Too Late",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:20.541800+00:00",
+  "source": "TMDb"
+}

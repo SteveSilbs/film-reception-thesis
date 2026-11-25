@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0448978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10749
+        ],
+        "id": 190162,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "39 Pounds of Love",
+        "overview": "This is the story of Ami, a man who while unable to move any part of his body, still manages to move each and every one of us, as he teaches us a part of life's intimate dance.",
+        "popularity": 0.6245,
+        "poster_path": "/ahFdGt4X58Tb4fLLCzgjftQNOcd.jpg",
+        "release_date": "2005-12-02",
+        "softcore": false,
+        "title": "39 Pounds of Love",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:22.245093+00:00",
+  "source": "TMDb"
+}

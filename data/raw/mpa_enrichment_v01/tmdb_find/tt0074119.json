@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074119?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aAMn59bq6DZQtWoYqsIOUkVWSgc.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 891,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All the President's Men",
+        "overview": "During the 1972 elections, two reporters' investigation sheds light on the controversial Watergate scandal that compels President Nixon to resign from his post.",
+        "popularity": 4.8081,
+        "poster_path": "/pCe6lfLxt1B58zPD4lgQrlnDS2j.jpg",
+        "release_date": "1976-04-09",
+        "softcore": false,
+        "title": "All the President's Men",
+        "video": false,
+        "vote_average": 7.659,
+        "vote_count": 2151
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:47.142619+00:00",
+  "source": "TMDb"
+}

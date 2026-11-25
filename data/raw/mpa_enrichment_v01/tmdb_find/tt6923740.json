@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6923740?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kPzC20dkACCCpPylHRnRiuGWrvD.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 489327,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stella's Last Weekend",
+        "overview": "Brothers Jack and Oliver reunite to put their beloved dog to sleep. While their zany mother plans a party to celebrate Stella's life, things go awry when the brothers discover they love the same girl.",
+        "popularity": 2.7355,
+        "poster_path": "/oThCZGhYmtw3PR83h7nFUKlOEbq.jpg",
+        "release_date": "2018-10-12",
+        "softcore": false,
+        "title": "Stella's Last Weekend",
+        "video": false,
+        "vote_average": 6.403,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:39.643395+00:00",
+  "source": "TMDb"
+}

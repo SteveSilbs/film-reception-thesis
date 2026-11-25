@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085382?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8MHv31RHBbyvBiC4AjJx6opebTm.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 10489,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cujo",
+        "overview": "A friendly St. Bernard named \"Cujo\" contracts rabies and conducts a reign of terror on a small American town.",
+        "popularity": 5.0784,
+        "poster_path": "/uNBt2YxrQdyOjnm2rDQ5QiCmQ0K.jpg",
+        "release_date": "1983-08-10",
+        "softcore": false,
+        "title": "Cujo",
+        "video": false,
+        "vote_average": 6.179,
+        "vote_count": 1165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:58.360782+00:00",
+  "source": "TMDb"
+}

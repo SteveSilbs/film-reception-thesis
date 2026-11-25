@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4000670?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/46knzmOFFEC62Dy98OnBeFActy4.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 413782,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mifune: The Last Samurai",
+        "overview": "An account of the life and work of legendary Japanese actor Toshirō Mifune (1920-97), the most prominent actor of the Golden Age of Japanese cinema.",
+        "popularity": 3.2584,
+        "poster_path": "/nklWhTBnbFw0NutlupxNbDB9TZZ.jpg",
+        "release_date": "2016-12-02",
+        "softcore": false,
+        "title": "Mifune: The Last Samurai",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 53
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:24.384937+00:00",
+  "source": "TMDb"
+}

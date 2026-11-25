@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088763?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+        "genre_ids": [
+          12,
+          35,
+          878
+        ],
+        "id": 105,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Back to the Future",
+        "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
+        "popularity": 33.3206,
+        "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+        "release_date": "1985-07-03",
+        "softcore": false,
+        "title": "Back to the Future",
+        "video": false,
+        "vote_average": 8.329,
+        "vote_count": 22378
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:09.251954+00:00",
+  "source": "TMDb"
+}

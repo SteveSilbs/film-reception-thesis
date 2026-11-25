@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0290661?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ezGvEmwW3HUFXBwBVBHaG9sIk1L.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 9025,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Hundstage",
+        "overview": "Vignettes of the lives of several residents of a Vienna suburb during a heat wave.",
+        "popularity": 2.0996,
+        "poster_path": "/s0W8wsed1RaUr3A69dy3pCJ3zkI.jpg",
+        "release_date": "2001-09-03",
+        "softcore": false,
+        "title": "Dog Days",
+        "video": false,
+        "vote_average": 6.575,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:57.860250+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1883367?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b2AfxdTbNifN9cAH8KVqH51Y4VS.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 94365,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Human Centipede 3 (Final Sequence)",
+        "overview": "Taking inspiration from The Human Centipede films, the warden of a notorious and troubled prison looks to create a 500-person human centipede as a solution to his problems.",
+        "popularity": 7.887,
+        "poster_path": "/xUk5AGcGvybPBvvMqrDPbAFAknD.jpg",
+        "release_date": "2015-05-22",
+        "softcore": false,
+        "title": "The Human Centipede 3 (Final Sequence)",
+        "video": false,
+        "vote_average": 3.731,
+        "vote_count": 885
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:55.126563+00:00",
+  "source": "TMDb"
+}

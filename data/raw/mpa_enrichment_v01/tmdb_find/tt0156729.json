@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0156729?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/violLWJwy4I1LPRWssUmu5UVTQK.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 16129,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Last Night",
+        "overview": "Various citizens of Toronto anxiously await the end of the world, which is occurring at the stroke of midnight on New Year's Day.",
+        "popularity": 1.4246,
+        "poster_path": "/hlPBctls7n03GOj3qDjFWWzCiFt.jpg",
+        "release_date": "1998-10-23",
+        "softcore": false,
+        "title": "Last Night",
+        "video": false,
+        "vote_average": 6.666,
+        "vote_count": 172
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:04.738710+00:00",
+  "source": "TMDb"
+}

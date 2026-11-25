@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7913172?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/83QRU9A8n5rHwS4L9xS9ni9y6sE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 499255,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "풀잎들",
+        "overview": "Ahreum sits in a small café, typing on her laptop. Around her, customers enact various dramas from their lives. Is she writing what she hears or is she hearing what's been written?",
+        "popularity": 1.4816,
+        "poster_path": "/22fPEFs3fdJnJuMDBinHaOwnRFx.jpg",
+        "release_date": "2018-10-25",
+        "softcore": false,
+        "title": "Grass",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:17.641133+00:00",
+  "source": "TMDb"
+}

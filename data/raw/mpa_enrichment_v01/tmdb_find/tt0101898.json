@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101898?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ab96F3BQ5V4wf7JPdaIzTJnudhu.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 21828,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flirting",
+        "overview": "Two freethinking teenagers - a boy and a girl - confront with authoritarian teachers in their boarding schools. The other students treat this differently.",
+        "popularity": 1.6564,
+        "poster_path": "/a4WVST3uUSzxwKR5wlsiREVj50d.jpg",
+        "release_date": "1991-03-20",
+        "softcore": false,
+        "title": "Flirting",
+        "video": false,
+        "vote_average": 6.721,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:01.311353+00:00",
+  "source": "TMDb"
+}

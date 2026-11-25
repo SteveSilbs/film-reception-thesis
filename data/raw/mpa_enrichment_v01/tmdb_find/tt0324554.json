@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0324554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ogBcoLNyfwvgfWtEmNhjL8kBZN2.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10749,
+          53
+        ],
+        "id": 11208,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wicker Park",
+        "overview": "Matthew, a young advertising executive in Chicago, puts his life and a business trip to China on hold when he thinks he sees Lisa, the love of his life who left him without a word two years earlier, walking out of a restaurant one day.",
+        "popularity": 5.2179,
+        "poster_path": "/gRKEluSpV1wBrZVTvLLaCSkzqcf.jpg",
+        "release_date": "2004-09-03",
+        "softcore": false,
+        "title": "Wicker Park",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 764
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:18.378738+00:00",
+  "source": "TMDb"
+}

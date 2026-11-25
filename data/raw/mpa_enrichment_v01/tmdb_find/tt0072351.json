@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072351?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xX0b98ePpgZaD3AtzFlsuZcT1OW.jpg",
+        "genre_ids": [
+          35,
+          80,
+          28
+        ],
+        "id": 29464,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uptown Saturday Night",
+        "overview": "Two blue-collar buddies search the underworld for a winning lottery ticket lost in a nightclub holdup.",
+        "popularity": 1.4075,
+        "poster_path": "/qVLO2SoUa33Yvy5yme2cEuQIO4o.jpg",
+        "release_date": "1974-07-26",
+        "softcore": false,
+        "title": "Uptown Saturday Night",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:53.141886+00:00",
+  "source": "TMDb"
+}

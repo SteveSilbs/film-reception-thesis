@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068284?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yd2v918VZTg0sDmONrIGb3yQtwG.jpg",
+        "genre_ids": [
+          27,
+          14
+        ],
+        "id": 30566,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blacula",
+        "overview": "An 18th century African prince is turned into a vampire while visiting Transylvania. Two centuries later, he rises from his coffin attacking various residents of Los Angeles and meets Tina, a woman who he believes is the reincarnation of his deceased wife.",
+        "popularity": 2.3855,
+        "poster_path": "/yLqtFeZfRPoUUzzro3ogCdobB6q.jpg",
+        "release_date": "1972-08-25",
+        "softcore": false,
+        "title": "Blacula",
+        "video": false,
+        "vote_average": 5.495,
+        "vote_count": 182
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:24.289598+00:00",
+  "source": "TMDb"
+}

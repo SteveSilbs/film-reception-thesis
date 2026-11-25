@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0125454?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gG8U4kRbDDQ28I0UJnsCBZ0imUv.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10751,
+          12
+        ],
+        "id": 36568,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Paulie",
+        "overview": "Paulie, a talking parrot, recounts his travels looking for his original owner to a Russian janitor who helps him to the end of his journey.",
+        "popularity": 3.5876,
+        "poster_path": "/aiW8TWjIuFveTcA5BCU7KMjPaaW.jpg",
+        "release_date": "1998-04-17",
+        "softcore": false,
+        "title": "Paulie",
+        "video": false,
+        "vote_average": 7.004,
+        "vote_count": 554
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:45.866743+00:00",
+  "source": "TMDb"
+}

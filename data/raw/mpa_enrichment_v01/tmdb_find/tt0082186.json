@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082186?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rX42FtLbTQC0936u12pYNeuRGyF.jpg",
+        "genre_ids": [
+          12,
+          14,
+          28
+        ],
+        "id": 10323,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Clash of the Titans",
+        "overview": "To win the right to marry his love, the beautiful princess Andromeda, and fulfil his destiny, half-God-half-mortal Perseus must complete various tasks including taming Pegasus, capturing Medusa's head and battling the feared Kraken.",
+        "popularity": 6.8773,
+        "poster_path": "/5JCLODNLJH6alc3KmyoiC21Nlob.jpg",
+        "release_date": "1981-06-12",
+        "softcore": false,
+        "title": "Clash of the Titans",
+        "video": false,
+        "vote_average": 6.931,
+        "vote_count": 886
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:51.680926+00:00",
+  "source": "TMDb"
+}

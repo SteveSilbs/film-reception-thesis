@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10738906?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vSoLGg1bFIDIxugOODU4VHQcZrg.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 795615,
+        "media_type": "movie",
+        "original_language": "cy",
+        "original_title": "Gwleđđ",
+        "overview": "A wealthy family hosts a sumptuous dinner, only for a mysterious young server to chillingly unravel their lives with terrifying consequences they could never see coming.",
+        "popularity": 1.1892,
+        "poster_path": "/z7qDuUII2IgJ1I7HgElWn44d3JA.jpg",
+        "release_date": "2021-11-19",
+        "softcore": false,
+        "title": "The Feast",
+        "video": false,
+        "vote_average": 5.597,
+        "vote_count": 93
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:43.689857+00:00",
+  "source": "TMDb"
+}

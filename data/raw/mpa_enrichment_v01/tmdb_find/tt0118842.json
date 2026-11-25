@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118842?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9dsOweKYJ6XAJteBIKEGOI0T2bf.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 2255,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chasing Amy",
+        "overview": "Holden and Banky are comic book artists. Everything is going good for them until they meet Alyssa, also a comic book artist. Holden falls for her, but his hopes are crushed when he finds out she's a lesbian.",
+        "popularity": 4.5911,
+        "poster_path": "/tqydORBcNlQxy3ijgSpPurgDHM2.jpg",
+        "release_date": "1997-04-04",
+        "softcore": false,
+        "title": "Chasing Amy",
+        "video": false,
+        "vote_average": 6.748,
+        "vote_count": 1600
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:42.146739+00:00",
+  "source": "TMDb"
+}

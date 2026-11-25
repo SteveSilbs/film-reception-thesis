@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076191?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/devWASeoLDUKuhWvCb5v18VFwOh.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 40231,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Incredible Melting Man",
+        "overview": "An astronaut exposed to cosmic rays outside of Saturn's rings returns to Earth and begins to melt away. Escaping from the hospital, he wanders around the backwoods looking for human flesh to eat.",
+        "popularity": 2.0302,
+        "poster_path": "/cMsdALx0PfSWRQu6we0p6qbtLz.jpg",
+        "release_date": "1977-11-10",
+        "softcore": false,
+        "title": "The Incredible Melting Man",
+        "video": false,
+        "vote_average": 4.589,
+        "vote_count": 95
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:53.703370+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6213284?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m9kePbuGNYASSNjzqPQjrP6J7b1.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 449757,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Am Not a Witch",
+        "overview": "Convicted of witchcraft, 8-year-old Shula is brought to live in a penal colony where witches do hard labour in service of the government.",
+        "popularity": 2.2166,
+        "poster_path": "/tWkbuUHugbckItwcyCf8uq1utOJ.jpg",
+        "release_date": "2017-10-20",
+        "softcore": false,
+        "title": "I Am Not a Witch",
+        "video": false,
+        "vote_average": 6.689,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:06.814581+00:00",
+  "source": "TMDb"
+}

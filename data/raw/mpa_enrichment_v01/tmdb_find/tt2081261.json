@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2081261?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 138294,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "High Ground",
+        "overview": "Eleven veterans returning from Iraq and Afghanistan join an expedition to climb the 20,000 foot Himalayan giant Mount Lobuche. With blind adventurer Erik Weihenmayer and a team of Everest summiters as their guides, they set out on an emotional and gripping climb to reach the top in an attempt to heal the emotional and physical wounds of the longest war in U.S. history.",
+        "popularity": 1.7913,
+        "poster_path": null,
+        "release_date": "2012-11-02",
+        "softcore": false,
+        "title": "High Ground",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:31.384308+00:00",
+  "source": "TMDb"
+}

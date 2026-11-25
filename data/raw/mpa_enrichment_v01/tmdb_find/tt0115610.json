@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115610?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Qr1sU7l1BU7qVnu8iTu3iND89U.jpg",
+        "genre_ids": [
+          27,
+          14
+        ],
+        "id": 49763,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bad Moon",
+        "overview": "During an expedition in Nepal, a photo-journalist becomes infected by a werewolf. Returning to the U.S., he holes up in an isolated location in the woods, but when he invites his sister and nephew for a visit, their dog, Thor, knows something is amiss.",
+        "popularity": 3.1169,
+        "poster_path": "/1RobAQaPIYV2PBmkb4XISbsQZPe.jpg",
+        "release_date": "1996-11-01",
+        "softcore": false,
+        "title": "Bad Moon",
+        "video": false,
+        "vote_average": 6.718,
+        "vote_count": 303
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:20.430050+00:00",
+  "source": "TMDb"
+}

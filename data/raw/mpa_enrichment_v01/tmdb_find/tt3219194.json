@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3219194?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fBxFzgRR5WEc9V8ToqPxWhswyXR.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          80
+        ],
+        "id": 324150,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncle John",
+        "overview": "In this tale of small town intrigue, an urbanite returns to his quiet hometown on an impromptu trip as his Uncle, widely respected in town, struggles to evade suspicion of a murder.",
+        "popularity": 1.8697,
+        "poster_path": "/bwSk0mr86hDSb72arBbSooaN65h.jpg",
+        "release_date": "2015-03-16",
+        "softcore": false,
+        "title": "Uncle John",
+        "video": false,
+        "vote_average": 5.794,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:58.250835+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078073?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aST9UfzhV4LQ4lHCNj1OCB4it0a.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          36
+        ],
+        "id": 75733,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Perceval le Gallois",
+        "overview": "The film chronicles Perceval's knighthood, maturation and eventual peerage amongst the Knights of the Round Table, and also contains brief episodes from the story of Gawain and the crucifixion of Christ.",
+        "popularity": 1.2636,
+        "poster_path": "/hvywz6133UMPfKRVcMWav151Ci5.jpg",
+        "release_date": "1978-10-08",
+        "softcore": false,
+        "title": "Perceval",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:59.547451+00:00",
+  "source": "TMDb"
+}

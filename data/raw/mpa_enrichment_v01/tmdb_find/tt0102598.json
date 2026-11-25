@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102598?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dt4Hj4TMHAIz8DRJs7x36giLY8o.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 2611,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Only the Lonely",
+        "overview": "Danny Muldoon, a Chicago policeman, still lives with his overbearing mother Rose. He meets and falls in love with Theresa Luna, whose father owns the local funeral parlour. Naturally, his mother objects to the relationship, and Danny and Theresa must either overcome her objections or give up the romance.",
+        "popularity": 2.8234,
+        "poster_path": "/rfHLYKddffTEfPbnXNrp8Oc4Owj.jpg",
+        "release_date": "1991-05-24",
+        "softcore": false,
+        "title": "Only the Lonely",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 203
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:33.337473+00:00",
+  "source": "TMDb"
+}

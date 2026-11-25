@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4174526?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/clSZOboesVlSMaLOd6xwdRA5nLy.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749,
+          18
+        ],
+        "id": 312770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ana Maria in Novela Land",
+        "overview": "Ana Maria is having a bad day until she magically switches places with the main character of her favorite telenovela. As she struggles to escape from Novela Land, Ana Maria finally understands why her real life was such a mess.",
+        "popularity": 2.1639,
+        "poster_path": "/4GvBAsv0ZneN162YxVJnTqlQZts.jpg",
+        "release_date": "2015-02-27",
+        "softcore": false,
+        "title": "Ana Maria in Novela Land",
+        "video": false,
+        "vote_average": 5.091,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:12.717352+00:00",
+  "source": "TMDb"
+}

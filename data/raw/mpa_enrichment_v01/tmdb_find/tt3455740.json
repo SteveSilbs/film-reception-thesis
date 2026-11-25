@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3455740?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u5NIwBWWO1qJkqjozt70TaS1O0T.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 277847,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Set Fire to the Stars",
+        "overview": "An aspiring poet in 1950s New York has his ordered world shaken when he embarks on a week-long retreat to save his hell raising hero, Dylan Thomas.",
+        "popularity": 2.3099,
+        "poster_path": "/g4fKHifPZHUydrrySxhtyOvhy5L.jpg",
+        "release_date": "2014-11-07",
+        "softcore": false,
+        "title": "Set Fire to the Stars",
+        "video": false,
+        "vote_average": 5.606,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:57.235025+00:00",
+  "source": "TMDb"
+}

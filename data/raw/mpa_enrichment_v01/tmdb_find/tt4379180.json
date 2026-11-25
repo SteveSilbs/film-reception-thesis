@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4379180?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w84SPnxlP3ikEhcWnSLAH8j5qad.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53,
+          9648
+        ],
+        "id": 344120,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Enragés",
+        "overview": "After a bank job goes badly wrong, three desperate criminals take a young woman and a father and child hostage - it's the beginning of a frantic and violent road trip that not all of them will survive.",
+        "popularity": 3.1174,
+        "poster_path": "/b1fyTGVZtk07UBA1jixAELNmAAF.jpg",
+        "release_date": "2015-09-30",
+        "softcore": false,
+        "title": "Rabid Dogs",
+        "video": false,
+        "vote_average": 5.513,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:09.755043+00:00",
+  "source": "TMDb"
+}

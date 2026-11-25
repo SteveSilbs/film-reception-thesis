@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6209282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fNefgkrnYuXkKVq2bCYnZLBbHS0.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 446173,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ex Libris: The New York Public Library",
+        "overview": "A documentary about how a dominant cultural and demographic institution both sustains their traditional activities and adapts to the digital revolution.",
+        "popularity": 1.6755,
+        "poster_path": "/5UAtolZFuOFYqUpHcDYamsVKWvb.jpg",
+        "release_date": "2017-09-13",
+        "softcore": false,
+        "title": "Ex Libris: The New York Public Library",
+        "video": false,
+        "vote_average": 6.434,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:02.719559+00:00",
+  "source": "TMDb"
+}

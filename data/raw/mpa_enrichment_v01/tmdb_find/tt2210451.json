@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2210451?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mxwmklsZeaA1vTLeyAN7zhnXXxM.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 337407,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Backgammon",
+        "overview": "When Lucian and Miranda are left alone in an isolated mansion for the weekend, their mutual attraction grows, as does their unease about the whereabouts of Miranda's ex-boyfriend who may be hiding somewhere in the house.",
+        "popularity": 1.0793,
+        "poster_path": "/4ldvFx7EajRwyaZIq3hzdxV5lZv.jpg",
+        "release_date": "2016-03-11",
+        "softcore": false,
+        "title": "Backgammon",
+        "video": false,
+        "vote_average": 4.205,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:00.268172+00:00",
+  "source": "TMDb"
+}

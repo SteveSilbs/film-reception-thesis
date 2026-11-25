@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0129884?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kJQFvR2Gww0KB34Tt8w0KYA4fwG.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 62994,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dog Park",
+        "overview": "A young man, whose girlfriend has just left him and taken their dog, falls for another woman who is also on the rebound, but who prefers the company of her dog to the company of men.",
+        "popularity": 1.3455,
+        "poster_path": "/9B5ZKG8Ht1xacz61x3sRovY6glG.jpg",
+        "release_date": "1998-09-14",
+        "softcore": false,
+        "title": "Dog Park",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:08.286609+00:00",
+  "source": "TMDb"
+}

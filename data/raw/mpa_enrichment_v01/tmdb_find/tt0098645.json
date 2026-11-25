@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098645?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pR2UeB0QXN1n8Rs68ryMHDgEibq.jpg",
+        "genre_ids": [
+          35,
+          80,
+          9648
+        ],
+        "id": 11718,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Who's Harry Crumb?",
+        "overview": "Harry Crumb is a bumbling and inept private investigator who is hired to solve the kidnapping of a young heiress which he's not expected to solve because his employer is the mastermind behind the kidnapping.",
+        "popularity": 2.5575,
+        "poster_path": "/6iUoyyaMklULVoGJDyHcN4nGgSX.jpg",
+        "release_date": "1989-02-03",
+        "softcore": false,
+        "title": "Who's Harry Crumb?",
+        "video": false,
+        "vote_average": 5.966,
+        "vote_count": 368
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:58.272677+00:00",
+  "source": "TMDb"
+}

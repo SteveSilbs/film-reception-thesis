@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15908746?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l9bK2zQAEER1wTkjsC088iNz17e.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 920419,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tiny Cinema",
+        "overview": "A mysterious stranger tells the twisted tale of seemingly unconnected strangers caught in a series of otherworldly events whose lives will change in incredible ways forever.",
+        "popularity": 1.2316,
+        "poster_path": "/haymRE8d8rCNolngLVMsJoY8Ymo.jpg",
+        "release_date": "2022-09-02",
+        "softcore": false,
+        "title": "Tiny Cinema",
+        "video": false,
+        "vote_average": 5.194,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:06.796874+00:00",
+  "source": "TMDb"
+}

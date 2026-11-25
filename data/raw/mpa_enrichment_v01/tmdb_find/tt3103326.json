@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3103326?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xFYRrjtY9blM9dlE1F8ibD6wVnx.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 213684,
+        "media_type": "movie",
+        "original_language": "ne",
+        "original_title": "Manakamana",
+        "overview": "A documentary about a group of pilgrims who travel to Nepal to worship at the legendary Manakamana temple.",
+        "popularity": 1.2715,
+        "poster_path": "/eezu2KWzjSyh6tcK0hN6JYjPaEU.jpg",
+        "release_date": "2013-09-28",
+        "softcore": false,
+        "title": "Manakamana",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:23.539072+00:00",
+  "source": "TMDb"
+}

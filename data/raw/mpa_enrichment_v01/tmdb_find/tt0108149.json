@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108149?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e9L5dpi41k3YkbavwgOGXnQGCe1.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          35
+        ],
+        "id": 23210,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Six Degrees of Separation",
+        "overview": "The story of a young, gay, black, con artist who, posing as the son of Sidney Poitier, cunningly maneuvers his way into the lives of a white, upper-class New York family.",
+        "popularity": 3.2771,
+        "poster_path": "/bROsFCnsHr0e09M7VA0aCcNF432.jpg",
+        "release_date": "1993-12-08",
+        "softcore": false,
+        "title": "Six Degrees of Separation",
+        "video": false,
+        "vote_average": 6.383,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:17.350040+00:00",
+  "source": "TMDb"
+}

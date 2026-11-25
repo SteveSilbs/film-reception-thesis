@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093175?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/piDfTEdgPABqE9JC0LsuMvcVqtK.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749
+        ],
+        "id": 35151,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hello Again",
+        "overview": "A suburban housewife chokes to death and is brought back to life by a spell cast by her wacky sister.",
+        "popularity": 4.1417,
+        "poster_path": "/mbNJ7Qe33XtN2aenO0ildCOpG0y.jpg",
+        "release_date": "1987-11-06",
+        "softcore": false,
+        "title": "Hello Again",
+        "video": false,
+        "vote_average": 5.748,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:48.080524+00:00",
+  "source": "TMDb"
+}

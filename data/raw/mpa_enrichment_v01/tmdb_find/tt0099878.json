@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099878?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lQdlgYjRoiZPQElWhuIkwCnAxS7.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          878
+        ],
+        "id": 17009,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jetsons: The Movie",
+        "overview": "George Jetson is forced to uproot his family when Mr. Spacely promotes him to take charge of a new factory on a distant planet.",
+        "popularity": 3.428,
+        "poster_path": "/u7MciwvfyYrvZEua22wz48Puu7O.jpg",
+        "release_date": "1990-06-06",
+        "softcore": false,
+        "title": "Jetsons: The Movie",
+        "video": false,
+        "vote_average": 6.135,
+        "vote_count": 223
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:44.969412+00:00",
+  "source": "TMDb"
+}

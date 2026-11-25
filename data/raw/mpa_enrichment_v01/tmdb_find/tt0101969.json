@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101969?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/akWPz9TFPWylcDPknaT9KJZnKSd.jpg",
+        "genre_ids": [
+          18,
+          80,
+          35
+        ],
+        "id": 13697,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Grand Canyon",
+        "overview": "Grand Canyon revolved around six residents from different backgrounds whose lives intertwine in modern-day Los Angeles. At the center of the film is the unlikely friendship of two men from different races and classes brought together when one finds himself in jeopardy in the other's rough neighborhood.",
+        "popularity": 1.6535,
+        "poster_path": "/gpqLukoUXAXkyMZ0jPSuAbWf5Nx.jpg",
+        "release_date": "1991-12-25",
+        "softcore": false,
+        "title": "Grand Canyon",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 216
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:04.473590+00:00",
+  "source": "TMDb"
+}

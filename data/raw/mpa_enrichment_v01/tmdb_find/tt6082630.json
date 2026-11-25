@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6082630?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z3DtJKwGNZmSbJ6RTC0HpKzipqR.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          99
+        ],
+        "id": 442943,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bobbi Jene",
+        "overview": "A love story, portraying the dilemmas and inevitable consequences of ambition. It is a film about a woman's fight for independence, a woman trying to succeed with her own art in the extremely competitive world of dance.",
+        "popularity": 2.1234,
+        "poster_path": "/6MhC0M5ijVkEgtuvLEanihLEs2j.jpg",
+        "release_date": "2017-09-22",
+        "softcore": false,
+        "title": "Bobbi Jene",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:29.338378+00:00",
+  "source": "TMDb"
+}

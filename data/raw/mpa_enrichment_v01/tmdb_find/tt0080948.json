@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080948?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mpfeUI1AZaS3BU67S0wG8V2RheK.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 15310,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Jazz Singer",
+        "overview": "A young Jewish man is torn between tradition and individuality when his old-fashioned family objects to his career as a jazz singer.",
+        "popularity": 1.7646,
+        "poster_path": "/mljSKNWC5yYoIsERfDHDiJcEZYW.jpg",
+        "release_date": "1980-12-17",
+        "softcore": false,
+        "title": "The Jazz Singer",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:05.191036+00:00",
+  "source": "TMDb"
+}

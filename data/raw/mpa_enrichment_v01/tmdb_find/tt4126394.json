@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4126394?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/me6X0Wd4ioaNHdaNjllyZA9OkbH.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 352372,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Darling",
+        "overview": "A young woman slowly goes crazy after taking a job as the caretaker for an ancient New York home.",
+        "popularity": 1.1007,
+        "poster_path": "/rwG616V3jPAZBBxZSqF7cjlyf9t.jpg",
+        "release_date": "2015-09-24",
+        "softcore": false,
+        "title": "Darling",
+        "video": false,
+        "vote_average": 5.429,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:01.454187+00:00",
+  "source": "TMDb"
+}

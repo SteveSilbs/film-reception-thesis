@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119899?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8LEZ1KqLRcktagPnSr6wC5FzuQr.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751
+        ],
+        "id": 12630,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pippi Longstocking",
+        "overview": "Pippi Longstocking is an extraordinary little girl who lives alone in her house, while her father sails the seven seas. Pippi's irrepressibly fun nature makes her easy to befriend, as neighbors Tommy and Annika find, but can also earn ire, especially from social worker Mrs. Prysselius.",
+        "popularity": 3.2005,
+        "poster_path": "/nndjAapR3epDSxuNSpgRdfP7L6v.jpg",
+        "release_date": "1997-08-22",
+        "softcore": false,
+        "title": "Pippi Longstocking",
+        "video": false,
+        "vote_average": 5.837,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:25.054353+00:00",
+  "source": "TMDb"
+}

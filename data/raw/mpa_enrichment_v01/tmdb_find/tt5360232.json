@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5360232?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aueVSr5ozBEJsXSjCHx6NzAmqel.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 515402,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cat and the Moon",
+        "overview": "Nick comes to New York to temporarily live with a jazz musician friend of his late father's named Cal while his mom is in rehab. During his time in the city, he befriends a group of kids who show him what New York has to offer.",
+        "popularity": 1.9009,
+        "poster_path": "/toRg2UXOTjKp1YP8LdceknLNQKx.jpg",
+        "release_date": "2019-10-25",
+        "softcore": false,
+        "title": "The Cat and the Moon",
+        "video": false,
+        "vote_average": 4.471,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:19.434422+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104412?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2sZ3SYWN4ApotMkDyG79Y5YkAhP.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10699,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hero",
+        "overview": "Bernie Laplante is having a rough time. He's divorced, his ex-wife hates him and has custody of their son, the cops are setting a trap for him, then to top it all, he loses a shoe whilst rescuing passengers of a crashed jet. Being a thief who is down on his luck, Bernie takes advantage of the crash, but then someone else claims credit for the rescue.",
+        "popularity": 5.0337,
+        "poster_path": "/wD7D0B9U9ooanxyhtgLKaqM7www.jpg",
+        "release_date": "1992-10-02",
+        "softcore": false,
+        "title": "Hero",
+        "video": false,
+        "vote_average": 6.301,
+        "vote_count": 544
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:43.202949+00:00",
+  "source": "TMDb"
+}

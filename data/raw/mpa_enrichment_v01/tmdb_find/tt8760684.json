@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8760684?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/el4j0LHk56uH6ErE5FZu2x5UJx8.jpg",
+        "genre_ids": [
+          99,
+          36,
+          18
+        ],
+        "id": 549559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Apollo 11",
+        "overview": "A look at the Apollo 11 mission to land on the moon led by commander Neil Armstrong and pilot Buzz Aldrin.",
+        "popularity": 2.8623,
+        "poster_path": "/woLMRroHyoTGoXyxdEeBJEYBFtu.jpg",
+        "release_date": "2019-03-01",
+        "softcore": false,
+        "title": "Apollo 11",
+        "video": false,
+        "vote_average": 7.862,
+        "vote_count": 730
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:30.793713+00:00",
+  "source": "TMDb"
+}

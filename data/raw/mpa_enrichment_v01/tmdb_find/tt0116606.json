@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116606?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9OM746UZPI8PJxafovfNgR7IlVK.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 10324,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "If Lucy Fell",
+        "overview": "Joe and Lucy are roommates and best friends. Lucy, whose love life is embarrassingly dull, convinces Joe, who is infatuated with a neighbor he's never met, that if they don't have stable romances within a month, they must jump off the Brooklyn Bridge.",
+        "popularity": 2.2452,
+        "poster_path": "/l3Bwmjdon6JBDzJUA3ZSdMZZ7lI.jpg",
+        "release_date": "1996-03-08",
+        "softcore": false,
+        "title": "If Lucy Fell",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:30.561586+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v7AeBq31MyRS9S8ixZ9kkpt9k78.jpg",
+        "genre_ids": [
+          14,
+          16,
+          35,
+          10402
+        ],
+        "id": 22561,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Allegro non troppo",
+        "overview": "An enterprising producer believes he has hit upon a winning concept: a program of original animated shorts set to classical music. Undeterred by warnings that this has already been done by an American named 'Prisney,' he rallies an orchestra of geriatric women, a bullish conductor, and an animator that he keeps locked in the dungeon. What could go wrong?",
+        "popularity": 1.5776,
+        "poster_path": "/xRAnD7yd6Qx8NYXfoW5GN6K5jiC.jpg",
+        "release_date": "1976-03-12",
+        "softcore": false,
+        "title": "Allegro non troppo",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:47.961729+00:00",
+  "source": "TMDb"
+}

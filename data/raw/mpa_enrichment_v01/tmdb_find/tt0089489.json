@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089489?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8SnnGg0cqfa3bmorOERNrXvZ8Mn.jpg",
+        "genre_ids": [
+          27,
+          878,
+          28,
+          9648
+        ],
+        "id": 11954,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lifeforce",
+        "overview": "A race of space vampires arrives in London and infects the populace, commencing an apocalyptic descent into chaos.",
+        "popularity": 6.0782,
+        "poster_path": "/AeLmyhJNQd2BMFGER36ctAeDhIp.jpg",
+        "release_date": "1985-06-21",
+        "softcore": false,
+        "title": "Lifeforce",
+        "video": false,
+        "vote_average": 6.201,
+        "vote_count": 766
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:43.690629+00:00",
+  "source": "TMDb"
+}

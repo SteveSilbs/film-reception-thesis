@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7972668?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ttrzM4b47fX5TfzJlU9wxdoyJUE.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 850990,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Citizen Ashe",
+        "overview": "Follows the life and career of Arthur Ashe.",
+        "popularity": 1.5665,
+        "poster_path": "/nBegDeS2U3gRmoMtYBbkWjnDvlN.jpg",
+        "release_date": "2021-12-03",
+        "softcore": false,
+        "title": "Citizen Ashe",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:29.566183+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1760985?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9DV4gLCamj48zzUNBYIH4mia7HL.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 140444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nancy, Please",
+        "overview": "A graduate student's vengeful ex-roommate refuses to let him retrieve an important book that he needs for his dissertation on Charles Dickens.",
+        "popularity": 0.8645,
+        "poster_path": "/dKh4NJukGwuVjEf0mxr72Pn7uOT.jpg",
+        "release_date": "2012-04-20",
+        "softcore": false,
+        "title": "Nancy, Please",
+        "video": false,
+        "vote_average": 5.227,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:43.651938+00:00",
+  "source": "TMDb"
+}

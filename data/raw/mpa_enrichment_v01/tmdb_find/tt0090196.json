@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090196?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nm2DbTBLVKLbSLd5xLoV7phVrJq.jpg",
+        "genre_ids": [
+          35,
+          27,
+          14
+        ],
+        "id": 25133,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Transylvania 6-5000",
+        "overview": "Two reporters travel to a strange castle in Transylvania to investigate the apparent reappearance of Frankenstein, and encounter the sensitive Wolfman, the Vampiress Odette and a whole cast of other weirdos.",
+        "popularity": 2.1351,
+        "poster_path": "/5Avsb4cCfGdPrd6gt94EOG4pLgr.jpg",
+        "release_date": "1985-11-08",
+        "softcore": false,
+        "title": "Transylvania 6-5000",
+        "video": false,
+        "vote_average": 5.287,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:23.008798+00:00",
+  "source": "TMDb"
+}

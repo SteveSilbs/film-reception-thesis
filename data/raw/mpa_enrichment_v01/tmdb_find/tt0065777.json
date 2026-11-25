@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065777?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMTBDpipkszdWcY9U9lRTVy4zh9.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 4789,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Il giardino dei Finzi Contini",
+        "overview": "In 1930s Italy, a wealthy Jewish family tries to maintain their privileged lifestyle, hosting friends for tennis and parties at their villa. As anti-Semitism intensifies under Fascism, they must ultimately face the horrors of the Holocaust.",
+        "popularity": 1.7821,
+        "poster_path": "/qHDATOZMoiJjfy2bb1xEFFPzkuG.jpg",
+        "release_date": "1970-12-04",
+        "softcore": false,
+        "title": "The Garden of the Finzi-Continis",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 290
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:47.686016+00:00",
+  "source": "TMDb"
+}

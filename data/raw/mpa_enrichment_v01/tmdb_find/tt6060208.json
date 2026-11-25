@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6060208?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rUld1SUkQuVd4i1fYix8DvGTEW7.jpg",
+        "genre_ids": [
+          10402,
+          12,
+          35,
+          18,
+          36
+        ],
+        "id": 484867,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flock of Four",
+        "overview": "Four best friends search for a legendary jazz musician on Central Avenue, Los Angeles in 1959.",
+        "popularity": 1.2947,
+        "poster_path": "/oyBn7DGftMZBDKlSW1Qr2XFbTgH.jpg",
+        "release_date": "2017-10-28",
+        "softcore": false,
+        "title": "Flock of Four",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:25.242113+00:00",
+  "source": "TMDb"
+}

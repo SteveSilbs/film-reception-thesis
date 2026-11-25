@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2008513?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jIVB3B0JQxJIILiyu1QpN48M6TD.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 89874,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "First Position",
+        "overview": "A documentary that follows six young dancers from around the world as they prepare for the Youth America Grand Prix, one of the most prestigious ballet competitions in the world.",
+        "popularity": 1.6085,
+        "poster_path": "/lxbjoxnIlwZuvFw9WcRIgiVvBPp.jpg",
+        "release_date": "2011-09-11",
+        "softcore": false,
+        "title": "First Position",
+        "video": false,
+        "vote_average": 7.234,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:48.888283+00:00",
+  "source": "TMDb"
+}

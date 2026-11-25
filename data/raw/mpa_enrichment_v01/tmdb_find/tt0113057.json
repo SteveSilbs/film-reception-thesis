@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113057?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gN7EMCouAT0p3BT0Kk5eUMWw07E.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 102461,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La fille seule",
+        "overview": "A young Parisian must make major decisions about pregnancy, a job, and her boyfriend.",
+        "popularity": 1.9257,
+        "poster_path": "/8dFs6OW8T8Y1R56U2YdlDDBkUPj.jpg",
+        "release_date": "1995-11-29",
+        "softcore": false,
+        "title": "A Single Girl",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:35.555852+00:00",
+  "source": "TMDb"
+}

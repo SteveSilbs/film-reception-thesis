@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1777551?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/isSO9bWaaPQFGNuDQThcM6aDHTm.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 67885,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bobby Fischer Against the World",
+        "overview": "The first documentary feature to explore the tragic and bizarre life of the late chess master Bobby Fischer.",
+        "popularity": 1.536,
+        "poster_path": "/nWuo6jWdvqLX0zZ9zmOdQObDCHD.jpg",
+        "release_date": "2011-06-06",
+        "softcore": false,
+        "title": "Bobby Fischer Against the World",
+        "video": false,
+        "vote_average": 6.826,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:54.813253+00:00",
+  "source": "TMDb"
+}

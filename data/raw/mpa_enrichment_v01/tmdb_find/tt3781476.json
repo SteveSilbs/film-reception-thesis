@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3781476?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ptgoTztfxbz0qFo129FwyisORRs.jpg",
+        "genre_ids": [
+          35,
+          14,
+          12
+        ],
+        "id": 334298,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "捉妖记",
+        "overview": "Young monster kids try to make peace between the world of humans and the world of the monsters.",
+        "popularity": 5.2846,
+        "poster_path": "/csMASFudtPSyVEFl4qq2Sm5lflM.jpg",
+        "release_date": "2015-07-16",
+        "softcore": false,
+        "title": "Monster Hunt",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:38.611461+00:00",
+  "source": "TMDb"
+}

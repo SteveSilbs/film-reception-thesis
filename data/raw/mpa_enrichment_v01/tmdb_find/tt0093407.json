@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093407?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6Otwiru3uklbKPavWLdOLsgLFJU.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 13703,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Less Than Zero",
+        "overview": "A college freshman returns to Los Angeles for Christmas at his ex-girlfriend's request, but discovers that his former best friend has an out-of-control drug habit.",
+        "popularity": 3.5177,
+        "poster_path": "/8pFMuyJJwJLqOJ3Ljq3M5BFGbTF.jpg",
+        "release_date": "1987-11-06",
+        "softcore": false,
+        "title": "Less Than Zero",
+        "video": false,
+        "vote_average": 6.402,
+        "vote_count": 312
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:07.434291+00:00",
+  "source": "TMDb"
+}

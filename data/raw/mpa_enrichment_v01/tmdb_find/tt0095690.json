@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095690?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/czGSXzONlaJNntsWR4t1elodavq.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 11191,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mystic Pizza",
+        "overview": "Three teenage girls come of age while working at a pizza parlor in Mystic, Connecticut.",
+        "popularity": 4.0871,
+        "poster_path": "/2wqMKLJEMjenT7U8UqnuI070cUC.jpg",
+        "release_date": "1988-10-13",
+        "softcore": false,
+        "title": "Mystic Pizza",
+        "video": false,
+        "vote_average": 6.292,
+        "vote_count": 599
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:16.765526+00:00",
+  "source": "TMDb"
+}

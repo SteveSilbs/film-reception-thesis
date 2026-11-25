@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4694544?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wJQowXYcpcujDJA2NAM1GSCZtM2.jpg",
+        "genre_ids": [
+          28,
+          35,
+          53,
+          9648
+        ],
+        "id": 345915,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Once Upon a Time in Venice",
+        "overview": "Steve Ford is a private detective in Venice Beach, Calif., who's good with the ladies, bad with the punches and wild about his dog Buddy. When local thugs steal Buddy, Ford turns to Spyder, their devious leader, and forges an unlikely alliance. With help from his best friend, Steve pulls out the big guns to retrieve Spyder's stolen cash and cocaine and save Buddy.",
+        "popularity": 5.2625,
+        "poster_path": "/5rr7tQfzS0ARqEea3W9SNSFGRzb.jpg",
+        "release_date": "2017-06-08",
+        "softcore": false,
+        "title": "Once Upon a Time in Venice",
+        "video": false,
+        "vote_average": 5.219,
+        "vote_count": 723
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:20.052477+00:00",
+  "source": "TMDb"
+}

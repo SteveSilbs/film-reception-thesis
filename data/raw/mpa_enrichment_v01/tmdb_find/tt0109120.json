@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109120?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jvTfDcBfhq5aSTp1jG9abW62cVD.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35
+        ],
+        "id": 21352,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Andre",
+        "overview": "The true story of how a marine seal named Andre befriended a little girl and her family, circa 1962.",
+        "popularity": 1.5763,
+        "poster_path": "/uo5BozBpQfKXGLPUeUkwBGLG0XW.jpg",
+        "release_date": "1994-08-17",
+        "softcore": false,
+        "title": "Andre",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:48.624163+00:00",
+  "source": "TMDb"
+}

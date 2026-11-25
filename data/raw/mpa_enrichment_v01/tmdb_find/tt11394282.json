@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11394282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bwJr93o3nhqmYC4DSXijgdyF4PQ.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 653658,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Sin señas particulares",
+        "overview": "Magdalena makes a journey to find her son, who has disappeared on his way to the Mexican border with the United States. Her odyssey takes her to meet Miguel, a man recently deported from the US. They start to travel together, Magdalena looking for her son, and Miguel hoping to see his mother again.",
+        "popularity": 1.919,
+        "poster_path": "/muB0BuXV3UIABCiVC6sm0oJOza0.jpg",
+        "release_date": "2020-11-27",
+        "softcore": false,
+        "title": "Identifying Features",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:57.099021+00:00",
+  "source": "TMDb"
+}

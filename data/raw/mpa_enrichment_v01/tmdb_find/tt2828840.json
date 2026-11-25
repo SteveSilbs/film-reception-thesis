@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2828840?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n7Hjz2YOSK5UgnJslO2PDKtMoQw.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 180651,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "전설의 주먹",
+        "overview": "Three men who share a past participate in a mixed martial arts reality show where they have to fight against other contestants to win the prize money.",
+        "popularity": 1.7264,
+        "poster_path": "/eAfBO77XyugIUX1qBQygD15jVAF.jpg",
+        "release_date": "2013-04-10",
+        "softcore": false,
+        "title": "Fists of Legend",
+        "video": false,
+        "vote_average": 7.093,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:18.103937+00:00",
+  "source": "TMDb"
+}

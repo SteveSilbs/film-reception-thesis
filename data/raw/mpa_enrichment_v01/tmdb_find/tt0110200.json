@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2XMjBxdICJWVmBMlbge2JySz7X9.jpg",
+        "genre_ids": [
+          28
+        ],
+        "id": 17809,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "精武英雄",
+        "overview": "Chen returns to his school when he finds out that his martial arts teacher has died. When he learns that his school students are harassed by some hooligans, he gears himself up to save them.",
+        "popularity": 6.5613,
+        "poster_path": "/Aqa1Yuog2OFrduwSffxZc2w4Tnk.jpg",
+        "release_date": "1994-12-22",
+        "softcore": false,
+        "title": "Fist of Legend",
+        "video": false,
+        "vote_average": 7.465,
+        "vote_count": 636
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:38.972834+00:00",
+  "source": "TMDb"
+}

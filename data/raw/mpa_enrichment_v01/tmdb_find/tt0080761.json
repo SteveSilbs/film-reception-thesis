@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080761?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/16zzKM5vDxnYiqG6Tg6wOkOLSmj.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 4488,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Friday the 13th",
+        "overview": "Camp counselors are stalked and murdered by an unknown assailant while trying to reopen a summer camp that was the site of a child's drowning.",
+        "popularity": 10.2107,
+        "poster_path": "/uGGpnWHOmWTARVN9wbC1nPxNgps.jpg",
+        "release_date": "1980-05-09",
+        "softcore": false,
+        "title": "Friday the 13th",
+        "video": false,
+        "vote_average": 6.401,
+        "vote_count": 3443
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:54.746160+00:00",
+  "source": "TMDb"
+}

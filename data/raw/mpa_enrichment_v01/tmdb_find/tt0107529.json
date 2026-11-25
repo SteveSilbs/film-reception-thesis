@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107529?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nfTkAIHLQ0XGVAxJefC8zX5yYrr.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 25389,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Matinee",
+        "overview": "A showman introduces a small coastal town to a unique movie experience and capitalizes on the Cuban Missile crisis hysteria with a kitschy horror extravaganza combining film effects, stage props and actors in rubber suits in this salute to the B-movie.",
+        "popularity": 2.7079,
+        "poster_path": "/2S6FEhl4dpr5E0mj3sth0XxJQAu.jpg",
+        "release_date": "1993-01-29",
+        "softcore": false,
+        "title": "Matinee",
+        "video": false,
+        "vote_average": 6.701,
+        "vote_count": 341
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:42.904232+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069281?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rVdKBzVyHTG1gv8bAAJnr5Eu6gl.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          80
+        ],
+        "id": 993,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sleuth",
+        "overview": "A man who loves games and theatre invites his wife's lover to meet, setting up a battle of wits with potentially deadly results.",
+        "popularity": 3.6096,
+        "poster_path": "/jAREYLUnYGwPjbQr0vs1s38QLkH.jpg",
+        "release_date": "1972-12-10",
+        "softcore": false,
+        "title": "Sleuth",
+        "video": false,
+        "vote_average": 7.698,
+        "vote_count": 749
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:03.795181+00:00",
+  "source": "TMDb"
+}

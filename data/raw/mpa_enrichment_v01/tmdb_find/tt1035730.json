@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1035730?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fgGaJdh1XfRgs8KxpzAVxhNyKX.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          36
+        ],
+        "id": 12832,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Anonyma - Eine Frau in Berlin",
+        "overview": "A woman tries to survive the invasion of Berlin by the Soviet troops during the last days of World War II.",
+        "popularity": 1.8658,
+        "poster_path": "/6ZMkrrmR21rTibFzTeSCollOpbt.jpg",
+        "release_date": "2008-10-23",
+        "softcore": false,
+        "title": "A Woman in Berlin",
+        "video": false,
+        "vote_average": 6.635,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:51.552118+00:00",
+  "source": "TMDb"
+}

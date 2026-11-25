@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0781435?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6w6WsoejmykJdpX5TetEZgg4VBE.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 46335,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Ne touchez pas la hache",
+        "overview": "At a Spanish cloister, a celebrated French general of the Napoleonic Wars recognizes the voice of one of the nuns and recalls how, five years ago, she was the Duchess of Langeais, and he her most persistent suitor.",
+        "popularity": 1.0439,
+        "poster_path": "/bGpyGXPgPyv8lmluq766Wk9ziX0.jpg",
+        "release_date": "2007-03-28",
+        "softcore": false,
+        "title": "The Duchess of Langeais",
+        "video": false,
+        "vote_average": 5.167,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:30.030220+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089885?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ogojPeWqjHBVUGCPGhfMxyQJLZ7.jpg",
+        "genre_ids": [
+          878,
+          35,
+          27
+        ],
+        "id": 1694,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Re-Animator",
+        "overview": "Conducting clandestine experiments within the morgue at Miskatonic University, scientist Herbert West reveals to a fellow graduate student his groundbreaking work concerning the re-animation of fresh corpses.",
+        "popularity": 4.9921,
+        "poster_path": "/7FYhY70LTumoFfQgTI8TK0UDdsF.jpg",
+        "release_date": "1985-10-18",
+        "softcore": false,
+        "title": "Re-Animator",
+        "video": false,
+        "vote_average": 7.052,
+        "vote_count": 1725
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:01.577845+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4859168?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9oI4ImMclu3l0OHaK7o9eELfL3l.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 375785,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Then Came You",
+        "overview": "An American hypochondriac who is working as a baggage handler is forced to confront his fears when a British teenager with a terminal illness enlists him to help her carry out her eccentric bucket list.",
+        "popularity": 7.24,
+        "poster_path": "/658QP5tmBRUlE5JvxOnnmITfG1F.jpg",
+        "release_date": "2018-12-05",
+        "softcore": false,
+        "title": "Then Came You",
+        "video": false,
+        "vote_average": 7.453,
+        "vote_count": 568
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:38.795263+00:00",
+  "source": "TMDb"
+}

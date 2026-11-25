@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094035?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dkT3zHMMEULn1o79xktvVbjWM7.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 25155,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Stepfather",
+        "overview": "Seemingly mild-mannered Henry Morrison has just murdered his entire family. After adopting a new identity and skipping town, he begins building a new relationship with a widow and her teenage daughter. However, he soon begins struggling to hide his true identity and maintain a grip on reality.",
+        "popularity": 3.4062,
+        "poster_path": "/r5CKg3VJQjYvSWTRojK2tE7LpM0.jpg",
+        "release_date": "1987-01-23",
+        "softcore": false,
+        "title": "The Stepfather",
+        "video": false,
+        "vote_average": 6.545,
+        "vote_count": 389
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:49.108130+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1503774?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y5ek8FqUfrdhi6HVloGzTm0R45H.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 59974,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Genius Within: The Inner Life of Glenn Gould",
+        "overview": "A documentary on the mysterious and influential pianist.",
+        "popularity": 1.2945,
+        "poster_path": "/gSIRrPqs7iikSvDuXBzSFaGsal5.jpg",
+        "release_date": "2009-09-13",
+        "softcore": false,
+        "title": "Genius Within: The Inner Life of Glenn Gould",
+        "video": false,
+        "vote_average": 6.85,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:38.306156+00:00",
+  "source": "TMDb"
+}

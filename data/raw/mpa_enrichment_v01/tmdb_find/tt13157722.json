@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13157722?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dP9X0P5vo47Za93UuzlF2Tuqlr2.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 776586,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ma Belle, My Beauty",
+        "overview": "A surprise reunion in southern France reignites passions and jealousies between two women who were formerly polyamorous lovers.",
+        "popularity": 1.1892,
+        "poster_path": "/zDyv4Mvkn1XiIzmQTJIJIKGTXrK.jpg",
+        "release_date": "2021-08-20",
+        "softcore": false,
+        "title": "Ma Belle, My Beauty",
+        "video": false,
+        "vote_average": 5.714,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:20.350587+00:00",
+  "source": "TMDb"
+}

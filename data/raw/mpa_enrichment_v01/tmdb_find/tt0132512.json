@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0132512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4guSmJ5dCX6Y8OFifFVk6Dp9dA6.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 15556,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "At First Sight",
+        "overview": "A blind man has an operation to regain his sight at the urging of his girlfriend and must deal with the changes to his life.",
+        "popularity": 3.2809,
+        "poster_path": "/9nylrKj8zWxTor9BCy3umv6WHZe.jpg",
+        "release_date": "1999-01-15",
+        "softcore": false,
+        "title": "At First Sight",
+        "video": false,
+        "vote_average": 6.013,
+        "vote_count": 267
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:22.622582+00:00",
+  "source": "TMDb"
+}

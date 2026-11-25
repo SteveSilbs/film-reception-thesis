@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112950?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ohWBqEn3Zh9ro0JulFKPfk0XDE.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 13531,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Empire Records",
+        "overview": "The employees of an independent music store learn about each other as they try to stop the store from being absorbed by a large chain.",
+        "popularity": 4.3342,
+        "poster_path": "/qKP7hVdjAAvRvbF3GBCbzi5LzMf.jpg",
+        "release_date": "1995-09-22",
+        "softcore": false,
+        "title": "Empire Records",
+        "video": false,
+        "vote_average": 6.637,
+        "vote_count": 849
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:33.410226+00:00",
+  "source": "TMDb"
+}

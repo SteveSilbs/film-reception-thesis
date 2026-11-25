@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109813?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4byUSbNrjqCSjqVYrJU6AxqyZYr.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751
+        ],
+        "id": 888,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Flintstones",
+        "overview": "Modern Stone Age family the Flintstones hit the big screen in this live-action version of the classic cartoon. Fred helps Barney adopt a child. Barney sees an opportunity to repay him when Slate Mining tests its employees to find a new executive. But no good deed goes unpunished.",
+        "popularity": 8.0138,
+        "poster_path": "/qbojLbbpSaNSerWa2moIrt0C8hy.jpg",
+        "release_date": "1994-05-27",
+        "softcore": false,
+        "title": "The Flintstones",
+        "video": false,
+        "vote_average": 5.379,
+        "vote_count": 2679
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:19.365206+00:00",
+  "source": "TMDb"
+}

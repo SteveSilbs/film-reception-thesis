@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120036?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mvBQh4Qy9YRf9ckAGPmNkOQAyUq.jpg",
+        "genre_ids": [
+          18,
+          36,
+          28,
+          53
+        ],
+        "id": 25624,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rosewood",
+        "overview": "Spurred by a white woman's lie, vigilantes destroy a black Florida town and slay inhabitants in 1923.",
+        "popularity": 1.718,
+        "poster_path": "/5EeTYDXdrpD9mZSSwsrFbqgok9U.jpg",
+        "release_date": "1997-02-21",
+        "softcore": false,
+        "title": "Rosewood",
+        "video": false,
+        "vote_average": 6.52,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:34.978150+00:00",
+  "source": "TMDb"
+}

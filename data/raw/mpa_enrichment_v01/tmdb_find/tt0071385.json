@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071385?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jy9lr7WLqZC4iT6P13PMqtnUpuK.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 4703,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Daisy Miller",
+        "overview": "Despite mixed emotions, Frederick Winterbourne tries to figure out the bright and bubbly Daisy Miller, only to be helped and hindered by false judgments from their fellow friends.",
+        "popularity": 2.1027,
+        "poster_path": "/tNchFArEWzP20lrQH0yH5Isf0jl.jpg",
+        "release_date": "1974-05-22",
+        "softcore": false,
+        "title": "Daisy Miller",
+        "video": false,
+        "vote_average": 6.257,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:17.850136+00:00",
+  "source": "TMDb"
+}

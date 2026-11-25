@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102945?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/apUbdi4nGrD5VGIaxErtpsn7ST8.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 7442,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sleeping with the Enemy",
+        "overview": "A young woman fakes her own death in an attempt to escape her nightmarish marriage, but discovers it is impossible to elude her controlling husband.",
+        "popularity": 5.702,
+        "poster_path": "/zaUkndJP8IClB1gMsbw13PoVeLS.jpg",
+        "release_date": "1991-01-13",
+        "softcore": false,
+        "title": "Sleeping with the Enemy",
+        "video": false,
+        "vote_average": 6.517,
+        "vote_count": 1270
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:55.711679+00:00",
+  "source": "TMDb"
+}

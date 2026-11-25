@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079123?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aAuAX3bYcW9mjQjZ1UaRN8ZM51C.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 42175,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Europeans",
+        "overview": "An adaptation of Henry James' novel about the Countess Eugenia Münster and her brother Robert, expatriate Americans who have grown up in Europe. Returning to prosperous relatives in New England, Eugenia hopes to make an advantageous marriage with a wealthy cousin. While Eugenia encounters obstacles, Robert finds his suit bearing fruit.",
+        "popularity": 1.016,
+        "poster_path": "/3STrqQkZaDSXPhWCPKC462yUj76.jpg",
+        "release_date": "1979-05-01",
+        "softcore": false,
+        "title": "The Europeans",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:38.253517+00:00",
+  "source": "TMDb"
+}

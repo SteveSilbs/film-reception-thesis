@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3485754?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 253294,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Drug Lord: The Legend of Shorty",
+        "overview": "The Legend of Shorty is the story of a man and a myth",
+        "popularity": 0.9818,
+        "poster_path": "/tfGJNORx1Yhxcb3PKFu5YA7Dntp.jpg",
+        "release_date": "2014-03-07",
+        "softcore": false,
+        "title": "Drug Lord: The Legend of Shorty",
+        "video": false,
+        "vote_average": 6.556,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:07.577024+00:00",
+  "source": "TMDb"
+}

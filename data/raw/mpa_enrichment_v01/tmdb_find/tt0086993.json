@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086993?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aOHACmU6271TJjzK5X8bF6wISVM.jpg",
+        "genre_ids": [
+          28,
+          18,
+          36
+        ],
+        "id": 2669,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bounty",
+        "overview": "An idyllic voyage to Tahiti in 1789 turns a crew aboard the H.M.S. Bounty against its captain when they find a tropical paradise.",
+        "popularity": 5.4306,
+        "poster_path": "/hXFXIc6F4NXI5emWCKcUwqEPjIZ.jpg",
+        "release_date": "1984-05-04",
+        "softcore": false,
+        "title": "The Bounty",
+        "video": false,
+        "vote_average": 6.758,
+        "vote_count": 668
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:06.861317+00:00",
+  "source": "TMDb"
+}

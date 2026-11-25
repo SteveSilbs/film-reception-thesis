@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0185371?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gxZ478weUdq3tiDG348lqlpSE5F.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 11377,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "House on Haunted Hill",
+        "overview": "An amusement park mogul offers a random group of diverse people $1 million to spend the night in a decrepit former mental institution.",
+        "popularity": 4.8388,
+        "poster_path": "/weiGTsZqBglKxkIn5xj1nEjxn81.jpg",
+        "release_date": "1999-10-29",
+        "softcore": false,
+        "title": "House on Haunted Hill",
+        "video": false,
+        "vote_average": 5.622,
+        "vote_count": 981
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:02.333605+00:00",
+  "source": "TMDb"
+}

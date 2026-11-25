@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098385?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/70wKVDoSHTprFSJBoBvvFGCYe2Z.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 30666,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stepfather 2",
+        "overview": "\"Stepfather\" Jerry Blake escapes an insane asylum and winds up in another town, this time impersonating a marriage counselor. With a future wife and new stepson who love him, Blake eliminates anyone who stands in his way to building the perfect family.",
+        "popularity": 3.3646,
+        "poster_path": "/ncRcvOZnCdbgkyGFAC5zkiyoU6e.jpg",
+        "release_date": "1989-11-03",
+        "softcore": false,
+        "title": "Stepfather 2",
+        "video": false,
+        "vote_average": 5.51,
+        "vote_count": 128
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:45.657048+00:00",
+  "source": "TMDb"
+}

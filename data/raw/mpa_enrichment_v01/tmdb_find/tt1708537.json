@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1708537?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ckrpWAApQsOPpsivpJeg6odsgsM.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 77880,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Whale",
+        "overview": "The true story of a young, wild killer whale - an orca - nicknamed Luna, who lost contact with his family on the coast of British Columbia and turned up alone in a narrow stretch of sea between mountains, a place called Nootka Sound.",
+        "popularity": 2.5084,
+        "poster_path": "/kpzNLHeVLqdLNSSCYVXKPpWoOno.jpg",
+        "release_date": "2011-09-09",
+        "softcore": false,
+        "title": "The Whale",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:12.832951+00:00",
+  "source": "TMDb"
+}

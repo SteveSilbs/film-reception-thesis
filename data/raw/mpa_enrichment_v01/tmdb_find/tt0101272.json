@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101272?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7OxGhxUYAdtuike29VMzEFxJx7y.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 2907,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Addams Family",
+        "overview": "When a man claiming to be long-lost Uncle Fester reappears after 25 years lost, the family plans a celebration to wake the dead. But the kids barely have time to warm up the electric chair before Morticia begins to suspect Fester is fraud when he can't recall any of the details of Fester's life.",
+        "popularity": 13.4632,
+        "poster_path": "/qFf8anju5f2epI0my8RdwwIXFIP.jpg",
+        "release_date": "1991-11-22",
+        "softcore": false,
+        "title": "The Addams Family",
+        "video": false,
+        "vote_average": 7.081,
+        "vote_count": 5188
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:34.010292+00:00",
+  "source": "TMDb"
+}

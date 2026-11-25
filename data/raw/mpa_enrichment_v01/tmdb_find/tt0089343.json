@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089343?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dI1tVcS6yz8uiU9eLToTfDBCKMK.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 42035,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Insignificance",
+        "overview": "Four 1950s icons meet in the same hotel room, and two of them discover more in common between them than they ever anticipated.",
+        "popularity": 1.5356,
+        "poster_path": "/priidLcX1Qxp0m0vaTa9vSwZ8ZZ.jpg",
+        "release_date": "1985-08-02",
+        "softcore": false,
+        "title": "Insignificance",
+        "video": false,
+        "vote_average": 6.403,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:36.080610+00:00",
+  "source": "TMDb"
+}

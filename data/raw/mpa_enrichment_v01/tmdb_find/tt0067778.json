@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067778?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d3u97tjDhvPJjeyYMTIEfodtk9j.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 42501,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Souffle au cœur",
+        "overview": "This loosely plotted coming-of-age tale follows the life of 15-year-old Laurent Chevalier as he stumbles his way over the burgeoning swell of adolescence in 1950s France. After having his first sexual experience with a prostitute and dodging the lips of a priest, Chevalier contracts a case of scarlet fever. When the fever leaves him with a heart murmur, Chevalier is placed in a sanatorium, along with his over-attentive and adulterous mother.",
+        "popularity": 4.1312,
+        "poster_path": "/gJt4ojBYsaUDGnKqnIqGvQOLpjh.jpg",
+        "release_date": "1971-04-27",
+        "softcore": false,
+        "title": "Murmur of the Heart",
+        "video": false,
+        "vote_average": 7.007,
+        "vote_count": 220
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:04.012895+00:00",
+  "source": "TMDb"
+}

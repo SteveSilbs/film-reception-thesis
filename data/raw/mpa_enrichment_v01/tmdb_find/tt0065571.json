@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065571?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xKhnjQA5wrAUaopEKegdKD3Yi26.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 8416,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Il conformista",
+        "overview": "A weak-willed Italian man becomes a fascist flunky who goes abroad to arrange the assassination of his old teacher, now a political dissident.",
+        "popularity": 3.8087,
+        "poster_path": "/nLJjFRqIJAK8qz0OKYnpKCblZNK.jpg",
+        "release_date": "1971-01-29",
+        "softcore": false,
+        "title": "The Conformist",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 783
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:40.108397+00:00",
+  "source": "TMDb"
+}

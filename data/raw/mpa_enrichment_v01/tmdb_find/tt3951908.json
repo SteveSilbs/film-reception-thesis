@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3951908?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 456956,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Neither Wolf Nor Dog",
+        "overview": "A white author is sucked into a road trip through the heart on Native American Country by a Lakota elder and his best friend forcing the author into a deep understanding of contemporary native life.",
+        "popularity": 1.2469,
+        "poster_path": "/ghNfYa3triHyRrjoK9z4n7p3dSM.jpg",
+        "release_date": "2016-10-01",
+        "softcore": false,
+        "title": "Neither Wolf Nor Dog",
+        "video": false,
+        "vote_average": 10.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:11.482445+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066534?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dlH6bkq4SJwwlLpr7jAWeG2UATx.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 35031,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Voie lactée",
+        "overview": "Two men, part tramp, part pilgrim, are on their way from France to Santiago de Compostela in Spain. On their way, they meet a vast assortment of characters—some truculent, some violent, and some bizarre; they experience many adventures—some mysterious, some erotic, some even supernatural.",
+        "popularity": 2.7182,
+        "poster_path": "/5lV9Ogp4F8MIB5slKQGrfU9JuEq.jpg",
+        "release_date": "1969-02-28",
+        "softcore": false,
+        "title": "The Milky Way",
+        "video": false,
+        "vote_average": 7.06,
+        "vote_count": 192
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:18.403108+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107642?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fjFsPT76Mxpe74hSErVamagHVWd.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47507,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Métisse",
+        "overview": "Lola is pregnant, and she isn’t sure who the father is: Félix, a Jewish delivery boy, or Jamal, a black law student.",
+        "popularity": 1.5191,
+        "poster_path": "/ojNzabwK0IaAVIjQwcNhxBNYRmr.jpg",
+        "release_date": "1993-08-18",
+        "softcore": false,
+        "title": "Métisse",
+        "video": false,
+        "vote_average": 6.036,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:51.506935+00:00",
+  "source": "TMDb"
+}

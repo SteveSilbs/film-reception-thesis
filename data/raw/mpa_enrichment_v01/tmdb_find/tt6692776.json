@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6692776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hMp5LWefcBXJpdgrBlWWWoWgZlZ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 826754,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Swearing Jar",
+        "overview": "Carey and Simon, an otherwise perfect couple, are trying to kick their swearing habit before their baby arrives. Tumultuous times ensue as Carey meets another man and begins a flirtation.",
+        "popularity": 1.6557,
+        "poster_path": "/hoVOjUJ540Aolzq7E6FQr43tdkj.jpg",
+        "release_date": "2022-09-23",
+        "softcore": false,
+        "title": "The Swearing Jar",
+        "video": false,
+        "vote_average": 6.385,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:59.398861+00:00",
+  "source": "TMDb"
+}

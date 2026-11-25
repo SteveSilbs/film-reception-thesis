@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11650226?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uVFhMv8v6PbTkGNLmGHMi79j8A7.jpg",
+        "genre_ids": [
+          53,
+          28
+        ],
+        "id": 876684,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vengeance Is Mine",
+        "overview": "Harry is a broken man, struggling to come to terms with the murder of his wife and daughter 5 years previously. When he discovers the whereabouts of the killers he awakens from his grief and, like an avenging angel, resolves to never stop until they are all dead.",
+        "popularity": 2.0055,
+        "poster_path": "/nTpCXudkD7CFKmysgB4fIW4b9b5.jpg",
+        "release_date": "2021-10-08",
+        "softcore": false,
+        "title": "Vengeance Is Mine",
+        "video": true,
+        "vote_average": 4.857,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:36.114197+00:00",
+  "source": "TMDb"
+}

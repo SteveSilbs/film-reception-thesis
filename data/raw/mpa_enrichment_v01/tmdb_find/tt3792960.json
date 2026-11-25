@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3792960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v3LsiN0K6RQTdxDiJY9DMk9dilW.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 330764,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Tout Nouveau Testament",
+        "overview": "God lives in Brussels. On Earth though, God is a coward, morally pathetic and odious to his family. His daughter, Ea, is bored at home and can't stand being locked up in a small apartment in ordinary Brussels, until the day she decides to revolt against her dad...",
+        "popularity": 5.6724,
+        "poster_path": "/eRKgcuXSP9KiGlh2tlS85oh6ceN.jpg",
+        "release_date": "2015-09-02",
+        "softcore": false,
+        "title": "The Brand New Testament",
+        "video": false,
+        "vote_average": 6.65,
+        "vote_count": 1791
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:41.381389+00:00",
+  "source": "TMDb"
+}

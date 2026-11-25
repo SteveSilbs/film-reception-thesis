@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10375106?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Rl22zqQw5YGVmmAPpMyQDUD723.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 638965,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Mandibules",
+        "overview": "When two simple-minded best friends find a giant fly trapped in the trunk of a stolen car, they decide to train it in hopes of striking it rich.",
+        "popularity": 2.6036,
+        "poster_path": "/pdizbiLiOiV8ysYknz79VMitsfU.jpg",
+        "release_date": "2021-05-19",
+        "softcore": false,
+        "title": "Mandibles",
+        "video": false,
+        "vote_average": 6.326,
+        "vote_count": 626
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:57.603890+00:00",
+  "source": "TMDb"
+}

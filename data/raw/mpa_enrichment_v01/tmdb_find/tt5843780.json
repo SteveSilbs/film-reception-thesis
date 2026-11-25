@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5843780?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1dKbtYxthfOkBbcliS409KR7UdO.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 548754,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "River Runs Red",
+        "overview": "When the son of a successful judge is killed by two police officers and the system sets them free, a hardened veteran detective finds some incriminating files on the officers and the judge teams up with another mourning father to take the law into his own hands.",
+        "popularity": 2.7461,
+        "poster_path": "/8GsHFBf8uIZ5thXCGqKer9OOKkQ.jpg",
+        "release_date": "2018-11-09",
+        "softcore": false,
+        "title": "River Runs Red",
+        "video": false,
+        "vote_average": 5.531,
+        "vote_count": 161
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:38.754886+00:00",
+  "source": "TMDb"
+}

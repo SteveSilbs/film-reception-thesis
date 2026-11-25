@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0174852?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bSvegZGcIA2ipKgPfKu2YQp0EtK.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 20595,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Days",
+        "overview": "This Oscar-winning documentary recounts the harrowing stories of five Hungarian Jews who endured the horrors of the Holocaust and Hitler's reign.",
+        "popularity": 1.8474,
+        "poster_path": "/kWr6QDDcO2HHKqvJvgsJ1hQz4Gs.jpg",
+        "release_date": "1998-10-23",
+        "softcore": false,
+        "title": "The Last Days",
+        "video": false,
+        "vote_average": 7.419,
+        "vote_count": 105
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:35.402201+00:00",
+  "source": "TMDb"
+}

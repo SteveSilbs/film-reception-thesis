@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102713?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oqosaCWqrh3geYMksXhBaZQjwOJ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10333,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Prince of Tides",
+        "overview": "A troubled Southern man talks to his suicidal sister's psychiatrist about their family history and falls in love with her (and New York City) in the process.",
+        "popularity": 2.5156,
+        "poster_path": "/1AyeW3YlwfhRwLDeUCW686obceb.jpg",
+        "release_date": "1991-12-25",
+        "softcore": false,
+        "title": "The Prince of Tides",
+        "video": false,
+        "vote_average": 6.629,
+        "vote_count": 315
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:36.478765+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093870?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 5548,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "RoboCop",
+        "overview": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company's nefarious plans, he turns on his masters.",
+        "popularity": 10.3071,
+        "poster_path": "/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+        "release_date": "1987-07-17",
+        "softcore": false,
+        "title": "RoboCop",
+        "video": false,
+        "vote_average": 7.367,
+        "vote_count": 5942
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:36.004091+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116353?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i2WrfAiK3o5NjqdM7XZKTrwil6m.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 18555,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Foxfire",
+        "overview": "The story of five teenage girls who form an unlikely bond after beating up a teacher who has sexually harassed them. They build a solid friendship but their wild ways begin to get out of control.",
+        "popularity": 2.369,
+        "poster_path": "/ywrSScJT43HerqWPlMu8nigLFzg.jpg",
+        "release_date": "1996-08-23",
+        "softcore": false,
+        "title": "Foxfire",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:06.600160+00:00",
+  "source": "TMDb"
+}

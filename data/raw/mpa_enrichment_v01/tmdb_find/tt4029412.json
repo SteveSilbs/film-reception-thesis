@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4029412?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/trtFAmf4IcndxSh5tIfLwxPyW67.jpg",
+        "genre_ids": [
+          53,
+          28
+        ],
+        "id": 628878,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Panama",
+        "overview": "An ex-marine is hired by a defense contractor to travel to Panama to complete an arms deal. In the process he becomes involved with the U.S. invasion of Panama, and learns an important lesson about the true nature of political power.",
+        "popularity": 5.0949,
+        "poster_path": "/u9DzgsmssidygWuORgYzhi317vj.jpg",
+        "release_date": "2022-03-17",
+        "softcore": false,
+        "title": "Panama",
+        "video": false,
+        "vote_average": 5.081,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:30.733060+00:00",
+  "source": "TMDb"
+}

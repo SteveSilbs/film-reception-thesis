@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067756?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5QTwfS9vcr22Nl7PCcUro7dEMFq.jpg",
+        "genre_ids": [
+          12,
+          878,
+          18
+        ],
+        "id": 811,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Silent Running",
+        "overview": "After the entire flora goes extinct, ecologist Lowell maintains a greenhouse aboard a space station for the future with his android companions. However, he rebels after being ordered to destroy the greenhouse in favor of carrying cargo, a decision that puts him at odds with everyone but his mechanical companions.",
+        "popularity": 4.5258,
+        "poster_path": "/ahasZ5HILZHtlrl6cbXgpfk0y8H.jpg",
+        "release_date": "1972-03-09",
+        "softcore": false,
+        "title": "Silent Running",
+        "video": false,
+        "vote_average": 6.383,
+        "vote_count": 664
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:02.271910+00:00",
+  "source": "TMDb"
+}

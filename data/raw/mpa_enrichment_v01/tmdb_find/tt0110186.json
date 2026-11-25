@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110186?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8yUVptQ82wWax8h3X9lURadGZ0d.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 22067,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jason's Lyric",
+        "overview": "The story of a young man who must confront his own fears about love as well as his relationships with family and friends.",
+        "popularity": 2.4535,
+        "poster_path": "/2dXA5dNh3kqDQwRt08TxxgldTOW.jpg",
+        "release_date": "1994-05-22",
+        "softcore": false,
+        "title": "Jason's Lyric",
+        "video": false,
+        "vote_average": 6.754,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:37.306033+00:00",
+  "source": "TMDb"
+}

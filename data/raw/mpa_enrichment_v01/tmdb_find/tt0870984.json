@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0870984?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/utABPVjXBlM8NUOBecCyLLuzQSe.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 17609,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Antichrist",
+        "overview": "A grieving couple retreats to their cabin 'Eden' in the woods, hoping to repair their broken hearts and troubled marriage. But nature takes its course and things go from bad to worse.",
+        "popularity": 6.4763,
+        "poster_path": "/ge7zbYvpfsDP3luKi0iSpzOgncM.jpg",
+        "release_date": "2009-05-20",
+        "softcore": false,
+        "title": "Antichrist",
+        "video": false,
+        "vote_average": 6.611,
+        "vote_count": 2915
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:13.839859+00:00",
+  "source": "TMDb"
+}

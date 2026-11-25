@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066249?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9FxGJdhpvDjb0qvhEjNFT3a1r4L.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          35
+        ],
+        "id": 5185,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Private Life of Sherlock Holmes",
+        "overview": "When a bored Sherlock eagerly takes the case of Gabrielle Valladon following an attempt on her life, the search for her missing husband leads to Loch Ness and the legendary monster.",
+        "popularity": 2.6564,
+        "poster_path": "/vQSYu0DXkqTOEfWF21AzaqXxYCZ.jpg",
+        "release_date": "1970-10-29",
+        "softcore": false,
+        "title": "The Private Life of Sherlock Holmes",
+        "video": false,
+        "vote_average": 6.81,
+        "vote_count": 347
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:06.732848+00:00",
+  "source": "TMDb"
+}

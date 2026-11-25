@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5016946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hDrwkV8lRrgjQWm3xMBU8VSh7Nn.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 412202,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Handsome Devil",
+        "overview": "A music-mad 16-year-old outcast at a rugby-mad boarding school forms an unlikely friendship with his dashing new roommate.",
+        "popularity": 3.9304,
+        "poster_path": "/xlHOWQFgcGV4KcZKLzYBZ21gjGT.jpg",
+        "release_date": "2017-02-15",
+        "softcore": false,
+        "title": "Handsome Devil",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 712
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:07.311361+00:00",
+  "source": "TMDb"
+}

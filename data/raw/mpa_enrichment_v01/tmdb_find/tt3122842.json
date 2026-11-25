@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3122842?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/77arc0xBJ74OiXPaHbYv3OH8cZ1.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 324174,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Automatic Hate",
+        "overview": "When Davis Green's alluring young cousin Alexis appears on his doorstep one night, he discovers that a side of his family has been kept secret from him. Against his father’s wishes, Davis travels to rural, upstate New York to meet his other cousins.",
+        "popularity": 1.4251,
+        "poster_path": "/7nHCjvf84xisJY7JdW9InyX7F4N.jpg",
+        "release_date": "2016-03-11",
+        "softcore": false,
+        "title": "The Automatic Hate",
+        "video": false,
+        "vote_average": 5.862,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:27.887345+00:00",
+  "source": "TMDb"
+}

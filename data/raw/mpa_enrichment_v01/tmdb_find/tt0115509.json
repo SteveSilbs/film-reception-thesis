@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115509?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3DuDEqDDHG7OhbDpVEIMCTLHSic.jpg",
+        "genre_ids": [
+          10749,
+          16,
+          10751,
+          12,
+          14
+        ],
+        "id": 19042,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All Dogs Go to Heaven 2",
+        "overview": "Charlie and Itchy return to Earth to find Gabriel's Horn, but along the way meet up with a young boy named David, who ran away from home.",
+        "popularity": 3.4506,
+        "poster_path": "/kNmIJILOW9qF2F1Z0qOXkadaS50.jpg",
+        "release_date": "1996-03-29",
+        "softcore": false,
+        "title": "All Dogs Go to Heaven 2",
+        "video": false,
+        "vote_average": 6.037,
+        "vote_count": 295
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:16.771807+00:00",
+  "source": "TMDb"
+}

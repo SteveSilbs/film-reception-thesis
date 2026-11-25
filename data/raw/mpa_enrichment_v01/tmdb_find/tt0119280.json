@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fxjiafn34SRjU4olPBRBbGLPwd6.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10749
+        ],
+        "id": 17589,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mrs Brown",
+        "overview": "When Queen Victoria's husband Prince Albert dies, she finds solace in her trusted servant, Mr. John Brown. But their relationship also brings scandal and turmoil to the monarchy.",
+        "popularity": 2.2905,
+        "poster_path": "/hVdBkTe6Fbd9rcsQoBTqrDw5I1z.jpg",
+        "release_date": "1997-07-18",
+        "softcore": false,
+        "title": "Mrs Brown",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 191
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:27.612557+00:00",
+  "source": "TMDb"
+}

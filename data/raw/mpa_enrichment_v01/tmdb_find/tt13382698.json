@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13382698?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jWMWZ2ttg8B8YtVzG04UfhlcL67.jpg",
+        "genre_ids": [
+          28,
+          53,
+          9648
+        ],
+        "id": 809314,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trigger Point",
+        "overview": "Nicolas Shaw is a retired U.S. special operative who becomes part of an elite 'invisible' team that quietly takes out the worst villains around the world.",
+        "popularity": 5.1285,
+        "poster_path": "/qlXenN6jjgbsIyEJxBjkfkEU0q8.jpg",
+        "release_date": "2021-04-23",
+        "softcore": false,
+        "title": "Trigger Point",
+        "video": false,
+        "vote_average": 6.202,
+        "vote_count": 213
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:55.795596+00:00",
+  "source": "TMDb"
+}

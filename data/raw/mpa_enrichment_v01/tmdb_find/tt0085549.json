@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085549?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k6BDdDhWeTlj0LVUL5eADZtR0cz.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 535,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flashdance",
+        "overview": "Alex Owens, a young woman juggling between two odd jobs, aspires to become a successful ballet dancer. Nick, who is her boss and lover, supports and encourages her to fulfil her dream.",
+        "popularity": 7.7207,
+        "poster_path": "/ziiy6ORt8BlxWFXskBChBMInvDA.jpg",
+        "release_date": "1983-04-14",
+        "softcore": false,
+        "title": "Flashdance",
+        "video": false,
+        "vote_average": 6.489,
+        "vote_count": 1653
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:07.056565+00:00",
+  "source": "TMDb"
+}

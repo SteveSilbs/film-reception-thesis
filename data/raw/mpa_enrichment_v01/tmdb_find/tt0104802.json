@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104802?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fpnGP9d0LEpoVWO0rcgFjmcKLQz.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 40082,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mambo Kings",
+        "overview": "The Mambo Kings tells the story of César and Nestor Castillo, brothers and aspiring musicians who flee from Cuba to America in search of the American Dream.",
+        "popularity": 1.9248,
+        "poster_path": "/yAMYoODA6FzHPwycrBwwrjKv1A4.jpg",
+        "release_date": "1992-02-28",
+        "softcore": false,
+        "title": "The Mambo Kings",
+        "video": false,
+        "vote_average": 6.378,
+        "vote_count": 139
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:50.638256+00:00",
+  "source": "TMDb"
+}

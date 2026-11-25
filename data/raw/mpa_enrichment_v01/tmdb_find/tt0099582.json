@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099582?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kI1wLZdD5n28SknQaRIkSoSRfas.jpg",
+        "genre_ids": [
+          18,
+          878,
+          27
+        ],
+        "id": 1551,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flatliners",
+        "overview": "Five medical students experiment with \"near death\" experiences, until the dark consequences of past tragedies begin to jeopardize their lives.",
+        "popularity": 4.9651,
+        "poster_path": "/wda3j7p7YHXKpFIlSzoTCtP7myF.jpg",
+        "release_date": "1990-08-10",
+        "softcore": false,
+        "title": "Flatliners",
+        "video": false,
+        "vote_average": 6.516,
+        "vote_count": 1789
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:30.477673+00:00",
+  "source": "TMDb"
+}

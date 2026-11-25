@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112651?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a6Ha2K2VGQVDEPL76oN8qLVnqAH.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 32562,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Celluloid Closet",
+        "overview": "Exuberant, eye-opening movie that serves up a dazzling hundred-year history of the role of gay men and lesbians have had on the silver screen. Film contains fabulous footage from 120 films showing the changing face of cinema sexuality, from cruel stereotypes to covert love to the activist triumphs of the 1990s.",
+        "popularity": 1.8731,
+        "poster_path": "/x0DSh3uMeQk6EG1DHjGJUywN7C0.jpg",
+        "release_date": "1996-03-15",
+        "softcore": false,
+        "title": "The Celluloid Closet",
+        "video": false,
+        "vote_average": 7.242,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:17.536065+00:00",
+  "source": "TMDb"
+}

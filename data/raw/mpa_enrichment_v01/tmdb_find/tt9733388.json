@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9733388?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rRCXzsOxNpUTgVpLuh1DkL0JwER.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 680635,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sublet",
+        "overview": "A gay New York Times travel writer comes to Tel Aviv after suffering a tragedy. The energy of the city and his relationship with a younger man brings him back to life.",
+        "popularity": 1.409,
+        "poster_path": "/b8imAWfQqfS9DuNWJocJpIjvYmX.jpg",
+        "release_date": "2020-04-15",
+        "softcore": false,
+        "title": "Sublet",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:54.517599+00:00",
+  "source": "TMDb"
+}

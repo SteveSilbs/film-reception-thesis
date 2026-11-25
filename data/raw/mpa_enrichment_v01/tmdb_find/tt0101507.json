@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101507?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ojzo9tMl8ZLrQgdGApZJFLuS331.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 650,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Boyz n the Hood",
+        "overview": "Three friends growing up in South Central Los Angeles navigate a neighborhood plagued by violence, unemployment, and crime, each responding differently to the harsh realities of street life. As tragedy strikes close to home, their friendship, choices, and hopes for a better future are put to the ultimate test.",
+        "popularity": 7.4138,
+        "poster_path": "/kaS8BkTZESnkoB5i1zRQ02FIRGk.jpg",
+        "release_date": "1991-07-12",
+        "softcore": false,
+        "title": "Boyz n the Hood",
+        "video": false,
+        "vote_average": 7.645,
+        "vote_count": 2347
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:40.541134+00:00",
+  "source": "TMDb"
+}

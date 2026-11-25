@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107211?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8g8WtAAEGRramjw9G4ivYQV8OaR.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 4478,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Indecent Proposal",
+        "overview": "John Gage offers a down-on-his-luck yuppie husband $1 million for the opportunity to spend the night with the man's wife.",
+        "popularity": 10.2826,
+        "poster_path": "/a39WoiTJEG5kNLIrr3kOMwg3LFg.jpg",
+        "release_date": "1993-04-07",
+        "softcore": false,
+        "title": "Indecent Proposal",
+        "video": false,
+        "vote_average": 6.407,
+        "vote_count": 1669
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:27.514556+00:00",
+  "source": "TMDb"
+}

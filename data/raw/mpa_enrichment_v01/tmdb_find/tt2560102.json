@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2560102?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nUGgjaSQHIJwQOVJPyOury7BReU.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 248212,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lilting",
+        "overview": "A young man of Chinese-Cambodian descent dies, leaving behind his isolated mother and his lover of four years. Though the two don't share a language, they grow close through their grief.",
+        "popularity": 2.966,
+        "poster_path": "/4u0iIdNdaTtTg0xY3If9HRZfPYR.jpg",
+        "release_date": "2014-08-08",
+        "softcore": false,
+        "title": "Lilting",
+        "video": false,
+        "vote_average": 6.947,
+        "vote_count": 133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:20.795971+00:00",
+  "source": "TMDb"
+}

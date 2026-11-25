@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9248110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qPV3FNiAXzL2VXLKWu2Pq6gh0xr.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18,
+          28
+        ],
+        "id": 691812,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blood and Money",
+        "overview": "A retired veteran hunting in the Allagash backcountry of Maine discovers a dead woman with a duffle bag full of money. He soon finds himself in a web of deceit and murder.",
+        "popularity": 2.299,
+        "poster_path": "/m7WhE0z9G8lWmo3sF1mopOgfWNc.jpg",
+        "release_date": "2020-05-15",
+        "softcore": false,
+        "title": "Blood and Money",
+        "video": false,
+        "vote_average": 5.425,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:22.511081+00:00",
+  "source": "TMDb"
+}

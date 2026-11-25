@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0327210?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/54NaE49ApWm6Ilzvkj6iJzJOp16.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18
+        ],
+        "id": 32588,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncle Nino",
+        "overview": "A distant, slightly dysfunctional family is brought closer together when the father's long-estranged Uncle Nino comes from Italy to Chicago for a surprise visit.",
+        "popularity": 1.8787,
+        "poster_path": "/pDFuadX5kpzzUnwiPCB178AF03j.jpg",
+        "release_date": "2003-12-05",
+        "softcore": false,
+        "title": "Uncle Nino",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:25.198399+00:00",
+  "source": "TMDb"
+}

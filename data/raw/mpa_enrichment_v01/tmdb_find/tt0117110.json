@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/seOhwRXVDGJilTipevwsMNGbXTh.jpg",
+        "genre_ids": [
+          10749,
+          12,
+          35,
+          10751
+        ],
+        "id": 10874,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Muppet Treasure Island",
+        "overview": "Young Jim Hawkins and his two best friends, Gonzo and Rizzo, embark on a voyage across the high seas in search of buried treasure, but soon find that not everyone onboard can be trusted.",
+        "popularity": 4.0839,
+        "poster_path": "/k4KW2CUkzDKaCy4H4cS02cO8gvV.jpg",
+        "release_date": "1996-02-16",
+        "softcore": false,
+        "title": "Muppet Treasure Island",
+        "video": false,
+        "vote_average": 6.725,
+        "vote_count": 489
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:07.732998+00:00",
+  "source": "TMDb"
+}

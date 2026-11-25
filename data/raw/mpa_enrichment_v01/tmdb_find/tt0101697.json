@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101697?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 86211,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Deep Blues",
+        "overview": "This warm 90 minutes documentary shows us unknown blues musicians from Mississippi. They play everywhere : on the streets, in dirty little bars, in a barber shop, in big clubs. The film really captures the true faces of blues and shows us that this music had nothing to do with nostalgia or record company hypes.  Documentary on the Delta blues.",
+        "popularity": 1.4259,
+        "poster_path": "/yCpwmTbf4pgWKtVczCToq0n7TMd.jpg",
+        "release_date": "1992-04-01",
+        "softcore": false,
+        "title": "Deep Blues",
+        "video": false,
+        "vote_average": 8.2,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:51.013552+00:00",
+  "source": "TMDb"
+}

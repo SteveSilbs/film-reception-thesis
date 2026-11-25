@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0213121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nP45UsgpHcSogMFUUUf4kHyYyJE.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 35612,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "New Waterford Girl",
+        "overview": "A gifted teenager, dreaming of life beyond her small town, becomes inspired when a 15-year-old girl from New York moves in next door.",
+        "popularity": 1.1048,
+        "poster_path": "/1YMPN6GNY9jnzZpONPpmFiF1TSl.jpg",
+        "release_date": "1999-09-12",
+        "softcore": false,
+        "title": "New Waterford Girl",
+        "video": false,
+        "vote_average": 6.685,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:57.015637+00:00",
+  "source": "TMDb"
+}

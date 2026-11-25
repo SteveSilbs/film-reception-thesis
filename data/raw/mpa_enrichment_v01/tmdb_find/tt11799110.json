@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11799110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/10NS0wKi2kKDTzMQIBV7TTMlxDP.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 695282,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Take Back",
+        "overview": "Zara and Brian are living the perfect small town life when a mysterious stranger from Zara's secret past kidnaps their daughter and now they must race to save her life.",
+        "popularity": 2.6721,
+        "poster_path": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "release_date": "2021-06-18",
+        "softcore": false,
+        "title": "Take Back",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 72
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:01.202026+00:00",
+  "source": "TMDb"
+}

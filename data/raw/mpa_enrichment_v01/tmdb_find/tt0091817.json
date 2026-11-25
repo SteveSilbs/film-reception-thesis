@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091817?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y4Kw8lT0BEBHaEm4hqw12AKJNoZ.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          10749
+        ],
+        "id": 13841,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rad",
+        "overview": "A BMX racer, who lives in a small town with his mother and sister, is faced with a tough decision, qualify for Helltrack or take his SATs in order to attend college.",
+        "popularity": 2.8627,
+        "poster_path": "/yg7TR7U4f2xRrVrM0IyDUGuFSHa.jpg",
+        "release_date": "1986-03-21",
+        "softcore": false,
+        "title": "Rad",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 115
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:42.612973+00:00",
+  "source": "TMDb"
+}

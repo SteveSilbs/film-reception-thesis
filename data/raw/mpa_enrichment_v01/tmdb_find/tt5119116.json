@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5119116?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uVH4JeqPyVHWVwsYce1z8CxVG36.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 448194,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pyewacket",
+        "overview": "A frustrated, angry teenage girl awakens something in the woods when she naively performs an occult ritual to invoke a witch to kill her mother.",
+        "popularity": 4.2925,
+        "poster_path": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "release_date": "2017-12-08",
+        "softcore": false,
+        "title": "Pyewacket",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 359
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:28.609377+00:00",
+  "source": "TMDb"
+}

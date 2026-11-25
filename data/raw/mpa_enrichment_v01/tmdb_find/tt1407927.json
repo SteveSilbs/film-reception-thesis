@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1407927?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l1C0dtWshyoIdEeUbNQyX2B9GUG.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 39333,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "180° South",
+        "overview": "The film follows adventurer Jeff Johnson as he retraces the epic 1968 journey of his heroes Yvon Chouinard and Doug Tompkins to Patagonia.",
+        "popularity": 2.7969,
+        "poster_path": "/jLvxcvpEbQ1bRETJZ3NlKpjQuLC.jpg",
+        "release_date": "2010-02-10",
+        "softcore": false,
+        "title": "180° South",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:13.210671+00:00",
+  "source": "TMDb"
+}

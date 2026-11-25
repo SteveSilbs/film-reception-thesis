@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120616?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8zLS8p1tRyWFLRFfmgQq0j5WE6z.jpg",
+        "genre_ids": [
+          12,
+          28,
+          14
+        ],
+        "id": 564,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mummy",
+        "overview": "Dashing legionnaire Rick O'Connell stumbles upon the hidden ruins of Hamunaptra while in the midst of a battle to claim the area in 1920s Egypt. It has been over three thousand years since former High Priest Imhotep suffered a fate worse than death as a punishment for a forbidden love—along with a curse that guarantees eternal doom upon the world if he is ever awoken.",
+        "popularity": 24.7803,
+        "poster_path": "/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
+        "release_date": "1999-04-16",
+        "softcore": false,
+        "title": "The Mummy",
+        "video": false,
+        "vote_average": 6.992,
+        "vote_count": 10377
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:25.375632+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119743?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/caRJ9pL232P22zxAOvD06xK9lwf.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 55955,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Son the Fanatic",
+        "overview": "Pakistani taxi-driver Parvez and prostitute Bettina find themselves trapped in the middle when Islamic fundamentalists decide to clean up their local town.",
+        "popularity": 1.2161,
+        "poster_path": "/34rfjIEVqmzjN7HMZhrrPgPaHuE.jpg",
+        "release_date": "1997-10-21",
+        "softcore": false,
+        "title": "My Son the Fanatic",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:12.806284+00:00",
+  "source": "TMDb"
+}

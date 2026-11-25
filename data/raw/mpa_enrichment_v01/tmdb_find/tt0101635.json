@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101635?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b7nNVBVKjuuvyoxj7WFvddI1ML3.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751,
+          10749
+        ],
+        "id": 11894,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Curly Sue",
+        "overview": "Bill is a penniless drifter who scams strangers out of just enough money to feed himself and his partner in crime, an orphan girl known as Curly Sue. Bill and Curly Sue target Grey, a yuppie lawyer, but their con takes an unexpected turn when the successful woman begins to like the ramshackle duo. But there's one problem—Grey's jealous, conniving boyfriend, Walker.",
+        "popularity": 4.0686,
+        "poster_path": "/cndkzlP5frVWxng5HLd4JvA2g2y.jpg",
+        "release_date": "1991-10-25",
+        "softcore": false,
+        "title": "Curly Sue",
+        "video": false,
+        "vote_average": 6.361,
+        "vote_count": 587
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:49.438427+00:00",
+  "source": "TMDb"
+}

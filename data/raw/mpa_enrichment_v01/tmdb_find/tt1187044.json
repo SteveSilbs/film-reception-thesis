@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1187044?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aqt3fUGbTlxvHAnsZeWXCwq32Dq.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 27567,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "La nana",
+        "overview": "Raquel has been the live-in housekeeper for a kind, reasonably wealthy family for half her life, and the joyless repetition of the job has begun to take its toll. Increasingly dependent on painkillers, Raquel resorts to pranks and childish avoidance to antagonize the family’s college-age daughter and a procession of new servants, all in the hopes of protecting her precarious power within the home. Her antics successfully push everyone away, until new maid Lucy actually pushes back.",
+        "popularity": 2.0111,
+        "poster_path": "/1JeiuLk0xBHgc4tX0FxoZYb0OpV.jpg",
+        "release_date": "2009-08-13",
+        "softcore": false,
+        "title": "The Maid",
+        "video": false,
+        "vote_average": 6.683,
+        "vote_count": 93
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:13.183267+00:00",
+  "source": "TMDb"
+}

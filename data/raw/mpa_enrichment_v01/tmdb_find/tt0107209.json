@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107209?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pFMTaNCCIwfO20Z7M7AfO5fAWDp.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10749
+        ],
+        "id": 10434,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "In weiter Ferne, so nah!",
+        "overview": "A group of angels look longingly upon the life of humans. Berlin now is a very different place: unified in name but overrun with crime, corruption, and—in what turns out to be a key theme here—Americans.",
+        "popularity": 2.008,
+        "poster_path": "/5VaPw0NgM4DloukmQTggzgvD4rb.jpg",
+        "release_date": "1993-09-01",
+        "softcore": false,
+        "title": "Faraway, So Close!",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 184
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:26.417872+00:00",
+  "source": "TMDb"
+}

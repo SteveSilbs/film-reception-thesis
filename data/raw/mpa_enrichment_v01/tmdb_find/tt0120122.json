@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120122?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ldjjEZl2Ez6m32HAZJtfaF2aKGF.jpg",
+        "genre_ids": [
+          80,
+          35,
+          10749
+        ],
+        "id": 25719,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shooting Fish",
+        "overview": "Two con artists hire an unwitting medical-school student as a secretary for their latest scam.",
+        "popularity": 1.7424,
+        "poster_path": "/sBA1vTqjhKmtogB6PKQ3tOn2HNX.jpg",
+        "release_date": "1997-08-22",
+        "softcore": false,
+        "title": "Shooting Fish",
+        "video": false,
+        "vote_average": 6.331,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:39.039733+00:00",
+  "source": "TMDb"
+}

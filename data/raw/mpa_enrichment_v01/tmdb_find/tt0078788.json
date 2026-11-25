@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078788?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 28,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Apocalypse Now",
+        "overview": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
+        "popularity": 21.6256,
+        "poster_path": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+        "release_date": "1979-05-19",
+        "softcore": false,
+        "title": "Apocalypse Now",
+        "video": false,
+        "vote_average": 8.261,
+        "vote_count": 9360
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:23.917721+00:00",
+  "source": "TMDb"
+}

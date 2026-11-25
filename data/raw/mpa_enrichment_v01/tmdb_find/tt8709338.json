@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8709338?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pgRvkx93o1KwPxUChOKdn6Tdphn.jpg",
+        "genre_ids": [
+          10749,
+          10402,
+          18
+        ],
+        "id": 536208,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hard Luck Love Song",
+        "overview": "Jesse, a charismatic but down on his luck troubadour, finds himself at an existential crossroads as bad choices catch up with him during an unexpected reunion with Carla, an old flame.",
+        "popularity": 2.6344,
+        "poster_path": "/fWUbYGT0zTJoEZVyc2SvsenoHPF.jpg",
+        "release_date": "2021-10-15",
+        "softcore": false,
+        "title": "Hard Luck Love Song",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:22.869278+00:00",
+  "source": "TMDb"
+}

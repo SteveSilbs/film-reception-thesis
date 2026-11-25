@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2189418?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          12,
+          35,
+          14,
+          878
+        ],
+        "id": 248417,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Patch Town",
+        "overview": "In a world where toys are living beings, a forgotten doll seeks out his former owner during the holiday season in Toronto, while putting himself at odds with the corrupt factory executive who created him.",
+        "popularity": 1.6547,
+        "poster_path": "/i5Opx11Y5X4C8fBz4HLtjjUHVRI.jpg",
+        "release_date": "2014-01-04",
+        "softcore": false,
+        "title": "Patch Town",
+        "video": false,
+        "vote_average": 4.711,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:49.106703+00:00",
+  "source": "TMDb"
+}

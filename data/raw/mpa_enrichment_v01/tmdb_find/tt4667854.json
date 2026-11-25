@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4667854?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xywle3yMnKbbuUaFhDMtGo1n6aw.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 355506,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Siren",
+        "overview": "A bachelor party becomes a savage fight for survival when the groomsmen unwittingly unleash a fabled predator upon the festivities.",
+        "popularity": 3.7956,
+        "poster_path": "/dAEodQQODOtOlhiQQTW7n1eS9ft.jpg",
+        "release_date": "2016-12-02",
+        "softcore": false,
+        "title": "Siren",
+        "video": false,
+        "vote_average": 5.947,
+        "vote_count": 301
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:05.255112+00:00",
+  "source": "TMDb"
+}

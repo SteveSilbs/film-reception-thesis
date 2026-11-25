@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101862?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hWUUxtDEhbmii3vrcnPmP5eehPS.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 11846,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Father of the Bride",
+        "overview": "George Banks is an ordinary, middle-class man whose 22 year-old daughter Annie has decided to marry a man from an upper-class family, but George can't think of what life would be like without his daughter. His wife tries to make him happy for Annie, but when the wedding takes place at their home and a foreign wedding planner takes over the ceremony, he becomes slightly insane.",
+        "popularity": 5.8294,
+        "poster_path": "/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
+        "release_date": "1991-12-20",
+        "softcore": false,
+        "title": "Father of the Bride",
+        "video": false,
+        "vote_average": 6.48,
+        "vote_count": 1554
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:59.730487+00:00",
+  "source": "TMDb"
+}

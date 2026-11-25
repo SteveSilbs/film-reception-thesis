@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104990?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eRR2a0tOaP6UITtQ8S3ofh8n7lX.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 15300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Newsies",
+        "overview": "A week in the life of the exploited, child newspaper sellers in turn-of-the-century New York. When their publisher, Joseph Pulitzer, tries to squeeze a little more profit out of their labours, they organize a strike, only to be confronted with the Pulitzer's hard-ball tactics.",
+        "popularity": 3.1329,
+        "poster_path": "/8ykmCMHzkRSuJucPYeqGA2ampbp.jpg",
+        "release_date": "1992-04-10",
+        "softcore": false,
+        "title": "Newsies",
+        "video": false,
+        "vote_average": 6.709,
+        "vote_count": 309
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:56.985811+00:00",
+  "source": "TMDb"
+}

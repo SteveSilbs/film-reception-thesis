@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6330246?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5KGtBcI4twwyZIB1dAXznQiqXsL.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10751
+        ],
+        "id": 451499,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'École buissonnière",
+        "overview": "Paris 1930. Paul has only ever had one and the same horizon: the high walls of the orphanage, an austere building in the Parisian working class suburbs. Entrusted to a joyful country woman, Célestine, and her husband, Borel, the rather stiff gamekeeper of a vast estate in Sologne, the city child, recalcitrant and stubborn, arrives in a mysterious and disturbing world, that of a sovereign and wild region. The huge forest, misty ponds, heaths, and fields all belong to the Count de la Fresnaye, an elderly taciturn man who lives alone in his manor.",
+        "popularity": 3.5819,
+        "poster_path": "/rBjy3aR5EvKVvbuwfiZyK3w7vvJ.jpg",
+        "release_date": "2017-02-22",
+        "softcore": false,
+        "title": "School of Life",
+        "video": false,
+        "vote_average": 7.373,
+        "vote_count": 315
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:39.323278+00:00",
+  "source": "TMDb"
+}

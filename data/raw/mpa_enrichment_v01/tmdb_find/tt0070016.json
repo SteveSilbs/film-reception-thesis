@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jyO7LscqXmxOjQpkYYBRImwD300.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          18
+        ],
+        "id": 15171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Charlotte's Web",
+        "overview": "Wilbur the pig is scared of the end of the season, because he knows that come that time, he will end up on the dinner table. He hatches a plan with Charlotte, a spider that lives in his pen, to ensure that this will never happen.",
+        "popularity": 3.1752,
+        "poster_path": "/eLq5bed09bkNVjUfknlbSil2cfR.jpg",
+        "release_date": "1973-03-01",
+        "softcore": false,
+        "title": "Charlotte's Web",
+        "video": false,
+        "vote_average": 6.904,
+        "vote_count": 429
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:27.161590+00:00",
+  "source": "TMDb"
+}

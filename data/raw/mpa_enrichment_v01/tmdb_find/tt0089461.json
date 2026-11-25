@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089461?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9pqox4KAKGdfqYTkdXeDImUWWmJ.jpg",
+        "genre_ids": [
+          28,
+          35,
+          18
+        ],
+        "id": 13938,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Dragon",
+        "overview": "A young man searches for the \"master\" to obtain the final level of martial arts mastery known as the glow. Along the way he must fight an evil martial arts expert and rescue a beautiful singer from an obsessed music promoter.",
+        "popularity": 3.4224,
+        "poster_path": "/r5QnLY30gXlZ8luiJE3quDs1WNF.jpg",
+        "release_date": "1985-03-22",
+        "softcore": false,
+        "title": "The Last Dragon",
+        "video": false,
+        "vote_average": 6.539,
+        "vote_count": 296
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:40.890556+00:00",
+  "source": "TMDb"
+}

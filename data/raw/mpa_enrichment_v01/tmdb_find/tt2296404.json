@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2296404?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v1vkK6RXcix0ZsCWy4ZodAsUsKn.jpg",
+        "genre_ids": [
+          28,
+          12
+        ],
+        "id": 149085,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "太極２ 英雄崛起",
+        "overview": "Chinese steampunk martial arts blockbuster about the early years of Tai chi master Yang Luchan, the man who founded in the 19th century what has now become the most popular Tai Chi style in the world. The second instalment of the \"Tai Chi\" trilogy continues the journey of Yang Luchan, a gifted child with a fleshy growth on his forehead who helped save a village from a frightening army of steampunk soldiers bearing strange machines with the knowledge of Tai Chi that they entrusted him with.",
+        "popularity": 2.3472,
+        "poster_path": "/d9eIaUQY6NO3qP7wgTW8ORjaBMb.jpg",
+        "release_date": "2012-10-25",
+        "softcore": false,
+        "title": "Tai Chi Hero",
+        "video": false,
+        "vote_average": 6.086,
+        "vote_count": 116
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:39.794943+00:00",
+  "source": "TMDb"
+}

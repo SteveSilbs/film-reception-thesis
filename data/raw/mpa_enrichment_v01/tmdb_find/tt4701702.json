@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4701702?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dWE2Ja6FSMIBZgiBXGv30RCo1hh.jpg",
+        "genre_ids": [
+          80,
+          28,
+          18
+        ],
+        "id": 357940,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "老炮儿",
+        "overview": "Many years ago Mr. Six was a notorious gangster. That was back when there was still such a thing as honour among thieves, when criminals earned respect and maintained principles. These days Mr. Six is all but forgotten, a living relic residing in a narrow alley.  One day Six's son, Xiaobo, is abducted by some spoiled punks after he scratches their precious Ferrari. Mr. Six realizes that he must do whatever it takes to get his son back — even if that means returning to the life he thought he had left behind.",
+        "popularity": 2.7856,
+        "poster_path": "/hVttIfMDjQwHdVpUYhxdBamkl02.jpg",
+        "release_date": "2015-12-18",
+        "softcore": false,
+        "title": "Mr. Six",
+        "video": false,
+        "vote_average": 6.823,
+        "vote_count": 178
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:20.871970+00:00",
+  "source": "TMDb"
+}

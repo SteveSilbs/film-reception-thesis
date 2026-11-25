@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118174?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ltSjFAKdkpHMuUBtXnKRnyGMo7e.jpg",
+        "genre_ids": [
+          53,
+          35,
+          80
+        ],
+        "id": 124868,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Winner",
+        "overview": "A long lucky streak makes a nice guy the target of opportunists like his brother, his girlfriend, and some guys from New Jersey.",
+        "popularity": 1.42,
+        "poster_path": "/2YvqSuIbQQTn4otgrwMKXHesEfa.jpg",
+        "release_date": "1996-09-13",
+        "softcore": false,
+        "title": "The Winner",
+        "video": false,
+        "vote_average": 4.447,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:03.336934+00:00",
+  "source": "TMDb"
+}

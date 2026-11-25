@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3252998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d4v1KvD55kQjTFo8q5nG4oSNYvt.jpg",
+        "genre_ids": [
+          10751,
+          18
+        ],
+        "id": 340881,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "About Scout",
+        "overview": "A rebellious Goth girl embarks on a road trip across Texas with a suicidal young man in an effort to find her little sister.",
+        "popularity": 1.8626,
+        "poster_path": "/rVGc4YpsYQGWbeP9kXTrkih1K0o.jpg",
+        "release_date": "2015-04-25",
+        "softcore": false,
+        "title": "About Scout",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:06.443075+00:00",
+  "source": "TMDb"
+}

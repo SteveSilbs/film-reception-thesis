@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1433813?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qKbYJHQecf5QPLr57702msopoSs.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 44992,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "IMAX Hubble",
+        "overview": "An IMAX 3D camera chronicles the effort of 7 astronauts aboard the Space Shuttle Atlantis to repair the Hubble Space Telescope.",
+        "popularity": 2.6739,
+        "poster_path": "/csUuK3fOCUanzjSNZGvFRZ8JdH4.jpg",
+        "release_date": "2010-03-19",
+        "softcore": false,
+        "title": "IMAX Hubble",
+        "video": false,
+        "vote_average": 7.103,
+        "vote_count": 117
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:37.368665+00:00",
+  "source": "TMDb"
+}

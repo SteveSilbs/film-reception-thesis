@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070083?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jb6nAPBw8igUBbvvOGGwrgyNdqT.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 48153,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Un homme est mort",
+        "overview": "A French hit man is hired by a crime family to end the life of a rival mobster, but things fall apart when the boss who hired him is killed.",
+        "popularity": 1.4053,
+        "poster_path": "/1JImEXD7hfdet96BGrgPNcR3O6T.jpg",
+        "release_date": "1972-12-21",
+        "softcore": false,
+        "title": "The Outside Man",
+        "video": false,
+        "vote_average": 6.151,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:30.849100+00:00",
+  "source": "TMDb"
+}

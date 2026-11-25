@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4629266?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6kGg5jANkqrQK7X8EJUJCNi9n0e.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 355277,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "Born in China",
+        "overview": "Venturing into the wilds of China, \"Born in China\" captures intimate moments with a panda bear and her growing cub, a young golden monkey who feels displaced by his baby sister, and a mother snow leopard struggling to raise her two cubs.",
+        "popularity": 4.0527,
+        "poster_path": "/c8xdrR1ZtCXMmaxyxYwaGSndvV9.jpg",
+        "release_date": "2016-08-12",
+        "softcore": false,
+        "title": "Born in China",
+        "video": false,
+        "vote_average": 7.342,
+        "vote_count": 174
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:56.365131+00:00",
+  "source": "TMDb"
+}

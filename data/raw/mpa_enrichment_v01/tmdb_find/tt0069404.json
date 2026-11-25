@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069404?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oQXWdCiHsnzBSuyK5HnGbuZ7YAM.jpg",
+        "genre_ids": [
+          12,
+          35
+        ],
+        "id": 5183,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Travels with My Aunt",
+        "overview": "At his mother's funeral, stuffy bank clerk Henry Pulling meets his Aunt Augusta, an elderly eccentric with more-than-shady dealings who pulls him along on a whirlwind adventure as she attempts to rescue an old lover.",
+        "popularity": 1.3544,
+        "poster_path": "/2bycdsCdZ7oqZsLbViWRp2fnHEg.jpg",
+        "release_date": "1972-12-17",
+        "softcore": false,
+        "title": "Travels with My Aunt",
+        "video": false,
+        "vote_average": 5.963,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:08.832368+00:00",
+  "source": "TMDb"
+}

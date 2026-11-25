@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0756727?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p3Pv71VLv4ffRziGxQKkZ4ncakc.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 53079,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him?)",
+        "overview": "The life and work of the enigmatic singer-songwriter Harry Nilsson.",
+        "popularity": 1.1617,
+        "poster_path": "/uh3jCuKCd50EwBYPSUMG9rK9v6y.jpg",
+        "release_date": "2010-10-26",
+        "softcore": false,
+        "title": "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him?)",
+        "video": false,
+        "vote_average": 7.119,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:19.701765+00:00",
+  "source": "TMDb"
+}

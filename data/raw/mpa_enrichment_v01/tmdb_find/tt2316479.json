@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2316479?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9s89RtBecBmzmXeqnDH8bzqiPKQ.jpg",
+        "genre_ids": [
+          28,
+          35,
+          53,
+          10749
+        ],
+        "id": 471429,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blue Iguana",
+        "overview": "He's a low level criminal with no future and just out of prison. She's a low level lawyer never noticed by others, a lost soul without a life. Their anger and hostility makes them serious criminals. Love happens in the strangest of places.",
+        "popularity": 2.7236,
+        "poster_path": "/8ixLHMV9RoyBGJz2yRuggsr0vyX.jpg",
+        "release_date": "2018-08-23",
+        "softcore": false,
+        "title": "Blue Iguana",
+        "video": false,
+        "vote_average": 5.743,
+        "vote_count": 115
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:54.131623+00:00",
+  "source": "TMDb"
+}

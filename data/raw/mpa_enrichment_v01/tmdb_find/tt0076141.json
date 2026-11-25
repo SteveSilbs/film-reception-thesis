@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076141?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uZK6kGcO2RRteHoEgkpH4Mwa3lf.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          53,
+          80
+        ],
+        "id": 12535,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "High Anxiety",
+        "overview": "A psychiatrist with intense acrophobia (fear of heights) goes to work for a mental institution run by doctors who appear to be crazier than their patients, and have secrets that they are willing to commit murder to keep.",
+        "popularity": 4.412,
+        "poster_path": "/qVuSJaGnomSPon8x3mIYywFGgD8.jpg",
+        "release_date": "1977-12-25",
+        "softcore": false,
+        "title": "High Anxiety",
+        "video": false,
+        "vote_average": 6.436,
+        "vote_count": 416
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:51.959233+00:00",
+  "source": "TMDb"
+}

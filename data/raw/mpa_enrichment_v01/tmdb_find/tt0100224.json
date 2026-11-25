@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100224?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w05q78LmawRoGRZtWnQhBKw2mHl.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80,
+          9648
+        ],
+        "id": 31597,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Narrow Margin",
+        "overview": "An L.A. District Attorney attempts to take an unwilling murder witness back to the United States to testify against a top-level mob boss. Frantically attempting to escape two deadly hitmen sent to silence her, they board a Vancouver-bound train only to discover that the killers are onboard with them. For the next 20 hours, as the train hurls through the beautiful but isolated Canadian wilderness, a deadly game of cat and mouse ensues in which their ability to tell friend from foe is a matter of life and death.",
+        "popularity": 3.0675,
+        "poster_path": "/2qUkMhyBzLbGxng4dMDXGTHntC.jpg",
+        "release_date": "1990-09-21",
+        "softcore": false,
+        "title": "Narrow Margin",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 241
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:02.869633+00:00",
+  "source": "TMDb"
+}

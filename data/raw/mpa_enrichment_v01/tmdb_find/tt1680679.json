@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1680679?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5TIqGiWlmSdk1EKQqiAJ0s5Ygru.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 82941,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Atmen",
+        "overview": "Through his work at a morgue, an incarcerated young man trying to build a new life starts to come to terms with the crime he committed.",
+        "popularity": 1.1366,
+        "poster_path": "/n7GWYycaXbDfcZpE6xtbtsswpkG.jpg",
+        "release_date": "2011-09-30",
+        "softcore": false,
+        "title": "Breathing",
+        "video": false,
+        "vote_average": 6.583,
+        "vote_count": 54
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:58.375920+00:00",
+  "source": "TMDb"
+}

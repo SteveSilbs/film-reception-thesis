@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112384?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 568,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Apollo 13",
+        "overview": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovell and his crew, with the failed journey turning into a thrilling saga of heroism. Drifting more than 200,000 miles from Earth, the astronauts work furiously with the ground crew to avert tragedy.",
+        "popularity": 9.081,
+        "poster_path": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+        "release_date": "1995-06-30",
+        "softcore": false,
+        "title": "Apollo 13",
+        "video": false,
+        "vote_average": 7.462,
+        "vote_count": 6106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:58.080095+00:00",
+  "source": "TMDb"
+}

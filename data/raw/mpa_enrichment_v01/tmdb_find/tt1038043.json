@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1038043?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/65MrvoxmfzOG31JUYkwW8qur1gk.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 33974,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mammoth",
+        "overview": "When Leo travels to Thailand on business, he unwittingly sets off a chain of events that will have dramatic consequences for everyone.",
+        "popularity": 1.9439,
+        "poster_path": "/4im5yJARbUQo4bQO7BTIosXS9cf.jpg",
+        "release_date": "2009-01-19",
+        "softcore": false,
+        "title": "Mammoth",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:58.628130+00:00",
+  "source": "TMDb"
+}

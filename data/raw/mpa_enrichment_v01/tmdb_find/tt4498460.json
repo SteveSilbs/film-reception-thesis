@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4498460?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 365183,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Killing Them Safely",
+        "overview": "In the early 2000s, two brothers found tremendous success when their company began selling a device that has been called 'the biggest revolution in law enforcement since the radio.' But as their company grew, they made decisions that would have lasting impact on both the public and their increasingly skeptical customer base.",
+        "popularity": 0.623,
+        "poster_path": "/jrjq80rGgotkbs5bCSppteRgVkU.jpg",
+        "release_date": "2015-04-17",
+        "softcore": false,
+        "title": "Killing Them Safely",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:34.024169+00:00",
+  "source": "TMDb"
+}

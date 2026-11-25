@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2306745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9GQSUxZS7EBgEPtoDx5G8SOLPex.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 157117,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sound City",
+        "overview": "The history of Sound City and their huge recording device; exploring how digital change has allowed 'people that have no place' in music to become stars. It follows former Nirvana drummer and Foo Fighter David Grohl as he attempts to resurrect the studio back to former glories.",
+        "popularity": 2.0347,
+        "poster_path": "/hgPJg7tVETVpjfrBMc4WLil8ltC.jpg",
+        "release_date": "2013-01-18",
+        "softcore": false,
+        "title": "Sound City",
+        "video": false,
+        "vote_average": 7.413,
+        "vote_count": 253
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:47.987665+00:00",
+  "source": "TMDb"
+}

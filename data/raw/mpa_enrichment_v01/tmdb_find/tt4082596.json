@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4082596?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/unJCp2SEd8P1g4YUvMSQ9iinl1R.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 319092,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Russian Woodpecker",
+        "overview": "As his country is gripped by revolution and war, a Ukrainian victim of the Chornobyl nuclear disaster discovers a dark secret and must decide whether to risk his life and play his part in the revolution by revealing it.",
+        "popularity": 1.2718,
+        "poster_path": "/wMdRokZMhqloXScU2dxH6jawabz.jpg",
+        "release_date": "2015-01-31",
+        "softcore": false,
+        "title": "The Russian Woodpecker",
+        "video": false,
+        "vote_average": 6.203,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:47.117488+00:00",
+  "source": "TMDb"
+}

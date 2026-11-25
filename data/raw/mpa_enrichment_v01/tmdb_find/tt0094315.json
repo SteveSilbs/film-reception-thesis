@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094315?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qgHvctioYxreVgJ9UnT0SVTKFBF.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 49815,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Whales of August",
+        "overview": "Two aged sisters reflect on life and the past during a late summer day in Maine.",
+        "popularity": 1.6909,
+        "poster_path": "/hQ4yKrRaC3KTOfanyJWJD0CmCs.jpg",
+        "release_date": "1987-10-14",
+        "softcore": false,
+        "title": "The Whales of August",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 82
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:00.374463+00:00",
+  "source": "TMDb"
+}

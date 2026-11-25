@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088936?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eTIZrKfOdE42Y9J9L0yekWLp936.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 20721,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Code of Silence",
+        "overview": "A Chicago cop is caught in the middle of a gang war while his own comrades shun him because he wants to take an irresponsible cop down.",
+        "popularity": 4.2858,
+        "poster_path": "/yE1Xh7Q7M6uDrm28ib0MMcuhO4L.jpg",
+        "release_date": "1985-05-03",
+        "softcore": false,
+        "title": "Code of Silence",
+        "video": false,
+        "vote_average": 5.916,
+        "vote_count": 273
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:19.326046+00:00",
+  "source": "TMDb"
+}

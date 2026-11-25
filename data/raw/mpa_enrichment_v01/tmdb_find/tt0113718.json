@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113718?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uonotYnbDrHXcMFA1AbembrrQ8N.jpg",
+        "genre_ids": [
+          18,
+          99
+        ],
+        "id": 48336,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Lumière et Compagnie",
+        "overview": "40 international directors were asked to make a short film using the original Cinematographe invented by the Lumière Brothers, working under conditions similar to those of 1895. There were three rules: (1) The film could be no longer than 52 seconds, (2) no synchronized sound was permitted, and (3) no more than three takes.",
+        "popularity": 1.4742,
+        "poster_path": "/bSQ394UJb2xjMfwucHiHxg8XR5f.jpg",
+        "release_date": "1995-12-20",
+        "softcore": false,
+        "title": "Lumière & Company",
+        "video": false,
+        "vote_average": 6.336,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:14.266042+00:00",
+  "source": "TMDb"
+}

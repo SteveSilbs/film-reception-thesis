@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082883?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hEYMFrEMCdxqF9mMaiYwldYX01T.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 42147,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Passione d'amore",
+        "overview": "In 1860s Italy, Giorgio is a young soldier is sent to a remote post, far from his lover, Clara. Lodged with the colonel, he befriends the colonel and the local doctor. Among the inhabitants are a strange young woman, both unattractive and mad; however, she's got a passion that Giorgio will have to cope with.",
+        "popularity": 2.1896,
+        "poster_path": "/acDSsWcsm0lnwEgfqjz5LUaYBtF.jpg",
+        "release_date": "1981-09-16",
+        "softcore": false,
+        "title": "Passion of Love",
+        "video": false,
+        "vote_average": 6.629,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:36.634640+00:00",
+  "source": "TMDb"
+}

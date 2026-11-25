@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4072326?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r5GXidBpKAqpzMzFTfBIxIqXlAO.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 371741,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ali and Nino",
+        "overview": "Muslim prince Ali and Georgian aristocrat Nino have grown up in the Russian province of Azerbaijan. Their tragic love story sees the outbreak of the First World War and the world’s struggle for Baku’s oil. Ultimately they must choose to fight for their country’s independence or for each other.",
+        "popularity": 2.375,
+        "poster_path": "/k678ohrP2DcfgElWZl2mxdO3vEd.jpg",
+        "release_date": "2016-01-27",
+        "softcore": false,
+        "title": "Ali and Nino",
+        "video": false,
+        "vote_average": 6.494,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:40.914858+00:00",
+  "source": "TMDb"
+}

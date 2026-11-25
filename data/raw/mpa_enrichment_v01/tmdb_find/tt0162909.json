@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0162909?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cgw5t8N8QKnmFtPU0NASh8LhPxC.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 173925,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "החברים של יאנה",
+        "overview": "Three parallel stories of immigrants in Tel Aviv during the Gulf War and about coming together while sealed in a room during the Scud attacks.",
+        "popularity": 1.4894,
+        "poster_path": "/uqYwcaeQrI6QPm5emi72m9ffh24.jpg",
+        "release_date": "1999-11-04",
+        "softcore": false,
+        "title": "Yana's Friends",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:43.744759+00:00",
+  "source": "TMDb"
+}

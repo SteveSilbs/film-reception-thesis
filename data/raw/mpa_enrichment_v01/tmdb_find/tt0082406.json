@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082406?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lNmIAX1IuPIEPMHhLBEm4wmhYX0.jpg",
+        "genre_ids": [
+          12,
+          16,
+          18,
+          10751
+        ],
+        "id": 10948,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fox and the Hound",
+        "overview": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper. Life is full of hilarious adventures until Copper is expected to take on his role as a hunting dog -- and the object of his search is his best friend!",
+        "popularity": 7.3892,
+        "poster_path": "/bbPEYD1z1DN13UJMr9sjhMh8DJx.jpg",
+        "release_date": "1981-07-10",
+        "softcore": false,
+        "title": "The Fox and the Hound",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 3581
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:08.983734+00:00",
+  "source": "TMDb"
+}

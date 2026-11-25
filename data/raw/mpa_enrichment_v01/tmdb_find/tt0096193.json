@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096193?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3hCvw42LIde6cFnCjsW4JK4iYYH.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53,
+          37
+        ],
+        "id": 38560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sunset",
+        "overview": "Tom Mix and Wyatt Earp team up to solve a murder at the Academy Awards in 1929 Hollywood.",
+        "popularity": 2.272,
+        "poster_path": "/hQZtPZwcVMBNoT8hrNpOFNIPQv0.jpg",
+        "release_date": "1988-04-29",
+        "softcore": false,
+        "title": "Sunset",
+        "video": false,
+        "vote_average": 5.691,
+        "vote_count": 116
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:44.721535+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qDyIT21aMK843bPRsFya3IQUpoJ.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 40220,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Boogey Man",
+        "overview": "A young girl witnesses the brutal murder of her stepfather at the hands of her brother, by mirror reflection. Years later, when the mirror is accidentally shattered, a dark and vengeful curse is unleashed on the family, and anyone unlucky enough to come into contact with its shards falls victim to heinous murder.",
+        "popularity": 1.7049,
+        "poster_path": "/bhEJ6lOAtdTGyupOSL0Snzv8qj7.jpg",
+        "release_date": "1980-11-07",
+        "softcore": false,
+        "title": "The Boogey Man",
+        "video": false,
+        "vote_average": 4.924,
+        "vote_count": 125
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:33.135850+00:00",
+  "source": "TMDb"
+}

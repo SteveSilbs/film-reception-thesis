@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3611002?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kPRylvvRjGaG6ealJHOY2RaEaAF.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 370234,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dementia",
+        "overview": "After being diagnosed with dementia, an elderly war veteran is forced by his estranged family to hire a live-in nurse, only to find she harbors a sinister secret.",
+        "popularity": 2.0363,
+        "poster_path": "/y9V8mKoRfsOUMj2m3yRUTbwR437.jpg",
+        "release_date": "2015-12-04",
+        "softcore": false,
+        "title": "Dementia",
+        "video": false,
+        "vote_average": 4.735,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:45.919653+00:00",
+  "source": "TMDb"
+}

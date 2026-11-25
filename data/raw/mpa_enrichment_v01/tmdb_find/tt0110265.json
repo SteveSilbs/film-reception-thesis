@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110265?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lA2EYuuyvWDDSL9rqONIByoQRDy.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 507,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Killing Zoe",
+        "overview": "Zed is an American vault-cracker who travels to Paris to meet up with his old friend Eric. Eric and his gang have planned to raid the only bank in the city which is open on Bastille day. After offering his services, Zed soon finds himself trapped in a situation beyond his control when heroin abuse, poor planning and a call-girl named Zoe all conspire to turn the robbery into a very bloody siege.",
+        "popularity": 2.5733,
+        "poster_path": "/k3UEKMVnkljOlsO5sLmz87YGlaG.jpg",
+        "release_date": "1993-10-01",
+        "softcore": false,
+        "title": "Killing Zoe",
+        "video": false,
+        "vote_average": 6.207,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:41.442512+00:00",
+  "source": "TMDb"
+}

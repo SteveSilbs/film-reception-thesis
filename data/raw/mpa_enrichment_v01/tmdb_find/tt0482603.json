@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0482603?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xBHa6D7XBiSDzCV4592iiF6bHNn.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          35,
+          878
+        ],
+        "id": 11802,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Space Chimps",
+        "overview": "When an unmanned space shuttle crashes on an uncharted planet, a trio of astronaut chimpanzees are launched by NASA into a wormhole to investigate.",
+        "popularity": 5.4535,
+        "poster_path": "/ecAKgzlt78OvEVpZURYYdSz8K5v.jpg",
+        "release_date": "2008-06-25",
+        "softcore": false,
+        "title": "Space Chimps",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 499
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:55.112137+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0245574?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7aW9IZjpsoTXYEARlnOvTtl6EBr.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 1391,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Y tu mamá también",
+        "overview": "In Mexico, two teenage boys and an attractive older woman embark on a road trip and learn a thing or two about life, friendship, sex, and each other.",
+        "popularity": 8.9913,
+        "poster_path": "/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg",
+        "release_date": "2001-06-08",
+        "softcore": false,
+        "title": "Y Tu Mamá También",
+        "video": false,
+        "vote_average": 7.436,
+        "vote_count": 1825
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:43.883768+00:00",
+  "source": "TMDb"
+}

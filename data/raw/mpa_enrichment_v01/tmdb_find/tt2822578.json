@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2822578?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zsZjHIhyTnfRVgKvVJPJjIB61jR.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 262169,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gravy",
+        "overview": "It's All Hallow's Eve. A trio of costumed misfits with very special dietary requirements seizes a Mexican cantina and force the staff to engage in a late night of gaming, food and libations. The only caveat is what's on the menu.",
+        "popularity": 2.2957,
+        "poster_path": "/ruskUcYFAy6ctl2ZlTsXqJ7kPCD.jpg",
+        "release_date": "2015-10-02",
+        "softcore": false,
+        "title": "Gravy",
+        "video": false,
+        "vote_average": 5.418,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:16.769482+00:00",
+  "source": "TMDb"
+}

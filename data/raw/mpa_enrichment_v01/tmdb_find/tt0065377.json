@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065377?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4h4UaUk0ENBR9mdttafE1q4fkeI.jpg",
+        "genre_ids": [
+          18,
+          53,
+          28
+        ],
+        "id": 10671,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Airport",
+        "overview": "An airport manager tries to keep his terminals open during a snowstorm, while a suicide bomber plots to blow up a Boeing 707 airliner in flight.",
+        "popularity": 3.4152,
+        "poster_path": "/6iOKluJfyiU1SLZbGYrY7Z0i6k0.jpg",
+        "release_date": "1970-03-25",
+        "softcore": false,
+        "title": "Airport",
+        "video": false,
+        "vote_average": 6.471,
+        "vote_count": 465
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:32.353936+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13622118?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kAWuPB29NxE5DlDrgJklAFDwfQC.jpg",
+        "genre_ids": [
+          16,
+          14,
+          18
+        ],
+        "id": 776660,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cryptozoo",
+        "overview": "Cryptozookeepers try to capture a Baku, a dream-eating hybrid creature of legend, and start wondering if they should display these beasts or keep them hidden and unknown.",
+        "popularity": 2.012,
+        "poster_path": "/xABkUfBl7YG0Z2uIkYMMd5SjTum.jpg",
+        "release_date": "2021-08-20",
+        "softcore": false,
+        "title": "Cryptozoo",
+        "video": false,
+        "vote_average": 5.69,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:23.649176+00:00",
+  "source": "TMDb"
+}

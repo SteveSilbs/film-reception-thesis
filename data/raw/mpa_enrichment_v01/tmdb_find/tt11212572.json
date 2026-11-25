@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11212572?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mIrNZQw4u9fpGyllxoYEmQrdYR5.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27,
+          14
+        ],
+        "id": 782936,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nocebo",
+        "overview": "A fashion designer suffers from a mysterious illness that puzzles her doctors and frustrates her husband until help arrives in the form of a Filipino caregiver who uses traditional folk healing to reveal a horrifying truth.",
+        "popularity": 4.8973,
+        "poster_path": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "release_date": "2022-11-03",
+        "softcore": false,
+        "title": "Nocebo",
+        "video": false,
+        "vote_average": 6.038,
+        "vote_count": 222
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:24.638119+00:00",
+  "source": "TMDb"
+}

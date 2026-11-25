@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082764?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pPmHIpDCiMoq87kDFoXYxSeQbxl.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 63443,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Modern Romance",
+        "overview": "A film editor breaks up with his girlfriend, unsure if he is in love.",
+        "popularity": 2.2424,
+        "poster_path": "/iDRBGabz2BqlqjidUOtTvYOaSli.jpg",
+        "release_date": "1981-03-13",
+        "softcore": false,
+        "title": "Modern Romance",
+        "video": false,
+        "vote_average": 6.79,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:25.268122+00:00",
+  "source": "TMDb"
+}

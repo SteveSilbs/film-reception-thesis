@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078908?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mDr6XaqC9IKA2j35c24cGdc5a0W.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 28942,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Brood",
+        "overview": "A man tries to uncover an unconventional psychologist's therapy techniques on his institutionalised wife, amidst a series of brutal murders.",
+        "popularity": 3.5636,
+        "poster_path": "/zSEt4QXRI4Gypd9xvzvucOmPNl5.jpg",
+        "release_date": "1979-05-25",
+        "softcore": false,
+        "title": "The Brood",
+        "video": false,
+        "vote_average": 6.693,
+        "vote_count": 841
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:28.933658+00:00",
+  "source": "TMDb"
+}

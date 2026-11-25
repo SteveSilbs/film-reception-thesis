@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086992?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mxssjbAmCuD8ocq2BYY6V4ebsRX.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 40775,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bostonians",
+        "overview": "A bored lawyer and a suffragette vie for the attention of a faith healer's charismatic daughter.",
+        "popularity": 1.7008,
+        "poster_path": "/4ibCpYEPY3ZzUdYf8jkmUVPnsCr.jpg",
+        "release_date": "1984-05-01",
+        "softcore": false,
+        "title": "The Bostonians",
+        "video": false,
+        "vote_average": 5.549,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:06.151999+00:00",
+  "source": "TMDb"
+}

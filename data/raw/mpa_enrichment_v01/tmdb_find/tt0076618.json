@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076618?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dSlofjxxcTSLmnH6602WsSSELU5.jpg",
+        "genre_ids": [
+          14,
+          10751,
+          16,
+          12
+        ],
+        "id": 11319,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rescuers",
+        "overview": "Two agents of the mouse-run International Rescue Aid Society search for a little orphan girl kidnapped by sinister treasure hunters.",
+        "popularity": 8.8666,
+        "poster_path": "/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg",
+        "release_date": "1977-06-22",
+        "softcore": false,
+        "title": "The Rescuers",
+        "video": false,
+        "vote_average": 6.794,
+        "vote_count": 2723
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:07.424988+00:00",
+  "source": "TMDb"
+}

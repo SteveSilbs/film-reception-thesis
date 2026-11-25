@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092699?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wHSZJ8s0JfWIjoHkRknq6ZtGlZr.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 12626,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Broadcast News",
+        "overview": "A high-strung news producer finds herself in a love triangle between a talented but self-doubting reporter and a charming news anchor who embodies the growing trivialization of news that she is determined to fight against.",
+        "popularity": 3.284,
+        "poster_path": "/kQNR1Lc0qAF5xuBySpDn481KVjb.jpg",
+        "release_date": "1987-12-16",
+        "softcore": false,
+        "title": "Broadcast News",
+        "video": false,
+        "vote_average": 6.785,
+        "vote_count": 481
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:25.041764+00:00",
+  "source": "TMDb"
+}

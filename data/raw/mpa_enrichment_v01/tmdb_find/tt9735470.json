@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9735470?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9mjYukNR5dD54rYziqoDK9XQjS2.jpg",
+        "genre_ids": [
+          10749,
+          878,
+          18
+        ],
+        "id": 586791,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Fish",
+        "overview": "A couple fights to hold their relationship together as a memory loss virus spreads and threatens to erase the history of their love and courtship.",
+        "popularity": 5.7745,
+        "poster_path": "/8AYQ7vyUI2HVLEKH7niFvJ1AdZp.jpg",
+        "release_date": "2021-02-05",
+        "softcore": false,
+        "title": "Little Fish",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 282
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:55.542430+00:00",
+  "source": "TMDb"
+}

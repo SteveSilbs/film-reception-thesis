@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8708304?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gxSMmT42wcJJpfuo5wGc7Xc0et1.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          18
+        ],
+        "id": 537476,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Trapped the Devil",
+        "overview": "A man descends into paranoia after trapping what he believes to be the devil in his basement, but things take a dark turn when his family unexpectedly arrive for Christmas.",
+        "popularity": 2.2129,
+        "poster_path": "/95ioOrJWlUTKskXpGLDlOpahu8.jpg",
+        "release_date": "2019-04-26",
+        "softcore": false,
+        "title": "I Trapped the Devil",
+        "video": false,
+        "vote_average": 4.911,
+        "vote_count": 96
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:21.845268+00:00",
+  "source": "TMDb"
+}

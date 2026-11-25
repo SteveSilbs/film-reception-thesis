@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3410408?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pmGEEA8a4O7JGOz37ThRbjCloNI.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 376873,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "रॉकी हैंडसम",
+        "overview": "A vengeful man embarks on a murderous rampage after the kidnapping of a 7-year-old girl.",
+        "popularity": 1.1523,
+        "poster_path": "/x6jfeYy7KTBk4eS0kMUHTd4sGtZ.jpg",
+        "release_date": "2016-03-25",
+        "softcore": false,
+        "title": "Rocky Handsome",
+        "video": false,
+        "vote_average": 6.288,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:53.449304+00:00",
+  "source": "TMDb"
+}

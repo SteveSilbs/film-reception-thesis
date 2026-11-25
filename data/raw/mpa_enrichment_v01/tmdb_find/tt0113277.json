@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113277?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 949,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heat",
+        "overview": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+        "popularity": 21.0607,
+        "poster_path": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+        "release_date": "1995-12-15",
+        "softcore": false,
+        "title": "Heat",
+        "video": false,
+        "vote_average": 7.944,
+        "vote_count": 8676
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:50.921463+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2010939?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rVWNS0KbTaiKJKE2PiJyC9P55vo.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 180813,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "One Track Heart: The Story of Krishna Das",
+        "overview": "Krishna Das is on a journey to India to discover legendary spiritual teacher Neem Karoli Baba, through drug addiction and depression, to his eventual emergence as a world-famous Kirtan singer.",
+        "popularity": 0.0474,
+        "poster_path": "/duTwkey3sVCQbHJaP8bYxmygJTf.jpg",
+        "release_date": "2013-05-08",
+        "softcore": false,
+        "title": "One Track Heart: The Story of Krishna Das",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:49.912608+00:00",
+  "source": "TMDb"
+}

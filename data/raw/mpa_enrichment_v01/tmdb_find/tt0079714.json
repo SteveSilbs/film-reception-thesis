@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079714?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/71L3VXCRqpfdrSVy3iIWmyKXLTX.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 9638,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Phantasm",
+        "overview": "A teenage boy and his friends face off against a mysterious grave robber, known only as the Tall Man, who employs a lethal arsenal of unearthly weapons.",
+        "popularity": 4.6681,
+        "poster_path": "/eR0uJ0Wje1lYJ4aHEpkcjgIM8d7.jpg",
+        "release_date": "1979-03-28",
+        "softcore": false,
+        "title": "Phantasm",
+        "video": false,
+        "vote_average": 6.493,
+        "vote_count": 809
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:03.751519+00:00",
+  "source": "TMDb"
+}

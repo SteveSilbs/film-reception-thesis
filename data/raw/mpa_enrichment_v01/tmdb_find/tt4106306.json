@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4106306?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mkeAJKc79lUiQPVmSjSJAeOsgql.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 333367,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sky",
+        "overview": "A woman embarks on a journey alone across the United States after fleeing from her violent husband.",
+        "popularity": 1.7854,
+        "poster_path": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "release_date": "2016-04-06",
+        "softcore": false,
+        "title": "Sky",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:55.309740+00:00",
+  "source": "TMDb"
+}

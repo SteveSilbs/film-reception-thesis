@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14112080?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Agbgr0IRAi5o5hE16i7QzH5pF5.jpg",
+        "genre_ids": [
+          27,
+          18,
+          9648,
+          53
+        ],
+        "id": 833200,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tethered",
+        "overview": "Miles from civilization, a blind teenager and the hunter he befriends are tormented by a mysterious creature lurking in the woods.",
+        "popularity": 2.3036,
+        "poster_path": "/mjGvA0VpGDOLsRvztJHQXpK8iNv.jpg",
+        "release_date": "2022-03-18",
+        "softcore": false,
+        "title": "Tethered",
+        "video": false,
+        "vote_average": 4.919,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:14.235018+00:00",
+  "source": "TMDb"
+}

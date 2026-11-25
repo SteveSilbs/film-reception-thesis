@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105197?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rtW6heeSJhFzudJXIj6JQap8hAC.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 38143,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "秋菊打官司",
+        "overview": "When her husband is kicked in the groin by the village head, Qiu Ju, a peasant woman, despite her pregnancy, travels to a nearby town, and later a big city to deal with its bureaucrats and find justice.",
+        "popularity": 1.9258,
+        "poster_path": "/5yYnTVXuLBjFQ91k2FnSWcwNn3x.jpg",
+        "release_date": "1992-08-31",
+        "softcore": false,
+        "title": "The Story of Qiu Ju",
+        "video": false,
+        "vote_average": 7.315,
+        "vote_count": 168
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:08.574384+00:00",
+  "source": "TMDb"
+}

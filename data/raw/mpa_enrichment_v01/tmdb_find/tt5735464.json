@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5735464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dfGWqp8kbf9IGWFZQEKhnXAjWD4.jpg",
+        "genre_ids": [
+          80,
+          28
+        ],
+        "id": 382220,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "마스터",
+        "overview": "Korea’s biggest network marketing scam reveals a far greater network of corruption and conspiracy lurking underneath.",
+        "popularity": 1.9148,
+        "poster_path": "/onDrDG7BxvSIcmdWSdz3t92yPb.jpg",
+        "release_date": "2016-12-21",
+        "softcore": false,
+        "title": "Master",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 110
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:17.295012+00:00",
+  "source": "TMDb"
+}

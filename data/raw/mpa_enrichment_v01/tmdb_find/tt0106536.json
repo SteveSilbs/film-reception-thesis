@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106536?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gJchP0AYrpDJHETHWinN8JszHyn.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 79888,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cemetery Club",
+        "overview": "The story of three Pittsburgh widows who meet every year to visit their husband's graves and talk about perspectives in their lives.",
+        "popularity": 2.6936,
+        "poster_path": "/yWAA4NuA2fmkZQL3CEWRzPif6D7.jpg",
+        "release_date": "1993-02-03",
+        "softcore": false,
+        "title": "The Cemetery Club",
+        "video": false,
+        "vote_average": 5.615,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:51.805617+00:00",
+  "source": "TMDb"
+}

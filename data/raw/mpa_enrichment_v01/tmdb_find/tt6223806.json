@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6223806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dTfvtJP2H2xNy6kH9YwCUIYauu2.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 472640,
+        "media_type": "movie",
+        "original_language": "is",
+        "original_title": "Undir trénu",
+        "overview": "When Baldvin and Inga's next door neighbours complain that a tree in their backyard casts a shadow over their sundeck, what starts off as a typical spat between neighbours in the suburbs unexpectedly and violently spirals out of control.",
+        "popularity": 3.2014,
+        "poster_path": "/hiIYGMGAb5TrP8WnG2XsCjcmVKN.jpg",
+        "release_date": "2017-09-06",
+        "softcore": false,
+        "title": "Under the Tree",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 173
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:12.951837+00:00",
+  "source": "TMDb"
+}

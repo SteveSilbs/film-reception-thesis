@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085794?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7Mh1DM4kCMbN93C2MlUavYbH5YM.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 262,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The King of Comedy",
+        "overview": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy.",
+        "popularity": 6.411,
+        "poster_path": "/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg",
+        "release_date": "1982-12-18",
+        "softcore": false,
+        "title": "The King of Comedy",
+        "video": false,
+        "vote_average": 7.775,
+        "vote_count": 2652
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:14.765822+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0443506?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bZC82m4v6HBJm9zAHm4b7Rf5052.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 38908,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Film Geek",
+        "overview": "The story of Scotty Pelk, a socially inept video store clerk who gets fired from his job and becomes a sensation as an online film critic.",
+        "popularity": 1.9042,
+        "poster_path": "/lNkj69CCl4GZuLqVpPTEugccn7X.jpg",
+        "release_date": "2005-01-25",
+        "softcore": false,
+        "title": "Film Geek",
+        "video": false,
+        "vote_average": 5.426,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:14.739054+00:00",
+  "source": "TMDb"
+}

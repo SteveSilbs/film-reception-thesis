@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8367080?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zZD3xGjeaa7oIcrJMFicIeot4Ur.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 520358,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "챔피언",
+        "overview": "A former arm-wrestling champion raised in the U.S. returns to South Korea for a tournament that could return him to glory, but he finds his life complicated by the appearance of the biological family he never knew.",
+        "popularity": 1.7788,
+        "poster_path": "/wzblS6RZaFhyTBNQRBr9Q6iYIV9.jpg",
+        "release_date": "2018-05-01",
+        "softcore": false,
+        "title": "Champion",
+        "video": false,
+        "vote_average": 6.745,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:05.051742+00:00",
+  "source": "TMDb"
+}

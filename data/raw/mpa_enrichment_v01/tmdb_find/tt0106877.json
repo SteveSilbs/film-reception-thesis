@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106877?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8oIy0PJWifTDGGdfU34UDyYJtoM.jpg",
+        "genre_ids": [
+          28,
+          35,
+          10751
+        ],
+        "id": 65137,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Father Hood",
+        "overview": "Deadbeat dad kidnaps his kids from the bus to an abusive foster home and they go on a run. The cops are after them, they bicker constantly and his idea of a way out is grim, yet this dangerous ride might just turn them into a family.",
+        "popularity": 4.6542,
+        "poster_path": "/xHndTwPS3CNjct7aE20dBa6764e.jpg",
+        "release_date": "1993-08-27",
+        "softcore": false,
+        "title": "Father Hood",
+        "video": false,
+        "vote_average": 5.813,
+        "vote_count": 96
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:06.107723+00:00",
+  "source": "TMDb"
+}

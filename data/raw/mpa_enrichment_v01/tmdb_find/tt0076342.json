@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076342?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h45HRg1Hm5kdUqaXRbatlNiXgjf.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 31037,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "MacArthur",
+        "overview": "The film portrays MacArthur's life from 1942, before the Battle of Bataan, to 1952, when he was removed from his Korean War command by President Truman for insubordination, and is recounted in flashback as he visits West Point.",
+        "popularity": 2.9506,
+        "poster_path": "/i0bcDA4uU3CKMhp715UwWEYG7Tf.jpg",
+        "release_date": "1977-07-15",
+        "softcore": false,
+        "title": "MacArthur",
+        "video": false,
+        "vote_average": 6.237,
+        "vote_count": 97
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:59.745009+00:00",
+  "source": "TMDb"
+}

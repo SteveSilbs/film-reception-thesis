@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5897636?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dH86aTG4xBe7lzyky4NGktehOKa.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 438634,
+        "media_type": "movie",
+        "original_language": "ca",
+        "original_title": "Estiu 1993",
+        "overview": "After her mother's death, six-year-old Frida is sent to her uncle's family to live with them in the countryside. But Frida finds it hard to forget her mother and adapt to her new life.",
+        "popularity": 3.4091,
+        "poster_path": "/krdSl7IpDb9c31CXrzA5yfP1oYM.jpg",
+        "release_date": "2017-03-24",
+        "softcore": false,
+        "title": "Summer 1993",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 234
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:47.867705+00:00",
+  "source": "TMDb"
+}

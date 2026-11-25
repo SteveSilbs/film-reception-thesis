@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3595298?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3VtmfgtiIO4w8HPSY7xL0sSOCHj.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 362136,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "प्रेम रतन धन पायो",
+        "overview": "While recovering from an assassination attempt four days before his coronation, a stern prince is replaced by a romantic lookalike.",
+        "popularity": 1.8619,
+        "poster_path": "/pCxT9c2E0YhzxsSkweVW2ELO3mS.jpg",
+        "release_date": "2015-11-11",
+        "softcore": false,
+        "title": "Prem Ratan Dhan Payo",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:39.935903+00:00",
+  "source": "TMDb"
+}

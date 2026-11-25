@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12735282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d8NUIrJwpFL0tiGdUTtpJMTslSN.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 730167,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Reef: Stalked",
+        "overview": "After her sister's murder, Nic, her younger sister and two friends seek solace through a Pacific island kayaking adventure. Hours into the trip the women are stalked by a shark and must band together, face their fears and save each other.",
+        "popularity": 5.372,
+        "poster_path": "/hmbRg1VkVigS4Se2WCpyT5OV9mo.jpg",
+        "release_date": "2022-07-14",
+        "softcore": false,
+        "title": "The Reef: Stalked",
+        "video": false,
+        "vote_average": 5.327,
+        "vote_count": 280
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:32.237579+00:00",
+  "source": "TMDb"
+}

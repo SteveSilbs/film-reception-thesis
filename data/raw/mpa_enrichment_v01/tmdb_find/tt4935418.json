@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4935418?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uxrsznMDPgsGDqiZ7UkkFgBEglM.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 334394,
+        "media_type": "movie",
+        "original_language": "tr",
+        "original_title": "Baskın: Karabasan",
+        "overview": "A squad of unsuspecting cops go through a trapdoor to Hell when they stumble upon a Black Mass in an abandoned building.",
+        "popularity": 2.3507,
+        "poster_path": "/oNiinNDzPUH0I3K4puCwrJa7Hn1.jpg",
+        "release_date": "2015-12-31",
+        "softcore": false,
+        "title": "Baskin",
+        "video": false,
+        "vote_average": 5.89,
+        "vote_count": 377
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:47.825167+00:00",
+  "source": "TMDb"
+}

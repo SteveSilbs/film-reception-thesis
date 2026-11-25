@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7575118?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g9TxcPtZhBPhNSmvXvIyrw4mq5m.jpg",
+        "genre_ids": [
+          27,
+          18,
+          53
+        ],
+        "id": 799640,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blood Conscious",
+        "overview": "A vacationing family turns the tables on a mass shooter who claims to be fighting demonic forces.",
+        "popularity": 1.5092,
+        "poster_path": "/yJaOtQ5cO6hqtjMjxUuoVEBFiew.jpg",
+        "release_date": "2021-08-20",
+        "softcore": false,
+        "title": "Blood Conscious",
+        "video": false,
+        "vote_average": 4.308,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:00.642168+00:00",
+  "source": "TMDb"
+}

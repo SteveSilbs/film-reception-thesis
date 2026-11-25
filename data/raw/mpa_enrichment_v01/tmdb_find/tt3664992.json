@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3664992?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mRtJoFUCeZVsnIp8oqh2e084YIR.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 382380,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "MDMA",
+        "overview": "When an Asian American girl from the wrong side of the tracks is accepted by a prestigious university, she finds that her academic prowess can be put to lucrative use.",
+        "popularity": 1.4604,
+        "poster_path": "/jYfQ2QEK03ruxKQkP3r4yzM4Juu.jpg",
+        "release_date": "2017-03-10",
+        "softcore": false,
+        "title": "MDMA",
+        "video": false,
+        "vote_average": 4.583,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:00.825946+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069947?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kB9Y59YDMOFdm5LgSyTVj4b6hh6.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 4909,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Day of the Jackal",
+        "overview": "An international assassin known as ‘The Jackal’ is employed by disgruntled French generals to kill President Charles de Gaulle, with a dedicated gendarme on the assassin’s trail.",
+        "popularity": 10.6037,
+        "poster_path": "/vThgcb3JOj99yETg8WChuci4LV2.jpg",
+        "release_date": "1973-05-16",
+        "softcore": false,
+        "title": "The Day of the Jackal",
+        "video": false,
+        "vote_average": 7.528,
+        "vote_count": 708
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:23.885037+00:00",
+  "source": "TMDb"
+}

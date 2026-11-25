@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091990?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q3vACaClas2wNzWgGCkkQgNiifg.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 40760,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sorority House Massacre",
+        "overview": "Upon joining a sorority, Beth is plagued by nightmares of a knife-wielding killer, when her past comes back to haunt her.",
+        "popularity": 1.4674,
+        "poster_path": "/oU2i9iabbzBbDdKxv1PqQjoqSbw.jpg",
+        "release_date": "1986-10-10",
+        "softcore": false,
+        "title": "Sorority House Massacre",
+        "video": false,
+        "vote_average": 4.609,
+        "vote_count": 128
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:52.681583+00:00",
+  "source": "TMDb"
+}

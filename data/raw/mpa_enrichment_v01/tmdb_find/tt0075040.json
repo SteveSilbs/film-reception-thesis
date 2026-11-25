@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075040?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4ilXtC261Kzam3DxriDAlPQJH2K.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10752
+        ],
+        "id": 37550,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Pasqualino Settebellezze",
+        "overview": "Pasqualino Frafuso, known in Naples as \"Pasqualino Seven Beauties\" is a petty thief who lives off of the profits of his seven sisters while claiming to protect their honor at any cost, Pasqualino is arrested for murder and later sent to fight in the army after committing sexual assault. The Germans capture him and he gets sent to a concentration camp where he plots to make his escape by seducing a German officer.",
+        "popularity": 1.6438,
+        "poster_path": "/i0ZLApe4mIQWopELhEPxOQziDBh.jpg",
+        "release_date": "1975-12-20",
+        "softcore": false,
+        "title": "Seven Beauties",
+        "video": false,
+        "vote_average": 7.478,
+        "vote_count": 158
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:20.658495+00:00",
+  "source": "TMDb"
+}

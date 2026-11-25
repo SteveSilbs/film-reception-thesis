@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1337137?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xsIUIFmc7lVmuzOHSm4TKHqpiFb.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 47426,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "South of the Border",
+        "overview": "A road trip across five countries to explore the social and political movements as well as the mainstream media's misperception of South America while interviewing seven of its elected presidents.",
+        "popularity": 1.8418,
+        "poster_path": "/8JwbicUe7NsPk6azviHzUGpXT41.jpg",
+        "release_date": "2009-09-07",
+        "softcore": false,
+        "title": "South of the Border",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:53.747700+00:00",
+  "source": "TMDb"
+}

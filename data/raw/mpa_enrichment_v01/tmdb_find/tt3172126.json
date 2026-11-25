@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3172126?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nKl5vyhbePNKhjLgGnyV6HIpGE5.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 331393,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Undrafted",
+        "overview": "A team of misfit intramural baseball players become important to a player who was overlooked in the MLB draft, as he tries to come to grips with his dashed dream.",
+        "popularity": 2.2855,
+        "poster_path": "/TH9tigrIJ3lmkNESMHbsFCBXYL.jpg",
+        "release_date": "2016-07-15",
+        "softcore": false,
+        "title": "Undrafted",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:45.743479+00:00",
+  "source": "TMDb"
+}

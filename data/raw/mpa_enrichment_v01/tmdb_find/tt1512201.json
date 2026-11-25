@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1512201?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/onZ2SsbobHVl1HNqrW3iJQdCanL.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 45576,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "归途列车",
+        "overview": "A family embarks on an annual tormenting journey along with 130 million other peasant workers to reunite with their distant family, and to revive their love and dignity as China soars as the world's next super power.",
+        "popularity": 1.2696,
+        "poster_path": "/eFcySm0GE2JGw6524aSS0tRtJes.jpg",
+        "release_date": "2009-06-06",
+        "softcore": false,
+        "title": "Last Train Home",
+        "video": false,
+        "vote_average": 7.429,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:49.467975+00:00",
+  "source": "TMDb"
+}

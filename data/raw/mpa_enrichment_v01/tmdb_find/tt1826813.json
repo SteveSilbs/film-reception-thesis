@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1826813?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vJLkdjJdwbIdJnyhpkjSnPoEZBN.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 142106,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Petunia",
+        "overview": "Brothers Charlie, Adrian and Michael try to unlearn everything their psychoanalyst parents have taught them about life, as their family unit teeters on the edge of a collapse.",
+        "popularity": 1.9911,
+        "poster_path": "/q9wlphvhKRhXFpdKvOvQTNwCoey.jpg",
+        "release_date": "2013-06-28",
+        "softcore": false,
+        "title": "Petunia",
+        "video": false,
+        "vote_average": 4.684,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:25.534148+00:00",
+  "source": "TMDb"
+}

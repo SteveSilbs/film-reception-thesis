@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068713?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ok4zZ7MCpYS6PaT2ijUrb7Ankc5.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 32613,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pánico en el Transiberiano",
+        "overview": "Mysterious and unearthly deaths start to occur while Professor Saxton is transporting the frozen remains of a primitive humanoid creature he found in Manchuria back to Europe.",
+        "popularity": 2.828,
+        "poster_path": "/5gKmaU3ExxGKMM3rD0JKWIKBFg1.jpg",
+        "release_date": "1972-09-30",
+        "softcore": false,
+        "title": "Horror Express",
+        "video": false,
+        "vote_average": 6.341,
+        "vote_count": 350
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:49.172100+00:00",
+  "source": "TMDb"
+}

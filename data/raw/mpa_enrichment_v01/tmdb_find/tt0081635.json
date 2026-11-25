@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081635?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ebcXU5CBC0IVz6txTxG3jVmCsHc.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 76411,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Times Square",
+        "overview": "When a 13-year-old girl befriends a defiant antisocial child of the streets, the mismatched runaways set off to the Big Apple to find their own adventure.",
+        "popularity": 2.0777,
+        "poster_path": "/qP0TwJogXrELdslBxReRzEgfexQ.jpg",
+        "release_date": "1980-10-17",
+        "softcore": false,
+        "title": "Times Square",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 44
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:33.658465+00:00",
+  "source": "TMDb"
+}

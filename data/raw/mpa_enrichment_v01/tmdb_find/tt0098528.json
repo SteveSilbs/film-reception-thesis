@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098528?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9L6jBEAFPAeZf5rx0uweIwMW8Hn.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 111605,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "True Love",
+        "overview": "Donna and Michael are getting married. But first, they have to plan the reception, get the tux, buy the rings, and cope with their own uncertainty about the decision. Michael fears commitment. Donna has her doubts about Michael's immaturity. Both are getting cold feet.",
+        "popularity": 1.0258,
+        "poster_path": "/bb8LdVqPhJbd1WnH6yiMbjy0N0C.jpg",
+        "release_date": "1989-09-15",
+        "softcore": false,
+        "title": "True Love",
+        "video": false,
+        "vote_average": 5.881,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:50.774360+00:00",
+  "source": "TMDb"
+}

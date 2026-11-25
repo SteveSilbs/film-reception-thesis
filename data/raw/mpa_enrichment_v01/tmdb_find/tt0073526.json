@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073526?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aT4tCkkCym6LmxjDusR7h13g2N6.jpg",
+        "genre_ids": [
+          35,
+          53,
+          9648
+        ],
+        "id": 105882,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Peeper",
+        "overview": "A detective is hired to locate a girl adopted 30 years earlier whose birth father wants to bequeath her his fortune.",
+        "popularity": 1.3838,
+        "poster_path": "/2DIIY07xURWuhHR1gRP7Xfcbm9G.jpg",
+        "release_date": "1975-12-03",
+        "softcore": false,
+        "title": "Peeper",
+        "video": false,
+        "vote_average": 5.133,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:28.404084+00:00",
+  "source": "TMDb"
+}

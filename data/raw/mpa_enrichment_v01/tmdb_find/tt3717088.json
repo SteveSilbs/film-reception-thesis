@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3717088?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ffxYsMxpM14PGSUvKaSM1cGZRwm.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 289106,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Durant's Never Closes",
+        "overview": "The story of Jack Durant, notorious restaurateur and ladies man whose connections to the mafia remain a mystery. Direced by Travis Mills.",
+        "popularity": 1.8023,
+        "poster_path": "/G62eRKIysg9xNeSnRxB0fi0HNV.jpg",
+        "release_date": "2016-01-22",
+        "softcore": false,
+        "title": "Durant's Never Closes",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:16.185759+00:00",
+  "source": "TMDb"
+}

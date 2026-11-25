@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7620554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zO185KGJRFJjtwHEGXxAo4SYGDv.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 601744,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Loqueesha",
+        "overview": "A white guy pretends to be a black female talk radio host and becomes a huge hit.",
+        "popularity": 1.0713,
+        "poster_path": "/uwJiIxoNre4mih8F5ayRw2f7Vwb.jpg",
+        "release_date": "2019-07-12",
+        "softcore": false,
+        "title": "Loqueesha",
+        "video": false,
+        "vote_average": 2.957,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:03.509186+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112682?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yDjsUoEANHggKFabkAyTu3Y9j4N.jpg",
+        "genre_ids": [
+          14,
+          878,
+          12
+        ],
+        "id": 902,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Cité des enfants perdus",
+        "overview": "A scientist in a surrealist society kidnaps children to steal their dreams, hoping that they slow his aging process.",
+        "popularity": 4.186,
+        "poster_path": "/zwTqStZ0wCDoi5hD1wZjJjUKtFq.jpg",
+        "release_date": "1995-05-17",
+        "softcore": false,
+        "title": "The City of Lost Children",
+        "video": false,
+        "vote_average": 7.251,
+        "vote_count": 1261
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:18.560011+00:00",
+  "source": "TMDb"
+}

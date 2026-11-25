@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093437?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6zvbeKxgc80xQsZLJ4eQVZSKXO8.jpg",
+        "genre_ids": [
+          27,
+          35,
+          53
+        ],
+        "id": 1547,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lost Boys",
+        "overview": "When an unsuspecting town newcomer is drawn to local blood fiends, the Frog brothers and other unlikely heroes gear up to rescue him.",
+        "popularity": 8.3374,
+        "poster_path": "/nH1lvyQvfbL5GKScTtT6zkIvDEn.jpg",
+        "release_date": "1987-07-31",
+        "softcore": false,
+        "title": "The Lost Boys",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 2387
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:11.745364+00:00",
+  "source": "TMDb"
+}

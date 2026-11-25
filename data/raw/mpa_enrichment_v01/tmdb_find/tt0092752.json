@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092752?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ung9i4OVPj3keSAAjzbtI4xRdTi.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          35,
+          10402
+        ],
+        "id": 21793,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Chipmunk Adventure",
+        "overview": "The Chipmunks and the Chipettes go head to head in a hot air balloon race, and the winner gets $100,000. Unbeknownst to the participants, the \"race\" is actually a diamond smuggling ring!",
+        "popularity": 4.6287,
+        "poster_path": "/o0d8qJL8anmGG14UfjBC7HHATJK.jpg",
+        "release_date": "1987-05-22",
+        "softcore": false,
+        "title": "The Chipmunk Adventure",
+        "video": false,
+        "vote_average": 6.972,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:28.221416+00:00",
+  "source": "TMDb"
+}

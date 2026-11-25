@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100150?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Ww44JvMIPgBg2tysPO9hcuU7vN.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 379,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Miller's Crossing",
+        "overview": "Set in 1929, a political boss and his advisor have a parting of the ways when they both fall for the same woman.",
+        "popularity": 4.6634,
+        "poster_path": "/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
+        "release_date": "1990-09-21",
+        "softcore": false,
+        "title": "Miller's Crossing",
+        "video": false,
+        "vote_average": 7.444,
+        "vote_count": 1906
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:55.641890+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7026488?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ewCNsgQ8m12Ul6vfDVQCOHHnJs1.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 515454,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Come True",
+        "overview": "Looking for an escape from her recurring nightmares, 18-year-old Sarah submits to a university sleep study, but soon realizes she's become the conduit to a frightening new discovery.",
+        "popularity": 3.3803,
+        "poster_path": "/hGPGRRz6FTIRed1zestdWrV2Iwd.jpg",
+        "release_date": "2020-09-24",
+        "softcore": false,
+        "title": "Come True",
+        "video": false,
+        "vote_average": 5.87,
+        "vote_count": 347
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:52.545041+00:00",
+  "source": "TMDb"
+}

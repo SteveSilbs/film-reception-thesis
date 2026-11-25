@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0259072?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/glBc1m1X5sEzdqk6xmx4tc4ukYD.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 29270,
+        "media_type": "movie",
+        "original_language": "fa",
+        "original_title": "Zamani barayé masti asbha",
+        "overview": "After their father dies, a family of five children are forced to survive on their own in a Kurdish village on the border of Iran and Iraq.",
+        "popularity": 1.104,
+        "poster_path": "/hQv7sCP0FddDwVo243Fpf32u4uR.jpg",
+        "release_date": "2000-09-13",
+        "softcore": false,
+        "title": "A Time for Drunken Horses",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 124
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:57.506906+00:00",
+  "source": "TMDb"
+}

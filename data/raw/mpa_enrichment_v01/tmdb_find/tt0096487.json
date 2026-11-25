@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096487?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AoFo9HeJU7jiHAUNawpwhs3zQbd.jpg",
+        "genre_ids": [
+          37,
+          28,
+          12,
+          18
+        ],
+        "id": 11967,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Young Guns",
+        "overview": "A group of young gunmen, led by Billy the Kid, become deputies to avenge the murder of the rancher who became their benefactor. But when Billy takes their authority too far, they become the hunted.",
+        "popularity": 8.4265,
+        "poster_path": "/3AgCq7xY1rHRAAn0iVcnNr2OWL.jpg",
+        "release_date": "1988-08-12",
+        "softcore": false,
+        "title": "Young Guns",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 1079
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:03.824503+00:00",
+  "source": "TMDb"
+}

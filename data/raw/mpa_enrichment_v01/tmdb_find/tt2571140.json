@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2571140?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1YtdSBAmdihSm6kpBQBztsarYVq.jpg",
+        "genre_ids": [
+          28,
+          35,
+          18
+        ],
+        "id": 228355,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Boss",
+        "overview": "Disowned by his father as a boy, Surya is taken in by a crime boss. When his brother Shiv is wrongly imprisoned, his father pleads for Surya's help.",
+        "popularity": 2.3745,
+        "poster_path": "/kOsSC9X6aarcq0LlFAPTECIZ0jd.jpg",
+        "release_date": "2013-10-16",
+        "softcore": false,
+        "title": "Boss",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 93
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:22.910709+00:00",
+  "source": "TMDb"
+}

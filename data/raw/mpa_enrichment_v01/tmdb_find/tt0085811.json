@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085811?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/92C1qvCfarT0GVNtRujJywONi39.jpg",
+        "genre_ids": [
+          28,
+          12,
+          14,
+          878
+        ],
+        "id": 849,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Krull",
+        "overview": "A prince and a fellowship of companions set out to rescue his bride from a fortress of alien invaders who have arrived on their home planet.",
+        "popularity": 7.219,
+        "poster_path": "/izDbySIrTmID0Nh6UqcWrUvOMjU.jpg",
+        "release_date": "1983-07-29",
+        "softcore": false,
+        "title": "Krull",
+        "video": false,
+        "vote_average": 6.044,
+        "vote_count": 644
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:15.480762+00:00",
+  "source": "TMDb"
+}

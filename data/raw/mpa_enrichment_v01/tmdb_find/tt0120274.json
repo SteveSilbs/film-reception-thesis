@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120274?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uiEcc0rRtbYGFpwvm35MeBFQjCa.jpg",
+        "genre_ids": [
+          10402,
+          10749,
+          18
+        ],
+        "id": 65749,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Tango, no me dejes nunca",
+        "overview": "A dangerous love affair inspires a director to create the most spectacular and boldly seductive dance film ever made.",
+        "popularity": 1.3815,
+        "poster_path": "/87Ze0JLbWYuYbWc1qf6aGxHipnI.jpg",
+        "release_date": "1998-08-06",
+        "softcore": false,
+        "title": "Tango",
+        "video": false,
+        "vote_average": 6.625,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:52.194217+00:00",
+  "source": "TMDb"
+}

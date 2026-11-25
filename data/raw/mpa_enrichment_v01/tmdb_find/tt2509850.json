@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2509850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aikBhzg2hT853U876DZglf6qlGN.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 289727,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rewrite",
+        "overview": "An Oscar-winning writer in a slump leaves Hollywood to teach screenwriting at a college on the East Coast, where he falls for a single mom taking classes there.",
+        "popularity": 6.7158,
+        "poster_path": "/IrJiEtUa2OhZvFEM2pseyaxChd.jpg",
+        "release_date": "2014-06-15",
+        "softcore": false,
+        "title": "The Rewrite",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 650
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:54.954791+00:00",
+  "source": "TMDb"
+}

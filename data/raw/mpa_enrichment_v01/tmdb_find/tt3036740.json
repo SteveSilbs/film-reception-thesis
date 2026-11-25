@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3036740?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x9mXPRYMaxDfmUrZWCKOe6Wgjee.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 273505,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "हमशकल्स",
+        "overview": "A comedy centered around three people who each have a lookalike of a lookalike, all with the same name.",
+        "popularity": 1.0486,
+        "poster_path": "/jl2BKSOuCH5g1a6Yt4FmbOujEe7.jpg",
+        "release_date": "2014-06-20",
+        "softcore": false,
+        "title": "Humshakals",
+        "video": false,
+        "vote_average": 3.169,
+        "vote_count": 62
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:07.331474+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070825?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tg8vdaC4SO4GNTHYweTVmWXSehV.jpg",
+        "genre_ids": [
+          37,
+          28,
+          12
+        ],
+        "id": 40682,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Train Robbers",
+        "overview": "A gunhand named Lane is hired by a widow, Mrs. Lowe, to find gold stolen by her deceased husband so that she may return it and clear the family name.",
+        "popularity": 2.7837,
+        "poster_path": "/fCbsYSeTvwG9EjPHFck95ODVvRy.jpg",
+        "release_date": "1973-02-01",
+        "softcore": false,
+        "title": "The Train Robbers",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:00.850044+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100263?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rk56vslwBXUCcNlQ74s6gmpJqxa.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 9322,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Nikita",
+        "overview": "A beautiful felon, sentenced to life in prison for the murder of a policeman, is given a second chance – as a secret political assassin controlled by the government.",
+        "popularity": 6.8515,
+        "poster_path": "/1ulQDewUG4KKHOhpXdGKm3GdLFq.jpg",
+        "release_date": "1990-02-21",
+        "softcore": false,
+        "title": "Nikita",
+        "video": false,
+        "vote_average": 7.108,
+        "vote_count": 2216
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:04.453535+00:00",
+  "source": "TMDb"
+}

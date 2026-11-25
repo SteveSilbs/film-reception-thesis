@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092638?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iPAMreszojqokGFvXL9hzQ6xliQ.jpg",
+        "genre_ids": [
+          28,
+          12,
+          10751
+        ],
+        "id": 21299,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Benji the Hunted",
+        "overview": "Benji has become stranded on a remote island after a boating accident. He finds himself struggling to survive in the wilderness, avoiding close encounters with a wolf, a bear, and a territorial female cougar with her cub.",
+        "popularity": 2.0321,
+        "poster_path": "/g4mlRGzUKCXfRDUJqSRPY0mKPMC.jpg",
+        "release_date": "1987-06-05",
+        "softcore": false,
+        "title": "Benji the Hunted",
+        "video": false,
+        "vote_average": 6.536,
+        "vote_count": 181
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:20.933768+00:00",
+  "source": "TMDb"
+}

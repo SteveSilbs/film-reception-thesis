@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13490106?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dNanYhMGRZRba3yRDP6omvGl8L8.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 764057,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Meaning of Hitler",
+        "overview": "This provocative consideration of the lasting influence and draw of Hitler provides insight into the resurgence of white supremacy, antisemitism, and the weaponization of history.",
+        "popularity": 2.1246,
+        "poster_path": "/1j2fWoX9ZKQdEBeVfm4CUeo3tzR.jpg",
+        "release_date": "2021-08-13",
+        "softcore": false,
+        "title": "The Meaning of Hitler",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:08.599005+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0843358?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qCPe2T20o8Z04SFtU1c3hv9C3b5.jpg",
+        "genre_ids": [
+          16,
+          35,
+          18
+        ],
+        "id": 52032,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Dog Tulip",
+        "overview": "The story of a man who rescues a German Shepherd and how the two become fast friends.  Based on the 1956 memoir of the same name by BBC editor, novelist and memoirist J. R. Ackerley.",
+        "popularity": 1.5513,
+        "poster_path": "/8Q71A1mENLzE8jUlNe1HGybMJKW.jpg",
+        "release_date": "2010-01-05",
+        "softcore": false,
+        "title": "My Dog Tulip",
+        "video": false,
+        "vote_average": 6.355,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:04.348630+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5910280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/37dC684Q6a4o83oAx8KEyNSuBV3.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 390497,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "터널",
+        "overview": "A man is on his way home when the poorly constructed tunnel he is driving through collapses, leaving him trapped leaving himself for the unexpected whilst emergency services struggle to help.",
+        "popularity": 3.4349,
+        "poster_path": "/rLTYM8HeUo4YhgAlU888XEU8LMS.jpg",
+        "release_date": "2016-08-10",
+        "softcore": false,
+        "title": "Tunnel",
+        "video": false,
+        "vote_average": 7.286,
+        "vote_count": 665
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:49.915948+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110171?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/12IZamU6o4QNLcz0XhJuUK4DF1r.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 64900,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "J'ai pas sommeil",
+        "overview": "Ninon is a spirited hotel-manager who teaches self-defense classes to her terrified eldery neighbors. Daiga, an aspiring Lithuanian actress newly arrived to Paris, becomes fascinated with the life of a mysteriously beautiful drag performer.",
+        "popularity": 1.0153,
+        "poster_path": "/dHLDH7njBr6ylunu344Dy1dwzOC.jpg",
+        "release_date": "1994-05-18",
+        "softcore": false,
+        "title": "I Can't Sleep",
+        "video": false,
+        "vote_average": 6.409,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:36.489537+00:00",
+  "source": "TMDb"
+}

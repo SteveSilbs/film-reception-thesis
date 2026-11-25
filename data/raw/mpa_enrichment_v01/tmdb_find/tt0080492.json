@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080492?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cGIKqJnM984ZKI8Xjej267wloa3.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 40932,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Can't Stop the Music",
+        "overview": "A loose biography of seminal disco hit-makers The Village People and their composer Jacques Morali.",
+        "popularity": 1.5607,
+        "poster_path": "/j4Qu0WPS04bYOLwV3d9vSSsvYQb.jpg",
+        "release_date": "1980-06-20",
+        "softcore": false,
+        "title": "Can't Stop the Music",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:35.861628+00:00",
+  "source": "TMDb"
+}

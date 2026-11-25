@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1606829?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5OQEUn0hjUFG2iV2kB09nZnoPU0.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 84318,
+        "media_type": "movie",
+        "original_language": "lt",
+        "original_title": "Kita svajonių komanda",
+        "overview": "The incredible story of the 1992 Lithuanian basketball team, whose athletes struggled under Soviet rule, became symbols of Lithuania's independence movement, and – with help from the Grateful Dead – triumphed at the Barcelona Olympics.",
+        "popularity": 1.2235,
+        "poster_path": "/kAGqVFdtRSccMfTUpKuRcQtXsCc.jpg",
+        "release_date": "2012-09-28",
+        "softcore": false,
+        "title": "The Other Dream Team",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:13.973276+00:00",
+  "source": "TMDb"
+}

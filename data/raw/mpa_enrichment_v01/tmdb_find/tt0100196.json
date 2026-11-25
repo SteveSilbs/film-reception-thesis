@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100196?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xCCqXJQx9Yr1qc2IABO1fwJT2lR.jpg",
+        "genre_ids": [
+          12,
+          18,
+          36
+        ],
+        "id": 33796,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mountains of the Moon",
+        "overview": "The story of Captain Richard Francis Burton's and Lt. John Hanning Speke's expedition to find the source of the Nile river in the name of Queen Victoria's British Empire.",
+        "popularity": 2.1398,
+        "poster_path": "/4xjKTherAouW0LQy9O6neBUPYqk.jpg",
+        "release_date": "1990-02-16",
+        "softcore": false,
+        "title": "Mountains of the Moon",
+        "video": false,
+        "vote_average": 6.551,
+        "vote_count": 89
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:58.847223+00:00",
+  "source": "TMDb"
+}

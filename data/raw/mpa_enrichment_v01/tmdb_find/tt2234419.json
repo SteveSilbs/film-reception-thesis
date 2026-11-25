@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2234419?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3NAencnGIbp1LQTjJk7KZZlYTmK.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 130745,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "16 Acres",
+        "overview": "The dramatic inside story of the monumental collision of interests at Ground Zero in the decade after 9/11.",
+        "popularity": 1.0975,
+        "poster_path": "/zEitNWaHleGSWtMtnCBMAXxFHKA.jpg",
+        "release_date": "2012-09-23",
+        "softcore": false,
+        "title": "16 Acres",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:09.477258+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1785635?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zyh9pUlokoBdkE54UsMIxRx54fl.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 416160,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Vault",
+        "overview": "Two estranged sisters are forced to rob a bank in order to save their brother. But this is no ordinary bank.",
+        "popularity": 6.2679,
+        "poster_path": "/eMXA8Mbl9P9kNVGhMKqwr5Xni8C.jpg",
+        "release_date": "2017-09-01",
+        "softcore": false,
+        "title": "The Vault",
+        "video": false,
+        "vote_average": 4.889,
+        "vote_count": 429
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:58.909802+00:00",
+  "source": "TMDb"
+}

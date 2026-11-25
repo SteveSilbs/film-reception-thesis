@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt20851874?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4yzMGGkWgF5c6zLpIF0aIfHRjc2.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 983406,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fourth of July",
+        "overview": "A recovering alcoholic and jazz pianist in NYC confronts his acerbic family during their annual Fourth of July vacation.",
+        "popularity": 1.8508,
+        "poster_path": "/2taYmICrAP9YJTo6VmGtZCpQQXM.jpg",
+        "release_date": "2022-07-01",
+        "softcore": false,
+        "title": "Fourth of July",
+        "video": false,
+        "vote_average": 6.264,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:37.320323+00:00",
+  "source": "TMDb"
+}

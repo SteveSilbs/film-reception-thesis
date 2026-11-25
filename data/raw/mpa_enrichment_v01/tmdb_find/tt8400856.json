@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8400856?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wmhAGXyjUUfE4rnW6lX5eYV4bvJ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          12
+        ],
+        "id": 623962,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Grand Duke Of Corsica",
+        "overview": "A cantankerous and brilliant architect, Alfred, embarks on a highly unusual commission in Malta for a man who calls himself 'The Grand Duke of Corsica'. An epidemic hits the Island and all must flee, but Alfred remains to finish the job.",
+        "popularity": 2.3227,
+        "poster_path": "/hQuu74RtR8pC48Mf1xWRMnhh9F0.jpg",
+        "release_date": "2021-10-15",
+        "softcore": false,
+        "title": "The Grand Duke Of Corsica",
+        "video": false,
+        "vote_average": 3.7,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:11.093620+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8740778?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tT3ZdqNFkZEep8GfVaeoVDPmHBg.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 574436,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "La paranza dei bambini",
+        "overview": "A gang of teenage boys stalk the streets of Naples armed with hand guns and AK-47s to do their mob bosses' bidding – until they decide to be the bosses themselves.",
+        "popularity": 3.3971,
+        "poster_path": "/7fcIdggCiqoz3vddPhb9TkHlEYC.jpg",
+        "release_date": "2019-02-14",
+        "softcore": false,
+        "title": "Piranhas",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 542
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:25.839175+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100395?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uuOw885XJq3i2UYi2etF8ml1d7K.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 22414,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Postcards from the Edge",
+        "overview": "A substance-addicted actress tries to look on the bright side even as she's forced to move back in with her mother to avoid unemployment.",
+        "popularity": 2.5197,
+        "poster_path": "/uF7bO5UcenRgag0jpbVvKsGyfBK.jpg",
+        "release_date": "1990-09-14",
+        "softcore": false,
+        "title": "Postcards from the Edge",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 304
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:07.643588+00:00",
+  "source": "TMDb"
+}

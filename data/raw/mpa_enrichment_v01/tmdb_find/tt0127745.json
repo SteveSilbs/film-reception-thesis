@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0127745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xEy95wB4alftfwVqBd3KFbFiGuB.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          14
+        ],
+        "id": 32393,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Puppetoon Movie",
+        "overview": "Animated characters introduce a compilation of George Pal replacement animation Puppetoon short films from the 1930s and 1940s.",
+        "popularity": 0.8838,
+        "poster_path": "/lVBVeAjsdLDU29jMqDRcb7EMqOE.jpg",
+        "release_date": "1987-06-12",
+        "softcore": false,
+        "title": "The Puppetoon Movie",
+        "video": false,
+        "vote_average": 7.409,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:00.094961+00:00",
+  "source": "TMDb"
+}

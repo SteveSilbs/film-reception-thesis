@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098300?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xUMzKSiqm14Z9GPmIaNcbrnGYVS.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 38043,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shag",
+        "overview": "Summer of 1963. Carson is getting married to her boyfriend so her friends Melaina, Pudge and Luanne take her to Myrtle Beach for one last irresponsible weekend.",
+        "popularity": 1.9635,
+        "poster_path": "/gIxA8FkPBk0wJLkF4znqBdWD8HX.jpg",
+        "release_date": "1989-04-14",
+        "softcore": false,
+        "title": "Shag",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:34.571844+00:00",
+  "source": "TMDb"
+}

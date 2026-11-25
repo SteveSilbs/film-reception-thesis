@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103671?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l7JoZghpEh7rfzc5eRKKUzlv3BY.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 13199,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "American Me",
+        "overview": "During his 18 years in Folsom Prison, street-gang leader Santana rules over all the drug-and-murder activities behind bars. Upon his release, Santana goes back to his old neighborhood, intending to lead a peaceful, crime-free life. But his old gang buddies force him back into his old habits.",
+        "popularity": 3.6541,
+        "poster_path": "/mrcdh66L6K1Nb5xPORuZufvE9aE.jpg",
+        "release_date": "1992-03-13",
+        "softcore": false,
+        "title": "American Me",
+        "video": false,
+        "vote_average": 7.445,
+        "vote_count": 421
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:15.493434+00:00",
+  "source": "TMDb"
+}

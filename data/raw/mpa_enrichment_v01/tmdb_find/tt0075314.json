@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075314?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 103,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Taxi Driver",
+        "overview": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
+        "popularity": 21.2107,
+        "poster_path": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+        "release_date": "1976-02-09",
+        "softcore": false,
+        "title": "Taxi Driver",
+        "video": false,
+        "vote_average": 8.121,
+        "vote_count": 13763
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:32.404707+00:00",
+  "source": "TMDb"
+}

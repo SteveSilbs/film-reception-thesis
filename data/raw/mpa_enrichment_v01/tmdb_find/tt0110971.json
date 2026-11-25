@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110971?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bNZ4G2h9EABULTThr7lEx9ODzoj.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 11858,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Renaissance Man",
+        "overview": "An advertising man is slowly sliding downhill. When he is fired from his job in Detroit, he signs up for unemployment. One day they find him a job: teaching thinking skills to Army recruits. He arrives on base to find that there is no structure set up for the class.",
+        "popularity": 3.7322,
+        "poster_path": "/iPRtaSfN8gNWFclgrcg5oD3V41i.jpg",
+        "release_date": "1994-06-03",
+        "softcore": false,
+        "title": "Renaissance Man",
+        "video": false,
+        "vote_average": 6.119,
+        "vote_count": 327
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:16.195133+00:00",
+  "source": "TMDb"
+}

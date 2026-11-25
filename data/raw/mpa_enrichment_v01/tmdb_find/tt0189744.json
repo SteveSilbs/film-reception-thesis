@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0189744?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sxH8NEYsNQluOQjjzAjwkTIXrBk.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 125520,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Miss Julie",
+        "overview": "A footman seduces a count's daughter. Adaptation of August Strindberg's famous play.",
+        "popularity": 2.5799,
+        "poster_path": "/7eBM9T0CKZpy59dIsvAg4GArTg8.jpg",
+        "release_date": "1999-12-10",
+        "softcore": false,
+        "title": "Miss Julie",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:11.549908+00:00",
+  "source": "TMDb"
+}

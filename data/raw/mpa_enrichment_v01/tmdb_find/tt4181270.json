@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4181270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mwRNLu7QwTeyaaxtuncKyZXL3nM.jpg",
+        "genre_ids": [
+          16,
+          18
+        ],
+        "id": 403114,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Window Horses: The Poetic Persian Epiphany of Rosie Ming",
+        "overview": "A young Canadian poet with Chinese and Persian parents travels to Iran to perform at a poetry festival.",
+        "popularity": 2.6846,
+        "poster_path": "/mnzcxmfY1BLE3kxq4zWOraIPOcE.jpg",
+        "release_date": "2017-03-10",
+        "softcore": false,
+        "title": "Window Horses: The Poetic Persian Epiphany of Rosie Ming",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:14.764965+00:00",
+  "source": "TMDb"
+}

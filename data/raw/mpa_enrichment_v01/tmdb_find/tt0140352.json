@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0140352?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2GIr0LArTvO33HQVPEdp49FLdNV.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 9008,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Insider",
+        "overview": "A research chemist comes under personal and professional attack when he decides to appear in a 60 Minutes exposé on Big Tobacco.",
+        "popularity": 7.6776,
+        "poster_path": "/3BYhikNhkWALAbpAdoL0rcBrl5A.jpg",
+        "release_date": "1999-10-28",
+        "softcore": false,
+        "title": "The Insider",
+        "video": false,
+        "vote_average": 7.466,
+        "vote_count": 2149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:00.971545+00:00",
+  "source": "TMDb"
+}

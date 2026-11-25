@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4026034?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xiuajyMaOp28XOab8NNxzkLHbsB.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 386128,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hired Gun",
+        "overview": "A documentary film about session and touring musicians that are hired by well-established and famous bands and artists. These people may not be household names, but are still top-notch performers!",
+        "popularity": 2.0382,
+        "poster_path": "/vAaMNrlkIDIVYH39SL0eUsRjQCx.jpg",
+        "release_date": "2017-06-29",
+        "softcore": false,
+        "title": "Hired Gun",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:27.660852+00:00",
+  "source": "TMDb"
+}

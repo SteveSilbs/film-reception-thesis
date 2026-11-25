@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1286800?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 45852,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Harvard Beats Yale 29-29",
+        "overview": "Filmmaker and author Kevin Rafferty takes viewers back to 1968 to witness a legendary college football game and meet the people involved, interweaving game footage with players' reflections. The names may be familiar, but their views on the game's place in the turbulent history of the 1960s college scene add an unexpected dimension.",
+        "popularity": 1.5889,
+        "poster_path": "/bYrJJ81qBwzMSXvIAeHTd5MvyXA.jpg",
+        "release_date": "2008-11-19",
+        "softcore": false,
+        "title": "Harvard Beats Yale 29-29",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:51.897505+00:00",
+  "source": "TMDb"
+}

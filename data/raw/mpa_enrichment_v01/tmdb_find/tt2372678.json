@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2372678?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dLNbqq5YHJALCdQiEK0agiDfbNF.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 259720,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "टू स्टेट्स",
+        "overview": "A man and a woman come from two very different cultural backgrounds, and decide that they won't get married until they convince their parents. As feared, differences between the families pose a hurdle.",
+        "popularity": 1.3464,
+        "poster_path": "/lOQqeKxZg12ZSn0qfHAOXOtbVFR.jpg",
+        "release_date": "2014-04-17",
+        "softcore": false,
+        "title": "2 States",
+        "video": false,
+        "vote_average": 6.551,
+        "vote_count": 167
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:34.745970+00:00",
+  "source": "TMDb"
+}

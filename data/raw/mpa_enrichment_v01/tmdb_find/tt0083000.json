@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083000?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gRlEnn9qyJCirqoJ34LqstyDwx7.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27
+        ],
+        "id": 43089,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Roadgames",
+        "overview": "A truck driver plays a cat-and-mouse game with a mysterious serial killer in a van who lures young female hitchhiker victims on a desolate Australian highway.",
+        "popularity": 2.3723,
+        "poster_path": "/zj3eE1lNkp3oWWnOHu4Aj7Gkqj2.jpg",
+        "release_date": "1981-02-27",
+        "softcore": false,
+        "title": "Roadgames",
+        "video": false,
+        "vote_average": 6.477,
+        "vote_count": 220
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:46.260207+00:00",
+  "source": "TMDb"
+}

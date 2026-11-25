@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080556?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1SEPQTtrH1ywdioeSVz8QYdCQwl.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10402
+        ],
+        "id": 42158,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Competition",
+        "overview": "The movie centers on a piano competition whose winner is assured of success. It is Paul's last chance to compete, but newcomer Heidi may be a better pianist. Can romance be far away? Will she take a dive despite the pressure to win from her teacher, Greta, or will she condemn Paul to obscurity?",
+        "popularity": 1.1771,
+        "poster_path": "/14iMtdJY3HjwrmqPUZ55F4LzuCd.jpg",
+        "release_date": "1980-12-03",
+        "softcore": false,
+        "title": "The Competition",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:39.997935+00:00",
+  "source": "TMDb"
+}

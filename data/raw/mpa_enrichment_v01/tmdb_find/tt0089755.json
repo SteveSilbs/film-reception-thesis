@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089755?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5hCGJLTuRlD5WoscKhVPHVnD4gz.jpg",
+        "genre_ids": [
+          36,
+          10749,
+          18
+        ],
+        "id": 606,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Out of Africa",
+        "overview": "Tells the life story of Danish author Karen Blixen, who at the beginning of the 20th century moved to Africa to build a new life for herself. The film is based on her 1937 autobiographical novel.",
+        "popularity": 5.5778,
+        "poster_path": "/6oMKqh08TfxmvnoFR4mm1wZB67P.jpg",
+        "release_date": "1985-12-20",
+        "softcore": false,
+        "title": "Out of Africa",
+        "video": false,
+        "vote_average": 7.15,
+        "vote_count": 1580
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:54.360442+00:00",
+  "source": "TMDb"
+}

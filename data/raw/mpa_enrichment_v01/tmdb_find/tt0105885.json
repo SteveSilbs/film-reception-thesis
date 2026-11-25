@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105885?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xoXioy0KWBbHAH8keeCVlGOe77d.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 70489,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Zebrahead",
+        "overview": "A white, hip-hop loving teen falls in love with a black girl in Detroit.",
+        "popularity": 1.1422,
+        "poster_path": "/yM5faEnpRmYHGyMerTY1GZUErUy.jpg",
+        "release_date": "1992-10-23",
+        "softcore": false,
+        "title": "Zebrahead",
+        "video": false,
+        "vote_average": 5.682,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:34.124133+00:00",
+  "source": "TMDb"
+}

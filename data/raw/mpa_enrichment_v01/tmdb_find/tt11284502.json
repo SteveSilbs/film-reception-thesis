@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11284502?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aP1Rxa39OdDXx0bP5l4R3LTRxVP.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 645861,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "South of Heaven",
+        "overview": "Convicted felon Jimmy gets early parole after serving twelve years for armed robbery. Upon his release, he vows to give Annie, his childhood love, now dying from cancer, the best last year of her life – unfortunately it’s not that simple.",
+        "popularity": 4.1585,
+        "poster_path": "/tGOWLmvfmqqdkdHtK5PndZPAduQ.jpg",
+        "release_date": "2021-10-08",
+        "softcore": false,
+        "title": "South of Heaven",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 90
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:37.848024+00:00",
+  "source": "TMDb"
+}

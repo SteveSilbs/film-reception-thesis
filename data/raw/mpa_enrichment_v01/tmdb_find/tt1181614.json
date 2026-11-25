@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1181614?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9ObUDVAFRjF1J9fJ7aYD33hM85.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9364,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wuthering Heights",
+        "overview": "Yorkshire moorlands, northern England, in the late 18th century. Young Heathcliff, rescued from the streets of Liverpool by Mr. Earnshaw, the owner of Wuthering Heights, an isolated farm, develops over the years an insane passion for Cathy, his foster sister, a sick obsession destined to end tragically.",
+        "popularity": 5.9537,
+        "poster_path": "/7gEcoCve3lmPOIPRp54K73b6rDv.jpg",
+        "release_date": "2011-09-09",
+        "softcore": false,
+        "title": "Wuthering Heights",
+        "video": false,
+        "vote_average": 5.908,
+        "vote_count": 289
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:03.250038+00:00",
+  "source": "TMDb"
+}

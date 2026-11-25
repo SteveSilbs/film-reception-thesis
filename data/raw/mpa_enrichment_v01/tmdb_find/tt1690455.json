@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1690455?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zg14tM7fKXoFM8uyuiC4aoNfxo0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 83384,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dark Horse",
+        "overview": "Abe is a man who is in his thirties and who lives with his parents. He works regretfully for his father while pursuing his hobby of collecting toys. Aware that his family doesn't think highly of him, he tries to spark a relationship with Miranda, who recently moved back home after a failed literary/academic career. Miranda agrees to marry Abe out of desperation, but things go awry.",
+        "popularity": 2.0213,
+        "poster_path": "/47nbkrQQSdFKJY9BwR6rfeTOvWk.jpg",
+        "release_date": "2012-06-08",
+        "softcore": false,
+        "title": "Dark Horse",
+        "video": false,
+        "vote_average": 5.722,
+        "vote_count": 124
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:00.732769+00:00",
+  "source": "TMDb"
+}

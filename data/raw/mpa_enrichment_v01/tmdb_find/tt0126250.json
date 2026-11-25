@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0126250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oRJDlTmdYToqJotGsehhdfejVy.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9465,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cookie's Fortune",
+        "overview": "Conflict arises in the small town of Holly Springs when an old woman's death causes a variety of reactions among family and friends.",
+        "popularity": 1.9348,
+        "poster_path": "/3ZCLVOfEyGowLWsgOF4vn6vjRsJ.jpg",
+        "release_date": "1999-03-24",
+        "softcore": false,
+        "title": "Cookie's Fortune",
+        "video": false,
+        "vote_average": 6.364,
+        "vote_count": 198
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:48.381469+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0492896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sF5U6R6dpyyiONraHUuShdQ3E12.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 81434,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Suicide",
+        "overview": "After declaring that he's going to film himself committing suicide for a school project, Archie videotapes his surprising interactions with worried family members, interested classmates, unreliable medical experts and the hottest girl in school.",
+        "popularity": 1.5731,
+        "poster_path": "/xgLWcqUkmV0u9xUcFBF3vPqhrIx.jpg",
+        "release_date": "2009-02-07",
+        "softcore": false,
+        "title": "My Suicide",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:07.637312+00:00",
+  "source": "TMDb"
+}

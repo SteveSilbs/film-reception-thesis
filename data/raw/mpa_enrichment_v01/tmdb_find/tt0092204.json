@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092204?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uCOAhwChFLmpf8ZuLUWVzLK93WB.jpg",
+        "genre_ids": [
+          18,
+          53,
+          9648
+        ],
+        "id": 244239,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Where are the Children?",
+        "overview": "In Cape Cod, Missy and Michael, the two children of Nancy Eldridge, are kidnapped by a man who has disturbing intentions for them. Local police chief Ed Coffin wrongfully suspects that Nancy is behind the disappearances.",
+        "popularity": 1.4781,
+        "poster_path": "/5jdP4lunKwAgU73VVw0DqkfjMuU.jpg",
+        "release_date": "1986-12-12",
+        "softcore": false,
+        "title": "Where are the Children?",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:08.820317+00:00",
+  "source": "TMDb"
+}

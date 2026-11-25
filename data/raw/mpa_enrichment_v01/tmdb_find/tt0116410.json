@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116410?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wpcClVxsbVGTmCvDOU0tvuPTvOg.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 31908,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ghosts of Mississippi",
+        "overview": "A Mississippi district attorney and the widow of Medgar Evers struggle to bring a white supremacist to justice for the 1963 murder of the civil rights leader.",
+        "popularity": 2.131,
+        "poster_path": "/gu81MbuLTPbw95xWuDuM7ddcCir.jpg",
+        "release_date": "1996-12-20",
+        "softcore": false,
+        "title": "Ghosts of Mississippi",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:14.997050+00:00",
+  "source": "TMDb"
+}

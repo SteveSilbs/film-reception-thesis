@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107387?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/odBmsTbv5bZPe0tBL4UTzQVn0RG.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 11811,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Leprechaun",
+        "overview": "A demonic leprechaun terrorizes a group of young people whom he believes stole his gold.",
+        "popularity": 3.8396,
+        "poster_path": "/8SZgqIjiCSaRq03SxW1Z6yLfBHf.jpg",
+        "release_date": "1993-01-08",
+        "softcore": false,
+        "title": "Leprechaun",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 885
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:34.814376+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2332522?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t7tTQoBZu66f2NkYr6ViwYn0Cz8.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 127962,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Leviathan",
+        "overview": "An experimental portrait of the North American commercial fishing industry through the lens of GoPro cameras placed on a fishing vessel off the coast of New England.",
+        "popularity": 1.7579,
+        "poster_path": "/yU626BbyIZ4VraJJuFwXHEhcEK3.jpg",
+        "release_date": "2013-03-01",
+        "softcore": false,
+        "title": "Leviathan",
+        "video": false,
+        "vote_average": 6.533,
+        "vote_count": 105
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:36:03.142656+00:00",
+  "source": "TMDb"
+}

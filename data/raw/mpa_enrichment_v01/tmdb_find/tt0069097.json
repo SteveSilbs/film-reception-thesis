@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069097?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6YaphqLSVChdWgF7csZVjM0b08Y.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 11610,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Play It Again, Sam",
+        "overview": "A neurotic film critic obsessed with the movie Casablanca attempts to get over his wife leaving him by dating again with the help of a married couple and his illusory idol, Humphrey Bogart.",
+        "popularity": 2.8333,
+        "poster_path": "/yZFz5rwrdVmEoHVkVU7EkZedDfz.jpg",
+        "release_date": "1972-05-04",
+        "softcore": false,
+        "title": "Play It Again, Sam",
+        "video": false,
+        "vote_average": 7.445,
+        "vote_count": 660
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:59.615986+00:00",
+  "source": "TMDb"
+}

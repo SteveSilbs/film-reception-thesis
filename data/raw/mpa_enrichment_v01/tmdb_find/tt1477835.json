@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1477835?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oQDmGILezRME52V9WNUqdEdfVFz.jpg",
+        "genre_ids": [
+          27,
+          53,
+          18
+        ],
+        "id": 52817,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bitter Feast",
+        "overview": "A celebrity chef exacts revenge on a food blogger who torpedoes his career.",
+        "popularity": 1.8701,
+        "poster_path": "/qzeZn0t0AtzTNdOHJNE9UbWm2vQ.jpg",
+        "release_date": "2010-07-08",
+        "softcore": false,
+        "title": "Bitter Feast",
+        "video": false,
+        "vote_average": 5.26,
+        "vote_count": 55
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:15.163377+00:00",
+  "source": "TMDb"
+}

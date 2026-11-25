@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102411?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/egPhb7iQthVnyWyuhEeGqscpJ6P.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          10402
+        ],
+        "id": 31633,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Marrying Man",
+        "overview": "Charley Pearl, wealthy heir and gadabout, is slated to marry Adele, the daughter of a Hollywood tycoon. But, during a wild bachelor party in Las Vegas, Charley strikes up a flirtation with nightclub crooner Vicki Anderson that soon leads to her bedroom. When the couple are discovered by Vicki's beau, infamous gangster Bugsy Siegel, he makes a surprising pronouncement -- they'd better marry, or Charley is a dead man.",
+        "popularity": 2.1972,
+        "poster_path": "/nLER1ftW22IWFbz9GQy9lHAaDwG.jpg",
+        "release_date": "1991-04-05",
+        "softcore": false,
+        "title": "The Marrying Man",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:22.242280+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066561?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cLJMQ0igyeZlGJBhitaFSlpMyqq.jpg",
+        "genre_ids": [
+          12,
+          14,
+          878
+        ],
+        "id": 35002,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "When Dinosaurs Ruled the Earth",
+        "overview": "An ancient tribe attempts to sacrifice Sanna as an offering to the Sun god to save their tribe from dinosaurs. Tara, a young man from another tribe, saves Sanna and takes her along with him.",
+        "popularity": 2.0192,
+        "poster_path": "/jrqwwOfeGQSlRIOvn2zOE9oYHyh.jpg",
+        "release_date": "1970-10-25",
+        "softcore": false,
+        "title": "When Dinosaurs Ruled the Earth",
+        "video": false,
+        "vote_average": 6.13,
+        "vote_count": 96
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:19.327517+00:00",
+  "source": "TMDb"
+}

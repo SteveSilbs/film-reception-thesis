@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080731?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bzDJ6dSojMJoCHXYIFycGxjWSYR.jpg",
+        "genre_ids": [
+          35,
+          27,
+          80
+        ],
+        "id": 3486,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fiendish Plot of Dr. Fu Manchu",
+        "overview": "Fu Manchu's 168th birthday celebration is dampened when a hapless flunky spills Fu's age-regressing elixir vitae. Fu sends his lackeys to round up ingredients for a new batch of elixir, starting with the Star of Leningrad diamond, nabbed from a Soviet exhibition in Washington. The FBI sends agents Capone and Williams to England to confer with Nayland Smith, an expert on Fu.",
+        "popularity": 1.4953,
+        "poster_path": "/cl1YGv5RQCWs8Tsc5SwBfPIfvMP.jpg",
+        "release_date": "1980-08-08",
+        "softcore": false,
+        "title": "The Fiendish Plot of Dr. Fu Manchu",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:48.704706+00:00",
+  "source": "TMDb"
+}

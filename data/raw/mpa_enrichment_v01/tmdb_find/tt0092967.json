@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092967?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kMCfYPnIXTIcjq2DgyiZX3ku8A.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 49855,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "End of the Line",
+        "overview": "When the closure of a railway is announced, employees commandeer a locomotive to get to corporate headquarters and confront the president.",
+        "popularity": 1.6877,
+        "poster_path": "/6L4rvQ1KHVUiJb4URBzY1sjXk9o.jpg",
+        "release_date": "1987-08-28",
+        "softcore": false,
+        "title": "End of the Line",
+        "video": false,
+        "vote_average": 5.235,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:36.578710+00:00",
+  "source": "TMDb"
+}

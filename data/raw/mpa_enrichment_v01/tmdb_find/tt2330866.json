@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2330866?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h1vNqJzPCTPg9Hhfxtv2XdE6Pna.jpg",
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 124157,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "도둑들",
+        "overview": "A gang of South Korean thieves team up with a Hong Kong crew to steal a diamond necklace from a heavily-guarded casino safe in Macau. As the cops close in, old betrayals — and misunderstandings — resurface.",
+        "popularity": 4.4311,
+        "poster_path": "/eYJihoMqME80tp9uJIpIlRF9RI0.jpg",
+        "release_date": "2012-07-25",
+        "softcore": false,
+        "title": "The Thieves",
+        "video": false,
+        "vote_average": 6.76,
+        "vote_count": 340
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:36:01.095176+00:00",
+  "source": "TMDb"
+}

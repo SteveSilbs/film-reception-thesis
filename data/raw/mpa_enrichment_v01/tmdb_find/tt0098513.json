@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098513?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uAr0WNk16NMBT5ezoaIFVqFVCgQ.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          36
+        ],
+        "id": 56179,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Triumph of the Spirit",
+        "overview": "During World War II, Salamo Arouch, a passionate boxer, is arrested and sent to a concentration camp. Soon, he is forced to box against his fellow prisoners for the sake of entertainment.",
+        "popularity": 2.1518,
+        "poster_path": "/dxaSARmpCiFOCaxwGvjYAXMYPE4.jpg",
+        "release_date": "1989-12-08",
+        "softcore": false,
+        "title": "Triumph of the Spirit",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:47.600714+00:00",
+  "source": "TMDb"
+}

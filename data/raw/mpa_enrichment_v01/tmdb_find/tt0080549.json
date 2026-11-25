@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080549?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Aa4UDJWVckGXwPZxY5qpRifQFYp.jpg",
+        "genre_ids": [
+          10402,
+          18,
+          36
+        ],
+        "id": 16769,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coal Miner's Daughter",
+        "overview": "Biography of Loretta Lynn, a country and western singer that came from poverty to fame.",
+        "popularity": 2.8515,
+        "poster_path": "/bzHFDAdUad4QcHPi2UOqvaQKNWA.jpg",
+        "release_date": "1980-03-07",
+        "softcore": false,
+        "title": "Coal Miner's Daughter",
+        "video": false,
+        "vote_average": 7.221,
+        "vote_count": 287
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:39.181868+00:00",
+  "source": "TMDb"
+}

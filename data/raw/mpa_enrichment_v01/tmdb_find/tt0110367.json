@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110367?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cIxRNZqafLWrS9WfkB7e7v6aJ0g.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 9587,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Women",
+        "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+        "popularity": 7.2496,
+        "poster_path": "/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+        "release_date": "1994-12-21",
+        "softcore": false,
+        "title": "Little Women",
+        "video": false,
+        "vote_average": 7.269,
+        "vote_count": 1372
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:48.029431+00:00",
+  "source": "TMDb"
+}

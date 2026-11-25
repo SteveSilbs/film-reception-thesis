@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098519?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qL3ENRNsgygM3Z0ACV7lrU54kVz.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35
+        ],
+        "id": 22102,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Troop Beverly Hills",
+        "overview": "A Beverly Hills housewife in the middle of a divorce tries to find focus in her life by taking over her daughter's Wilderness Girls troop.",
+        "popularity": 2.3347,
+        "poster_path": "/2HOzh7t2THdZ3r9BaDucEjfzLlL.jpg",
+        "release_date": "1989-03-24",
+        "softcore": false,
+        "title": "Troop Beverly Hills",
+        "video": false,
+        "vote_average": 5.749,
+        "vote_count": 187
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:48.625581+00:00",
+  "source": "TMDb"
+}

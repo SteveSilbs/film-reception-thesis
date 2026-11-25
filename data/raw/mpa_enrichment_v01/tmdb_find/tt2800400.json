@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2800400?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8Z8ZhOAbOPV5lCbmfP9Vj4qXSvu.jpg",
+        "genre_ids": [
+          35,
+          9648,
+          10749
+        ],
+        "id": 253259,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wild Canaries",
+        "overview": "When their elderly neighbor suddenly drops dead, a young Brooklyn couple investigates signs of foul play.",
+        "popularity": 1.4195,
+        "poster_path": "/6EcXTvoZOZ9OwVDcekXAu1pL5ne.jpg",
+        "release_date": "2014-10-23",
+        "softcore": false,
+        "title": "Wild Canaries",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:11.652178+00:00",
+  "source": "TMDb"
+}

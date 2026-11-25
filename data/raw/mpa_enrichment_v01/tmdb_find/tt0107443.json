@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107443?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6GKi4QB60Vw9pDxoOKUosXh2LYk.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 27224,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lost in Yonkers",
+        "overview": "In the summer of 1942 two young boys are sent to stay with their stern grandmother Kurnitz and their childlike aunt Bella in Yonkers, New York.",
+        "popularity": 1.2828,
+        "poster_path": "/9COy4RAhPzOw1ICecKMYQCexTgm.jpg",
+        "release_date": "1993-05-14",
+        "softcore": false,
+        "title": "Lost in Yonkers",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 45
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:37.886061+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102065?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uXtUBwwcOLSOyAHCCUDsE2PLOwc.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 16096,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "House Party 2",
+        "overview": "Kid'N'Play leave their neighborhood and enter the world of adulthood and higher education. Play attempts to get rich quick in the music business while Kid faces the challenges of college.",
+        "popularity": 2.591,
+        "poster_path": "/4iKDkzUZtS6vzINfbwYHAb1bNbA.jpg",
+        "release_date": "1991-10-23",
+        "softcore": false,
+        "title": "House Party 2",
+        "video": false,
+        "vote_average": 5.438,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:10.960471+00:00",
+  "source": "TMDb"
+}

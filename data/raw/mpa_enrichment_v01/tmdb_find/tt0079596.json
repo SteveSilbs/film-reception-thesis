@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079596?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kewdBa1MYOZwUhcbOHxxXLIquBI.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 16659,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Brilliant Career",
+        "overview": "A young woman who is determined to maintain her independence finds herself at odds with her family who wants her to tame her wild side and get married.",
+        "popularity": 2.2873,
+        "poster_path": "/s89ZolmE0tD5stOJhy6Jh4V3txZ.jpg",
+        "release_date": "1979-08-17",
+        "softcore": false,
+        "title": "My Brilliant Career",
+        "video": false,
+        "vote_average": 6.201,
+        "vote_count": 82
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:57.502623+00:00",
+  "source": "TMDb"
+}

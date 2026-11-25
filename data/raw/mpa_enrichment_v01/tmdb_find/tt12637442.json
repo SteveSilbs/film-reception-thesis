@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12637442?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zdjEslgEvwiAAGDNpterAfan3L7.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 785212,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Clara Sola",
+        "overview": "In a remote village in Costa Rica, Clara, a withdrawn 40-year-old woman, experiences a sexual and mystical awakening as she begins a journey to free herself from the repressive religious and social conventions which have dominated her life.",
+        "popularity": 2.0937,
+        "poster_path": "/hiNpCAQJiE812sdfhanGsUecRrh.jpg",
+        "release_date": "2021-10-01",
+        "softcore": false,
+        "title": "Clara Sola",
+        "video": false,
+        "vote_average": 6.62,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:24.146640+00:00",
+  "source": "TMDb"
+}

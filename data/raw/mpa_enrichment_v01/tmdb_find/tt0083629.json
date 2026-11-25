@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083629?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/icsarGf6OBZBUO4jMr7CHThkvKc.jpg",
+        "genre_ids": [
+          27,
+          14,
+          878
+        ],
+        "id": 40219,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beast Within",
+        "overview": "A horrified teen mutates into a crazed cannibalistic swamp creature, and must uncover the terrifying secret identity of his father before his nasty natural tendencies force him to make jambalaya out of the locals.",
+        "popularity": 2.6393,
+        "poster_path": "/4ZYbhYQflIF1FV2cmOfQHBUtiQe.jpg",
+        "release_date": "1982-02-12",
+        "softcore": false,
+        "title": "The Beast Within",
+        "video": false,
+        "vote_average": 5.473,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:06.740374+00:00",
+  "source": "TMDb"
+}

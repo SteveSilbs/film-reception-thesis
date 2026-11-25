@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101318?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 2767,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Les Amants du Pont-Neuf",
+        "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
+        "popularity": 2.603,
+        "poster_path": "/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+        "release_date": "1991-10-16",
+        "softcore": false,
+        "title": "The Lovers on the Bridge",
+        "video": false,
+        "vote_average": 7.411,
+        "vote_count": 393
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:35.606114+00:00",
+  "source": "TMDb"
+}

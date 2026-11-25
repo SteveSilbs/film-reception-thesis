@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0141109?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kVM45FdWgirD08xJAwnRRWMC3QL.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          18,
+          14
+        ],
+        "id": 9745,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jack Frost",
+        "overview": "A father who can't keep his promises dies in a car accident. One year later, he returns as a snowman, who has one final chance to put things right with his son before he is gone forever.",
+        "popularity": 3.8721,
+        "poster_path": "/tdSyQJe7vEDcH9kEVqzVcr0O9lS.jpg",
+        "release_date": "1998-11-15",
+        "softcore": false,
+        "title": "Jack Frost",
+        "video": false,
+        "vote_average": 6.03,
+        "vote_count": 1249
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:06.863990+00:00",
+  "source": "TMDb"
+}

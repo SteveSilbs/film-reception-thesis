@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10483152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rbUPJoJJquPbX1AiV6GzOqcmJME.jpg",
+        "genre_ids": [
+          28,
+          16,
+          14,
+          27,
+          10752
+        ],
+        "id": 587092,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Unicorn Wars",
+        "overview": "An army of bear cubs train and indoctrinate young recruits for the war against the unicorns, which threatens the safety of the cubs. Brothers Bluey and Tubby, along with a group of inexperienced cadets, are sent on a dangerous mission to save the Magic Forest, where the unicorns live, and start a terrible battle.",
+        "popularity": 2.9381,
+        "poster_path": "/kEEFo2CpBP1m7zjZzIHG0P6v6ma.jpg",
+        "release_date": "2022-10-21",
+        "softcore": false,
+        "title": "Unicorn Wars",
+        "video": false,
+        "vote_average": 7.757,
+        "vote_count": 239
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:17.571711+00:00",
+  "source": "TMDb"
+}

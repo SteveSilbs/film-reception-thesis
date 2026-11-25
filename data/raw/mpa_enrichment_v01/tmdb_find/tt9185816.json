@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9185816?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aXLcNxJI2JDdASNL6ZaNI0jWl2s.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 588226,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Woodstock",
+        "overview": "50 years after the legendary fest, Barak Goodman’s electric retelling of Woodstock, from the point of view of those who were on the ground, evokes the freedom, passion, community, and joy the three-day music festival created.",
+        "popularity": 2.0623,
+        "poster_path": "/ejPrzjG17UrYHjUn8xE3EAYnoDl.jpg",
+        "release_date": "2019-05-24",
+        "softcore": false,
+        "title": "Woodstock: Three Days That Defined a Generation",
+        "video": false,
+        "vote_average": 7.298,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:18.883232+00:00",
+  "source": "TMDb"
+}

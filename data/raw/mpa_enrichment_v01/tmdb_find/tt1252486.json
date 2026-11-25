@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1252486?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dQnvOBk94QoRl8xfcm9SVQqPiA5.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 41331,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Garden",
+        "overview": "From the ashes of the L.A. riots arose a lush, 14-acre community garden, the largest of its kind in the United States. Now bulldozers threaten its future.",
+        "popularity": 1.8823,
+        "poster_path": "/2EH8TOPcYoiGYBqPGIz2J3JPUG1.jpg",
+        "release_date": "2008-08-17",
+        "softcore": false,
+        "title": "The Garden",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:17.081234+00:00",
+  "source": "TMDb"
+}

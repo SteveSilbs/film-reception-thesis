@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093624?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/flVqKeNGCPzWKKgORAp23XFJ3NR.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 24924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night of the Demons",
+        "overview": "When partygoers at a deserted funeral home decide to have a séance on Halloween night, they awaken something evil with a thirst for blood.",
+        "popularity": 3.454,
+        "poster_path": "/2VcJ4wpIx8TO14rXZnYPhzKL7Tp.jpg",
+        "release_date": "1988-09-09",
+        "softcore": false,
+        "title": "Night of the Demons",
+        "video": false,
+        "vote_average": 6.249,
+        "vote_count": 409
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:22.924407+00:00",
+  "source": "TMDb"
+}

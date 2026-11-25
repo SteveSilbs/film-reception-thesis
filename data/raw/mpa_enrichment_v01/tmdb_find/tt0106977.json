@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106977?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7WVRxZ7KZmzoHnUkAjnEFT4o6Dw.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18
+        ],
+        "id": 5503,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fugitive",
+        "overview": "Wrongfully convicted of murdering his wife and sentenced to death, Richard Kimble escapes from the law in an attempt to find the real killer and clear his name.",
+        "popularity": 12.7702,
+        "poster_path": "/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg",
+        "release_date": "1993-08-06",
+        "softcore": false,
+        "title": "The Fugitive",
+        "video": false,
+        "vote_average": 7.49,
+        "vote_count": 4949
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:14.948578+00:00",
+  "source": "TMDb"
+}

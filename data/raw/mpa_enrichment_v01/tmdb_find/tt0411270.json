@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0411270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xqjIVyovqfl3g6u0kJEvteclrbc.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 1553,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "De battre mon cœur s'est arrêté",
+        "overview": "A ruthless real estate agent discovers a passion for piano and auditions with help from a young virtuoso, but the pressures of his corrupt career threaten to derail his musical aspirations.",
+        "popularity": 2.0198,
+        "poster_path": "/w4Y1WJMUP6w2hZo5FnQdZL3OWjN.jpg",
+        "release_date": "2005-03-16",
+        "softcore": false,
+        "title": "The Beat That My Heart Skipped",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 505
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:27.066544+00:00",
+  "source": "TMDb"
+}

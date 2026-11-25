@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120070?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iLyQVeo4Jm9UmLM8YEWStdgTuV4.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10752
+        ],
+        "id": 2042,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Savior",
+        "overview": "A hardened mercenary in the Foreign Legion begins to find his own humanity when confronted with atrocities during the fighting in Bosnia.",
+        "popularity": 2.5024,
+        "poster_path": "/7qMfDjUTEvLg5640CUAddk2BNpG.jpg",
+        "release_date": "1998-06-01",
+        "softcore": false,
+        "title": "Savior",
+        "video": false,
+        "vote_average": 7.127,
+        "vote_count": 193
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:35.777342+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0308595?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bwCX1qpkixgNaDVvpCSHwiQUKd7.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 47471,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Monsieur N.",
+        "overview": "This film covers the last years of the Emperor's life, imprisoned by the British on St Helena, a remote island off the west coast of Africa. Napoleon retains a loyal entourage of officers who help him plot his escape and evade the attentions of the island's overzealous governor, Sir Hudson Lowe.",
+        "popularity": 1.3088,
+        "poster_path": "/cZhuwy9BYpiGKo45ljOnVvHTLjC.jpg",
+        "release_date": "2003-01-15",
+        "softcore": false,
+        "title": "Monsieur N.",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:34.918496+00:00",
+  "source": "TMDb"
+}

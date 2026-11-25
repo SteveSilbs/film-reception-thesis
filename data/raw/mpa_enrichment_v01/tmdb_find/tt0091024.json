@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091024?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ugW4dl7kOXU1YP0FXkSWU7hKwAf.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 44326,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Extremities",
+        "overview": "A woman escapes from the man who is about to rape her, but leaves her purse behind. Afraid that her attacker might come after her, she goes to the police, but with no proof of the incident, they can do nothing. In fact, the man does use the information in her bag and comes to her apartment with the intent of rape, but she sprays him in the face with insect repellent, and then holds him captive. She is then faced with deciding whether to go to the police who might not believe her and release him, or to kill him.",
+        "popularity": 2.3043,
+        "poster_path": "/AnzuqWIL840oE2vgtW81q1p1CAL.jpg",
+        "release_date": "1986-08-22",
+        "softcore": false,
+        "title": "Extremities",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:57.810788+00:00",
+  "source": "TMDb"
+}

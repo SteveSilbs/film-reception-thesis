@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10801496?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gW7eJVUu1hpsUbH70iT8iDH9NK2.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 778256,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Streamline",
+        "overview": "A prodigious 15-year-old swimmer with the world at his feet self-destructs after his father is released from prison. Inside of the pool, he lives a life of rigorous perfectionism and outside of it, his existence is lonely and hollow.",
+        "popularity": 1.3462,
+        "poster_path": "/m5qDQ0NJKV0ILozt0bouT5RqFZR.jpg",
+        "release_date": "2021-09-02",
+        "softcore": false,
+        "title": "Streamline",
+        "video": false,
+        "vote_average": 6.654,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:46.756582+00:00",
+  "source": "TMDb"
+}

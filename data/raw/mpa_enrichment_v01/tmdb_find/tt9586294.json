@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9586294?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/putsivYODgbKrhvwl9n4OqhPOkO.jpg",
+        "genre_ids": [
+          18,
+          80,
+          10749
+        ],
+        "id": 575813,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "少年的你",
+        "overview": "A bullied teenage girl forms an unlikely friendship with a mysterious young man who protects her from her assailants, while she copes with the pressures of her final examinations.",
+        "popularity": 5.1324,
+        "poster_path": "/csVZ2ZQCj98XdZoCuW1aixMYJ0W.jpg",
+        "release_date": "2019-10-25",
+        "softcore": false,
+        "title": "Better Days",
+        "video": false,
+        "vote_average": 8.122,
+        "vote_count": 582
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:42.844139+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6494344?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dr1A8iy8tG1oq6YQ3LvT1qnHCZ3.jpg",
+        "genre_ids": [
+          35,
+          16,
+          12,
+          10751,
+          14
+        ],
+        "id": 502259,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Wizard's Tale",
+        "overview": "Balloon kingdoms, dopey police dragons and happy wizards are exactly how Terry remembered his Grandmother's whacky fairy tales. Except they are real and it's definitely not as 'cheerful.'",
+        "popularity": 4.8434,
+        "poster_path": "/azvZPjrMOfQyIdNL7wyHSztAGqq.jpg",
+        "release_date": "2018-03-01",
+        "softcore": false,
+        "title": "A Wizard's Tale",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:33.087183+00:00",
+  "source": "TMDb"
+}

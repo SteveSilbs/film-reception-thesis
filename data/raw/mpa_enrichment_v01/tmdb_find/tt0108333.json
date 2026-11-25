@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108333?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1M7eNvLkrAbhQDbcoBnVfzanHcT.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35
+        ],
+        "id": 10057,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Three Musketeers",
+        "overview": "D'Artagnan travels to Paris hoping to become a musketeer, one of the French king's elite bodyguards, only to discover that the corps has been disbanded by conniving Cardinal Richelieu, who secretly hopes to usurp the throne. Fortunately, Athos, Porthos and Aramis have refused to lay down their weapons and continue to protect their king. D'Artagnan joins with the rogues to expose Richelieu's plot against the crown.",
+        "popularity": 6.3776,
+        "poster_path": "/mk8UH7JRmK8adcqJJpB1ygP7B1C.jpg",
+        "release_date": "1993-11-11",
+        "softcore": false,
+        "title": "The Three Musketeers",
+        "video": false,
+        "vote_average": 6.391,
+        "vote_count": 1102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:27.038818+00:00",
+  "source": "TMDb"
+}

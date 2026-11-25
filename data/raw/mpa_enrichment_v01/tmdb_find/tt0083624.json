@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083624?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qGa0xgIKTmSa4Rlw5pEhShDTGwU.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 27813,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Basket Case",
+        "overview": "A young man carrying a big basket that contains his extremely deformed, formerly conjoined twin brother seeks vengeance on the doctors who separated them against their will.",
+        "popularity": 2.6857,
+        "poster_path": "/ciyzEBzJ1TnafkgGXr6DqEVh1wk.jpg",
+        "release_date": "1982-04-02",
+        "softcore": false,
+        "title": "Basket Case",
+        "video": false,
+        "vote_average": 6.209,
+        "vote_count": 480
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:05.818446+00:00",
+  "source": "TMDb"
+}

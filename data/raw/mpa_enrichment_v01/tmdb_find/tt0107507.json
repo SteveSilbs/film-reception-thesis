@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107507?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/px0d4Kzn9683SHLMS9K3e5OHk2H.jpg",
+        "genre_ids": [
+          35,
+          9648
+        ],
+        "id": 10440,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Manhattan Murder Mystery",
+        "overview": "A middle-aged couple suspects foul play when their neighbor's wife suddenly drops dead.",
+        "popularity": 3.1662,
+        "poster_path": "/zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg",
+        "release_date": "1993-05-02",
+        "softcore": false,
+        "title": "Manhattan Murder Mystery",
+        "video": false,
+        "vote_average": 7.254,
+        "vote_count": 1206
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:41.983637+00:00",
+  "source": "TMDb"
+}

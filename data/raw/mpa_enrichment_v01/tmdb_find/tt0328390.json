@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0328390?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 52095,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Second Best",
+        "overview": "Jealousy overwhelms a group of friends, particularly struggling writer Elliot, as they prepare for the homecoming of their old friend, a wildly successful L.A. producer.",
+        "popularity": 2.5796,
+        "poster_path": "/1NALay7oyGaDBOeT3nvVL7rGmFi.jpg",
+        "release_date": "2004-01-01",
+        "softcore": false,
+        "title": "Second Best",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:29.936416+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0134067?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cC9oBBqGcOdBheKre24YfthsptI.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751
+        ],
+        "id": 14444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rugrats Movie",
+        "overview": "The Pickles family welcome a new arrival, Dil, whose constant crying and need for attention quickly exhaust the other toddlers. Seeking to return the \"broken\" baby to the hospital, the gang embarks on a journey in a Reptar Wagon that inadvertently veers off course, leaving them stranded in a vast, dangerous forest. While facing off against escaped circus monkeys and a predatory wolf, Tommy must overcome his own resentment to protect his brother and make it back home.",
+        "popularity": 3.9235,
+        "poster_path": "/uZejGKCSd6nwfMx8U0Td37U2fTc.jpg",
+        "release_date": "1998-11-20",
+        "softcore": false,
+        "title": "The Rugrats Movie",
+        "video": false,
+        "vote_average": 6.27,
+        "vote_count": 659
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:30.816490+00:00",
+  "source": "TMDb"
+}

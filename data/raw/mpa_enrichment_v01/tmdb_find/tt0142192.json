@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0142192?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n9SyYytuvTXXZY6yx9Yu4iPobN2.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53,
+          18
+        ],
+        "id": 9455,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Corruptor",
+        "overview": "Danny is a young cop partnered with Nick, a seasoned but ethically tainted veteran. As the two try to stop a gang war in Chinatown, Danny relies on Nick but grows increasingly uncomfortable with the way Nick gets things done.",
+        "popularity": 5.9847,
+        "poster_path": "/1Eg34AuZG1jtAvdM8xGHW5jiwCF.jpg",
+        "release_date": "1999-03-12",
+        "softcore": false,
+        "title": "The Corruptor",
+        "video": false,
+        "vote_average": 6.102,
+        "vote_count": 324
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:10.956582+00:00",
+  "source": "TMDb"
+}

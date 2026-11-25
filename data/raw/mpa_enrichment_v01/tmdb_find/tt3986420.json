@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3986420?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8sqvC5hU5QOkYHUnhZIoFKz87BA.jpg",
+        "genre_ids": [
+          53,
+          10749,
+          18
+        ],
+        "id": 795230,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trust",
+        "overview": "Set in the glamour of the New York and Paris art scenes, gallery owner Brooke Gatwick and her newscaster husband Owen Shore, face temptation, jealousy, twists and mystery when two seductive newcomers enter their lives.",
+        "popularity": 3.0494,
+        "poster_path": "/ndFgjUUquqb0PCNH4IYemFoeo57.jpg",
+        "release_date": "2021-03-12",
+        "softcore": false,
+        "title": "Trust",
+        "video": false,
+        "vote_average": 6.402,
+        "vote_count": 235
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:19.776339+00:00",
+  "source": "TMDb"
+}

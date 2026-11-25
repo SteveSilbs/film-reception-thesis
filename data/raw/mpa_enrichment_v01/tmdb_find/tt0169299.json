@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0169299?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/prwrraTcCLQ4H8At2pweuGDw9ei.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 14005,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Terror Firmer",
+        "overview": "A low-budget film crew working in New York City find themselves being preyed upon by a sexually conflicted serial killer.",
+        "popularity": 1.6826,
+        "poster_path": "/gnASuHPWrVwpQdKeyaMspgGCePC.jpg",
+        "release_date": "1999-10-29",
+        "softcore": false,
+        "title": "Terror Firmer",
+        "video": false,
+        "vote_average": 6.035,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:18.403481+00:00",
+  "source": "TMDb"
+}

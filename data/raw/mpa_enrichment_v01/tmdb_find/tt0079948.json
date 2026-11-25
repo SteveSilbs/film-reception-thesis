@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079948?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y50gto8KjSGnabp6SCO1nNTqrkk.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 54663,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Starting Over",
+        "overview": "After divorcing his ambitious singer wife, a middle-aged man begins a new relationship with a teacher.",
+        "popularity": 3.3093,
+        "poster_path": "/kvhfunLx3iL3VM0rjmFLV2dcEyd.jpg",
+        "release_date": "1979-10-05",
+        "softcore": false,
+        "title": "Starting Over",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:14.913056+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095243?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/emsVRCzClwdu30KP2lQkMaFMAxI.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 10130,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gorillas in the Mist",
+        "overview": "The story of Dian Fossey, a scientist who came to Africa to study the vanishing mountain gorillas, and later fought to protect them.",
+        "popularity": 3.7261,
+        "poster_path": "/utptKpx6cXxmbEGu4N4HIoSZ6IS.jpg",
+        "release_date": "1988-09-23",
+        "softcore": false,
+        "title": "Gorillas in the Mist",
+        "video": false,
+        "vote_average": 7.033,
+        "vote_count": 679
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:50.757162+00:00",
+  "source": "TMDb"
+}

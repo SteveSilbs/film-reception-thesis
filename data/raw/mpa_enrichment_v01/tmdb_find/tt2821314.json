@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2821314?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fzNINclonK6Qy0NQx8kfc4ESde5.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 292607,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rise and Rise of Bitcoin",
+        "overview": "A documentary about the development and spread of the virtual currency called Bitcoin.",
+        "popularity": 1.0128,
+        "poster_path": "/nUzeZupwmEOoddQIDAq10Gyifk0.jpg",
+        "release_date": "2014-10-03",
+        "softcore": false,
+        "title": "The Rise and Rise of Bitcoin",
+        "video": false,
+        "vote_average": 7.011,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:15.748599+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5129510?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bcPPFjFwTIbdU17e6DocRqZXDEu.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 371859,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Mort de Louis XIV",
+        "overview": "August 1715. After going for a walk, Louis XIV feels a pain in his leg. The next days, the king keeps fulfilling his duties and obligations, but his sleep is troubled and he has a serious fever. He barely eats and weakens increasingly. This is the start of the slow agony of the greatest king of France, surrounded by his relatives and doctors.",
+        "popularity": 1.7601,
+        "poster_path": "/uEgmmAnz5qlW43XFeGbcjI1wrAz.jpg",
+        "release_date": "2016-11-02",
+        "softcore": false,
+        "title": "The Death of Louis XIV",
+        "video": false,
+        "vote_average": 6.535,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:30.657768+00:00",
+  "source": "TMDb"
+}

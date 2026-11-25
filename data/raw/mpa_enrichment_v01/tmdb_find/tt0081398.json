@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081398?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 1578,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Raging Bull",
+        "overview": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
+        "popularity": 9.1324,
+        "poster_path": "/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+        "release_date": "1980-11-14",
+        "softcore": false,
+        "title": "Raging Bull",
+        "video": false,
+        "vote_average": 7.896,
+        "vote_count": 4880
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:19.425154+00:00",
+  "source": "TMDb"
+}

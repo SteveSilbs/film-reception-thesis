@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4432006?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/59PhOwQXvCMH3IJ74KsXlRo0OEd.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 468287,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Hannah",
+        "overview": "A woman grapples with the consequences of her husband's imprisonment.",
+        "popularity": 2.6829,
+        "poster_path": "/ceEP87OvIOlASy2PIiJjaFk9V6o.jpg",
+        "release_date": "2018-01-18",
+        "softcore": false,
+        "title": "Hannah",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:23.066933+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120802?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kOpaLjBnfpRqgo4vE9ViIZINt5J.jpg",
+        "genre_ids": [
+          18,
+          53,
+          9648,
+          10402,
+          10749
+        ],
+        "id": 14283,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le violon rouge",
+        "overview": "300 years of a remarkable musical instrument. Crafted by the Italian master Bussotti (Cecchi) in 1681, the red violin has traveled through Austria, England, China, and Canada, leaving both beauty and tragedy in its wake. In Montreal, Samuel L Jackson plays an appraiser going over its complex history.",
+        "popularity": 3.2062,
+        "poster_path": "/uPjq8PaNDhFQTzOu4Ce91f6BFgZ.jpg",
+        "release_date": "1998-11-13",
+        "softcore": false,
+        "title": "The Red Violin",
+        "video": false,
+        "vote_average": 7.335,
+        "vote_count": 461
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:04.805818+00:00",
+  "source": "TMDb"
+}

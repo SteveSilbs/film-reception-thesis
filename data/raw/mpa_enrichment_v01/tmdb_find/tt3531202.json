@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3531202?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tSar2P8bHqVzTP9IKlnjGnpQ5lf.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18
+        ],
+        "id": 340442,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pilgrimage",
+        "overview": "In 13th century Ireland a group of monks must escort a sacred relic across a landscape fraught with peril.",
+        "popularity": 5.6396,
+        "poster_path": "/3BJLrIbghIfGVgTPqob7WerQwsF.jpg",
+        "release_date": "2017-04-23",
+        "softcore": false,
+        "title": "Pilgrimage",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 312
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:25.702583+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lyHnFsWafILUlizalpCSikJT7Ui.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 11850,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Invasion of the Body Snatchers",
+        "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth.",
+        "popularity": 6.1543,
+        "poster_path": "/skS02wdeH2C0nrbCQP3qKwJdZtZ.jpg",
+        "release_date": "1978-12-20",
+        "softcore": false,
+        "title": "Invasion of the Body Snatchers",
+        "video": false,
+        "vote_average": 7.224,
+        "vote_count": 1385
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:53.504432+00:00",
+  "source": "TMDb"
+}

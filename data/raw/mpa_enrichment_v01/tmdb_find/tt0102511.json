@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102511?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 2742,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Naked Lunch",
+        "overview": "Blank-faced bug killer Bill Lee and his dead-eyed wife, Joan, like to get high on Bill's pest poisons while lounging with Beat poet pals. After meeting the devilish Dr. Benway, Bill gets a drug made from a centipede. Upon indulging, he accidentally kills Joan, takes orders from his typewriter-turned-cockroach, ends up in a constantly mutating Mediterranean city and learns that his hip friends have published his work -- which he doesn't remember writing.",
+        "popularity": 4.6128,
+        "poster_path": "/u01kh5jKUWjhom76mguRqUgdvja.jpg",
+        "release_date": "1991-12-27",
+        "softcore": false,
+        "title": "Naked Lunch",
+        "video": false,
+        "vote_average": 6.992,
+        "vote_count": 1252
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:27.068589+00:00",
+  "source": "TMDb"
+}

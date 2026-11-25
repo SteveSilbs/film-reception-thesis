@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117477?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/azaAwIh1G7MrqhflrmXmSdD03mT.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 12709,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Ridicule",
+        "overview": "To get royal backing on a needed drainage project, a poor French lord must learn to play the delicate games of wit at court at Versailles.",
+        "popularity": 1.5736,
+        "poster_path": "/j78rRskAapKtILalcxAmdskGtzb.jpg",
+        "release_date": "1996-05-09",
+        "softcore": false,
+        "title": "Ridicule",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:25.653252+00:00",
+  "source": "TMDb"
+}

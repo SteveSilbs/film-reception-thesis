@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092654?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4RBQjZlgojXfTraDlAWo3ecY3pw.jpg",
+        "genre_ids": [
+          18,
+          28,
+          80,
+          9648
+        ],
+        "id": 11028,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Big Easy",
+        "overview": "Remy McSwain is a New Orleans police lieutenant who investigates the murder of a local mobster. His investigation leads him to suspect that fellow members of the police force may be involved.",
+        "popularity": 3.2021,
+        "poster_path": "/fqAzCnU1c8OzmNNhvN8nXlU1YtY.jpg",
+        "release_date": "1986-11-27",
+        "softcore": false,
+        "title": "The Big Easy",
+        "video": false,
+        "vote_average": 6.208,
+        "vote_count": 221
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:23.301684+00:00",
+  "source": "TMDb"
+}

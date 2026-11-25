@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078771?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7LmhNfSkSkE296AvQbLZK4jgbnp.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          35
+        ],
+        "id": 259,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Amour en fuite",
+        "overview": "Now in his thirties, Antoine Doinel is a divorced proofreader in love with a record seller. Colette Tazzi, now a lawyer, buys his first published autobiography, leading them to a chance meeting.",
+        "popularity": 2.2998,
+        "poster_path": "/nfRNUq4TG4isD236QJ8pSPXeGnC.jpg",
+        "release_date": "1979-01-24",
+        "softcore": false,
+        "title": "Love on the Run",
+        "video": false,
+        "vote_average": 7.044,
+        "vote_count": 218
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:22.996583+00:00",
+  "source": "TMDb"
+}

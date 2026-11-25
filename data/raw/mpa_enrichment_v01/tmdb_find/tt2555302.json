@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2555302?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6wyyqOBFIf5lOs60xQvGWhF0Xjf.jpg",
+        "genre_ids": [
+          36,
+          99
+        ],
+        "id": 296029,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Matt Shepard Is a Friend of Mine",
+        "overview": "An intimate portrait of Matthew Shepard, the gay young man murdered in one of the most notorious hate crimes in U.S. history. Framed through a personal lens, it's the story of loss, love, and courage in the face of unspeakable tragedy.",
+        "popularity": 0.675,
+        "poster_path": "/3yQWC3zm237JNy6zC61LAis2bkl.jpg",
+        "release_date": "2014-10-07",
+        "softcore": false,
+        "title": "Matt Shepard Is a Friend of Mine",
+        "video": false,
+        "vote_average": 7.11,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:18.959925+00:00",
+  "source": "TMDb"
+}

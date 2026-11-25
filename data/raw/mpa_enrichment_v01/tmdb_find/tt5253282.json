@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5253282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aUhyPlj1ci8cJCt8DnbTlBrMPkA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 397601,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bachelors",
+        "overview": "After the early death of his wife, a mourning father moves with his teenage son across the country for a private school teaching job. Their lives begin to transform due to two unique women, who help them embrace life and love again",
+        "popularity": 3.6905,
+        "poster_path": "/yAwoDmcLFuZxg5bHzYgRexYhykm.jpg",
+        "release_date": "2017-10-20",
+        "softcore": false,
+        "title": "The Bachelors",
+        "video": false,
+        "vote_average": 7.049,
+        "vote_count": 184
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:01.242638+00:00",
+  "source": "TMDb"
+}

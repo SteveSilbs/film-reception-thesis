@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0430576?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7eNnAuMW3jTi3DFFUv6XjEscgiN.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 148,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Secret Life of Words",
+        "overview": "A solitary nurse bonds with a badly burned patient who survived an accident on an oil rig.",
+        "popularity": 2.1884,
+        "poster_path": "/mgffUjCN2jvebZBqvyP0lvAoAhB.jpg",
+        "release_date": "2005-12-15",
+        "softcore": false,
+        "title": "The Secret Life of Words",
+        "video": false,
+        "vote_average": 6.966,
+        "vote_count": 238
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:58.259358+00:00",
+  "source": "TMDb"
+}

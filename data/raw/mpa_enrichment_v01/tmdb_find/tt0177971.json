@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0177971?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tO1wEUOSmZLyttwkhOMzUxTiR7k.jpg",
+        "genre_ids": [
+          18,
+          12,
+          28,
+          53
+        ],
+        "id": 2133,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Perfect Storm",
+        "overview": "In October 1991, a confluence of weather conditions combined to form a killer storm in the North Atlantic. Caught in the storm was the sword-fishing boat Andrea Gail.",
+        "popularity": 8.9685,
+        "poster_path": "/vJPoxqgpfFNbGi0HyoNsjFeLCio.jpg",
+        "release_date": "2000-06-29",
+        "softcore": false,
+        "title": "The Perfect Storm",
+        "video": false,
+        "vote_average": 6.49,
+        "vote_count": 2658
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:43.491837+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sUpuvr9nQbbkq8SuyVApEUFfegp.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 65262,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "He Knows You're Alone",
+        "overview": "A reluctant bride-to-be is stalked by a serial killer who only kills brides and the people around them. While her friends get whacked one by one, a hard-boiled renegade cop whose bride had been killed years before tries to hunt the killer down before it is too late.",
+        "popularity": 1.747,
+        "poster_path": "/90rdztFCRAxQsEfy35cxH9qt3N1.jpg",
+        "release_date": "1980-08-29",
+        "softcore": false,
+        "title": "He Knows You're Alone",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:57.189576+00:00",
+  "source": "TMDb"
+}

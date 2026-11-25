@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068503?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qQcYMvEv2AqR1olC5ULUnv3onqA.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 18250,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dr. Phibes Rises Again",
+        "overview": "The eminent Dr. Phibes awakens from a decade of suspended animation and heads to Egypt with the corpse of his dead wife, which he intends to resurrect by murdering people in strange and heinous ways.",
+        "popularity": 2.7481,
+        "poster_path": "/g0YtuuuMpBHN11qDhQvQnmVGESy.jpg",
+        "release_date": "1972-07-01",
+        "softcore": false,
+        "title": "Dr. Phibes Rises Again",
+        "video": false,
+        "vote_average": 6.272,
+        "vote_count": 162
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:37.395107+00:00",
+  "source": "TMDb"
+}

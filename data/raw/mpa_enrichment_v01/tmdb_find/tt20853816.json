@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt20853816?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lzhoqccJ8b8qjRyT0fNbqKOCTLa.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 1033052,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mean One",
+        "overview": "In a sleepy mountain town, Cindy witnesses the murder of her parents by a blood-thirsty green figure in a red Santa suit. Twenty years later, the Christmas-hating monster begins to terrorize the town once more. Cindy finds new purpose in stopping the creature and saving the holiday.",
+        "popularity": 3.1952,
+        "poster_path": "/56yQqjnGo9Ky65bSSGxz5vDaNUo.jpg",
+        "release_date": "2022-12-09",
+        "softcore": false,
+        "title": "The Mean One",
+        "video": false,
+        "vote_average": 6.212,
+        "vote_count": 107
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:38.347439+00:00",
+  "source": "TMDb"
+}

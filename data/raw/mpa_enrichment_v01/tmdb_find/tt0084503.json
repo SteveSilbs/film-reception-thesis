@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084503?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ag4eANWzHEwC7rQVyvcGsL34ieP.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 12104,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pink Floyd: The Wall",
+        "overview": "A troubled rock star descends into madness in the midst of his physical and social isolation from everyone.",
+        "popularity": 4.6655,
+        "poster_path": "/aElHyIdF5jmctFGhlhhaPFsbBJC.jpg",
+        "release_date": "1982-07-14",
+        "softcore": false,
+        "title": "Pink Floyd: The Wall",
+        "video": false,
+        "vote_average": 7.945,
+        "vote_count": 1688
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:37.030809+00:00",
+  "source": "TMDb"
+}

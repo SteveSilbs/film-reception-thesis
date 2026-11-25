@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0160236?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4vzGCb8ohvCImk0tke1cusgXFIQ.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          10749
+        ],
+        "id": 17709,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dudley Do-Right",
+        "overview": "Royal Canadian Mountie Dudley Do-right is busy keeping the peace in his small mountain town when his old rival, Snidely Whiplash, comes up with a plot to buy all the property in town, then start a phony gold rush by seeding the river with gold nuggets.",
+        "popularity": 2.2944,
+        "poster_path": "/4LP5BieqdFNlCFjxsvaA3d6hGGd.jpg",
+        "release_date": "1999-08-27",
+        "softcore": false,
+        "title": "Dudley Do-Right",
+        "video": false,
+        "vote_average": 4.151,
+        "vote_count": 209
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:28.329686+00:00",
+  "source": "TMDb"
+}

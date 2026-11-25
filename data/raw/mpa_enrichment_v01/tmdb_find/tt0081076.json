@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081076?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A89qKnhI2UiqdnmbsCd6v1ussvQ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 39415,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Loulou",
+        "overview": "A bored wife leaves her husband for an unemployed, petty criminal.",
+        "popularity": 2.5854,
+        "poster_path": "/qTujCgEaVs9SkZxKOMkDH1t23ji.jpg",
+        "release_date": "1980-09-03",
+        "softcore": false,
+        "title": "Loulou",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:06.829662+00:00",
+  "source": "TMDb"
+}

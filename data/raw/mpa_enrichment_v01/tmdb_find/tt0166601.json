@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0166601?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gCxHd6m4okqXmGbsE112NaAKvUq.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 81743,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Rice's Secret",
+        "overview": "A terminally-ill boy's life is saved when his deceased 400-year-old friend, \"Mr. Rice\", leads him on a treasure hunt to find a magical \"Potion of Life\".",
+        "popularity": 1.2336,
+        "poster_path": "/vua1rn52FJQzOqnxNv8NbyeDTLS.jpg",
+        "release_date": "2000-12-22",
+        "softcore": false,
+        "title": "Mr. Rice's Secret",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:03.134533+00:00",
+  "source": "TMDb"
+}

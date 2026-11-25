@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/phSIp0IbGhPgKyLduTnQ4z2IzsD.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 11337,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stardust Memories",
+        "overview": "While attending a retrospect of his work, a filmmaker recalls his life and his loves: the inspirations for his films.",
+        "popularity": 2.1539,
+        "poster_path": "/y1EHgpL2hMVRcr6tIOy7VGLxaPs.jpg",
+        "release_date": "1980-09-26",
+        "softcore": false,
+        "title": "Stardust Memories",
+        "video": false,
+        "vote_average": 6.926,
+        "vote_count": 472
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:27.514382+00:00",
+  "source": "TMDb"
+}

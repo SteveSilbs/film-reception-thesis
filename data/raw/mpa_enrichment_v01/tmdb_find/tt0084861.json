@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084861?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hcZd21om9WomNqeUUXDvOw5m4hO.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18,
+          28
+        ],
+        "id": 63460,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vice Squad",
+        "overview": "An unlikely Hollywood hooker helps a detective set a trap for a mutilator pimp.",
+        "popularity": 1.6347,
+        "poster_path": "/3uvyU3s9cKiDcgdsDrkdUWemaNo.jpg",
+        "release_date": "1982-01-22",
+        "softcore": false,
+        "title": "Vice Squad",
+        "video": false,
+        "vote_average": 6.226,
+        "vote_count": 93
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:42.872082+00:00",
+  "source": "TMDb"
+}

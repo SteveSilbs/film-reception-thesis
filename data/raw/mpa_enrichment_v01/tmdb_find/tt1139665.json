@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1139665?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sadfFzL4sS4l8TpSuc3NGJzIg0S.jpg",
+        "genre_ids": [
+          36,
+          99
+        ],
+        "id": 220953,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Polanski Unauthorised",
+        "overview": "An unauthorized chronicle of the life of Roman Polanski.",
+        "popularity": 2.0163,
+        "poster_path": "/bZ1WijJbfwGs2PBn7AuQTWNhjmN.jpg",
+        "release_date": "2009-02-13",
+        "softcore": false,
+        "title": "Polanski Unauthorised",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:01.195628+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089153?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1bkt7iYDDLHsPCINaplT3rQ116N.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 12775,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flesh + Blood",
+        "overview": "A band of medieval mercenaries take revenge on a noble Lord who cheated them by kidnapping his son's fiancée. As the plague and warfare cut a swathe of destruction throughout the land, the mercenaries hole up in a castle and await their fate.",
+        "popularity": 5.103,
+        "poster_path": "/bjUYC4uC82oASTMPkb6iGCYOO2e.jpg",
+        "release_date": "1985-08-30",
+        "softcore": false,
+        "title": "Flesh + Blood",
+        "video": false,
+        "vote_average": 6.544,
+        "vote_count": 453
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:25.533578+00:00",
+  "source": "TMDb"
+}

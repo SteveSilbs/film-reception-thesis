@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0152015?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1GLqS5pRl3xpgrPjrIkFpQZH1IZ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 35717,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Pola X",
+        "overview": "A writer leaves his upper-class life and journeys with a woman claiming to be his sister, and her two friends.",
+        "popularity": 2.7951,
+        "poster_path": "/gTmZlEoH03sNtaNeYbboB7vgn5j.jpg",
+        "release_date": "1999-05-12",
+        "softcore": false,
+        "title": "Pola X",
+        "video": false,
+        "vote_average": 5.505,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:53.412234+00:00",
+  "source": "TMDb"
+}

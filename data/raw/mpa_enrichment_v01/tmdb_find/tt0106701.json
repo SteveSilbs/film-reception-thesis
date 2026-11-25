@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106701?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/etFlyQjyo64NbMV8P85x3b12Rxg.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 12139,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dennis the Menace",
+        "overview": "Mr. Wilson's ever-present annoyance comes in the form of one mischievous kid named Dennis. But he'll need Dennis's tricks to uncover a collection of gold coins that go missing when a shady drifter named Switchblade Sam comes to town.",
+        "popularity": 7.9367,
+        "poster_path": "/t642WwGifbQ2fEuKTJRgpPzsgtX.jpg",
+        "release_date": "1993-06-09",
+        "softcore": false,
+        "title": "Dennis the Menace",
+        "video": false,
+        "vote_average": 5.881,
+        "vote_count": 1646
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:57.949793+00:00",
+  "source": "TMDb"
+}

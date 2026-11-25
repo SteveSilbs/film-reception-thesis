@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110443?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4lNbhZcnrjG079TUkG1mIi2wen0.jpg",
+        "genre_ids": [
+          12,
+          35,
+          10751
+        ],
+        "id": 11008,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Major Payne",
+        "overview": "Major Benson Winifred Payne is being discharged from the Marines. Payne is a killin' machine, but the wars of the world are no longer fought on the battlefield. A career Marine, he has no idea what to do as a civilian, so his commander finds him a job - commanding officer of a local school's JROTC program, a bunch of ragtag losers with no hope.",
+        "popularity": 5.5589,
+        "poster_path": "/kWHx5eq7PELkF3If7LrrhuBskRG.jpg",
+        "release_date": "1995-03-24",
+        "softcore": false,
+        "title": "Major Payne",
+        "video": false,
+        "vote_average": 6.519,
+        "vote_count": 935
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:52.206391+00:00",
+  "source": "TMDb"
+}

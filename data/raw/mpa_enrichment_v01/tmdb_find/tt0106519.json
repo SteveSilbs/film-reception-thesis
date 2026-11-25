@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106519?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9s4ZDw0j6qByLgwJtUsRcepBXSw.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 6075,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Carlito's Way",
+        "overview": "Free after years in prison, Carlito Brigante intends to give up his criminal ways, but it's not long before the ex-con is sucked back into the New York City underworld.",
+        "popularity": 8.1995,
+        "poster_path": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+        "release_date": "1993-11-10",
+        "softcore": false,
+        "title": "Carlito's Way",
+        "video": false,
+        "vote_average": 7.827,
+        "vote_count": 3581
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:50.897879+00:00",
+  "source": "TMDb"
+}

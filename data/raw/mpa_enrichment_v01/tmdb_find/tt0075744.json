@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075744?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hjJ0rLitT5u76rCiNx8WwfqsYCp.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 175924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Between the Lines",
+        "overview": "The staff of the Back Bay Mainline, a Boston underground newspaper that rose to prominence in the 1960s, struggles with the shifting social climate of the '70s amid rumors that the paper is about to be sold to a media giant.",
+        "popularity": 1.3805,
+        "poster_path": "/wjSyo92neG1UG6PYAf2HYxNdB6g.jpg",
+        "release_date": "1977-04-27",
+        "softcore": false,
+        "title": "Between the Lines",
+        "video": false,
+        "vote_average": 5.452,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:39.981582+00:00",
+  "source": "TMDb"
+}

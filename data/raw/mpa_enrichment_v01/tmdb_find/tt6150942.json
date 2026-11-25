@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6150942?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bKCmjLDnPV64YSakkMtS5HNsXP8.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 458987,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Becks",
+        "overview": "After a crushing breakup with her girlfriend, a Brooklyn musician moves back in with her Midwestern mother. As she navigates her hometown, playing for tip money in an old friend's bar, an unexpected relationship begins to take shape.",
+        "popularity": 1.6588,
+        "poster_path": "/ir3iuAxNepJufjJt4337ClnVhps.jpg",
+        "release_date": "2018-02-09",
+        "softcore": false,
+        "title": "Becks",
+        "video": false,
+        "vote_average": 5.25,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:45.516411+00:00",
+  "source": "TMDb"
+}

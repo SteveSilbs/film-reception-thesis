@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116378?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ON157Dt5FfwOl9LF3tCxVEdKSJ.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 21612,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Funeral",
+        "overview": "After the funeral of one of their own, a criminal family decides to embark on an emotionally unnerving journey in an attempt to exact bloody revenge.",
+        "popularity": 2.5399,
+        "poster_path": "/sHbJbr6BvVwRJhliiX1PKPERejO.jpg",
+        "release_date": "1996-01-26",
+        "softcore": false,
+        "title": "The Funeral",
+        "video": false,
+        "vote_average": 6.766,
+        "vote_count": 207
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:10.999933+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0155711?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xyr80oscg6z6C1eVyNSYrsZXxBg.jpg",
+        "genre_ids": [
+          35,
+          18,
+          80
+        ],
+        "id": 31582,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flawless",
+        "overview": "An ultraconservative police officer suffers a debilitating stroke and is assigned to a rehabilitative program that includes singing lessons - with the drag queen next door.",
+        "popularity": 3.5583,
+        "poster_path": "/fkwkkUnaTmhaWt2OGBRepYr7yB5.jpg",
+        "release_date": "1999-11-26",
+        "softcore": false,
+        "title": "Flawless",
+        "video": false,
+        "vote_average": 6.136,
+        "vote_count": 316
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:59.557119+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115851?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/90VhKNMbZpv3VvcFWsYywM1pVlk.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 23449,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Celtic Pride",
+        "overview": "Two over-loyal Celtic fans kidnap their opponent's star player in order to guarantee their team the championship.",
+        "popularity": 2.4163,
+        "poster_path": "/5P3p9I2ADnTbBdIAl4ZUeUXGuIi.jpg",
+        "release_date": "1996-04-19",
+        "softcore": false,
+        "title": "Celtic Pride",
+        "video": false,
+        "vote_average": 5.306,
+        "vote_count": 160
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:33.965050+00:00",
+  "source": "TMDb"
+}

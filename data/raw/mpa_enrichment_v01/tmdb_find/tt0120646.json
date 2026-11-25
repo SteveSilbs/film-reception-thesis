@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120646?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/idDE0lXV9ZuadIu3dQaqJoiZMFs.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 30943,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Deep End of the Ocean",
+        "overview": "A three-year-old boy disappears during his mother's high school reunion. Nine years later, by chance, he turns up in the town in which the family has just relocated.",
+        "popularity": 4.1872,
+        "poster_path": "/4Q8g9CfW7EiwxRCpLSDpOmcaEZb.jpg",
+        "release_date": "1999-03-12",
+        "softcore": false,
+        "title": "The Deep End of the Ocean",
+        "video": false,
+        "vote_average": 6.565,
+        "vote_count": 551
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:31.890352+00:00",
+  "source": "TMDb"
+}

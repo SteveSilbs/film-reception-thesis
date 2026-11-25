@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065466?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4ms1JNHHpW4rwEXnjyhLN7IP0PZ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 5722,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beyond the Valley of the Dolls",
+        "overview": "An all-girl rock band moves to Hollywood in the hope of achieving success, only to fall into a whirlpool of wickedness and decadence.",
+        "popularity": 3.6797,
+        "poster_path": "/eslylQSssnNIV4f06fHtfxPTH3I.jpg",
+        "release_date": "1970-06-17",
+        "softcore": false,
+        "title": "Beyond the Valley of the Dolls",
+        "video": false,
+        "vote_average": 6.155,
+        "vote_count": 222
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:35.909474+00:00",
+  "source": "TMDb"
+}

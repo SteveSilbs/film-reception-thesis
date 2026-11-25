@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5189828?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uvY0uqCH2l74zvehPLdgFiIPRYa.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 366964,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mohawk",
+        "overview": "A young Mohawk woman and her two lovers battle a squad of American soldiers hell-bent on revenge.",
+        "popularity": 1.6597,
+        "poster_path": "/hGZE7BeHzTOarIbjSzlGbIc8sPr.jpg",
+        "release_date": "2018-03-02",
+        "softcore": false,
+        "title": "Mohawk",
+        "video": false,
+        "vote_average": 5.138,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:41.433211+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1695405?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sDK2DMOHfqIeS5EFFAt9stFcTWu.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 82321,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Loneliest Planet",
+        "overview": "Backpacking in the Caucasus Mountains, walking for hours, an engaged couple and their tour guide trade anecdotes and play games to pass the time, until a momentary misstep, that takes only two or three seconds, changes everything.",
+        "popularity": 1.3099,
+        "poster_path": "/9ZWKbwa9eZvqJJhh5BJQRZRMGTs.jpg",
+        "release_date": "2012-05-25",
+        "softcore": false,
+        "title": "The Loneliest Planet",
+        "video": false,
+        "vote_average": 5.718,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:03.132319+00:00",
+  "source": "TMDb"
+}

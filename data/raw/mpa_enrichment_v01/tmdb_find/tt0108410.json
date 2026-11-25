@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108410?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6X9XblP5yfF2YCoPm2DmZubxDdb.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 50536,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Twenty Bucks",
+        "overview": "A story about the life of a twenty dollar bill as it weaves in and out of the various lives of several people.",
+        "popularity": 2.568,
+        "poster_path": "/pAZxoG13a8nGTQ5jrs7xzz0t59b.jpg",
+        "release_date": "1993-10-21",
+        "softcore": false,
+        "title": "Twenty Bucks",
+        "video": false,
+        "vote_average": 5.706,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:32.299866+00:00",
+  "source": "TMDb"
+}

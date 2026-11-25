@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086879?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10402
+        ],
+        "id": 279,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Amadeus",
+        "overview": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+        "popularity": 11.059,
+        "poster_path": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+        "release_date": "1984-09-19",
+        "softcore": false,
+        "title": "Amadeus",
+        "video": false,
+        "vote_average": 8.024,
+        "vote_count": 4905
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:58.696009+00:00",
+  "source": "TMDb"
+}

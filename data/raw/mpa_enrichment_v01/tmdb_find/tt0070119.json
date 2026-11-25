@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070119?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wlHU35jfdXBNEuosOqkoGC1SJni.jpg",
+        "genre_ids": [
+          27,
+          878,
+          37
+        ],
+        "id": 63175,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Godmonster of Indian Flats",
+        "overview": "A mutant sheep is on the move near a ranch in the American West.",
+        "popularity": 0.7819,
+        "poster_path": "/fvN7fvXNFTmN7ZLKj4iHlnCl4e1.jpg",
+        "release_date": "1973-12-31",
+        "softcore": false,
+        "title": "Godmonster of Indian Flats",
+        "video": false,
+        "vote_average": 3.683,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:31.769773+00:00",
+  "source": "TMDb"
+}

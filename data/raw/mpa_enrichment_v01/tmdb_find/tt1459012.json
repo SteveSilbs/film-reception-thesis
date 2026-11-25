@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1459012?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AhzQpeJgFwLvyq0WuN51yxT4WbR.jpg",
+        "genre_ids": [
+          53,
+          80,
+          9648
+        ],
+        "id": 53404,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Crime d'amour",
+        "overview": "In the sterile setting of a powerful multinational, a ruthless corporate executive and her ambitious protégée bare their claws in a vicious battle for supremacy.",
+        "popularity": 2.0019,
+        "poster_path": "/cYjUy4YMZqbSUlrpxrijVh1lrhO.jpg",
+        "release_date": "2010-08-09",
+        "softcore": false,
+        "title": "Love Crime",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 128
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:57.140604+00:00",
+  "source": "TMDb"
+}

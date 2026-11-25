@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3483612?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ad9emg9n7CY5rpvTXIaSfcMKHXv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 339367,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "हमारी अधूरी कहानी",
+        "overview": "A single mother finds solace with a wealthy, but lonely hotel magnate, together they find love until her past comes back to confront her.",
+        "popularity": 1.329,
+        "poster_path": "/joiHOPFGtmY45YwP7Bnm7KvzL8H.jpg",
+        "release_date": "2015-06-12",
+        "softcore": false,
+        "title": "Hamari Adhuri Kahani",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:06.553339+00:00",
+  "source": "TMDb"
+}

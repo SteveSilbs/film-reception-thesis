@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069495?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lDeH6UkNGX2UcaOKTJ5SHtmNwbD.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 6949,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "What's Up, Doc?",
+        "overview": "The accidental mix-up of four identical plaid overnight bags leads to a series of increasingly wild and wacky situations.",
+        "popularity": 3.0655,
+        "poster_path": "/d5WwZxneeAH2Kj2SeDV6oUY2oW0.jpg",
+        "release_date": "1972-03-09",
+        "softcore": false,
+        "title": "What's Up, Doc?",
+        "video": false,
+        "vote_average": 7.376,
+        "vote_count": 475
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:13.235560+00:00",
+  "source": "TMDb"
+}

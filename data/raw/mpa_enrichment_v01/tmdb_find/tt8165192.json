@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8165192?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kHXblysahey0anR3M2dYoYw51FD.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53,
+          12,
+          9648
+        ],
+        "id": 513692,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "怒火",
+        "overview": "Cheung Sung-bong is a highly respected cop with a long history of success in dangerous cases. However, his past soon comes back to haunt him when a former protégé resurfaces, seeking revenge.",
+        "popularity": 4.746,
+        "poster_path": "/nD9zK3nfEUPHKWwFmAaQoLsQYE5.jpg",
+        "release_date": "2021-07-28",
+        "softcore": false,
+        "title": "Raging Fire",
+        "video": false,
+        "vote_average": 7.152,
+        "vote_count": 316
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:49.488086+00:00",
+  "source": "TMDb"
+}

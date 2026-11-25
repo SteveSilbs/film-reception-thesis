@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069113?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ejLsnT6KmMpvtoPHMp40m54hRDd.jpg",
+        "genre_ids": [
+          12,
+          18,
+          53
+        ],
+        "id": 551,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Poseidon Adventure",
+        "overview": "When their ocean liner capsizes, a group of passengers struggle to survive and escape.",
+        "popularity": 5.8124,
+        "poster_path": "/6RGiA5BfhelU9zoD0b1GAG4GWWf.jpg",
+        "release_date": "1972-12-01",
+        "softcore": false,
+        "title": "The Poseidon Adventure",
+        "video": false,
+        "vote_average": 7.157,
+        "vote_count": 1055
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:00.435543+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13475220?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d0jXROZG1feaSgt1Sptcn7nnXfK.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 962042,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "What We Do Next",
+        "overview": "A New York City politician is forced to navigate her complicated past with a young woman recently released from prison and corporate attorney. Power constantly shifts among the three characters as they fight for their version of the truth.",
+        "popularity": 1.5728,
+        "poster_path": "/yMWYiZYDz2QRbdIwpPahoMQv0Ig.jpg",
+        "release_date": "2022-04-14",
+        "softcore": false,
+        "title": "What We Do Next",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:06.997293+00:00",
+  "source": "TMDb"
+}

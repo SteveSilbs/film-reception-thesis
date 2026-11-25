@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075648?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/flYEmZuMyDJKomYbprKzkbltXRw.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 7227,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Airport '77",
+        "overview": "Flight 23 has crashed in the Bermuda Triangle after a hijacking gone wrong. Now the surviving passengers must brave panic, slow leaks, oxygen depletion, and more while attempting a daring plan, all while 200 feet underwater.",
+        "popularity": 3.0927,
+        "poster_path": "/m9b3frZR0Wu8I3ayN3QPrxfZMvC.jpg",
+        "release_date": "1977-03-11",
+        "softcore": false,
+        "title": "Airport '77",
+        "video": false,
+        "vote_average": 5.604,
+        "vote_count": 342
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:37.421731+00:00",
+  "source": "TMDb"
+}

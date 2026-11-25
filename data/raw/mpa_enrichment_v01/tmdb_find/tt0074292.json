@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074292?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nr9br4LK2HA1BRa5hp4CfCmpHEK.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 32037,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cassandra Crossing",
+        "overview": "Passengers on a European train have been exposed to a deadly disease, and nobody will let them off the train.",
+        "popularity": 3.7682,
+        "poster_path": "/33xSyxAOTJkCYXEjVixCSy0IXsW.jpg",
+        "release_date": "1976-12-18",
+        "softcore": false,
+        "title": "The Cassandra Crossing",
+        "video": false,
+        "vote_average": 6.231,
+        "vote_count": 238
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:53.696441+00:00",
+  "source": "TMDb"
+}

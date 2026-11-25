@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077405?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zUqIL6H6d44se9ZOsfvvCuOsbap.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 16642,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Days of Heaven",
+        "overview": "In 1916, a Chicago steel worker accidentally kills his supervisor and flees to the Texas panhandle with his girlfriend and little sister to work harvesting wheat in the fields of a stoic farmer.",
+        "popularity": 3.8726,
+        "poster_path": "/rwxTYjOZmX2rGhz7avLe1qsjNqe.jpg",
+        "release_date": "1978-09-13",
+        "softcore": false,
+        "title": "Days of Heaven",
+        "video": false,
+        "vote_average": 7.48,
+        "vote_count": 1203
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:34.458403+00:00",
+  "source": "TMDb"
+}

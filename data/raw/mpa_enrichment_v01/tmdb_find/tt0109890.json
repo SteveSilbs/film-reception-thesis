@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109890?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zwr45axiNqYhTs6IO4wjNOMp054.jpg",
+        "genre_ids": [
+          28,
+          12,
+          80,
+          53
+        ],
+        "id": 2087,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Getaway",
+        "overview": "An ex-con and his devoted wife must flee from danger when a heist doesn't go as planned.",
+        "popularity": 5.5372,
+        "poster_path": "/ftbdJTJi6mR5iZV5ESJWv8f8pWN.jpg",
+        "release_date": "1994-02-11",
+        "softcore": false,
+        "title": "The Getaway",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 403
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:22.949527+00:00",
+  "source": "TMDb"
+}

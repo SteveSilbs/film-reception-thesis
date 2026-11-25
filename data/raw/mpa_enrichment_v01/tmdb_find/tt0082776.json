@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vXrZ7pyHHQGBSyfXC791b62Ouxv.jpg",
+        "genre_ids": [
+          80,
+          53,
+          28
+        ],
+        "id": 22171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ms .45",
+        "overview": "After being attacked and raped twice in one day, a timid, mute seamstress becomes a violent agent of revenge for wronged women.",
+        "popularity": 4.3857,
+        "poster_path": "/9ulPP8hcBjIrWRqeXsZVjL0uX3E.jpg",
+        "release_date": "1981-04-24",
+        "softcore": false,
+        "title": "Ms .45",
+        "video": false,
+        "vote_average": 6.718,
+        "vote_count": 417
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:27.784893+00:00",
+  "source": "TMDb"
+}

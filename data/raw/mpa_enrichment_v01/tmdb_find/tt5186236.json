@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5186236?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 411678,
+        "media_type": "movie",
+        "original_language": "pl",
+        "original_title": "Powidoki",
+        "overview": "In 1945, as Stalin sets his hands over Poland, famous painter Wladislaw Strzeminski refuses to compromise on his art with the doctrines of social realism. Persecuted, expelled from his chair at the University, he's eventually erased from the museums' walls. With the help of some of his students, he starts fighting against the Party and becomes the symbol of an artistic resistance against intellectual tyranny.",
+        "popularity": 4.2841,
+        "poster_path": "/ewSIleSH1w6hOvfgHlDTNyFooUF.jpg",
+        "release_date": "2016-10-22",
+        "softcore": false,
+        "title": "Afterimage",
+        "video": false,
+        "vote_average": 6.529,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:39.772322+00:00",
+  "source": "TMDb"
+}

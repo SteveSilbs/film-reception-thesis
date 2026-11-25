@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080739?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5QWqztlGR1IOBDjMtLRjlRBiKKr.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 124210,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "First Family",
+        "overview": "When the First Daughter is kidnapped by an African tribe, the President must do what he can to keep them from sacrificing her.",
+        "popularity": 1.4009,
+        "poster_path": "/kNODjCVPMbjKtSbMslJH105WcpT.jpg",
+        "release_date": "1980-12-25",
+        "softcore": false,
+        "title": "First Family",
+        "video": false,
+        "vote_average": 3.375,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:50.445470+00:00",
+  "source": "TMDb"
+}

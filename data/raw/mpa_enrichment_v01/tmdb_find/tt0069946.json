@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xdxOzGudrhLKCMN0IEZQN12g8ky.jpg",
+        "genre_ids": [
+          18,
+          878,
+          53,
+          12
+        ],
+        "id": 42470,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Day of the Dolphin",
+        "overview": "A marine biologist teaches his dolphins to communicate in English but shady characters plan to kidnap the trained mammals for a more sinister purpose.",
+        "popularity": 1.4859,
+        "poster_path": "/vLztqesi2Dj5Ny74u33GufVzKR6.jpg",
+        "release_date": "1973-12-19",
+        "softcore": false,
+        "title": "The Day of the Dolphin",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:22.963170+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065421?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rnMwOM8gMqo6Gf6XXMpaJEayUwk.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10751,
+          12
+        ],
+        "id": 10112,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Aristocats",
+        "overview": "When Madame Adelaide Bonfamille leaves her fortune to Duchess and her children—Bonfamille’s beloved family of cats—the butler plots to steal the money and kidnaps the legatees, leaving them out on a country road. All seems lost until the wily Thomas O’Malley Cat and his jazz-playing alley cats come to the aristocats’ rescue.",
+        "popularity": 10.1884,
+        "poster_path": "/aOWs5XMJEABN6SKCTJBCoeD1kCA.jpg",
+        "release_date": "1970-12-24",
+        "softcore": false,
+        "title": "The Aristocats",
+        "video": false,
+        "vote_average": 7.304,
+        "vote_count": 5447
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:33.146070+00:00",
+  "source": "TMDb"
+}

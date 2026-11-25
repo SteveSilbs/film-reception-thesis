@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090583?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8UqukRNZFNfJZE9WnG2J0IDy2Yi.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 18169,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "About Last Night...",
+        "overview": "A man and woman meet and try to have a romantic affair, despite their personal problems and the interference of their disapproving friends.",
+        "popularity": 3.3308,
+        "poster_path": "/9KqG5OFi3NLJYBbsDSA8pZ3dln.jpg",
+        "release_date": "1986-07-02",
+        "softcore": false,
+        "title": "About Last Night...",
+        "video": false,
+        "vote_average": 6.058,
+        "vote_count": 240
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:37.759464+00:00",
+  "source": "TMDb"
+}

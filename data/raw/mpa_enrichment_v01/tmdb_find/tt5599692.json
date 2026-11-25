@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5599692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wVVoA08PU8Ph7dMQxTeDWlvnbqa.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 393184,
+        "media_type": "movie",
+        "original_language": "ar",
+        "original_title": "إشتباك",
+        "overview": "In 2013, in Cairo, a tragic fate brings together several detainees from different political and social backgrounds inside a police truck, during the turmoil that followed the ousting of president Morsi.",
+        "popularity": 2.0974,
+        "poster_path": "/6L1bbZcB7HbpxnlzGOKdhufrYNB.jpg",
+        "release_date": "2016-07-27",
+        "softcore": false,
+        "title": "Clash",
+        "video": false,
+        "vote_average": 7.452,
+        "vote_count": 104
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:52.779143+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2357291?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+        "genre_ids": [
+          16,
+          12,
+          35,
+          10751
+        ],
+        "id": 172385,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rio 2",
+        "overview": "It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law.",
+        "popularity": 12.6678,
+        "poster_path": "/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg",
+        "release_date": "2014-03-19",
+        "softcore": false,
+        "title": "Rio 2",
+        "video": false,
+        "vote_average": 6.511,
+        "vote_count": 3858
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:28.637215+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0156906?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9YnrFqulOFCx8kwCkKSeL88Rkvi.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 86266,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "강원도의 힘",
+        "overview": "After a breakup, a young woman goes to a mountain resort on vacation and falls for a married policeman. Unbeknownst to her, her ex is also vacationing there.",
+        "popularity": 1.1997,
+        "poster_path": "/epY3t44gKpBgtPpvwm2hiuLqIi6.jpg",
+        "release_date": "1998-04-04",
+        "softcore": false,
+        "title": "The Power of Kangwon Province",
+        "video": false,
+        "vote_average": 6.735,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:09.385368+00:00",
+  "source": "TMDb"
+}

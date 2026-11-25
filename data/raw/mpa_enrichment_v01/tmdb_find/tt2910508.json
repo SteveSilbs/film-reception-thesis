@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2910508?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vwFUnEdmC901H11FErNSoYgoyMH.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 306969,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dark Summer",
+        "overview": "Follows the tale of a 17-year-old on house arrest for the summer. When his mother is away on business, a horrifying incident occurs, followed by an even more terrifying presence in the house.",
+        "popularity": 2.4178,
+        "poster_path": "/hDyV0R7RGgpEm9AUdFbA0movkM6.jpg",
+        "release_date": "2015-01-09",
+        "softcore": false,
+        "title": "Dark Summer",
+        "video": false,
+        "vote_average": 4.412,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:29.060428+00:00",
+  "source": "TMDb"
+}

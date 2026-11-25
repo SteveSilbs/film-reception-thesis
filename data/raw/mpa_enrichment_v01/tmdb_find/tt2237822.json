@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2237822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6QQGr0ybMKeNWnD0GeUjcXJo0Sl.jpg",
+        "genre_ids": [
+          36,
+          99
+        ],
+        "id": 138217,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Koch",
+        "overview": "A documentary on the former mayor of New York City, Ed Koch.",
+        "popularity": 1.1778,
+        "poster_path": "/dK0VQdHMD4YqvqLwJNRYdhOO74J.jpg",
+        "release_date": "2013-02-01",
+        "softcore": false,
+        "title": "Koch",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:11.532698+00:00",
+  "source": "TMDb"
+}

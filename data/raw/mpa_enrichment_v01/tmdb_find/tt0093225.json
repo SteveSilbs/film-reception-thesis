@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093225?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sETDgbocuqM3StaXxY0vamlZLUA.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 65501,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Housekeeping",
+        "overview": "In the Pacific Northwest during the 1950s, two young sisters whose mother has abandoned them wind up living with their Aunt Sylvie, whose views of the world and its conventions don't quite live up to most people's expectations.",
+        "popularity": 1.5691,
+        "poster_path": "/chLoHQjsw484y6nUYTtSgr5BKBF.jpg",
+        "release_date": "1987-11-25",
+        "softcore": false,
+        "title": "Housekeeping",
+        "video": false,
+        "vote_average": 6.634,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:56.067984+00:00",
+  "source": "TMDb"
+}

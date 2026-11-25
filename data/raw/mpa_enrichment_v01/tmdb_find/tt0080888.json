@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080888?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u2IdqAZziVoLCyzDZbJ7WFVpA7T.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 22288,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Honeysuckle Rose",
+        "overview": "Buck Bonham is a country singer on the road caught in a romantic triangle with Dyan Cannon and Amy Irving, the daughter of one of his longtime musical sidekick.",
+        "popularity": 1.0145,
+        "poster_path": "/k1SODZtlyJ66YyLL9gaqfFxQPnv.jpg",
+        "release_date": "1980-07-18",
+        "softcore": false,
+        "title": "Honeysuckle Rose",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:01.504904+00:00",
+  "source": "TMDb"
+}

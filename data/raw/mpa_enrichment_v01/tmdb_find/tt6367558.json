@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6367558?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/26sbMdUL1MrAwVEbcRFkWHcRrGC.jpg",
+        "genre_ids": [
+          10749,
+          53,
+          18
+        ],
+        "id": 451955,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Amant double",
+        "overview": "Chloé, a fragile young woman, falls in love with her psychoanalyst, Paul. A few months later she moves in with him, but soon discovers that her lover is concealing a part of his identity.",
+        "popularity": 8.2785,
+        "poster_path": "/x1KEFLE8cthmuXs0ESxfwbcziN4.jpg",
+        "release_date": "2017-05-26",
+        "softcore": false,
+        "title": "Double Lover",
+        "video": false,
+        "vote_average": 6.072,
+        "vote_count": 587
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:51.460104+00:00",
+  "source": "TMDb"
+}

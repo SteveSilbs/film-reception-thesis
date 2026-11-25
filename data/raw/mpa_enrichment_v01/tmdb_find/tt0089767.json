@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089767?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lSH1j2uChyuxKmslXRf1AGyi43p.jpg",
+        "genre_ids": [
+          37,
+          18
+        ],
+        "id": 8879,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pale Rider",
+        "overview": "A mysterious preacher protects a humble prospector village from a greedy mining company trying to encroach on their land.",
+        "popularity": 4.6615,
+        "poster_path": "/kpAN5WnDEVWYzMDPkXHTbrDQuak.jpg",
+        "release_date": "1985-06-28",
+        "softcore": false,
+        "title": "Pale Rider",
+        "video": false,
+        "vote_average": 7.171,
+        "vote_count": 1246
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:55.229540+00:00",
+  "source": "TMDb"
+}

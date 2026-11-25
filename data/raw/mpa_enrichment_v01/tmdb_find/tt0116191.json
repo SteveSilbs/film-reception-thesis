@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116191?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eBQc24VRzNXz3gFMrvdSvwd6Ire.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 3573,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Emma",
+        "overview": "Emma Woodhouse is a congenial young lady who delights in meddling in other people’s affairs. She is perpetually trying to unite men and women who are utterly wrong for each other. Despite her interest in romance, Emma is clueless about her own feelings, and her relationship with gentle Mr. Knightley.",
+        "popularity": 3.8516,
+        "poster_path": "/fM5goQ6c3uq3hzNJj3ZAFfTFkX9.jpg",
+        "release_date": "1996-08-02",
+        "softcore": false,
+        "title": "Emma",
+        "video": false,
+        "vote_average": 6.612,
+        "vote_count": 684
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:52.353356+00:00",
+  "source": "TMDb"
+}

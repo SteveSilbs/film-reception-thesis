@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0318034?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lLQgQy1nX3qocg83BLTCz1911R4.jpg",
+        "genre_ids": [
+          18,
+          14,
+          36
+        ],
+        "id": 16646,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Русский ковчег",
+        "overview": "A ghost and a French marquis wander through the Winter Palace in St Petersburg, encountering scenes from many different periods of its history.",
+        "popularity": 2.1576,
+        "poster_path": "/dkFM8Q7J0wNpEnbtD1AcWumkShj.jpg",
+        "release_date": "2002-05-22",
+        "softcore": false,
+        "title": "Russian Ark",
+        "video": false,
+        "vote_average": 7.221,
+        "vote_count": 516
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:02.774785+00:00",
+  "source": "TMDb"
+}

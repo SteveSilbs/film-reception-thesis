@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1588398?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gLczEytN9xaib7BiagqQqxlZ6Hg.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 64586,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sleeping Beauty",
+        "overview": "A haunting erotic fairytale about Lucy, a young University student drawn into a mysterious hidden world of beauty and desire.",
+        "popularity": 7.5514,
+        "poster_path": "/l1Lx8iRsml1JnPBY0qgn6IN5FQg.jpg",
+        "release_date": "2011-06-10",
+        "softcore": false,
+        "title": "Sleeping Beauty",
+        "video": false,
+        "vote_average": 5.375,
+        "vote_count": 700
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:04.335939+00:00",
+  "source": "TMDb"
+}

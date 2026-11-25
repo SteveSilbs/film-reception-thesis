@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110478?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ctzKCslTsMRsOJNvAm1Mw8ytiHY.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          18,
+          37
+        ],
+        "id": 9359,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maverick",
+        "overview": "Bret Maverick is a gambler who would rather con someone than fight them, and needs an additional $3k in order to enter a winner-takes-all poker game beginning in a few days. He joins forces with a woman with a marvelous Southern accent, and the two try and enter the game.",
+        "popularity": 5.807,
+        "poster_path": "/mTVbGGi5PIexmxVzeyFd2RYKwfM.jpg",
+        "release_date": "1994-05-20",
+        "softcore": false,
+        "title": "Maverick",
+        "video": false,
+        "vote_average": 6.901,
+        "vote_count": 1841
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:54.083885+00:00",
+  "source": "TMDb"
+}

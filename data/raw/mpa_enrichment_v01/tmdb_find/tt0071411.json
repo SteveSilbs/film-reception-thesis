@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071411?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/33hRze5MIFzwV2MR3kF5QzPkgjR.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 9764,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Дерсу Узала",
+        "overview": "A military explorer meets and befriends a Goldi man in Russia’s unmapped forests. A deep and abiding bond evolves between the two men, one civilized in the usual sense, the other at home in the glacial Siberian woods.",
+        "popularity": 3.3133,
+        "poster_path": "/bIOrDQ3Gg68k3qJAnRU7nIZr0BW.jpg",
+        "release_date": "1975-08-02",
+        "softcore": false,
+        "title": "Dersu Uzala",
+        "video": false,
+        "vote_average": 7.935,
+        "vote_count": 651
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:20.512096+00:00",
+  "source": "TMDb"
+}

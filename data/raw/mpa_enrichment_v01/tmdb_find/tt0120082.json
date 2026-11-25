@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120082?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lVmcX3hlJqsUGkEOEZkRFiOQdLv.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 4233,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Scream 2",
+        "overview": "Two years after the Woodsboro murders, Sidney Prescott acclimates to college life while someone donning the Ghostface costume begins a new string of killings.",
+        "popularity": 11.3743,
+        "poster_path": "/dORlVasiaDkJXTqt9bdH7nFNs6C.jpg",
+        "release_date": "1997-12-12",
+        "softcore": false,
+        "title": "Scream 2",
+        "video": false,
+        "vote_average": 6.523,
+        "vote_count": 4889
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:36.577420+00:00",
+  "source": "TMDb"
+}

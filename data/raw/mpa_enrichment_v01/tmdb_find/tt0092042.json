@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A9ajUmVZ6CtI04BeleMFEkKNtlC.jpg",
+        "genre_ids": [
+          12,
+          18,
+          36
+        ],
+        "id": 29584,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tai-Pan",
+        "overview": "The film begins following the British victory of the first Opium War and the seizure of Hong Kong. Although the island is largely uninhabited and the terrain unfriendly, it has a large port that both the British government and various trading companies believe will be useful for the import of merchandise to be traded on mainland China, a highly lucrative market.",
+        "popularity": 1.8552,
+        "poster_path": "/inAgrq4xzZeMUb2OMViLTtwGRho.jpg",
+        "release_date": "1986-11-07",
+        "softcore": false,
+        "title": "Tai-Pan",
+        "video": false,
+        "vote_average": 5.271,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:58.420776+00:00",
+  "source": "TMDb"
+}

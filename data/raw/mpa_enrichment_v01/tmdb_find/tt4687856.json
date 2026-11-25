@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4687856?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kK8ZsfmTfucRtCcEFeI2uhkXqMG.jpg",
+        "genre_ids": [
+          18,
+          14,
+          27
+        ],
+        "id": 446574,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Siberia",
+        "overview": "Clint is a dead man who lives alone in a frozen tundra. However, this isolation cannot bring either evasion or peace. One night, he begins a journey where he must confront his dreams, memories, and visions, crossing the darkness into the light.",
+        "popularity": 3.1708,
+        "poster_path": "/vSCjeSAkdrAyi3XDIrNWpMsH5oP.jpg",
+        "release_date": "2020-07-02",
+        "softcore": false,
+        "title": "Siberia",
+        "video": false,
+        "vote_average": 4.886,
+        "vote_count": 83
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:18.264166+00:00",
+  "source": "TMDb"
+}

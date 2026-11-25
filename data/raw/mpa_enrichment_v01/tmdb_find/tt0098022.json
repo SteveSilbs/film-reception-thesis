@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098022?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n7jXcwLwbxIblE5UlDuhZveZ4Cd.jpg",
+        "genre_ids": [
+          28,
+          18,
+          10749
+        ],
+        "id": 43345,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Old Gringo",
+        "overview": "A writer forms a triangle with a schoolmarm and a Mexican general on the run.",
+        "popularity": 1.6334,
+        "poster_path": "/oNy1OOaCXJ6IQOrZaeLhDGnt4XD.jpg",
+        "release_date": "1989-09-13",
+        "softcore": false,
+        "title": "Old Gringo",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:23.332069+00:00",
+  "source": "TMDb"
+}

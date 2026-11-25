@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082351?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ckGyKfhdLzaUjGZfocH63jshhdx.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 10863,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Eye of the Needle",
+        "overview": "Great Britain, 1944, during World War II. Relentlessly pursued by several MI5 agents, Henry Faber the Needle, a ruthless German spy in possession of vital information about D-Day, takes refuge on Storm Island, an inhospitable, sparsely inhabited island off the coast of northern Scotland.",
+        "popularity": 2.9864,
+        "poster_path": "/nDPnfXCuh280WHPk7xTfG7cDlAh.jpg",
+        "release_date": "1981-07-24",
+        "softcore": false,
+        "title": "Eye of the Needle",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 265
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:01.303512+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071675?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gdD6776xzz6UZKQMDiDvdHoGzrB.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 28153,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "It's Alive",
+        "overview": "The Davises are expecting a baby, which turns out to be a monster with a nasty habit of killing people whenever scared. And it's easily scared.",
+        "popularity": 3.2463,
+        "poster_path": "/jRxJV0N5nox3IVwkculuytkzSjt.jpg",
+        "release_date": "1974-04-26",
+        "softcore": false,
+        "title": "It's Alive",
+        "video": false,
+        "vote_average": 6.002,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:33.192311+00:00",
+  "source": "TMDb"
+}

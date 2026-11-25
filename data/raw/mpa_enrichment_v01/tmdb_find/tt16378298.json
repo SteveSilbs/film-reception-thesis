@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt16378298?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hNMds0oT22bK3HcVahhiXV9yjxe.jpg",
+        "genre_ids": [
+          99,
+          10402,
+          36
+        ],
+        "id": 913792,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Meet Me in the Bathroom",
+        "overview": "Set against the backdrop of 9/11, the story of how a new generation kickstarted a musical rebirth for New York City that reverberated around the world.",
+        "popularity": 1.9719,
+        "poster_path": "/3XNYt5zo3B8urZLiSXNavuHgmVC.jpg",
+        "release_date": "2022-11-04",
+        "softcore": false,
+        "title": "Meet Me in the Bathroom",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:33.142174+00:00",
+  "source": "TMDb"
+}

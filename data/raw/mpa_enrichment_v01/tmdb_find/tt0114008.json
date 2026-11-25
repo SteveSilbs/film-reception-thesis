@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114008?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/midoOWDIUPy33FMQVDXnXgNN1ft.jpg",
+        "genre_ids": [
+          18,
+          28
+        ],
+        "id": 124853,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ten Benny",
+        "overview": "The story of a young shoe salesman whose overestimation of his own sharpness leads to gambling debts, pissed-off loan sharks, and overall misery.",
+        "popularity": 1.1348,
+        "poster_path": "/g3XmEqaUx8otzoLEFYSayXs2BmQ.jpg",
+        "release_date": "1995-04-09",
+        "softcore": false,
+        "title": "Ten Benny",
+        "video": false,
+        "vote_average": 5.375,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:29.729457+00:00",
+  "source": "TMDb"
+}

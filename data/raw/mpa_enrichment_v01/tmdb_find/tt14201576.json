@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14201576?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l8wpvjk4SlGUNaOkuvCpsjK3pKI.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          12
+        ],
+        "id": 807132,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blueback",
+        "overview": "Based on the best-selling novel by Tim Winton, Blueback is a timely tale about the ocean, a beautiful marine creature, and a young girl’s power to change the world.",
+        "popularity": 3.8463,
+        "poster_path": "/pYjcXSRUhvYFAs5lft4d2qDEiks.jpg",
+        "release_date": "2022-12-29",
+        "softcore": false,
+        "title": "Blueback",
+        "video": false,
+        "vote_average": 6.612,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:21.403301+00:00",
+  "source": "TMDb"
+}

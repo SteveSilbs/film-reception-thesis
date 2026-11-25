@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068230?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dbjBWMSMPn9u6dWobxlcf0wHUBJ.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 25993,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Asylum",
+        "overview": "A young psychiatrist applies for a job at a mental asylum and must pass a test by interviewing four patients. He must figure out which of the patients, is in fact, the doctor that he would be replacing if hired.",
+        "popularity": 2.255,
+        "poster_path": "/vETvqWG44fgj4XLAU135Z2rncwT.jpg",
+        "release_date": "1972-11-17",
+        "softcore": false,
+        "title": "Asylum",
+        "video": false,
+        "vote_average": 6.005,
+        "vote_count": 202
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:20.908759+00:00",
+  "source": "TMDb"
+}

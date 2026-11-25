@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0974662?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mhhN3iXncNtpA9xZDfLl5EWoZCR.jpg",
+        "genre_ids": [
+          16,
+          18,
+          10751,
+          14
+        ],
+        "id": 28969,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Velveteen Rabbit",
+        "overview": "A lonely boy wins over his distant father and strict grandmother with help from a brave velveteen rabbit whose one wish is to become a real rabbit someday.",
+        "popularity": 1.7099,
+        "poster_path": "/zhZUYlLE9HWaMNk8YVxE7U0QPCh.jpg",
+        "release_date": "2009-02-27",
+        "softcore": false,
+        "title": "The Velveteen Rabbit",
+        "video": false,
+        "vote_average": 6.53,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:53.400413+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5635086?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8lWceqnTavoELCz7TP4pG9pd1CU.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 428493,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "God's Own Country",
+        "overview": "A young farmer in rural Yorkshire numbs his daily frustrations with binge drinking and casual sex, until the arrival of a Romanian migrant worker.",
+        "popularity": 6.6548,
+        "poster_path": "/hKJz8Moim43P1f1kGrM9Gh0c0rf.jpg",
+        "release_date": "2017-08-31",
+        "softcore": false,
+        "title": "God's Own Country",
+        "video": false,
+        "vote_average": 7.72,
+        "vote_count": 1012
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:59.946355+00:00",
+  "source": "TMDb"
+}

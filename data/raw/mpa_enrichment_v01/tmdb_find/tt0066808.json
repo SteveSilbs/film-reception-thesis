@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066808?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bnJrWEST2YVuWfZiYP4owjXpjwq.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 11302,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bananas",
+        "overview": "When a bumbling New Yorker is dumped by his activist girlfriend, he travels to a tiny Latin American nation and becomes involved in its latest rebellion.",
+        "popularity": 2.5242,
+        "poster_path": "/gK11RUXspxqty0Wq6KoV8J0crKO.jpg",
+        "release_date": "1971-04-28",
+        "softcore": false,
+        "title": "Bananas",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 844
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:25.982852+00:00",
+  "source": "TMDb"
+}

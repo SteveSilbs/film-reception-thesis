@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079522?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/adnSTomHU9YyqV2lx38CgM0UxLS.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 696,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Manhattan",
+        "overview": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
+        "popularity": 3.8879,
+        "poster_path": "/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
+        "release_date": "1979-04-25",
+        "softcore": false,
+        "title": "Manhattan",
+        "video": false,
+        "vote_average": 7.702,
+        "vote_count": 2669
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:52.179712+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0200469?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z7oaOABTOvKK01XqA1BlE9VybYc.jpg",
+        "genre_ids": [
+          27,
+          53,
+          878
+        ],
+        "id": 10496,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bats",
+        "overview": "Genetically mutated bats escape and it's up to a bat expert and the local sheriff to stop them.",
+        "popularity": 2.8747,
+        "poster_path": "/pZRcf2BwcxWg594X6XT2jkR2qdb.jpg",
+        "release_date": "1999-10-22",
+        "softcore": false,
+        "title": "Bats",
+        "video": false,
+        "vote_average": 4.605,
+        "vote_count": 223
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:26.705026+00:00",
+  "source": "TMDb"
+}

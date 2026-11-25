@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8850222?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gEjNlhZhyHeto6Fy5wWy5Uk3A9D.jpg",
+        "genre_ids": [
+          27,
+          28,
+          53,
+          12
+        ],
+        "id": 581392,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "반도",
+        "overview": "A soldier and his team battle hordes of post-apocalyptic zombies in the wastelands of the Korean Peninsula.",
+        "popularity": 10.0037,
+        "poster_path": "/eeqvAzCccAZOhU3RfbvHB3s44S6.jpg",
+        "release_date": "2020-07-15",
+        "softcore": false,
+        "title": "Peninsula",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 2668
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:37.719137+00:00",
+  "source": "TMDb"
+}

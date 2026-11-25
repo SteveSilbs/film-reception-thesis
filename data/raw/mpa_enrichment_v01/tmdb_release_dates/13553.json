@@ -1,0 +1,79 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/13553/release_dates",
+  "response": {
+    "id": 13553,
+    "results": [
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "RC",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1982-09-01T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "MA 15+",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2004-10-11T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "R 18+",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1985-09-02T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "R18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-03-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "R18",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Blu-ray",
+            "release_date": "2025-07-28T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-06-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:36.001348+00:00",
+  "source": "TMDb"
+}

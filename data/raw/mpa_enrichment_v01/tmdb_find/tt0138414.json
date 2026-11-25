@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0138414?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vZUrJTE4ufo0AGr5CFKPxpgNPKD.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 4927,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Edge of Seventeen",
+        "overview": "1984, Sandusky, Ohio. A naive 17-year-old navigates heartbreak and self-expression as he explores his sexuality.",
+        "popularity": 1.6275,
+        "poster_path": "/qsyG50KDdfxPZxVSLrNmlwWBgWm.jpg",
+        "release_date": "1999-06-11",
+        "softcore": false,
+        "title": "Edge of Seventeen",
+        "video": false,
+        "vote_average": 6.52,
+        "vote_count": 122
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:20:46.121367+00:00",
+  "source": "TMDb"
+}

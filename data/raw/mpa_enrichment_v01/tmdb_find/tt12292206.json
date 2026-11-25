@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12292206?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ydfVzkiwBsSSkaSjloIv77B7Oa.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 796353,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Those Who Walk Away",
+        "overview": "Max and Avery go on their first date after meeting on a social media app. Their evening takes a perilous turn when they end up at a local haunted house, the home of ‘Rotcreep’, a sinister creature that rots your body and soul with one touch.",
+        "popularity": 1.5799,
+        "poster_path": "/oSjATBxhVo2MXrPkvhRFW99df3o.jpg",
+        "release_date": "2022-02-11",
+        "softcore": false,
+        "title": "Those Who Walk Away",
+        "video": false,
+        "vote_average": 4.37,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:54.860467+00:00",
+  "source": "TMDb"
+}

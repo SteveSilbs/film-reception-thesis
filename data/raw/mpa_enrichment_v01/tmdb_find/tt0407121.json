@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0407121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wUFgVDjkSlUwX6ehWhOsy6JSnCx.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          35,
+          14
+        ],
+        "id": 13682,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pooh's Heffalump Movie",
+        "overview": "Who or what exactly is a Heffalump? The lovable residents of the Hundred Acre Wood -- Winnie the Pooh, Rabbit, Tigger, Eeyore, Kanga and the rest of the pack -- embark on a journey of discovery in search of the elusive Heffalump. But as is always the case, this unusual road trip opens their eyes to so much more than just the creature they're seeking.",
+        "popularity": 4.446,
+        "poster_path": "/5kd5JqccroxOnC9sVMP5NtLrbkr.jpg",
+        "release_date": "2005-02-11",
+        "softcore": false,
+        "title": "Pooh's Heffalump Movie",
+        "video": false,
+        "vote_average": 6.883,
+        "vote_count": 524
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:22.089067+00:00",
+  "source": "TMDb"
+}

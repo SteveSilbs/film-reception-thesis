@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086397?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rhZBikv1XTRA3vCitswbxkv5VNU.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 28466,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Survivors",
+        "overview": "Having both lost their jobs, two strangers become unlikely friends after a run in with a would be robber, who is actually a hitman with a grudge against the two.",
+        "popularity": 2.0003,
+        "poster_path": "/eb7DrR2h2GjUCZRozH46CqU1A9d.jpg",
+        "release_date": "1983-06-24",
+        "softcore": false,
+        "title": "The Survivors",
+        "video": false,
+        "vote_average": 5.686,
+        "vote_count": 117
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:43.625672+00:00",
+  "source": "TMDb"
+}

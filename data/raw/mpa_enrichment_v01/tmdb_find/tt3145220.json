@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3145220?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uFtetLeIniQ9r4VEIz3pdEE9PrX.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 242083,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hits",
+        "overview": "A talentless teen will do anything to get on TV's \"The Voice.\" Meanwhile, her father, a municipal worker, creates an uproar when a video of his rants at City Hall goes viral.",
+        "popularity": 1.4923,
+        "poster_path": "/w7TdwnSh5McR5J28ZHTvttTKaCi.jpg",
+        "release_date": "2014-01-21",
+        "softcore": false,
+        "title": "Hits",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:37.567219+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080388?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27Y0dGVBW0ZowwRjfa6nHbfP2aR.jpg",
+        "genre_ids": [
+          80,
+          18,
+          10749
+        ],
+        "id": 23954,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Atlantic City",
+        "overview": "In a corrupt city, a small-time gangster and the estranged wife of a pot dealer find themselves thrown together in an escapade of love, money, drugs and danger.",
+        "popularity": 2.2562,
+        "poster_path": "/t7COhy9HkznR0gcdhTNwtHmBN31.jpg",
+        "release_date": "1980-09-03",
+        "softcore": false,
+        "title": "Atlantic City",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 308
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:28.736531+00:00",
+  "source": "TMDb"
+}

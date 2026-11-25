@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4080768?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yH0zuzEDzvsRYI7AEBpLmxBSJ61.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 273153,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Belle Saison",
+        "overview": "In 1971, a young woman moves from the French countryside to Paris and begins a passionate love affair with a feminist leader.",
+        "popularity": 3.8255,
+        "poster_path": "/ugqdTcTEiIl37jv0QiSUlpplEke.jpg",
+        "release_date": "2015-08-19",
+        "softcore": false,
+        "title": "Summertime",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 367
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:44.962970+00:00",
+  "source": "TMDb"
+}

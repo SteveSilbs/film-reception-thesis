@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2469760?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6eWpAM9VFvyK2C8e8epVqMjFaiV.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 287793,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cam2Cam",
+        "overview": "A serial killer terrorizes a woman searching for the remains of her dead sister, trapping her in a web of horror and erotic intrigue.",
+        "popularity": 2.4227,
+        "poster_path": "/f7DAyS71k7KuP56DWMMUXV7RliC.jpg",
+        "release_date": "2014-08-22",
+        "softcore": false,
+        "title": "Cam2Cam",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:40.933574+00:00",
+  "source": "TMDb"
+}

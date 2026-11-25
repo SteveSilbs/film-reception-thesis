@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1244668?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tzCBj6duyr0h3Y2SACNprdL5WsB.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 31175,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Soul Kitchen",
+        "overview": "In Hamburg, German-Greek chef Zinos unknowingly disturbs the peace in his locals-only restaurant by hiring a more talented chef.",
+        "popularity": 2.4697,
+        "poster_path": "/9Y2OQ7MFouzmVCMqqvZPLrzHF0F.jpg",
+        "release_date": "2009-09-09",
+        "softcore": false,
+        "title": "Soul Kitchen",
+        "video": false,
+        "vote_average": 6.902,
+        "vote_count": 615
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:12.063470+00:00",
+  "source": "TMDb"
+}

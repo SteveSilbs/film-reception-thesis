@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079450?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mpQmjs1GNfppZY3nyZOx6fLRIrv.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 42215,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Legacy",
+        "overview": "A couple attempts to unravel a sinister plot within the English countryside estate of a dying man who has gathered an eclectic and notable group of house guests.",
+        "popularity": 2.0228,
+        "poster_path": "/uYlDAZvB8g06PGGEOQIQcCVlHOz.jpg",
+        "release_date": "1978-09-29",
+        "softcore": false,
+        "title": "The Legacy",
+        "video": false,
+        "vote_average": 5.425,
+        "vote_count": 80
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:47.879417+00:00",
+  "source": "TMDb"
+}

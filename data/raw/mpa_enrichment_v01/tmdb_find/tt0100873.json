@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100873?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mMVmRtcAvVDRe9VpusjoCL1pw6s.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 55309,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vincent & Theo",
+        "overview": "The tragic story of Vincent van Gogh broadened by focusing as well on his brother Theodore, who helped support Vincent. Based on the letters written between the two.",
+        "popularity": 1.62,
+        "poster_path": "/hKsYwJoncAf42hqzCVbp1LBwUxv.jpg",
+        "release_date": "1990-12-02",
+        "softcore": false,
+        "title": "Vincent & Theo",
+        "video": false,
+        "vote_average": 6.343,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:27.711413+00:00",
+  "source": "TMDb"
+}

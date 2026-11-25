@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100828?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kXGdcYuCpT5mep4tYk8XSbhShB1.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 32669,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Two Jakes",
+        "overview": "Real estate developer Jake Berman hires private investigator and war veteran Jake Gittes for some run-of-the-mill matrimonial work. After Berman shoots his wife's lover, who happens to be his business partner, Gittes is drawn into a web of conspiracy and deceit involving the oil reserves beneath Los Angeles. While investigating, Gittes hears a voice from his past that causes him to revisit a traumatic case in Chinatown.",
+        "popularity": 2.6668,
+        "poster_path": "/49DSKcjPUdLjzyMpf8OIKep0cLN.jpg",
+        "release_date": "1990-08-10",
+        "softcore": false,
+        "title": "The Two Jakes",
+        "video": false,
+        "vote_average": 5.965,
+        "vote_count": 288
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:26.162261+00:00",
+  "source": "TMDb"
+}

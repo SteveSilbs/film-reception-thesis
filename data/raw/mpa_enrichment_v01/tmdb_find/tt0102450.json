@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102450?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oyLlWhDc04gZklBVpog7maVLm2c.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 41802,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Miracle",
+        "overview": "Two teenagers Jimmy and Rose spend their vacation at the small Irish sea-resort Bray. Out of boredom they observe other people and imagine wild stories about them. One day they observe the blonde Renee, and Jimmy is immediately fascinated by her and even follows her home. She, too, seems to like him, but for a mysterious reason keeps him at a distance.",
+        "popularity": 1.3605,
+        "poster_path": "/vzv25hJ20tgRC0VEXCtpGBX1hDT.jpg",
+        "release_date": "1991-04-05",
+        "softcore": false,
+        "title": "The Miracle",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:23.910573+00:00",
+  "source": "TMDb"
+}

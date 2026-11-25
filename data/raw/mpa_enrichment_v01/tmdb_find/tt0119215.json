@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119215?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/989PPDhaKhbtnyiWCEHYO8mUElo.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 14817,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Good Burger",
+        "overview": "Two L.A. teens with summer jobs at Good Burger try to save their small restaurant when a corporate giant burger franchise moves in across the street.",
+        "popularity": 4.5276,
+        "poster_path": "/imFLUF2TYkm13GpFYTKYF7T27sP.jpg",
+        "release_date": "1997-07-25",
+        "softcore": false,
+        "title": "Good Burger",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 598
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:19.422646+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1131728?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3lRV2739jF1x6KL34bOTPprw7ge.jpg",
+        "genre_ids": [
+          35,
+          10402,
+          10749
+        ],
+        "id": 271715,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Basmati Blues",
+        "overview": "Linda Watt is a sheltered but brilliant young scientist who is plucked out of her company's lab and sent to India by her CEO to sell \"Rice 9,\" a genetically modified rice she's created. However, unbeknownst to her, the rice will destroy the Indian farmers she thinks she's helping.",
+        "popularity": 2.4382,
+        "poster_path": "/8MR9Qiwfpi4ztGXe3MrIQOnX65r.jpg",
+        "release_date": "2017-11-06",
+        "softcore": false,
+        "title": "Basmati Blues",
+        "video": false,
+        "vote_average": 4.032,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:45.016029+00:00",
+  "source": "TMDb"
+}

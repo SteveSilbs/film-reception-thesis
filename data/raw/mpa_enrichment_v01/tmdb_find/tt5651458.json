@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5651458?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xjTAopSPh46d0SxNP68SmUXzig0.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 429725,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Camera Obscura",
+        "overview": "A photojournalist suffering from PTSD returns home from Iraq and finds himself struggling to keep his sanity and family intact.",
+        "popularity": 2.3965,
+        "poster_path": "/85kxkK6dU2DudXWfaUhTLu3pvU1.jpg",
+        "release_date": "2017-06-09",
+        "softcore": false,
+        "title": "Camera Obscura",
+        "video": false,
+        "vote_average": 5.462,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:04.042328+00:00",
+  "source": "TMDb"
+}

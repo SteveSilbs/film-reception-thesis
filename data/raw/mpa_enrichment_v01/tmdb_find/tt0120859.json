@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120859?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qf7DNbMrpNq9DYnUijcV58dTWvj.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 53685,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Telling You",
+        "overview": "Instead of moving on to bigger and better things after college graduation, two best buddies are embarrassed to find themselves working at a pizza parlor and avoiding old classmates who come in for a slice.",
+        "popularity": 1.3057,
+        "poster_path": "/q1LfjNSgWLgsdluM8dsMrx19PN5.jpg",
+        "release_date": "1998-08-07",
+        "softcore": false,
+        "title": "Telling You",
+        "video": false,
+        "vote_average": 3.615,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:13.168921+00:00",
+  "source": "TMDb"
+}

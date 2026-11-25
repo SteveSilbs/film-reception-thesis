@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0892375?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/62fRvoQhnp7ufDxX0XyI5iYFCS1.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 37003,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "U2 3D",
+        "overview": "A 3-D presentation of U2's global \"Vertigo\" tour. Shot at seven different shows, this production employs the greatest number of 3-D cameras ever used for a single project.",
+        "popularity": 0.7698,
+        "poster_path": "/5OT1s7NOpnJ5IVlpe5hGC7dYGoK.jpg",
+        "release_date": "2008-01-23",
+        "softcore": false,
+        "title": "U2 3D",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:25.749855+00:00",
+  "source": "TMDb"
+}

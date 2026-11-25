@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067454?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6WWOLvZYNV5xtkMH3PlwnymaN1D.jpg",
+        "genre_ids": [
+          35,
+          80,
+          27
+        ],
+        "id": 25625,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Multiple Maniacs",
+        "overview": "The Cavalcade of Perversion, a traveling freak show, acts as a front for Divine, who is out for blood after discovering her lover's affair.",
+        "popularity": 3.3133,
+        "poster_path": "/pro4OiTibouFxb6O5GhddSUImI7.jpg",
+        "release_date": "1970-04-10",
+        "softcore": false,
+        "title": "Multiple Maniacs",
+        "video": false,
+        "vote_average": 6.256,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:49.574478+00:00",
+  "source": "TMDb"
+}

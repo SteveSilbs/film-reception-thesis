@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092086?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sBt6tZpyzgZxc7woBn6vhyHEX1u.jpg",
+        "genre_ids": [
+          35,
+          37,
+          28
+        ],
+        "id": 8388,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "¡Three Amigos!",
+        "overview": "A trio of unemployed silent film actors are mistaken for real heroes by a small Mexican village in search of someone to stop a malevolent bandit.",
+        "popularity": 5.3669,
+        "poster_path": "/dUNRnhl2cwjFJ6TOsaPJmZeMZ0S.jpg",
+        "release_date": "1986-12-12",
+        "softcore": false,
+        "title": "¡Three Amigos!",
+        "video": false,
+        "vote_average": 6.344,
+        "vote_count": 1208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:02.560216+00:00",
+  "source": "TMDb"
+}

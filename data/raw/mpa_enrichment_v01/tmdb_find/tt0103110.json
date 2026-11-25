@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8gWKkEWaUy1cSORno7Mva3Im3BE.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10402,
+          10749
+        ],
+        "id": 41804,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Tous les matins du monde",
+        "overview": "Following the death of his wife, a renowned musician ostracises himself from the outer world and dedicates his life to music. However, his life changes when a young man approaches him to learn music.",
+        "popularity": 1.8721,
+        "poster_path": "/mTXJgweEbR3LVMQPqNLtycxsbOJ.jpg",
+        "release_date": "1991-12-18",
+        "softcore": false,
+        "title": "All the Mornings of the World",
+        "video": false,
+        "vote_average": 7.107,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:05.027612+00:00",
+  "source": "TMDb"
+}

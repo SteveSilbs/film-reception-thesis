@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7392014?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j2erUAgKSYvoId0G2IpSKHVdeBU.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          10402
+        ],
+        "id": 508444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Falling for Figaro",
+        "overview": "A brilliant young fund manager leaves her unfulfilling job and long-term boyfriend to chase her lifelong dream of becoming an opera singer in the Scottish Highlands.",
+        "popularity": 3.1371,
+        "poster_path": "/eGMoAufRzREeigkksysoYONjpXv.jpg",
+        "release_date": "2021-10-01",
+        "softcore": false,
+        "title": "Falling for Figaro",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:44.666616+00:00",
+  "source": "TMDb"
+}

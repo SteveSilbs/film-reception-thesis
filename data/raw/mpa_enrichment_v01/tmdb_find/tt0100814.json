@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100814?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3L3DUwfRLW18OUiLSdmovfICyY3.jpg",
+        "genre_ids": [
+          35,
+          27,
+          878
+        ],
+        "id": 9362,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tremors",
+        "overview": "Val McKee and Earl Bassett are in a fight for their lives when they discover that their desolate town has been infested with gigantic, man-eating creatures that live below the ground.",
+        "popularity": 9.151,
+        "poster_path": "/cA4ggkZ3r1d5r9hOAUWC8x5ul2i.jpg",
+        "release_date": "1990-01-19",
+        "softcore": false,
+        "title": "Tremors",
+        "video": false,
+        "vote_average": 6.949,
+        "vote_count": 3694
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:24.557329+00:00",
+  "source": "TMDb"
+}

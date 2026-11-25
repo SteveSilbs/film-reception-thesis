@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102926?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 274,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Silence of the Lambs",
+        "overview": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
+        "popularity": 5.9712,
+        "poster_path": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+        "release_date": "1991-02-14",
+        "softcore": false,
+        "title": "The Silence of the Lambs",
+        "video": false,
+        "vote_average": 8.345,
+        "vote_count": 18492
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:54.480743+00:00",
+  "source": "TMDb"
+}

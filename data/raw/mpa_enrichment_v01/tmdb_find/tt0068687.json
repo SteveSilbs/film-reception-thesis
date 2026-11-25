@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068687?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yk67t0Xl8LSW23XcjVXMlooyBlu.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 40687,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Heartbreak Kid",
+        "overview": "Three days into his Miami honeymoon with needy and unsophisticated Lila, Lenny meets tall, blonde Kelly. This confirms his fear that he has made a serious mistake and he decides he wants to be with Kelly instead.",
+        "popularity": 2.2234,
+        "poster_path": "/5HtYW6taG3paHleY2LOCi44Qqei.jpg",
+        "release_date": "1972-12-17",
+        "softcore": false,
+        "title": "The Heartbreak Kid",
+        "video": false,
+        "vote_average": 6.659,
+        "vote_count": 110
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:46.713694+00:00",
+  "source": "TMDb"
+}

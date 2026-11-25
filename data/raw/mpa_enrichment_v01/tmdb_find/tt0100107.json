@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100107?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c6NEPu9EKzk6Ukv0rjzDpcpSg7a.jpg",
+        "genre_ids": [
+          28,
+          27,
+          9648,
+          53
+        ],
+        "id": 28090,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maniac Cop 2",
+        "overview": "Undead cop Matt Cordell rises from the grave, and is after the criminals who murdered him in prison.",
+        "popularity": 3.5497,
+        "poster_path": "/NWeLUBpxn7lcMpCPvnTGmtHwmj.jpg",
+        "release_date": "1990-07-18",
+        "softcore": false,
+        "title": "Maniac Cop 2",
+        "video": false,
+        "vote_average": 5.931,
+        "vote_count": 268
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:52.251026+00:00",
+  "source": "TMDb"
+}

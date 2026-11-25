@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082971?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 85,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Raiders of the Lost Ark",
+        "overview": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+        "popularity": 17.1989,
+        "poster_path": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+        "release_date": "1981-06-12",
+        "softcore": false,
+        "title": "Raiders of the Lost Ark",
+        "video": false,
+        "vote_average": 7.928,
+        "vote_count": 13966
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:43.393838+00:00",
+  "source": "TMDb"
+}

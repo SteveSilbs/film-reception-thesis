@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4348012?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oQP46uMjvAwnrccweiggJqraDuR.jpg",
+        "genre_ids": [
+          28,
+          35,
+          27
+        ],
+        "id": 429733,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mayhem",
+        "overview": "A virus spreads through an office complex causing white collar workers to act out their worst impulses.",
+        "popularity": 3.9683,
+        "poster_path": "/yFmzgX2YLWnsCi1csyKPNBHPVYB.jpg",
+        "release_date": "2017-11-10",
+        "softcore": false,
+        "title": "Mayhem",
+        "video": false,
+        "vote_average": 6.447,
+        "vote_count": 834
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:59.002884+00:00",
+  "source": "TMDb"
+}

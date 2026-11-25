@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pk5GvHFVB1a5ifKPrtFTcyLBWsO.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 17590,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Deathtrap",
+        "overview": "A Broadway playwright puts murder in his plan to take credit for a student's script.",
+        "popularity": 3.4243,
+        "poster_path": "/fwrqCTcu5rAkU2dL2YqG6jjrLPn.jpg",
+        "release_date": "1982-03-19",
+        "softcore": false,
+        "title": "Deathtrap",
+        "video": false,
+        "vote_average": 6.686,
+        "vote_count": 323
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:14.417299+00:00",
+  "source": "TMDb"
+}

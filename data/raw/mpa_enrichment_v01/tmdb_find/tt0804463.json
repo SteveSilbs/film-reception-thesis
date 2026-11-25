@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0804463?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yQmfDrOejqxem5DG2CRqo7ex9ig.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 152792,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Devil's Knot",
+        "overview": "The savage murders of three young children sparks a controversial trial of three teenagers accused of killing the kids as part of a satanic ritual.",
+        "popularity": 4.6543,
+        "poster_path": "/8DMDx7XMylIL7lpBEOMzIjuwhw0.jpg",
+        "release_date": "2013-05-09",
+        "softcore": false,
+        "title": "Devil's Knot",
+        "video": false,
+        "vote_average": 6.179,
+        "vote_count": 728
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:38.953140+00:00",
+  "source": "TMDb"
+}

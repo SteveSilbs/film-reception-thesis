@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2751310?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rYfIZiTkmYNQDquMbXHl47V9cj.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 295315,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sex Ed",
+        "overview": "Eddie lands his first teaching gig at an inner city middle school and finds his highly pubescent pupils are receiving no form of sexual education. Eddie isn't really equipped to teach them...he's not exactly experienced romantically.",
+        "popularity": 3.719,
+        "poster_path": "/wDPjTT14pIbKs5r1ZJazRsDwTRQ.jpg",
+        "release_date": "2014-11-07",
+        "softcore": false,
+        "title": "Sex Ed",
+        "video": false,
+        "vote_average": 5.259,
+        "vote_count": 158
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:57.369831+00:00",
+  "source": "TMDb"
+}

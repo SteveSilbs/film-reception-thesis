@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068699?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gDrgpDJHi0ZwH69KfMIiuBMt0Ja.jpg",
+        "genre_ids": [
+          37,
+          18,
+          9648
+        ],
+        "id": 11901,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "High Plains Drifter",
+        "overview": "A gunfighting stranger comes to the small settlement of Lago. After gunning down three gunmen who tried to kill him, the townsfolk decide to hire the Stranger to hold off three outlaws who are on their way.",
+        "popularity": 7.9893,
+        "poster_path": "/AjkJCFkqanK1OZqiHxc6Kl2wPQO.jpg",
+        "release_date": "1973-04-19",
+        "softcore": false,
+        "title": "High Plains Drifter",
+        "video": false,
+        "vote_average": 7.329,
+        "vote_count": 1386
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:48.351794+00:00",
+  "source": "TMDb"
+}

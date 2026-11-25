@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120701?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bab3M73GxIf0UfxPeXG1GsGjnXu.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 9713,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Holy Man",
+        "overview": "In a world governed by commerce, Ricky and Kate, dedicated employees, find their lives forever changed when they encounter the enigmatic stranger G. As they navigate the realm of commerce, their paths intertwine in a surreal dance of love, loss, and redemption. G's presence, amplified through the pervasive influence of globalized television, casts a spell that reverberates beyond Ricky and Kate, impacting the lives of those who bear witness to their intertwined destinies.",
+        "popularity": 2.9806,
+        "poster_path": "/sfJBsOdSbgLLarO6GIS0dWzFcCv.jpg",
+        "release_date": "1998-10-08",
+        "softcore": false,
+        "title": "Holy Man",
+        "video": false,
+        "vote_average": 5.227,
+        "vote_count": 471
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:40.129709+00:00",
+  "source": "TMDb"
+}

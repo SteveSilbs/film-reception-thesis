@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14597294?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xE1gFfX2sGimDW8ZCaYkJ9oUQgt.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 836305,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Phantom",
+        "overview": "Carlos DeLuna was arrested in 1993 aged 21 for the murder of Wanda Lopez, and protested his innocence until his execution, declaring that it was another Carlos who committed the crime.",
+        "popularity": 1.1975,
+        "poster_path": "/kgQ8LB9Ll9LHUIEcMKPFhaF3oMY.jpg",
+        "release_date": "2021-07-02",
+        "softcore": false,
+        "title": "The Phantom",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:59.189018+00:00",
+  "source": "TMDb"
+}

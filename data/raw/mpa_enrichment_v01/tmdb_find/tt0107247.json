@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107247?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eyasB4HS0arhjvvdiV6x3rySKO8.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 38749,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jack the Bear",
+        "overview": "Story of the relationships between two sons and their father, who moves the family to California and becomes a tv horror show host after the death of his wife.",
+        "popularity": 1.8939,
+        "poster_path": "/ujQp7d43MmENpjMG9qaZslMqD24.jpg",
+        "release_date": "1993-04-02",
+        "softcore": false,
+        "title": "Jack the Bear",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 66
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:30.617189+00:00",
+  "source": "TMDb"
+}

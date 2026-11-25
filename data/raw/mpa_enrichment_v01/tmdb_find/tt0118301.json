@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118301?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sZfK9Gy0mHbGjPte0lgXTprmIsI.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 14557,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dead Man on Campus",
+        "overview": "Two college roommates venture out to identify a fellow student, who is most likely to commit suicide as it will help them pass the semester.",
+        "popularity": 1.8837,
+        "poster_path": "/mTr7ARy7lj8ggvg6snLWDo3CnEu.jpg",
+        "release_date": "1998-08-21",
+        "softcore": false,
+        "title": "Dead Man on Campus",
+        "video": false,
+        "vote_average": 5.521,
+        "vote_count": 166
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:04.360694+00:00",
+  "source": "TMDb"
+}

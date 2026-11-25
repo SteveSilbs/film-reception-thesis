@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120793?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oGC9zshEYxCaSPRb94DCBepDHHp.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 44308,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Price Above Rubies",
+        "overview": "About a young woman who is married to a devout Jew and the problems that trouble their marriage because of the woman wanting something more out of her life.",
+        "popularity": 1.5482,
+        "poster_path": "/xR8U72BbHOc0o5q6UjApLRXRIRc.jpg",
+        "release_date": "1998-03-26",
+        "softcore": false,
+        "title": "A Price Above Rubies",
+        "video": false,
+        "vote_average": 5.446,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:01.512328+00:00",
+  "source": "TMDb"
+}

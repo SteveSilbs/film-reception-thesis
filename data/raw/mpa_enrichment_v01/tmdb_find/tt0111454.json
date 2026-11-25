@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111454?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cJL4i2NrR85l8UyJ1BB2UDDC9y6.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 46797,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tom & Viv",
+        "overview": "The story of the marriage of the poet T. S. Eliot to socialite Vivienne Haigh-Wood, which had to cope with her gynaecological and emotional problems and his growing fame.",
+        "popularity": 1.488,
+        "poster_path": "/iw4ofGbX2AbJ4p17CixwnMjuoJ0.jpg",
+        "release_date": "1994-04-15",
+        "softcore": false,
+        "title": "Tom & Viv",
+        "video": false,
+        "vote_average": 6.118,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:37.497699+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10487722?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jxogKMmZrycTK2yHN0q3JgoDfD0.jpg",
+        "genre_ids": [
+          16,
+          35,
+          10402,
+          18
+        ],
+        "id": 626767,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "音楽",
+        "overview": "A bored trio of high school delinquents start a rock 'n' roll band together. They have no skill, money, or even a full set of drums, but are determined to jam out and impress their only friend.",
+        "popularity": 1.2328,
+        "poster_path": "/iUbxhvPFNthEDwZEZDEPwOJZL4Y.jpg",
+        "release_date": "2020-01-11",
+        "softcore": false,
+        "title": "On-Gaku: Our Sound",
+        "video": false,
+        "vote_average": 7.26,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:18.598398+00:00",
+  "source": "TMDb"
+}

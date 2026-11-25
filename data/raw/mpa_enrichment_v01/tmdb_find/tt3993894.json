@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3993894?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1viulRVVOklQPYj5bNoQqP0HJam.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 300542,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Queen of Earth",
+        "overview": "Two women retreat to a lake house to get a break from the pressures of the outside world, only to realize how disconnected from each other they have become, allowing their suspicions to bleed into reality.",
+        "popularity": 1.7915,
+        "poster_path": "/pnkTFRx3fPh6NTSBYmSSjkp48SC.jpg",
+        "release_date": "2015-02-07",
+        "softcore": false,
+        "title": "Queen of Earth",
+        "video": false,
+        "vote_average": 6.017,
+        "vote_count": 177
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:22.336816+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090190?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7DOuHRMoYhhSIVGBDqNdZpUoVsq.jpg",
+        "genre_ids": [
+          28,
+          35,
+          27,
+          878
+        ],
+        "id": 15239,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Toxic Avenger",
+        "overview": "A gang of thugs devise a cruel hoax that goes horribly wrong as Melvin, a nerdy emaciated janitor at the local health club, is cast through a third story window into a vat of hazardous toxic waste.",
+        "popularity": 2.6694,
+        "poster_path": "/vuxRW5GKuCnKvdYlUAYNxlicm54.jpg",
+        "release_date": "1984-05-15",
+        "softcore": false,
+        "title": "The Toxic Avenger",
+        "video": false,
+        "vote_average": 6.237,
+        "vote_count": 689
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:22.057746+00:00",
+  "source": "TMDb"
+}

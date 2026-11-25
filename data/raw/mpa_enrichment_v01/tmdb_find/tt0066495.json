@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066495?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mSvu3wHtw6XB6EPe8AVErITAamr.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 24918,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Twelve Chairs",
+        "overview": "In 1920s Soviet Russia, a fallen aristocrat, a priest and a con artist search for a treasure of jewels hidden inside one of twelve dining chairs, lost during the revolution.",
+        "popularity": 1.9446,
+        "poster_path": "/qw0yZKqdWyakNRasQ3NvEiRyZpN.jpg",
+        "release_date": "1970-10-28",
+        "softcore": false,
+        "title": "The Twelve Chairs",
+        "video": false,
+        "vote_average": 6.218,
+        "vote_count": 154
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:16.665207+00:00",
+  "source": "TMDb"
+}

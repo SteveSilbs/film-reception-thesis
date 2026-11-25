@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077234?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/chKtE0MHc86s6nnUGiWEweO53vY.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 1815,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Big Sleep",
+        "overview": "Private eye Philip Marlowe investigates a case of blackmail involving the two wild daughters of a rich general, a pornographer and a gangster.",
+        "popularity": 3.4941,
+        "poster_path": "/moBuoPdT2ow7OVkzibWJcrGnkOX.jpg",
+        "release_date": "1978-03-13",
+        "softcore": false,
+        "title": "The Big Sleep",
+        "video": false,
+        "vote_average": 5.841,
+        "vote_count": 104
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:22.989504+00:00",
+  "source": "TMDb"
+}

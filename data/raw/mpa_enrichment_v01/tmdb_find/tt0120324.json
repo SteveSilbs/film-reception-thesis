@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120324?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gtdCmYpubVkkvTQ8rdR9tkixDSj.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 10223,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Simple Plan",
+        "overview": "Captivated by the lure of sudden wealth, the quiet rural lives of two brothers erupt into conflicts of greed, paranoia and distrust when over $4 million in cash is discovered at the remote site of a downed small airplane. Their simple plan to retain the money while avoiding detection opens a Pandora's box when the fear of getting caught triggers panicked behavior and leads to virulent consequences.",
+        "popularity": 3.7168,
+        "poster_path": "/wO2gH7DMqpMeHlj5QmDhW4IkgAr.jpg",
+        "release_date": "1998-12-11",
+        "softcore": false,
+        "title": "A Simple Plan",
+        "video": false,
+        "vote_average": 7.209,
+        "vote_count": 1136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:55.518978+00:00",
+  "source": "TMDb"
+}

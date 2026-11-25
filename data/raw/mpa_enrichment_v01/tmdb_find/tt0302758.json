@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0302758?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mmpFrjyt9ua4uddi85GlDDJjADh.jpg",
+        "genre_ids": [
+          16,
+          18,
+          14
+        ],
+        "id": 105280,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "마리 이야기",
+        "overview": "Two boys find a beautiful world of magic and wonder when they find a magic marble in an old lighthouse. There they meet Mari and can escape from the growing hardships of their home lives.",
+        "popularity": 1.2681,
+        "poster_path": "/siks37YeobnEWiJxgxc3VyHE5nL.jpg",
+        "release_date": "2002-01-11",
+        "softcore": false,
+        "title": "My Beautiful Girl, Mari",
+        "video": false,
+        "vote_average": 6.014,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:22.220309+00:00",
+  "source": "TMDb"
+}

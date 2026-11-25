@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/92zgF1BYoNUvrup4uoC4JkRjFr.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 29444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "S.F.W.",
+        "overview": "An alienated and misanthropic teenager gains sudden and unwanted celebrity status after he's taken hostage by terrorists where his indifference to their threats to kill him makes news headlines.",
+        "popularity": 1.2437,
+        "poster_path": "/3bq91jWCReRrqlPn81alSoxeXoP.jpg",
+        "release_date": "1995-01-20",
+        "softcore": false,
+        "title": "S.F.W.",
+        "video": false,
+        "vote_average": 5.934,
+        "vote_count": 114
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:21.179903+00:00",
+  "source": "TMDb"
+}

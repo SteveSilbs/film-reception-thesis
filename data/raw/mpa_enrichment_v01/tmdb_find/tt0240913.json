@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0240913?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bYvY5oAb56MKeYV91bL5uzKh1bP.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 4973,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Sous le Sable",
+        "overview": "When her husband goes missing at the beach, a female professor begins to mentally disintegrate as her denial of his disappearance becomes delusional.",
+        "popularity": 2.6543,
+        "poster_path": "/phJFN5d5qtphQoz3QzP7Z7GLAMM.jpg",
+        "release_date": "2001-02-07",
+        "softcore": false,
+        "title": "Under the Sand",
+        "video": false,
+        "vote_average": 6.655,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:36.747188+00:00",
+  "source": "TMDb"
+}

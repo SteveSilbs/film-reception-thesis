@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8358220?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8edZsFC8jXRsfIhq56RkiDO7Bkr.jpg",
+        "genre_ids": [
+          18,
+          27,
+          10749
+        ],
+        "id": 586595,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "After Midnight",
+        "overview": "Dealing with a girlfriend suddenly leaving is tough enough. But for Hank, heartbreak couldn’t have come at a worse time. There’s also a monster trying to break through his front door every night.",
+        "popularity": 1.8614,
+        "poster_path": "/mo3fqfe28u7EaNm8aaUaJt84rIE.jpg",
+        "release_date": "2019-11-05",
+        "softcore": false,
+        "title": "After Midnight",
+        "video": false,
+        "vote_average": 5.743,
+        "vote_count": 138
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:03.001751+00:00",
+  "source": "TMDb"
+}

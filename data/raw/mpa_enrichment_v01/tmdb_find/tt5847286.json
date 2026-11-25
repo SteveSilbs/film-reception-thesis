@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5847286?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/QlbpTZRlH0eEhjWsNrBWJtfIYI.jpg",
+        "genre_ids": [
+          28,
+          80,
+          12,
+          53
+        ],
+        "id": 441531,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "拆彈專家",
+        "overview": "When a terrorist who specializes in explosives takes hold of an underground tunnel, he threatens to kill hostages if his demands are not met.",
+        "popularity": 3.6374,
+        "poster_path": "/l4G4M6V9UrNRdbcsbnMmEZUyBGw.jpg",
+        "release_date": "2017-04-20",
+        "softcore": false,
+        "title": "Shock Wave",
+        "video": false,
+        "vote_average": 6.689,
+        "vote_count": 212
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:39.778474+00:00",
+  "source": "TMDb"
+}

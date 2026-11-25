@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3505950?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kT1iVJsYB2Zab0L9Eq7s4OjAaTq.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 255302,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "北京爱情故事",
+        "overview": "A cross-generational look at how denizens of China's largest city deal with romance and commitment.",
+        "popularity": 1.2361,
+        "poster_path": "/oNmdmhkxbHphzQ4BlxLvvtlAsVz.jpg",
+        "release_date": "2014-02-14",
+        "softcore": false,
+        "title": "Beijing Love Story",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:16.827377+00:00",
+  "source": "TMDb"
+}

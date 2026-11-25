@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118762?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mWa3q9adZm8c8blpvcBtvdT8Iqj.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 50091,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Boys Life 2",
+        "overview": "Compilation of four short films, \"Must Be the Music\", \"Nunzio's Second Cousin\", \"Alkali, Iowa\", and \"The Dadshuttle\", of gay interest.",
+        "popularity": 1.1223,
+        "poster_path": "/98DnYNe2E3Vrpoai1MhLBjUGcWF.jpg",
+        "release_date": "1997-03-07",
+        "softcore": false,
+        "title": "Boys Life 2",
+        "video": true,
+        "vote_average": 5.467,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:29.960841+00:00",
+  "source": "TMDb"
+}

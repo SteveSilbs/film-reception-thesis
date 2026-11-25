@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4851640?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fEQrmcbTdhmjBk5zN7j7khvSdec.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 377823,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "师父",
+        "overview": "Determined to pass down his art, the Final Master of Wing Chun is caught in a power struggle with malicious local officials and ultimately must choose between personal honor and his master’s dying wish.",
+        "popularity": 1.9386,
+        "poster_path": "/vjPavx5RipvydpVrca1MzwWkJxS.jpg",
+        "release_date": "2015-12-10",
+        "softcore": false,
+        "title": "The Final Master",
+        "video": false,
+        "vote_average": 6.942,
+        "vote_count": 104
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:37.152155+00:00",
+  "source": "TMDb"
+}

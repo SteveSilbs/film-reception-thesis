@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102721?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1EVBIHiydd9p1PiiIqshWZrpQTo.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 14904,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Proof",
+        "overview": "Martin, a young blind photographer, is divided between his friendship with restaurant worker Andy and the exclusive love that Celia—who is terribly jealous of this new friendship—has for him.",
+        "popularity": 1.4594,
+        "poster_path": "/sDWGe24TVQOHy0ZBQ8yek4P8fZn.jpg",
+        "release_date": "1991-08-15",
+        "softcore": false,
+        "title": "Proof",
+        "video": false,
+        "vote_average": 6.661,
+        "vote_count": 114
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:38.083716+00:00",
+  "source": "TMDb"
+}

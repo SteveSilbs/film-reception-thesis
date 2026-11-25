@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079219?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ma0olstWWYm6JfGnLJoykH9ln4y.jpg",
+        "genre_ids": [
+          80,
+          35,
+          18
+        ],
+        "id": 65066,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Going in Style",
+        "overview": "Three kindly old men decide to light up the dimming twilight of their lives with a last blaze of glory – by sticking up a Manhattan bank in broad daylight.",
+        "popularity": 1.9612,
+        "poster_path": "/4TYdgaA6FV6PoKsJ34vQpzMlzMv.jpg",
+        "release_date": "1979-12-25",
+        "softcore": false,
+        "title": "Going in Style",
+        "video": false,
+        "vote_average": 6.992,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:39.892317+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070723?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m8NHyJklrrg4DxvgSQRLdZQQZNZ.jpg",
+        "genre_ids": [
+          878,
+          80,
+          9648
+        ],
+        "id": 12101,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Soylent Green",
+        "overview": "In the year 2022, overcrowding, pollution,  and resource depletion have reduced society’s leaders to finding food for the teeming masses. The answer is Soylent Green.",
+        "popularity": 6.3356,
+        "poster_path": "/5nbkShkOEXUoKVhaX0XG41wyBkq.jpg",
+        "release_date": "1973-04-18",
+        "softcore": false,
+        "title": "Soylent Green",
+        "video": false,
+        "vote_average": 6.921,
+        "vote_count": 1479
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:56.650641+00:00",
+  "source": "TMDb"
+}

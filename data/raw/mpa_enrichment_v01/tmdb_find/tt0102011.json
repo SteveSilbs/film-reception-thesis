@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102011?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1y43OB6R4vfBKEuVpGxyFENMAqh.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 17956,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "He Said, She Said",
+        "overview": "Womanising, right-wing Dan Hanson and quiet, liberal Lorie Bryer work for the Baltimore Sun. Rivals for the job of new writer of a vacant column, the paper ends up instead printing their very different opinions alongside each other, which leads to a similarly combative local TV show. At the same time their initial indifference to each other looks like it may evolve into something more romantic.",
+        "popularity": 1.7965,
+        "poster_path": "/5uYv11zTTa83WMWwI3B6EOZtI0Z.jpg",
+        "release_date": "1991-02-22",
+        "softcore": false,
+        "title": "He Said, She Said",
+        "video": false,
+        "vote_average": 5.864,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:07.807982+00:00",
+  "source": "TMDb"
+}

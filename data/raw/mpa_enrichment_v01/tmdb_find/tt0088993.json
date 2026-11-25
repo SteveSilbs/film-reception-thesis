@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088993?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sZUnqJCjEUtdZ0vhPO3oe1PFYV9.jpg",
+        "genre_ids": [
+          27,
+          18,
+          9648
+        ],
+        "id": 8408,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Day of the Dead",
+        "overview": "As the world is overrun by zombies, scientists and military personnel in an underground Florida bunker must decide on how they should deal with the undead.",
+        "popularity": 5.2283,
+        "poster_path": "/bi7SO5F4VyyGQTlxQirbH1dwKzW.jpg",
+        "release_date": "1985-07-03",
+        "softcore": false,
+        "title": "Day of the Dead",
+        "video": false,
+        "vote_average": 7.01,
+        "vote_count": 1445
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:23.382999+00:00",
+  "source": "TMDb"
+}

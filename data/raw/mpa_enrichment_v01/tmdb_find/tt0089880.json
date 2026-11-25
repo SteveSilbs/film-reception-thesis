@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089880?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aPlgkT2FlD7EcE6Vi10I4RTzRqb.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53,
+          10752
+        ],
+        "id": 1369,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rambo: First Blood Part II",
+        "overview": "John Rambo is released from prison by the government for a top-secret covert mission to the last place on Earth he'd want to return - the jungles of Vietnam.",
+        "popularity": 12.1813,
+        "poster_path": "/fVwRtWqEPdsCH21BVDGqgkAQcff.jpg",
+        "release_date": "1985-05-21",
+        "softcore": false,
+        "title": "Rambo: First Blood Part II",
+        "video": false,
+        "vote_average": 6.671,
+        "vote_count": 4462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:59.631975+00:00",
+  "source": "TMDb"
+}

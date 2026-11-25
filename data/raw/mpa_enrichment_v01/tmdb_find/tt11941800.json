@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11941800?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uck1c4HIysro9LO9ok0R5Qhbcsg.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 826353,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Maschile singolare",
+        "overview": "Antonio is a 30 year old family man, whose life finds an unexpected twist when he's suddenly dumped by his husband, whom he depends both psychologically and economically: he needs to find a new place to stay, a job and a new purpose in life. Antonio finds a room in an apartment owned by Denis and starts to work in a bakery owned by Luca, while attending pastry school. Through this process he discovers that it was wrong of him to give up his independence for the sake of his relationship in the past.",
+        "popularity": 2.0417,
+        "poster_path": "/4n1qEqPMcxRzE383b7fcHysizwA.jpg",
+        "release_date": "2021-11-24",
+        "softcore": false,
+        "title": "Mascarpone",
+        "video": false,
+        "vote_average": 6.046,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:27.109535+00:00",
+  "source": "TMDb"
+}

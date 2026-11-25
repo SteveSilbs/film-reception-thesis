@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098320?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1F5OOV5gipfGbfSJgQdV29xlNi.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 12521,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shocker",
+        "overview": "About to be electrocuted for a catalog of heinous crimes, the unrepentant Horace Pinker transforms into a terrifying energy source. Only young athlete Jonathan Parker, with an uncanny connection to him through bizarre dreams, can fight the powerful demon.",
+        "popularity": 3.038,
+        "poster_path": "/m5EKmXhFFq8wg6xE15eEoKaHfnO.jpg",
+        "release_date": "1989-03-23",
+        "softcore": false,
+        "title": "Shocker",
+        "video": false,
+        "vote_average": 5.573,
+        "vote_count": 472
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:37.714253+00:00",
+  "source": "TMDb"
+}

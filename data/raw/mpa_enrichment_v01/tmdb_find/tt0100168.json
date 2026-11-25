@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100168?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5T01b2OxE85HC3nSKeULBDf98cP.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 41823,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mo' Better Blues",
+        "overview": "Talented but self-centered trumpeter Bleek Gilliam is obsessed with his music and indecisiveness about his girlfriends Indigo and Clarke. But when he is forced to come to the aid of his manager and childhood friend, Bleek finds his world more fragile than he ever imagined.",
+        "popularity": 2.7515,
+        "poster_path": "/sEa6m5RjfrqfTzY1eHkC85shiUF.jpg",
+        "release_date": "1990-08-03",
+        "softcore": false,
+        "title": "Mo' Better Blues",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 267
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:58.029364+00:00",
+  "source": "TMDb"
+}

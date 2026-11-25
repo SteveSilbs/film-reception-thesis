@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091757?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jBfHr0cZqHXbORe7g6tDKB16MhL.jpg",
+        "genre_ids": [
+          12,
+          35
+        ],
+        "id": 11483,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pirates",
+        "overview": "The adventures of pirate Captain Red and his first mate Frog.",
+        "popularity": 4.2607,
+        "poster_path": "/cuSnexGO0vq0ynefeHJvSwGYPU2.jpg",
+        "release_date": "1986-05-08",
+        "softcore": false,
+        "title": "Pirates",
+        "video": false,
+        "vote_average": 6.306,
+        "vote_count": 320
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:38.641732+00:00",
+  "source": "TMDb"
+}

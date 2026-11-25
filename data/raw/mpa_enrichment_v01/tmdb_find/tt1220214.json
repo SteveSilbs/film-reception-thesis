@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1220214?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hLwVn3QFct0gTogzFJauiAUHDLx.jpg",
+        "genre_ids": [
+          14,
+          27,
+          53
+        ],
+        "id": 38150,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heartless",
+        "overview": "Jamie Morgan is a troubled young man with a facial birthmark, which has left him isolated and fearful, hiding from the world outside. He lives in the East End, notorious for its violent hooded gangs. According to news reports, the gangs are now wearing demon masks. But, one night, after the murder of his mother, Jamie discovers the terrifying truth.",
+        "popularity": 1.6265,
+        "poster_path": "/pk6cnJFCZ5mmDKOKESVeXM0j71T.jpg",
+        "release_date": "2010-05-21",
+        "softcore": false,
+        "title": "Heartless",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 180
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:46.086616+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073026?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wuZn3zmyYJISfxa3FyevEkVSwtN.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 39282,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Funny Lady",
+        "overview": "Famous singer Fanny Brice has divorced her first husband Nicky Arnstein. During the Great Depression she has trouble finding work as an artist, but meets Billy Rose, a newcomer who writes lyrics and owns a nightclub.",
+        "popularity": 2.7266,
+        "poster_path": "/3F6BcS3hW9YolzHuAMluXSiDES7.jpg",
+        "release_date": "1975-03-15",
+        "softcore": false,
+        "title": "Funny Lady",
+        "video": false,
+        "vote_average": 5.254,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:13.659264+00:00",
+  "source": "TMDb"
+}

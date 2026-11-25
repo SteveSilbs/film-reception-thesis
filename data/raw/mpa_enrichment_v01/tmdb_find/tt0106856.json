@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106856?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cS45swrlrTJijH1RblBLe8LlW2p.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 37094,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Falling Down",
+        "overview": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them.",
+        "popularity": 11.4969,
+        "poster_path": "/7ujqyF96Zg3rfrsh9M0cEF0Yzqj.jpg",
+        "release_date": "1993-02-26",
+        "softcore": false,
+        "title": "Falling Down",
+        "video": false,
+        "vote_average": 7.399,
+        "vote_count": 4244
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:04.196095+00:00",
+  "source": "TMDb"
+}

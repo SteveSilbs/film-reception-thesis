@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082009?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n82OZ74V3KBDQKrSVqgVzE8nnjs.jpg",
+        "genre_ids": [
+          16,
+          10402,
+          18,
+          36
+        ],
+        "id": 29204,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "American Pop",
+        "overview": "The history of American popular music runs parallel with the history of a Russian Jewish immigrant family, with each male descendant possessing different musical abilities.",
+        "popularity": 1.8499,
+        "poster_path": "/svrATPrggBUauEhCyhiF7K175T9.jpg",
+        "release_date": "1981-02-13",
+        "softcore": false,
+        "title": "American Pop",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 128
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:42.157854+00:00",
+  "source": "TMDb"
+}

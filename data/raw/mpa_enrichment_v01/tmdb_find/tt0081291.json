@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081291?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4YebE5t0ZATyJL7o3K7MhGsEKW2.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 39269,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Out of the Blue",
+        "overview": "A young girl whose father is an ex-convict and whose mother is a junkie finds it difficult to conform and tries to find comfort in a quirky combination of Elvis and the punk scene.",
+        "popularity": 1.6488,
+        "poster_path": "/rEWfWQDbx2upk9CAPRDDjCjc9a8.jpg",
+        "release_date": "1981-04-29",
+        "softcore": false,
+        "title": "Out of the Blue",
+        "video": false,
+        "vote_average": 6.97,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:15.226336+00:00",
+  "source": "TMDb"
+}

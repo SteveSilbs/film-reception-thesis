@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1318022?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 83430,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Altiplano",
+        "overview": "In the Andes, a Belgian doctor and his photojournalist wife become ensnared in a native tribe's struggle with a mining company.",
+        "popularity": 0.8671,
+        "poster_path": "/6GDlXz4yA1T8csNklfDXBvFi5nb.jpg",
+        "release_date": "2009-11-25",
+        "softcore": false,
+        "title": "Altiplano",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:23.334473+00:00",
+  "source": "TMDb"
+}

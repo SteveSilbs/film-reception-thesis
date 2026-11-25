@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083929?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mHbnNX6jxpndW03yGXslHcBOaZv.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 13342,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fast Times at Ridgemont High",
+        "overview": "A group of Southern-California high school students ignore their studies in favor of indulging in their teenage distractions.",
+        "popularity": 6.3878,
+        "poster_path": "/e15rmfjf0m6EGLe4MnNhwD3Dd1W.jpg",
+        "release_date": "1982-08-13",
+        "softcore": false,
+        "title": "Fast Times at Ridgemont High",
+        "video": false,
+        "vote_average": 6.793,
+        "vote_count": 1411
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:18.516256+00:00",
+  "source": "TMDb"
+}

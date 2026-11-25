@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9243946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uLXK1LQM28XovWHPao3ViTeggXA.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 559969,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "El Camino: A Breaking Bad Movie",
+        "overview": "In the wake of his dramatic escape from captivity, Jesse Pinkman must come to terms with his past in order to forge some kind of future.",
+        "popularity": 13.1095,
+        "poster_path": "/ePXuKdXZuJx8hHMNr2yM4jY2L7Z.jpg",
+        "release_date": "2019-10-11",
+        "softcore": false,
+        "title": "El Camino: A Breaking Bad Movie",
+        "video": false,
+        "vote_average": 7.054,
+        "vote_count": 5870
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:20.725855+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086369?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/plzGj1h3TKjRUIg0W3Ls5F0iz3V.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 96529,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "De stilte rond Christine M.",
+        "overview": "When three women with no previous acquaintance kill a male shopkeeper in the middle of the day, the female psychiatrist assigned to the case sets out to understand why.",
+        "popularity": 1.0883,
+        "poster_path": "/uGhs4woh7yfRupCYOYFMFj9DUPN.jpg",
+        "release_date": "1982-02-18",
+        "softcore": false,
+        "title": "A Question of Silence",
+        "video": false,
+        "vote_average": 6.261,
+        "vote_count": 44
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:39.956753+00:00",
+  "source": "TMDb"
+}

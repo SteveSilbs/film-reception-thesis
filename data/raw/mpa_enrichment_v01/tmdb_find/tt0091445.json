@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091445?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aadZCmphLHOzG1B9OgW7JoHjOSy.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 13346,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lucas",
+        "overview": "A brilliant but socially inept 14-year-old experiences heartbreak for the first time when his two best friends – Cappie, an older-brother figure, and Maggie, the new girl with whom he is in love – fall for each other.",
+        "popularity": 3.2495,
+        "poster_path": "/7qq4sxYj59Aq6wmnnIlot5iXaux.jpg",
+        "release_date": "1986-03-28",
+        "softcore": false,
+        "title": "Lucas",
+        "video": false,
+        "vote_average": 6.744,
+        "vote_count": 273
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:23.087950+00:00",
+  "source": "TMDb"
+}

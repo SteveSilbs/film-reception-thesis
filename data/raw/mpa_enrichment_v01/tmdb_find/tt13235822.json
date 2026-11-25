@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13235822?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8DHvtmF15wGwkMOW3nqZmpEzEaq.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 751237,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Umma",
+        "overview": "Amanda and her daughter live a quiet life on an American farm, but when the remains of her estranged mother arrive from Korea, Amanda becomes haunted by the fear of turning into her own mother.",
+        "popularity": 5.6173,
+        "poster_path": "/moLnqJmZ00i2opS0bzCVcaGC0iI.jpg",
+        "release_date": "2022-03-18",
+        "softcore": false,
+        "title": "Umma",
+        "video": false,
+        "vote_average": 5.291,
+        "vote_count": 337
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:31.526567+00:00",
+  "source": "TMDb"
+}

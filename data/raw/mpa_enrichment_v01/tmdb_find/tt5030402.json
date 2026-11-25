@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5030402?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mvmzTlElgkPQQ6EZuME01zYfWy3.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 390407,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Boxes",
+        "overview": "It's the summer before 6th grade, and Clark is the new-in-town biracial kid in a sea of white. Discovering that to be cool he needs to act 'more black,' he fumbles to meet expectations, while his urban intellectual parents Mack and Gina also strive to adjust to small-town living. Equipped for the many inherent challenges of New York, the tight-knit family are ill prepared for the drastically different set of obstacles that their new community presents, and soon find themselves struggling to understand themselves and each other in this new suburban context.",
+        "popularity": 1.5855,
+        "poster_path": "/2MARwPALPBlLUN9OyBqvDdeSenQ.jpg",
+        "release_date": "2017-04-14",
+        "softcore": false,
+        "title": "Little Boxes",
+        "video": false,
+        "vote_average": 6.217,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:09.358886+00:00",
+  "source": "TMDb"
+}

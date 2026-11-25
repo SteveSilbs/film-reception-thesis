@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2186781?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p5jnaIXiGWY2aRMYynGTGlSiQRw.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 142115,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Five Dances",
+        "overview": "A gifted young dancer arrives in New York City and joins the downtown contemporary dance world. With talent to burn, he soon must choose between his responsibility to his broken family in the Midwest, and forging a life and career for himself.",
+        "popularity": 2.469,
+        "poster_path": "/nvaoz2MOT4GkqfhIQcjbTJ7sSZX.jpg",
+        "release_date": "2013-06-19",
+        "softcore": false,
+        "title": "Five Dances",
+        "video": false,
+        "vote_average": 6.294,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:47.059548+00:00",
+  "source": "TMDb"
+}

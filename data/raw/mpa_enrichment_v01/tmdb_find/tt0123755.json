@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123755?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3TimUBrXMVblpnTsyg4HssGVbBv.jpg",
+        "genre_ids": [
+          53,
+          878,
+          9648
+        ],
+        "id": 431,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cube",
+        "overview": "A group of strangers find themselves trapped in a maze-like prison. It soon becomes clear that each of them possesses the peculiar skills necessary to escape, if they don't wind up dead first.",
+        "popularity": 6.4634,
+        "poster_path": "/x4BTjxdrOKC27FcSkBh8KPEgnum.jpg",
+        "release_date": "1998-07-11",
+        "softcore": false,
+        "title": "Cube",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 5375
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:32.320678+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104940?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kLVWvnUdqQ07WjbAYGpmiD2ZFQa.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          10751,
+          14,
+          18
+        ],
+        "id": 10437,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Muppet Christmas Carol",
+        "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+        "popularity": 6.6405,
+        "poster_path": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+        "release_date": "1992-12-11",
+        "softcore": false,
+        "title": "The Muppet Christmas Carol",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 1209
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:54.837987+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0189998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cKKhk85c1TZSYy6ZF94QpUH8bRw.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 10873,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shadow of the Vampire",
+        "overview": "Director F.W. Murnau makes a Faustian pact with a vampire to get him to star in his 1922 film \"Nosferatu.\"",
+        "popularity": 3.8357,
+        "poster_path": "/nWm7DWi8X4D87XkM5qr9BhTJHq6.jpg",
+        "release_date": "2000-08-30",
+        "softcore": false,
+        "title": "Shadow of the Vampire",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 702
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:12.573505+00:00",
+  "source": "TMDb"
+}

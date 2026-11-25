@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5192674?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zbwgmYkRSQKTPvTy5kuojpZdqrs.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 421879,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beach House",
+        "overview": "Emma's quiet beach retreat takes an unsettling turn with the arrival of an enigmatic artist out of her mother's past. He challenges, enthralls, and frightens her, as she comes to suspect him of a terrible crime.",
+        "popularity": 2.4966,
+        "poster_path": "/nYz6aON2AvKXZNZAnI0pAiV0ZeX.jpg",
+        "release_date": "2017-10-20",
+        "softcore": false,
+        "title": "Beach House",
+        "video": false,
+        "vote_average": 4.889,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:43.125597+00:00",
+  "source": "TMDb"
+}

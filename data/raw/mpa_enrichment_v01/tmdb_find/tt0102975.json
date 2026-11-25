@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102975?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nGJTamFPZ9V4JX5YpiOS0UDuwmx.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12,
+          53
+        ],
+        "id": 174,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Star Trek VI: The Undiscovered Country",
+        "overview": "After years of war, the Federation and the Klingon empire find themselves on the brink of a peace summit when a Klingon ship is nearly destroyed by an apparent attack from the Enterprise. Both worlds brace for what may be their deadliest encounter.",
+        "popularity": 4.8046,
+        "poster_path": "/tvTOJD7Gz668GLy2nNdLRQvpPsv.jpg",
+        "release_date": "1991-12-06",
+        "softcore": false,
+        "title": "Star Trek VI: The Undiscovered Country",
+        "video": false,
+        "vote_average": 7.039,
+        "vote_count": 1471
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:57.758090+00:00",
+  "source": "TMDb"
+}

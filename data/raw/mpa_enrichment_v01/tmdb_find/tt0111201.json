@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111201?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A0YCPfLrxv2xX0Hno9eFBEemYPL.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12519,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sirens",
+        "overview": "In 1930s Australia, Anglican clergyman Anthony Campion and his prim wife, Estella, are asked to visit noted painter Norman Lindsay, whose planned contribution to an international art exhibit is considered blasphemous. While Campion and Lindsay debate, Estella finds herself drawn to the three beautiful models sitting for the painter's current work, freethinking Sheela, sensual Pru and virginal Giddy.",
+        "popularity": 3.5864,
+        "poster_path": "/bOUDHgOlxANs1KsYZEsLSjZBTkd.jpg",
+        "release_date": "1994-03-04",
+        "softcore": false,
+        "title": "Sirens",
+        "video": false,
+        "vote_average": 5.594,
+        "vote_count": 175
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:30.533928+00:00",
+  "source": "TMDb"
+}

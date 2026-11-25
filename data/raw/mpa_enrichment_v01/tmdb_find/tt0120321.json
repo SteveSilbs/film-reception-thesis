@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120321?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5MvH0D3aGYRM9KeQL3Xtl853UyB.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 20862,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Smoke Signals",
+        "overview": "Two young Native American men who take a road trip from an Idaho reservation to Phoenix, Arizona, to collect the ashes of an estranged father. Victor Joseph (Adam Beach) and Thomas Builds-the-Fire (Evan Adams) live on the Coeur d'Alene Reservation in Idaho. Victor is stoic and angry, holding deep resentment toward his father, Arnold, an alcoholic who abandoned their family. Thomas is an eccentric, cheerful storyteller who views Arnold as a hero because Arnold saved him from a devastating 1976 house fire that killed Thomas's parents.",
+        "popularity": 1.6332,
+        "poster_path": "/dZ6smtO2cEm3nxVhWscYfKS0mYX.jpg",
+        "release_date": "1998-06-26",
+        "softcore": false,
+        "title": "Smoke Signals",
+        "video": false,
+        "vote_average": 6.775,
+        "vote_count": 118
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:54.699948+00:00",
+  "source": "TMDb"
+}

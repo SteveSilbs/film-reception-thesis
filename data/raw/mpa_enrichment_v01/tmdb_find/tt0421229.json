@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0421229?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cPvRdthkIUhxhRQbKBk0w8UI3j7.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 47880,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mrs Palfrey at The Claremont",
+        "overview": "All but abandoned by her family in a London retirement hotel, an elderly woman strikes up a curious friendship with a young writer.",
+        "popularity": 1.4446,
+        "poster_path": "/2ltHp4xmmeWT7oRKklsD9FwF4aR.jpg",
+        "release_date": "2005-11-25",
+        "softcore": false,
+        "title": "Mrs Palfrey at The Claremont",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:44.306109+00:00",
+  "source": "TMDb"
+}

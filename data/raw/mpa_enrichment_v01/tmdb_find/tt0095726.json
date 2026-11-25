@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095726?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l7nZSbNQVcSerWBx5VzItQn9o0x.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 123615,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A New Life",
+        "overview": "Steve Giardino, an abrasive workaholic Wall Streeter, and his wife Jackie divorce after twenty-six years of marriage and find themselves thrust back into the dating world in middle age and in search of a new life.",
+        "popularity": 1.6734,
+        "poster_path": "/yqeKfuh0DARivuw2SgN3lcouaVe.jpg",
+        "release_date": "1988-03-25",
+        "softcore": false,
+        "title": "A New Life",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:18.833391+00:00",
+  "source": "TMDb"
+}

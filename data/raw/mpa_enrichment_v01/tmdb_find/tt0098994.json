@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/veet1q4F3tG3TlqW9Jf5YEF0kJJ.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 25501,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "After Dark, My Sweet",
+        "overview": "Three desperados try to kidnap a wealthy child in hope of turning their lives around.",
+        "popularity": 1.5144,
+        "poster_path": "/6fWrEcIEoFuwYt4MUY4RtZwuMo9.jpg",
+        "release_date": "1990-08-24",
+        "softcore": false,
+        "title": "After Dark, My Sweet",
+        "video": false,
+        "vote_average": 5.674,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:04.090009+00:00",
+  "source": "TMDb"
+}

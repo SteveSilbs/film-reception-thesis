@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0294252?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vpCWLrAPJayIO1vI7KVVl1Gy8no.jpg",
+        "genre_ids": [
+          53,
+          28,
+          18
+        ],
+        "id": 23132,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "2009 로스트메모리즈",
+        "overview": "A failed assassination attempt in Harbin, China in 1909 changes the course of history. Now two JBI agents must find the connections between it and an ancient Korean artifact.",
+        "popularity": 1.3748,
+        "poster_path": "/2qVZHS3FrbF8OfWARcAfu1dU5bK.jpg",
+        "release_date": "2002-02-01",
+        "softcore": false,
+        "title": "2009: Lost Memories",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 81
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:07.883970+00:00",
+  "source": "TMDb"
+}

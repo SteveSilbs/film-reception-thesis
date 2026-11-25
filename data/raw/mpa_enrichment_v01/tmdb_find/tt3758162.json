@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3758162?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lLDyyizdLVDCllGK1uJdvKbULjV.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 500922,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Score to Settle",
+        "overview": "A former mob enforcer who is released from prison after serving 22 years for a crime he didn't commit sets out on a path for revenge against the people who wronged him.",
+        "popularity": 4.6079,
+        "poster_path": "/dYDy8bdmVdIzr3h47baUMQLpSw4.jpg",
+        "release_date": "2019-08-01",
+        "softcore": false,
+        "title": "A Score to Settle",
+        "video": false,
+        "vote_average": 5.824,
+        "vote_count": 538
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:25.298888+00:00",
+  "source": "TMDb"
+}

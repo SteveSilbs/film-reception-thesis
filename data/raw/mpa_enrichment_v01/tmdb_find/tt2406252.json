@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2406252?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/psJG4SMKuZ9ReaSEikxwOweH0kv.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 197082,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Vénus à la fourrure",
+        "overview": "An enigmatic actress may have a hidden agenda when she auditions for a part in a misogynistic writer's play.",
+        "popularity": 4.7851,
+        "poster_path": "/b9pCYixO3ZO7tB303efB3O4nkqC.jpg",
+        "release_date": "2013-05-28",
+        "softcore": false,
+        "title": "Venus in Fur",
+        "video": false,
+        "vote_average": 7.191,
+        "vote_count": 768
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:06.740302+00:00",
+  "source": "TMDb"
+}

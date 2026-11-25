@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119094?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tsSWHgaFlzzkp3o976juBZbmcs2.jpg",
+        "genre_ids": [
+          28,
+          80,
+          878
+        ],
+        "id": 754,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Face/Off",
+        "overview": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge.",
+        "popularity": 12.6968,
+        "poster_path": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg",
+        "release_date": "1997-06-27",
+        "softcore": false,
+        "title": "Face/Off",
+        "video": false,
+        "vote_average": 7.061,
+        "vote_count": 6110
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:05.593430+00:00",
+  "source": "TMDb"
+}

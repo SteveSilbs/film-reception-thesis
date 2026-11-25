@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083678?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fQXIjPiXwErUOyVvVK3mqXsD1Nc.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 22023,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Border",
+        "overview": "A corrupted border agent decides to clean up his act when an impoverished woman's baby is put up for sale on the black market.",
+        "popularity": 2.1646,
+        "poster_path": "/73yotjKSU8QCxlhoPm1hATrFHvT.jpg",
+        "release_date": "1982-01-29",
+        "softcore": false,
+        "title": "The Border",
+        "video": false,
+        "vote_average": 6.033,
+        "vote_count": 150
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:10.016830+00:00",
+  "source": "TMDb"
+}

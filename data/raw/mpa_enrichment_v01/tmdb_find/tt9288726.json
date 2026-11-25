@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9288726?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4a5OaHgAEWWM7mFAszUeuz6hn8M.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 575463,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Daronne",
+        "overview": "A translator working for the police gets involved in the other side of drug dealing.",
+        "popularity": 3.8142,
+        "poster_path": "/ykXCevEZyEjiT8dMg8a8DDPrN3e.jpg",
+        "release_date": "2020-09-09",
+        "softcore": false,
+        "title": "Mama Weed",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 289
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:24.411149+00:00",
+  "source": "TMDb"
+}

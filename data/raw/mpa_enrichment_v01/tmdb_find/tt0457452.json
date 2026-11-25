@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0457452?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 170403,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Reception",
+        "overview": "The complex relationship between a wealthy French woman and her best friend a, gay black American, is thrown into turmoil when her estranged daughter comes to visit them with her new husband for the weekend in upstate New York. Through a series of drunken evenings and daytime squabbles it becomes apparent that no one involved is what they seem.",
+        "popularity": 1.4083,
+        "poster_path": "/c3TpNLS2UScyhrUlLnAdi7AyFh5.jpg",
+        "release_date": "2005-04-23",
+        "softcore": false,
+        "title": "The Reception",
+        "video": false,
+        "vote_average": 4.667,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:36.239344+00:00",
+  "source": "TMDb"
+}

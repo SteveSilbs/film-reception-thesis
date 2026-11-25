@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4323370?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/74vF474FSOLtecWak7SjA1CAmNW.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 461234,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Survivor's Guide to Prison",
+        "overview": "Today, you're more likely to go to prison in the United States than anywhere else in the world. So in the unfortunate case it should happen to you - this is the Survivors Guide to Prison.",
+        "popularity": 3.0331,
+        "poster_path": "/bEWKMO2hDh6mEm4dV5e8Q97Ecxt.jpg",
+        "release_date": "2018-02-23",
+        "softcore": false,
+        "title": "Survivor's Guide to Prison",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:48.865397+00:00",
+  "source": "TMDb"
+}

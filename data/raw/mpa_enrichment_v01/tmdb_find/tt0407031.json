@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0407031?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/daWlBSPImxxPgEDjYYnOMO43ZCb.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 41919,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Naked Fame",
+        "overview": "Documentary about former gay porn star Colton Ford who changed his profession at 40 to start a musical career with his partner Blake Harper.",
+        "popularity": 0.7378,
+        "poster_path": "/t2zRj7TQcgQRAWcNDDFaZCYqkN4.jpg",
+        "release_date": "2004-01-01",
+        "softcore": false,
+        "title": "Naked Fame",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:21.276185+00:00",
+  "source": "TMDb"
+}

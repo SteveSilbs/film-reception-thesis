@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0342272?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h3EmI6sR3THbrsMe5x12qnFtsH4.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18,
+          10749
+        ],
+        "id": 10913,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dear Wendy",
+        "overview": "In a blue-collar American town, a group of teens bands together to form the Dandies, a gang of gunslingers led by Dick Dandelion. Following a code of strict pacifism at odds with the fact that they all carry guns, the group eventually lets in Sebastian, the grandson of Dick's childhood nanny, Clarabelle, who fears the other gangs in the area. Dick and company try to protect Clarabelle, but events transpire that push the gang past posturing.",
+        "popularity": 1.9481,
+        "poster_path": "/2IF19Tcx5D9d8iUWa0PxFhO6MYZ.jpg",
+        "release_date": "2005-02-04",
+        "softcore": false,
+        "title": "Dear Wendy",
+        "video": false,
+        "vote_average": 5.818,
+        "vote_count": 143
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:03.801815+00:00",
+  "source": "TMDb"
+}

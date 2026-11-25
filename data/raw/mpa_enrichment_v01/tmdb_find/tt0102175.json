@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102175?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2YQfKfYX0mvHPnFMP5wiL1kYYBU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 1713,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jungle Fever",
+        "overview": "A successful and married black man contemplates having an affair with a white girl from work. He's quite rightly worried that the racial difference would make an already taboo relationship even worse.",
+        "popularity": 4.2865,
+        "poster_path": "/pw7cOdwCylBuiv6rvosBSkcgKEe.jpg",
+        "release_date": "1991-06-07",
+        "softcore": false,
+        "title": "Jungle Fever",
+        "video": false,
+        "vote_average": 6.395,
+        "vote_count": 329
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:14.171237+00:00",
+  "source": "TMDb"
+}

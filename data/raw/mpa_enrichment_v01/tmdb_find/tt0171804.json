@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0171804?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yV1s91RyHJIMIJ7KeyHsWJ0ayUv.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 226,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Boys Don't Cry",
+        "overview": "A young transgender man explores his gender identity and searches for love in rural Nebraska.",
+        "popularity": 4.9155,
+        "poster_path": "/eB505ycEhFVfMwGglIzXNUyKAIs.jpg",
+        "release_date": "1999-09-02",
+        "softcore": false,
+        "title": "Boys Don't Cry",
+        "video": false,
+        "vote_average": 7.409,
+        "vote_count": 1506
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:26.698178+00:00",
+  "source": "TMDb"
+}

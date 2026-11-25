@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7962932?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4X7HvsfnwAMWPEoLU8PK2PMQBm9.jpg",
+        "genre_ids": [
+          27,
+          80,
+          18
+        ],
+        "id": 539549,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I'll Take Your Dead",
+        "overview": "William has a simple job: he makes dead bodies disappear. His daughter Gloria has become used to rough-looking men dropping off corpses, and is even convinced that some of them are haunting their house.",
+        "popularity": 2.0043,
+        "poster_path": "/bhOtz1wKwXWzhx3Z3IxtvbZFf4o.jpg",
+        "release_date": "2018-10-01",
+        "softcore": false,
+        "title": "I'll Take Your Dead",
+        "video": false,
+        "vote_average": 6.35,
+        "vote_count": 190
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:27.676170+00:00",
+  "source": "TMDb"
+}

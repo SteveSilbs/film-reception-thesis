@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102103?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gKWHRVgcXgzOylUdkt6TLmP45Oz.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10402,
+          10749
+        ],
+        "id": 17990,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Impromptu",
+        "overview": "In 1830s France, pianist/composer Frédéric Chopin is pursued romantically by the determined, individualistic woman who uses the name George Sand.",
+        "popularity": 2.4097,
+        "poster_path": "/np3Ogsy0JMsQ7HaLI2fHvA76e8A.jpg",
+        "release_date": "1991-04-12",
+        "softcore": false,
+        "title": "Impromptu",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:11.737021+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088851?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x87Oiv4cNJsJA5l1DayKjIcyK5e.jpg",
+        "genre_ids": [
+          18,
+          27,
+          10749,
+          878
+        ],
+        "id": 29077,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bride",
+        "overview": "Doctor Frankenstein creates a mate for his monster, a woman called Eva, who promptly rejects the male creature. In turn, the doctor becomes obsessed with Eva, and tries to make her a perfect Victorian woman.",
+        "popularity": 2.871,
+        "poster_path": "/a5cCwJEnVSPtTqHgIE9UxHIoWFl.jpg",
+        "release_date": "1985-08-16",
+        "softcore": false,
+        "title": "The Bride",
+        "video": false,
+        "vote_average": 5.378,
+        "vote_count": 90
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:13.552476+00:00",
+  "source": "TMDb"
+}

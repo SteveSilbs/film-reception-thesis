@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9177040?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hldPY45usHEt6Zv73oxe1yKyUa0.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 628707,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trick",
+        "overview": "A detective tries to track down a masked killer who reappears every Halloween to wreak bloody havoc.",
+        "popularity": 3.3851,
+        "poster_path": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "release_date": "2019-10-18",
+        "softcore": false,
+        "title": "Trick",
+        "video": false,
+        "vote_average": 5.845,
+        "vote_count": 174
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:14.308131+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14781036?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5deKXeVmu3G8821gV8DtKHmRd6r.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 958196,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Inside",
+        "overview": "An art thief trapped in a New York penthouse after his heist doesn't go as planned. Locked inside with nothing but priceless works of art, he must use all his cunning and invention to survive.",
+        "popularity": 5.917,
+        "poster_path": "/dXsiWJWwGwYwOQ6DfYFt5pPBMwT.jpg",
+        "release_date": "2023-03-09",
+        "softcore": false,
+        "title": "Inside",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 557
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:16.187733+00:00",
+  "source": "TMDb"
+}

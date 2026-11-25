@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076245?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iAgMjPnY0jsQnIQkZbVHQu9Cbpk.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 42222,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Julia",
+        "overview": "At the behest of an old and dear friend, playwright Lillian Hellman undertakes a dangerous mission to smuggle funds into Nazi Germany.",
+        "popularity": 2.3927,
+        "poster_path": "/qHtPzs9eVCilp88c1arq73gH6xk.jpg",
+        "release_date": "1977-10-01",
+        "softcore": false,
+        "title": "Julia",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 168
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:54.522140+00:00",
+  "source": "TMDb"
+}

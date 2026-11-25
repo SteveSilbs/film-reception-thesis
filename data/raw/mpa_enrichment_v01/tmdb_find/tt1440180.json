@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1440180?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zmYsI8P1yAEroRHyQe2uOWOK9D.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 52475,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Goethe!",
+        "overview": "After aspiring poet Johann Wolfgang von Goethe fails his law exams, he's sent to a sleepy provincial court to reform. Instead, he falls for Lotte, a young woman who is promised to another man.",
+        "popularity": 2.035,
+        "poster_path": "/5oyq7zDxGjq5qUdxY9KL7RLSpXL.jpg",
+        "release_date": "2010-10-14",
+        "softcore": false,
+        "title": "Young Goethe in Love",
+        "video": false,
+        "vote_average": 6.094,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:44.577882+00:00",
+  "source": "TMDb"
+}

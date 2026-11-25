@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10405022?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6b1DtsayJCI16d2165XwROsCIXl.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          53
+        ],
+        "id": 627915,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Score",
+        "overview": "Mike and Troy, two small-time crooks, go to a roadside cafe for a meeting they hope to make a big profit from.",
+        "popularity": 2.0572,
+        "poster_path": "/6Jr8QgHyPnxGaoNuzyp5e1ttxjR.jpg",
+        "release_date": "2022-06-03",
+        "softcore": false,
+        "title": "The Score",
+        "video": false,
+        "vote_average": 5.467,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:07.331780+00:00",
+  "source": "TMDb"
+}

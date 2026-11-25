@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085873?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qCHuvMhTk5HhazMfz4SBWHVr38a.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          14
+        ],
+        "id": 71357,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lovesick",
+        "overview": "Sigmund Freud's ghost advises a married New York psychiatrist in love with a patient.",
+        "popularity": 1.1519,
+        "poster_path": "/73lfTXbEaQCxCCRzz7NHRg7bhAe.jpg",
+        "release_date": "1983-02-18",
+        "softcore": false,
+        "title": "Lovesick",
+        "video": false,
+        "vote_average": 5.867,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:19.804006+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091993?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cX6eYmP3juvsf3TA4hMN7ZNdHvu.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          878
+        ],
+        "id": 13766,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "SpaceCamp",
+        "overview": "Andie Bergstrom, an astronaut eagerly awaiting her first trip to space, runs a summer camp for teenagers with her NASA-employed husband, Zach. One night during an engine test, Andie and four teenage campers are accidentally shot into space. Together, the group -- which includes Kathryn, a pilot-in-training, and Tish, a ditz with a perfect memory -- must work together to operate the spacecraft and return home.",
+        "popularity": 2.5116,
+        "poster_path": "/wWw2yJHQxqATtXw4roPDVuoE9Xs.jpg",
+        "release_date": "1986-06-06",
+        "softcore": false,
+        "title": "SpaceCamp",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 216
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:54.578714+00:00",
+  "source": "TMDb"
+}

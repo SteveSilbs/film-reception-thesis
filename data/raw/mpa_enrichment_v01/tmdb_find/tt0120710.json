@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120710?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/opESjJxA10pGES8hod8YK2Gi4ug.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          27
+        ],
+        "id": 28902,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "In Dreams",
+        "overview": "A suburban housewife learns that she has psychic connections to a serial killer, and can predict this person's motives through her dreams.",
+        "popularity": 2.7851,
+        "poster_path": "/q3Q00fCgeZGjAYaiwbfTMuIrUb0.jpg",
+        "release_date": "1999-01-15",
+        "softcore": false,
+        "title": "In Dreams",
+        "video": false,
+        "vote_average": 5.463,
+        "vote_count": 205
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:42.573966+00:00",
+  "source": "TMDb"
+}

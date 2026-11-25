@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102800?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6lEEh8re6Ge1p7rCG8tvZbkp8ck.jpg",
+        "genre_ids": [
+          878,
+          28
+        ],
+        "id": 15618,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Robot Jox",
+        "overview": "50 years after a nuclear war, the two superpowers handle territorial disputes in a different way. Each fields a giant robot to fight one-on-one battles in official matches, each piloted by a man inside, known as robot jockeys or jox. The contest for possession of Alaska will be fought by two of the best. The conscientious Achilles fights for the Americans. Opposing him is a Russian, Alexander.",
+        "popularity": 2.1951,
+        "poster_path": "/j8JgIZkmbpJ80HdR5mBT7fFpRSP.jpg",
+        "release_date": "1990-11-21",
+        "softcore": false,
+        "title": "Robot Jox",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 162
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:45.059766+00:00",
+  "source": "TMDb"
+}

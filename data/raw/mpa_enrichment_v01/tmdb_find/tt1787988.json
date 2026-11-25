@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1787988?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aJIojufZhl5JG42rJ0H3LsMxId6.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 86004,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "तलाश",
+        "overview": "A cop, investigating the mysterious death of a filmstar, meets a sex-worker, while he faces some personal problems psychologically. The mystery connects these people in a way, that ultimately changes their lives.",
+        "popularity": 2.0216,
+        "poster_path": "/oCxyN7HmJ7zWp8jtJeMRHABnutF.jpg",
+        "release_date": "2012-11-30",
+        "softcore": false,
+        "title": "Talaash",
+        "video": false,
+        "vote_average": 6.778,
+        "vote_count": 257
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:04.848484+00:00",
+  "source": "TMDb"
+}

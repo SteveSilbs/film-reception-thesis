@@ -1,0 +1,53 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/551395/release_dates",
+  "response": {
+    "id": 551395,
+    "results": [
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "普遍級",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2020-03-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Tallgrass Film Festival",
+            "release_date": "2018-10-20T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Sedona International Film Festival",
+            "release_date": "2018-02-23T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2018-12-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:08.142212+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119586?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gpEzT7uwD6nOXVnbuyJtRE9fz2p.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 52366,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Lucie Aubrac",
+        "overview": "A love story or a tale of the resistance, this poignant movie tells both the haunting story of a French resistance cell in Lyon but also the love of Lucie Aubrac for her husband...",
+        "popularity": 1.2357,
+        "poster_path": "/jpgsYQRoNHnTX6jYtCCyjhzTuLR.jpg",
+        "release_date": "1997-02-26",
+        "softcore": false,
+        "title": "Lucie Aubrac",
+        "video": false,
+        "vote_average": 6.42,
+        "vote_count": 75
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:57.041247+00:00",
+  "source": "TMDb"
+}

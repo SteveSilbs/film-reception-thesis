@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4323568?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dgx8eqJ3RhpHxG1Ha17ItzMQ36w.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 469035,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shot",
+        "overview": "One bullet. Three lives. Everyone pays. On an average Los Angeles day, a couple on the verge of divorce and a bullied teenager find their lives desperately changed when the boy's illegal gun goes off.",
+        "popularity": 2.1999,
+        "poster_path": "/252Z2VpO6qaddZxwQ0GmwpwlBc5.jpg",
+        "release_date": "2017-09-22",
+        "softcore": false,
+        "title": "Shot",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:50.913407+00:00",
+  "source": "TMDb"
+}

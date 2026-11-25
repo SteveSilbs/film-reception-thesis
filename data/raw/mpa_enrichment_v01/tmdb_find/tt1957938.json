@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1957938?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uUHQaZoq8dnaMbORdOTHgFbbSYR.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          878
+        ],
+        "id": 301228,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Narcopolis",
+        "overview": "In the near future, Frank, a police officer, discovers that the legalization of all recreational drugs comes with a price.",
+        "popularity": 1.9944,
+        "poster_path": "/puxZMIhfaIzRqBzu0J64soz5ewv.jpg",
+        "release_date": "2015-09-25",
+        "softcore": false,
+        "title": "Narcopolis",
+        "video": false,
+        "vote_average": 4.688,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:24.721553+00:00",
+  "source": "TMDb"
+}

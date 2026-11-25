@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092106?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e0djmN1YD6NcbLX6T0nSNKIvrrT.jpg",
+        "genre_ids": [
+          16,
+          878,
+          28,
+          12,
+          10751
+        ],
+        "id": 1857,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Transformers: The Movie",
+        "overview": "The Autobots must stop a colossal planet-consuming robot who goes after the Autobot Matrix of Leadership. At the same time, they must defend themselves against an all-out attack from the Decepticons.",
+        "popularity": 6.3739,
+        "poster_path": "/xJ5W0mOAWCVaXmU0pBZh4NjSRv2.jpg",
+        "release_date": "1986-08-08",
+        "softcore": false,
+        "title": "The Transformers: The Movie",
+        "video": false,
+        "vote_average": 7.148,
+        "vote_count": 629
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:05.528540+00:00",
+  "source": "TMDb"
+}

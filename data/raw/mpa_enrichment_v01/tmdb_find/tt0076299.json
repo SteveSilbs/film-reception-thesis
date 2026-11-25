@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076299?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sPJmwvy9z5IpjdEXoYG6zxd7LO7.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          27
+        ],
+        "id": 72277,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Wave",
+        "overview": "A Sydney lawyer defends five Aboriginal people in a ritualised taboo murder and in the process learns disturbing truths about himself and premonitions.",
+        "popularity": 2.1467,
+        "poster_path": "/7UwdJ0EMXirUuNFaohfK023Nuyr.jpg",
+        "release_date": "1977-12-15",
+        "softcore": false,
+        "title": "The Last Wave",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 218
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:57.083202+00:00",
+  "source": "TMDb"
+}

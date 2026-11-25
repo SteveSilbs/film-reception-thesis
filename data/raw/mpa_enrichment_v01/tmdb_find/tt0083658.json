@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083658?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+        "genre_ids": [
+          878,
+          18,
+          53
+        ],
+        "id": 78,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blade Runner",
+        "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+        "popularity": 21.6683,
+        "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+        "release_date": "1982-06-25",
+        "softcore": false,
+        "title": "Blade Runner",
+        "video": false,
+        "vote_average": 7.936,
+        "vote_count": 15376
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:09.197965+00:00",
+  "source": "TMDb"
+}

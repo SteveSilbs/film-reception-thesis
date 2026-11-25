@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6222286?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i42FWbAW3aQMpU6LTl0VCKfJfOm.jpg",
+        "genre_ids": [
+          53,
+          878
+        ],
+        "id": 462920,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Perfect",
+        "overview": "A young man with a violent past enters a mysterious clinic where the patients wildly transform their bodies and minds using genetic engineering.",
+        "popularity": 1.6998,
+        "poster_path": "/b2a5ZkBbluJwbZfZvgKVKXP69xi.jpg",
+        "release_date": "2019-05-17",
+        "softcore": false,
+        "title": "Perfect",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:11.934351+00:00",
+  "source": "TMDb"
+}

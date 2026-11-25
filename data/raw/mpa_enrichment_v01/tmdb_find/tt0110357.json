@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110357?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bqFxtuGNsz30HTk5mzgGs8m9Po.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          18
+        ],
+        "id": 8587,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lion King",
+        "overview": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+        "popularity": 35.6495,
+        "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+        "release_date": "1994-06-15",
+        "softcore": false,
+        "title": "The Lion King",
+        "video": false,
+        "vote_average": 8.3,
+        "vote_count": 20132
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:44.711414+00:00",
+  "source": "TMDb"
+}

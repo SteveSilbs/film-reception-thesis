@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4446472?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Fo0SnaEAI8OmzQk0HH0w30RW8d.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 374471,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Porto",
+        "overview": "Jake and Mati are two outsiders in the northerly Portuguese city of Porto who once experienced a brief connection. A mystery remains about the moments they shared, and in searching through memories, they relive the depths of a night uninhibited by the consequences of time.",
+        "popularity": 1.685,
+        "poster_path": "/2jsNrAJx3z1uzrw4Jg1XIvOl7Cv.jpg",
+        "release_date": "2017-07-27",
+        "softcore": false,
+        "title": "Porto",
+        "video": false,
+        "vote_average": 5.609,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:27.061029+00:00",
+  "source": "TMDb"
+}

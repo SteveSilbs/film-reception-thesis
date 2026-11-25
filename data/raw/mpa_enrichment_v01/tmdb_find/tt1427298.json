@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1427298?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8bJSeOlW0mPYIzlGiyK8T22sa2w.jpg",
+        "genre_ids": [
+          27,
+          878,
+          28
+        ],
+        "id": 185267,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Human Race",
+        "overview": "A cancer survivor, an amputee, several immigrants, and many others are snatched from a Los Angeles street and forced to take part in a deadly race.",
+        "popularity": 1.3227,
+        "poster_path": "/fndNxZPL4XXN0e9n9SauYlwt25H.jpg",
+        "release_date": "2013-04-10",
+        "softcore": false,
+        "title": "The Human Race",
+        "video": false,
+        "vote_average": 4.906,
+        "vote_count": 180
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:32.565032+00:00",
+  "source": "TMDb"
+}

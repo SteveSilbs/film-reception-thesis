@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074533?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rGzHbgg9JuBgijT3uQ2Jils13nM.jpg",
+        "genre_ids": [
+          10402,
+          35
+        ],
+        "id": 42244,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The First Nudie Musical",
+        "overview": "The heir to a bankrupt studio decides to make a daring musical to avoid demolition, agreeing to finish it in two weeks or lose ownership.",
+        "popularity": 1.5779,
+        "poster_path": "/27g9TaYrFFZSylbkTPYg28FJeb4.jpg",
+        "release_date": "1976-01-01",
+        "softcore": false,
+        "title": "The First Nudie Musical",
+        "video": false,
+        "vote_average": 4.96,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:59.840399+00:00",
+  "source": "TMDb"
+}

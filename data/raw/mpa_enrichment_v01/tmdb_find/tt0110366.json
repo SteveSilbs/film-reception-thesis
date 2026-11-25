@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110366?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/GGtBQDAl7CtZtTFTCUUoYHVHyJ.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          10751
+        ],
+        "id": 10897,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Little Rascals",
+        "overview": "When nine-year-old Alfalfa falls for Darla, his \"He-Man-Woman-Hating\" friends attempt to sabotage their relationship.",
+        "popularity": 9.347,
+        "poster_path": "/qI7PKX2JSw4yD2iQm3pyHvKir28.jpg",
+        "release_date": "1994-08-05",
+        "softcore": false,
+        "title": "The Little Rascals",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 1366
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:47.164739+00:00",
+  "source": "TMDb"
+}

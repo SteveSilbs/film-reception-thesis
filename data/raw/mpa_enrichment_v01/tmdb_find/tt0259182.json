@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0259182?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vUk2NGzv146gru1W5SUk3VXo41R.jpg",
+        "genre_ids": [
+          99,
+          27
+        ],
+        "id": 70779,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The American Nightmare",
+        "overview": "An examination into the nature of 1960's-70's horror films, the involved artists, and how they reflected contemporary society.",
+        "popularity": 1.1392,
+        "poster_path": "/qE21nRtXgUKbDY94tEkCqimn0rg.jpg",
+        "release_date": "2000-09-11",
+        "softcore": false,
+        "title": "The American Nightmare",
+        "video": false,
+        "vote_average": 6.829,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:58.360046+00:00",
+  "source": "TMDb"
+}

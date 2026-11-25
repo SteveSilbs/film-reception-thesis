@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4977530?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hKIjpVMDou26uEBW93gDdMzPPMw.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 429662,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Viceroy's House",
+        "overview": "In 1947, Lord Mountbatten assumes the post of last Viceroy, charged with handing India back to its people, living upstairs at the house which was the home of British rulers, whilst 500 Hindu, Muslim and Sikh servants lived downstairs.",
+        "popularity": 4.0836,
+        "poster_path": "/qBLpcLCewPUJYp6Veemsp1MEEzF.jpg",
+        "release_date": "2017-03-03",
+        "softcore": false,
+        "title": "Viceroy's House",
+        "video": false,
+        "vote_average": 6.652,
+        "vote_count": 297
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:03.214820+00:00",
+  "source": "TMDb"
+}

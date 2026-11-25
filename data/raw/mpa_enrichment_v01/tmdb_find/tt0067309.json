@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067309?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bxh7ybql4p24u9WsX1GI9v9PDLg.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 466,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Klute",
+        "overview": "A high-priced call girl is forced to depend on a reluctant private eye when she is stalked by a psychopath.",
+        "popularity": 4.2964,
+        "poster_path": "/tVyINAsNGSgD1OIstqwCcs7wyGH.jpg",
+        "release_date": "1971-06-23",
+        "softcore": false,
+        "title": "Klute",
+        "video": false,
+        "vote_average": 6.777,
+        "vote_count": 534
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:41.944873+00:00",
+  "source": "TMDb"
+}

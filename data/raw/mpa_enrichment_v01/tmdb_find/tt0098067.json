@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098067?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zdWdI9k8UroWuMjALiftO6WTXu1.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 1552,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Parenthood",
+        "overview": "The story of the Buckman family and friends, attempting to bring up their children. They suffer/enjoy all the events that occur: estranged relatives, the 'black sheep' of the family, the eccentrics, the skeletons in the closet, and the rebellious teenagers.",
+        "popularity": 3.7316,
+        "poster_path": "/29Y6yg0gSurkFYTh54yxDzLBmrT.jpg",
+        "release_date": "1989-07-31",
+        "softcore": false,
+        "title": "Parenthood",
+        "video": false,
+        "vote_average": 6.655,
+        "vote_count": 747
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:24.366548+00:00",
+  "source": "TMDb"
+}

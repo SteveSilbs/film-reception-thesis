@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4229826?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yvfDPL842Ygq128UCcRiiGEK5Xx.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 743931,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Say Your Prayers",
+        "overview": "Two orphaned brothers turned radical Christian hitmen venture to rural Ilkley under the instruction of Father Enoch. Their mission: assassinate the famed atheist writer Professor John Huxley.",
+        "popularity": 1.4135,
+        "poster_path": "/mMdVuOKOEuhEwr9SdJ2BKMZHitU.jpg",
+        "release_date": "2021-04-02",
+        "softcore": false,
+        "title": "Say Your Prayers",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:28.589539+00:00",
+  "source": "TMDb"
+}

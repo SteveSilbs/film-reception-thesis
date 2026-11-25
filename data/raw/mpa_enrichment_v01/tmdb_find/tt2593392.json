@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2593392?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 250643,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alive Inside",
+        "overview": "Five million Americans suffer from Alzheimer's disease and dementia—many of them alone in nursing homes. A man with a simple idea discovers that songs embedded deep in memory can ease pain and awaken these fading minds. Joy and life are resuscitated, and our cultural fears over aging are confronted.",
+        "popularity": 1.4226,
+        "poster_path": "/xuKGqgNAer0XfCSVotrBaP5bCTT.jpg",
+        "release_date": "2014-01-18",
+        "softcore": false,
+        "title": "Alive Inside",
+        "video": false,
+        "vote_average": 7.566,
+        "vote_count": 83
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:27.213497+00:00",
+  "source": "TMDb"
+}

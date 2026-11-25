@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109279?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o9AEP2Z8Ez1DlbYIrxJl2URj4L8.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          18
+        ],
+        "id": 14522,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Black Beauty",
+        "overview": "The fates of horses, and the people who own and command them, are revealed as Black Beauty narrates the circle of his life.",
+        "popularity": 4.5647,
+        "poster_path": "/5uH60FBDPQoyAnc4uvU0fIB8JXv.jpg",
+        "release_date": "1994-07-29",
+        "softcore": false,
+        "title": "Black Beauty",
+        "video": false,
+        "vote_average": 6.724,
+        "vote_count": 355
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:53.355245+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112495?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dcGsNJtwBXnXmSqze0289IjScTR.jpg",
+        "genre_ids": [
+          36,
+          53,
+          18
+        ],
+        "id": 1873,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beyond Rangoon",
+        "overview": "Dr. Laura Bowman is a young widow who's unwittingly drawn into political turmoil while vacationing in Burma in the late 1980s. Bowman initially left San Francisco with her sister in an attempt to escape painful memories of her husband and son's violent deaths. But her fight to escape to Thailand could prove just as harrowing.",
+        "popularity": 2.2724,
+        "poster_path": "/xTiy5kSP3Hetig7xB4E8INq5ron.jpg",
+        "release_date": "1995-08-25",
+        "softcore": false,
+        "title": "Beyond Rangoon",
+        "video": false,
+        "vote_average": 6.511,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:06.476933+00:00",
+  "source": "TMDb"
+}

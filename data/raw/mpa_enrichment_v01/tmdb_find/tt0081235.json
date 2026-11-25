@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081235?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vZkiS9CSjWFVMv4u9Bwt6VP4nhJ.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 163627,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nijinsky",
+        "overview": "A ballet dancer struggles with his homosexuality and the increasing allure of a young ballerina who seeks to draw him away from his domineering lover.",
+        "popularity": 1.0241,
+        "poster_path": "/xiDb7PCcCtKhfUrDbVgVfcZOURE.jpg",
+        "release_date": "1980-03-20",
+        "softcore": false,
+        "title": "Nijinsky",
+        "video": false,
+        "vote_average": 4.925,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:10.925340+00:00",
+  "source": "TMDb"
+}

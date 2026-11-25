@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116707?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ieZHOhXPnkHSaN3UNrmqZ6zjNR1.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 11962,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Joe's Apartment",
+        "overview": "A nice guy has just moved to New York and discovers that he must share his run-down apartment with a couple thousand singing, dancing cockroaches.",
+        "popularity": 2.7618,
+        "poster_path": "/a06jrMRurcq7sYdhFK2LNs8bRt8.jpg",
+        "release_date": "1996-07-26",
+        "softcore": false,
+        "title": "Joe's Apartment",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 389
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:37.729583+00:00",
+  "source": "TMDb"
+}

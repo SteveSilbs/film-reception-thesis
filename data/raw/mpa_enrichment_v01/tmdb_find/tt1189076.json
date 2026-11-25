@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1189076?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jMioXFCbMiuE20nx6HQaqhJnFfQ.jpg",
+        "genre_ids": [
+          14,
+          35,
+          18,
+          9648,
+          10749
+        ],
+        "id": 22136,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Ricky",
+        "overview": "When Katie meets Paco, they fall in love. From this an extraordinary child is born: Ricky, who quickly develops into something wonderful and not so normal.",
+        "popularity": 2.3085,
+        "poster_path": "/p7vFsyUDvoGbhmuXZs97vv5TVdO.jpg",
+        "release_date": "2009-02-11",
+        "softcore": false,
+        "title": "Ricky",
+        "video": false,
+        "vote_average": 5.736,
+        "vote_count": 144
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:18.303221+00:00",
+  "source": "TMDb"
+}

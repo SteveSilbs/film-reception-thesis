@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11348542?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uwKZJpsSKvM76TSazEZfUAr6ukY.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 804755,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Agnes",
+        "overview": "Rumors of demonic possession at a religious convent prompts a church investigation into the strange goings-on among its nuns. A disaffected priest and his neophyte are confronted with temptation, bloodshed and a crisis of faith.",
+        "popularity": 2.1121,
+        "poster_path": "/jDskIhzLfZc8SB4ybkcWOgmI98M.jpg",
+        "release_date": "2021-12-10",
+        "softcore": false,
+        "title": "Agnes",
+        "video": false,
+        "vote_average": 4.064,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:46.860144+00:00",
+  "source": "TMDb"
+}

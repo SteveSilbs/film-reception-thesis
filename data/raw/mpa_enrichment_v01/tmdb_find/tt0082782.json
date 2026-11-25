@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082782?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dpzt9sJQ6ZPN3ksYmGGh4RyDNiQ.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 39874,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Bloody Valentine",
+        "overview": "Twenty years after a Valentine's Day tragedy claimed the lives of five miners, Harry Warden returns for a vengeful massacre among teen sweethearts gearing up for another party.",
+        "popularity": 3.7087,
+        "poster_path": "/kl3mewFceFtYIavvGts2atzB0e0.jpg",
+        "release_date": "1981-02-11",
+        "softcore": false,
+        "title": "My Bloody Valentine",
+        "video": false,
+        "vote_average": 6.441,
+        "vote_count": 572
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:28.649326+00:00",
+  "source": "TMDb"
+}

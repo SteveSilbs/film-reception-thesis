@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0499375?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kvPC6aN10MJVZh5L4BSzhB3iYh5.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 15772,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "गुरु",
+        "overview": "A villager, Gurukant Desai, arrives in Bombay in 1958, and rises from its streets to become the biggest tycoon in India.",
+        "popularity": 1.6839,
+        "poster_path": "/xX2BJ5sn3ElTZqhnOEod8ZXsCQg.jpg",
+        "release_date": "2007-01-12",
+        "softcore": false,
+        "title": "Guru",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 143
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:18.779711+00:00",
+  "source": "TMDb"
+}

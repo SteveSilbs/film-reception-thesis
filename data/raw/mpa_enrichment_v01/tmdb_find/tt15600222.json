@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15600222?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gmnX4h9BQrBZOVjzfr2c3eBRmx3.jpg",
+        "genre_ids": [
+          28,
+          53,
+          35
+        ],
+        "id": 882826,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "An Action Hero",
+        "overview": "At the age of just 30, Maanav at the peak of his acting career gets caught up in a murder accusation, which turns his own life into an eccentric action thriller as he flees the country, with a vengeful politician hot on his heels.",
+        "popularity": 2.0158,
+        "poster_path": "/tI91k15dJpQbOMofKeKlYx3qDik.jpg",
+        "release_date": "2022-12-02",
+        "softcore": false,
+        "title": "An Action Hero",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 83
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:45.021495+00:00",
+  "source": "TMDb"
+}

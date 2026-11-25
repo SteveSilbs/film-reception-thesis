@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115685?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yNOtXSNep1BLnfZ0yhLejm1TULi.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 11000,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Birdcage",
+        "overview": "A gay cabaret owner and his drag queen partner agree to put up a false heterosexual front so that their son can introduce them to his fiancée's conservative parents.",
+        "popularity": 7.9827,
+        "poster_path": "/4IpC35BoA5aRO0Q1DpFGJ8iKKYq.jpg",
+        "release_date": "1996-03-03",
+        "softcore": false,
+        "title": "The Birdcage",
+        "video": false,
+        "vote_average": 7.053,
+        "vote_count": 1420
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:26.242448+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098193?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vTGbFAFh3cGAFeLaXS8M3l3sl9z.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 19142,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Return of Swamp Thing",
+        "overview": "The Swamp Thing returns to battle the evil Dr. Arcane, who has a new science lab full of creatures transformed by genetic mutation, and chooses Heather Locklear as his new object of affection.",
+        "popularity": 2.2002,
+        "poster_path": "/5sm1Yi1hgj805b9o2a1uC6BXhqw.jpg",
+        "release_date": "1989-05-11",
+        "softcore": false,
+        "title": "The Return of Swamp Thing",
+        "video": false,
+        "vote_average": 5.47,
+        "vote_count": 265
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:29.555851+00:00",
+  "source": "TMDb"
+}

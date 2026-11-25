@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13648224?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ruxjzQ8Zl0QDbWXvSzViXTZIX.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 776501,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "We're All Going to the World's Fair",
+        "overview": "Reality and fantasy begin to blur when a teenager, alone in her attic bedroom, immerses herself in a role-playing horror game online.",
+        "popularity": 3.0372,
+        "poster_path": "/fXn4Nz1WCTEmzAFvwgEZoPHvptR.jpg",
+        "release_date": "2022-04-15",
+        "softcore": false,
+        "title": "We're All Going to the World's Fair",
+        "video": false,
+        "vote_average": 5.512,
+        "vote_count": 172
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:28.634975+00:00",
+  "source": "TMDb"
+}

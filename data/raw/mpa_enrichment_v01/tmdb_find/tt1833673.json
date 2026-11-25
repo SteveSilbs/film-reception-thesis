@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1833673?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m715Fj5VVCXfwzqbCZFhmJBH8S9.jpg",
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 44977,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "धूम ३",
+        "overview": "To avenge his father's death, a circus entertainer trained in magic and acrobatics robs banks to take down a corrupt bank owner. Two cops from Mumbai are assigned to the case.",
+        "popularity": 2.2427,
+        "poster_path": "/rUVTM5EQUQ2I0fcfE46AkvBYWae.jpg",
+        "release_date": "2013-12-19",
+        "softcore": false,
+        "title": "Dhoom 3",
+        "video": false,
+        "vote_average": 5.967,
+        "vote_count": 330
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:29.629668+00:00",
+  "source": "TMDb"
+}

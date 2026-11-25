@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1578261?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sJnNatWiyuKCwvYozz6nanXHvYb.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 50099,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "ब्रेक के बाद",
+        "overview": "Aaliya is not ready for commitment even after a decade-long friendship with Abhay. She remains indifferent when he follows her to Australia, but is finally shaken when he announces his marriage.",
+        "popularity": 1.0478,
+        "poster_path": "/iTSyb8FrwaJlJVnxz2q15Un1StI.jpg",
+        "release_date": "2010-11-25",
+        "softcore": false,
+        "title": "Break Ke Baad",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:57.881314+00:00",
+  "source": "TMDb"
+}

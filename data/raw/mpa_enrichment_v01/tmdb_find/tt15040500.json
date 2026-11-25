@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15040500?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vs8NwYpHrRtw7miGysm0MuoSFXU.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          18
+        ],
+        "id": 853867,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jane",
+        "overview": "When Olivia gets deferred from her dream college, she begins to spiral. In an attempt to regain control, she embarks on a social media-fueled rampage against those that stand in the way of her success. But as things escalate, she is forced to confront her darkest impulses in order to get ahead.",
+        "popularity": 2.1003,
+        "poster_path": "/4IRtmYsaEP9W7QlpCh3ASUomsrj.jpg",
+        "release_date": "2022-08-26",
+        "softcore": false,
+        "title": "Jane",
+        "video": false,
+        "vote_average": 5.333,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:40.354075+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106339?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qpQDSAOZMjT0RnPnF5I7tfktmO0.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 12635,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Backbeat",
+        "overview": "Chronicles the early days of The Beatles in Hamburg, Germany. The film focuses primarily on the relationship between Stuart Sutcliffe, John Lennon, and Sutcliffe's girlfriend Astrid Kirchherr.",
+        "popularity": 2.816,
+        "poster_path": "/1BuFx7P8veAUUZDXqdMNhtdCUSM.jpg",
+        "release_date": "1994-04-01",
+        "softcore": false,
+        "title": "Backbeat",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:40.746358+00:00",
+  "source": "TMDb"
+}

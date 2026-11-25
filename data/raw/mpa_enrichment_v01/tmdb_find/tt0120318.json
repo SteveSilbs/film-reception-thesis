@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120318?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kwqj7mRe6svkavr0ID9kjF6X8Rs.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 25796,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "That Old Feeling",
+        "overview": "A bride's divorced parents find their old feelings for each other during the wedding reception and over the course of the next few days upsetting the newlywed's honeymoon.",
+        "popularity": 1.757,
+        "poster_path": "/seeCorvsPL07f3Ga4RKqzzg8BBk.jpg",
+        "release_date": "1997-04-04",
+        "softcore": false,
+        "title": "That Old Feeling",
+        "video": false,
+        "vote_average": 6.217,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:53.848056+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1954315?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d6ZaqMPzteFbvUvIZce9cTYUcn.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 186929,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "Borgman",
+        "overview": "An enigmatic vagrant cons himself into the home life of an arrogant upper-class family, turning their lives into a psychological nightmare in the process.",
+        "popularity": 3.9709,
+        "poster_path": "/kasPhXDk4BI4FUS3ku5Y4GrgBJY.jpg",
+        "release_date": "2013-08-29",
+        "softcore": false,
+        "title": "Borgman",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 366
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:22.775182+00:00",
+  "source": "TMDb"
+}

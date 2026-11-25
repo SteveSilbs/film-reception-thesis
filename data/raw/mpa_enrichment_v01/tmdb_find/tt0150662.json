@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0150662?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7TjeFeYpwMqI9Q2o69IcZrQoUK.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 11634,
+        "media_type": "movie",
+        "original_language": "sv",
+        "original_title": "Fucking Åmål",
+        "overview": "Two teenage girls in small-town Sweden. Elin is beautiful, popular, and bored with life. Agnes is friendless, sad, and secretly in love with Elin.",
+        "popularity": 2.9762,
+        "poster_path": "/ek5fMfwGVTyQ0N0VXBT1VWqan3U.jpg",
+        "release_date": "1998-10-23",
+        "softcore": false,
+        "title": "Show Me Love",
+        "video": false,
+        "vote_average": 7.079,
+        "vote_count": 613
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:49.315404+00:00",
+  "source": "TMDb"
+}

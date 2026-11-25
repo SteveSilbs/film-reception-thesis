@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101821?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/peCePXWzXT6O1YfIZWBZDfkAnTw.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          27
+        ],
+        "id": 32685,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ernest Scared Stupid",
+        "overview": "Well-intentioned, eternally bumbling Ernest P. Worrell accidentally releases an evil demon from its sacred tomb. As the demon flexes its power and goes on a ruinous rampage, good-guy Ernest tries to step in to save the town from mass destruction. Trouble is, a 200-year-old curse has scared Ernest stupid, and that means hilarity all around! So, kick back and let the laugh-ridden adventures begin.",
+        "popularity": 2.8386,
+        "poster_path": "/qnMtX8eKFFrJVEPZijFZqzDbckK.jpg",
+        "release_date": "1991-10-11",
+        "softcore": false,
+        "title": "Ernest Scared Stupid",
+        "video": false,
+        "vote_average": 5.35,
+        "vote_count": 217
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:58.953284+00:00",
+  "source": "TMDb"
+}

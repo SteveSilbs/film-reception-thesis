@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2098628?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kNH06UA5D3VvVfiS2qyZKNo0GN9.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 127856,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Augustine",
+        "overview": "Set in Belle Époque France, the story follows nineteen-year-old \"hysteria\" patient Augustine, the star of Professor Charcot's experiments in hypnosis, as she transitions from object of study to object of desire.",
+        "popularity": 2.8922,
+        "poster_path": "/7RWCu5ZmfyuUeWaDDIvv70djcbE.jpg",
+        "release_date": "2012-11-07",
+        "softcore": false,
+        "title": "Augustine",
+        "video": false,
+        "vote_average": 5.115,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:49.611674+00:00",
+  "source": "TMDb"
+}

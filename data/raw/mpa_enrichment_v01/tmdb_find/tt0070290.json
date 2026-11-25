@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070290?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kyDesXA3VEx74ua1ZGAoYmzvjCc.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 14886,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Detail",
+        "overview": "Two Navy men are ordered to bring a young offender to prison, but decide to show him one last good time along the way.",
+        "popularity": 2.8755,
+        "poster_path": "/zQoNkO99qfaBjh5aoA0pKau1prp.jpg",
+        "release_date": "1973-12-11",
+        "softcore": false,
+        "title": "The Last Detail",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 432
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:39.552489+00:00",
+  "source": "TMDb"
+}

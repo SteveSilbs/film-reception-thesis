@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5067958?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8jR4qVNnlhmmicHQP45M0NYfHit.jpg",
+        "genre_ids": [
+          18,
+          35,
+          53
+        ],
+        "id": 438459,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Easy Living",
+        "overview": "Sherry Graham, a self-destructive makeup saleswoman, hopes a new man and business venture will provide her a fresh start. After her plans are foiled, she takes control of her life in a dramatic turn of events.",
+        "popularity": 1.4376,
+        "poster_path": "/uqfvqrNXfDAbuAjZBbQ9MFhtLOl.jpg",
+        "release_date": "2017-09-15",
+        "softcore": false,
+        "title": "Easy Living",
+        "video": false,
+        "vote_average": 4.762,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:17.345779+00:00",
+  "source": "TMDb"
+}

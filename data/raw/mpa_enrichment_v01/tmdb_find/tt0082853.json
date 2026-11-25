@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082853?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1MoaiB4PRfCSkSinXsC25koeTo7.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 42146,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Only When I Laugh",
+        "overview": "A boozy Broadway actress comes out of a 12-week cure to face the problems of her best friends as well as her needy daughter. She tries to balance the terrors of returning to work with the demands of all around her with humor and insight, while staying off the booze.",
+        "popularity": 1.5061,
+        "poster_path": "/wmoUyAX4YaMafcsArz5XiOh5N4E.jpg",
+        "release_date": "1981-09-25",
+        "softcore": false,
+        "title": "Only When I Laugh",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:34.894121+00:00",
+  "source": "TMDb"
+}

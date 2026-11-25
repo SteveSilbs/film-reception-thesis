@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3569326?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tqlYye8oN76eOnzfCqTv9HEzhnE.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 293880,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hollidaysburg",
+        "overview": "Home for Thanksgiving break after their first semester at college, five friends discover just how much things change (and don't) after high school.",
+        "popularity": 1.1866,
+        "poster_path": "/uTnofanIkLbRQMDbfVbs17bguOh.jpg",
+        "release_date": "2014-09-19",
+        "softcore": false,
+        "title": "Hollidaysburg",
+        "video": false,
+        "vote_average": 5.55,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:34.816301+00:00",
+  "source": "TMDb"
+}

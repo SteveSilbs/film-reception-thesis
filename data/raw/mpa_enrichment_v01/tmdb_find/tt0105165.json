@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105165?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l7Qi8DAsPfiqejik3C71d8qLyl4.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 2613,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Prelude to a Kiss",
+        "overview": "A couple fall in love despite the girl's pessimistic outlook. As they struggle to come to terms with their relationship, something supernatural happens that tests it.",
+        "popularity": 2.0085,
+        "poster_path": "/2jircyuuGwx7OtFcSMVVXW0fNvv.jpg",
+        "release_date": "1992-07-10",
+        "softcore": false,
+        "title": "Prelude to a Kiss",
+        "video": false,
+        "vote_average": 5.622,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:06.922479+00:00",
+  "source": "TMDb"
+}

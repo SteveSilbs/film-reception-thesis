@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101301?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nJ0O5fqDzLPz1rPo0s5e0BDfBBY.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          35
+        ],
+        "id": 13644,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All I Want For Christmas",
+        "overview": "Siblings Ethan and Hallie O'Fallon plot to get their divorced parents back together in time for Christmas.",
+        "popularity": 1.9961,
+        "poster_path": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
+        "release_date": "1991-11-08",
+        "softcore": false,
+        "title": "All I Want For Christmas",
+        "video": false,
+        "vote_average": 5.622,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:34.811967+00:00",
+  "source": "TMDb"
+}

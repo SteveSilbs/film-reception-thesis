@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ad8aDCb0hi24PN7r8H1QsHI0pgZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 19931,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Joy Luck Club",
+        "overview": "Through a series of flashbacks, four Chinese women born in America and their respective mothers born in feudal China explore their pasts.",
+        "popularity": 2.4709,
+        "poster_path": "/s1Sk0hhVARNs7i9wqRHqbCriu8n.jpg",
+        "release_date": "1993-09-08",
+        "softcore": false,
+        "title": "The Joy Luck Club",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 170
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:31.845369+00:00",
+  "source": "TMDb"
+}

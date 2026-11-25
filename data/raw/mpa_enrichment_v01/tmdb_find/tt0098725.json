@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098725?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/16idNRmOLHtNymKpsn0TnxltbQr.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 65015,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sweetie",
+        "overview": "The buttoned-down, superstitious Kay is attempting to lead a normal existence with her new boyfriend Louis. That’s until Sweetie, her rampaging, devil-may-care sister, returns home after an absence, exposing the rotten roots of their family and placing a strain on Kay and Louis’ relationship.",
+        "popularity": 3.2534,
+        "poster_path": "/25lpQtxNWXzOimnXmbwF0Y0GYej.jpg",
+        "release_date": "1989-09-28",
+        "softcore": false,
+        "title": "Sweetie",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:02.140831+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1618448?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9MTbSRF0NYPxNSXdnrAbzZpvA2p.jpg",
+        "genre_ids": [
+          12,
+          99
+        ],
+        "id": 300792,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Racing Extinction",
+        "overview": "An unlikely team of activists and innovators hatches a bold mission to save endangered species.",
+        "popularity": 1.9291,
+        "poster_path": "/gydw7e4QCWrp5qExSJSvzyPJ42E.jpg",
+        "release_date": "2015-01-24",
+        "softcore": false,
+        "title": "Racing Extinction",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 202
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:24.435903+00:00",
+  "source": "TMDb"
+}

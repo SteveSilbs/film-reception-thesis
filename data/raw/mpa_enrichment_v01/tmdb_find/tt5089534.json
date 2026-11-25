@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5089534?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mXVo3AhAHFdI1ITbzgk4dOMEQia.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 440424,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Freak Show",
+        "overview": "The story of teenager Billy Bloom who, despite attending an ultra conservative high school, makes the decision to run for homecoming queen.",
+        "popularity": 3.0762,
+        "poster_path": "/dGkKEnSe2uJit6IINShE9JHyGSt.jpg",
+        "release_date": "2018-01-12",
+        "softcore": false,
+        "title": "Freak Show",
+        "video": false,
+        "vote_average": 6.735,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:24.513531+00:00",
+  "source": "TMDb"
+}

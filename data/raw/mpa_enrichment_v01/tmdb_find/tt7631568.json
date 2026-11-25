@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7631568?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wCEGBFfF6rbsWMx0CsUU0wrVsLA.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 637620,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Devil to Pay",
+        "overview": "After the disappearance of her husband, a struggling farmer in an isolated Appalachian community fights to save her son when the cold-hearted matriarch of the oldest family on the mountain demands payment of a debt that could destroy a decades-old truce.",
+        "popularity": 2.0694,
+        "poster_path": "/3VaJuPGaqxJ0Un8pbw5jL7uvWfS.jpg",
+        "release_date": "2020-10-02",
+        "softcore": false,
+        "title": "The Devil to Pay",
+        "video": false,
+        "vote_average": 6.34,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:04.533062+00:00",
+  "source": "TMDb"
+}

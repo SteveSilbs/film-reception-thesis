@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1530509?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3avI4nJ3WNweQFHa2UwRMOO8cbL.jpg",
+        "genre_ids": [
+          18,
+          27,
+          80
+        ],
+        "id": 74997,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Human Centipede 2 (Full Sequence)",
+        "overview": "Inspired by the fictional Dr. Heiter, disturbed loner Martin dreams of creating a 12-person centipede and sets out to realize his sick fantasy.",
+        "popularity": 16.829,
+        "poster_path": "/9YEUMnMhIjD5ek4zIqOhLSnTnJS.jpg",
+        "release_date": "2011-10-06",
+        "softcore": false,
+        "title": "The Human Centipede 2 (Full Sequence)",
+        "video": false,
+        "vote_average": 4.756,
+        "vote_count": 1493
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:06.789651+00:00",
+  "source": "TMDb"
+}

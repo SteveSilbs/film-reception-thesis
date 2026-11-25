@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4915672?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2CjY7TiNDKhuI0rk8K0Vq0UvIHZ.jpg",
+        "genre_ids": [
+          28,
+          12,
+          27
+        ],
+        "id": 409582,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "7 Guardians of the Tomb",
+        "overview": "An innocent discovery of a well-preserved mummified Emperor from 200 BC China unearths a 2000 year old nightmare - a secret that should have remained buried.",
+        "popularity": 5.6399,
+        "poster_path": "/lBW7Aq7RzsFbrnmn9RCkpd6GbXf.jpg",
+        "release_date": "2018-01-19",
+        "softcore": false,
+        "title": "7 Guardians of the Tomb",
+        "video": false,
+        "vote_average": 5.326,
+        "vote_count": 268
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:45.910066+00:00",
+  "source": "TMDb"
+}

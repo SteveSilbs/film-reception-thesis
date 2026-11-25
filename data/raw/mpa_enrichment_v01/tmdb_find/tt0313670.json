@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0313670?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xpdXXd5i1IN7d4eOhqAreApobxT.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 1376,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sweet Sixteen",
+        "overview": "Determined to have a normal family life once his mother gets out of prison, a Scottish teenager from a tough background sets out to raise the money for a home.",
+        "popularity": 1.8057,
+        "poster_path": "/p5h50WEZQ4pRFffnSULqL4cEuLp.jpg",
+        "release_date": "2002-09-07",
+        "softcore": false,
+        "title": "Sweet Sixteen",
+        "video": false,
+        "vote_average": 7.015,
+        "vote_count": 261
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:47.206591+00:00",
+  "source": "TMDb"
+}

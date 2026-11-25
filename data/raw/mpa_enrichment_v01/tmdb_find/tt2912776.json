@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2912776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qSTYaM3icLJD1Jfd4VlRroY6wQD.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 365052,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Looking Glass",
+        "overview": "Troubled 13-year-old Julie loses her mother and must go to Indiana to live with her grandmother Karen. A former star of stage and screen, Karen has the early stages of Alzheimer's and wants to pass on all she knows to her granddaughter before it's too late. Will their troubled relationship allow this to happen?",
+        "popularity": 1.0986,
+        "poster_path": "/2DddsZbo5oBnKveKiA0JmHZMMFv.jpg",
+        "release_date": "2015-10-23",
+        "softcore": false,
+        "title": "The Looking Glass",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:30.288988+00:00",
+  "source": "TMDb"
+}

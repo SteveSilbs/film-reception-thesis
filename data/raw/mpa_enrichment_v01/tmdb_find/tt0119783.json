@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119783?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mBMlGgX74cd6g6OE2mM7CqrHyxE.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 46027,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night Falls on Manhattan",
+        "overview": "A newly elected District attorney finds himself in the middle of a police corruption investigation that may involve his father and his partner.",
+        "popularity": 2.72,
+        "poster_path": "/sjvySDgeAOqrMmm965gdkqR5AML.jpg",
+        "release_date": "1997-03-21",
+        "softcore": false,
+        "title": "Night Falls on Manhattan",
+        "video": false,
+        "vote_average": 6.351,
+        "vote_count": 148
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:14.430491+00:00",
+  "source": "TMDb"
+}

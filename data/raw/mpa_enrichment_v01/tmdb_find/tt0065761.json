@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065761?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5yunPf3vpOMYon7HBJtrwZNs1YG.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 27431,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Il gatto a nove code",
+        "overview": "A newsman works with a blind puzzle-solver to uncover a deadly conspiracy linked to a genetic research facility.",
+        "popularity": 2.1455,
+        "poster_path": "/vVfylUKX9Lz3Idpu0J3ds7vGXoF.jpg",
+        "release_date": "1971-02-12",
+        "softcore": false,
+        "title": "The Cat o' Nine Tails",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:45.946015+00:00",
+  "source": "TMDb"
+}

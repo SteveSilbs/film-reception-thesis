@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12186098?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2uJ2r36wg4HB4l0eFmMmX1Thzrw.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 915982,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hypochondriac",
+        "overview": "A young potter’s life devolves into chaos as he loses function of his body while being haunted by the physical manifestation of his childhood trauma.",
+        "popularity": 2.3947,
+        "poster_path": "/zfQGUJ0p0CdYKBYT5HzuaMxEAtJ.jpg",
+        "release_date": "2022-03-14",
+        "softcore": false,
+        "title": "Hypochondriac",
+        "video": false,
+        "vote_average": 4.926,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:45.258865+00:00",
+  "source": "TMDb"
+}

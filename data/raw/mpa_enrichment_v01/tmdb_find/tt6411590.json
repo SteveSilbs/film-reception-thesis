@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6411590?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/18gOtyF5oKm6VOZYGEPINliFOm7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 502220,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "1985",
+        "overview": "Having been gone for three years, closeted advertising executive Adrian returns to his Texas hometown and struggles to reveal his dire circumstances to his conservative family.",
+        "popularity": 2.1694,
+        "poster_path": "/mV7QRq3nI238vxlbyXRYFQKfbyL.jpg",
+        "release_date": "2018-10-26",
+        "softcore": false,
+        "title": "1985",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 76
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:01.642905+00:00",
+  "source": "TMDb"
+}

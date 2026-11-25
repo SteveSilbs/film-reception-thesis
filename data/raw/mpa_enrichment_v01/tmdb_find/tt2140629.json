@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2140629?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xZJWIX09rE0YHohBekt8WwENdow.jpg",
+        "genre_ids": [
+          35,
+          53
+        ],
+        "id": 490004,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Arizona",
+        "overview": "Set in the midst of the 2009 housing crisis, the life of Cassie Fowler, a single mother and struggling realtor, goes off the rails when she witnesses a murder.",
+        "popularity": 2.6601,
+        "poster_path": "/AcqXQms8AzkrTL22FbT9VKcjt7.jpg",
+        "release_date": "2018-08-24",
+        "softcore": false,
+        "title": "Arizona",
+        "video": false,
+        "vote_average": 5.448,
+        "vote_count": 229
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:23.813709+00:00",
+  "source": "TMDb"
+}

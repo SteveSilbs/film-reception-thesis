@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8076344?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ujNMvDCrKVlVkDMzfaoBCaZJVuE.jpg",
+        "genre_ids": [
+          16,
+          12,
+          35,
+          14
+        ],
+        "id": 508422,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "ペンギン・ハイウェイ",
+        "overview": "A fourth-grader investigates the mysterious reason behind the sudden appearance of penguins in his village, which is somehow related to a power from a young woman working at a dental clinic.",
+        "popularity": 3.6341,
+        "poster_path": "/wMJJk4kkXfqwP5W7wYHWvDXhTlw.jpg",
+        "release_date": "2018-08-17",
+        "softcore": false,
+        "title": "Penguin Highway",
+        "video": false,
+        "vote_average": 7.178,
+        "vote_count": 269
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:40.660780+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104545?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nmXzGIkLqChoPEAWauG9LdiNw37.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 4507,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Jamón, jamón",
+        "overview": "José Luis has a cushy corporate job at the lingerie factory his mom owns. After he falls in love and proposes to Silvia, a beautiful laborer on the underwear assembly line, his mom enlists Raul, a potential underwear model and would-be bullfighter, to seduce Silvia.",
+        "popularity": 6.3313,
+        "poster_path": "/bxYSRl1vXGwaAD98aXSwZQ5hmAe.jpg",
+        "release_date": "1992-09-03",
+        "softcore": false,
+        "title": "Jamon Jamon",
+        "video": false,
+        "vote_average": 6.223,
+        "vote_count": 412
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:51.314862+00:00",
+  "source": "TMDb"
+}

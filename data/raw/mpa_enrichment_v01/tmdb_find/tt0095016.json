@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 562,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Die Hard",
+        "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
+        "popularity": 19.6347,
+        "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+        "release_date": "1988-07-15",
+        "softcore": false,
+        "title": "Die Hard",
+        "video": false,
+        "vote_average": 7.817,
+        "vote_count": 12628
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:40.841382+00:00",
+  "source": "TMDb"
+}

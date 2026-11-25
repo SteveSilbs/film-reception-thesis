@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2326554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
+        "genre_ids": [
+          27,
+          10749
+        ],
+        "id": 252171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Girl Walks Home Alone at Night",
+        "overview": "In the Iranian ghost-town Bad City, a place that reeks of death and loneliness, the townspeople are unaware they are being stalked by a lonesome vampire.",
+        "popularity": 4.4271,
+        "poster_path": "/cd2rCE1nun7CESjBI8PGNEof1tb.jpg",
+        "release_date": "2014-11-21",
+        "softcore": false,
+        "title": "A Girl Walks Home Alone at Night",
+        "video": false,
+        "vote_average": 6.812,
+        "vote_count": 978
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:57.100587+00:00",
+  "source": "TMDb"
+}

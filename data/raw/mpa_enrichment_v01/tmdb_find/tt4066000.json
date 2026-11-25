@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4066000?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zQz3vLUOq5NKd36e9CuCoJhwFS4.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 390326,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bad Blood: The Movie",
+        "overview": "A classic werewolf flick with an amphibious twist; it's a race against time to find the antidote when a girl is attacked and infected by an amphibious monster.",
+        "popularity": 1.3946,
+        "poster_path": "/dFHCiDEfApXG58Fd8X8lgMUQ0Cm.jpg",
+        "release_date": "2017-10-13",
+        "softcore": false,
+        "title": "Bad Blood: The Movie",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:37.901535+00:00",
+  "source": "TMDb"
+}

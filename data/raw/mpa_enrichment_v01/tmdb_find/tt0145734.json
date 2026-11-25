@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0145734?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/31hKau6i2AqCUHubvl82f111jgo.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 825,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Playing by Heart",
+        "overview": "In a vibrant tapestry of love and longing, nine interconnected souls navigate romance and heartbreak in L.A., where passions collide and truths unfold, revealing that the heart's desires often lead us where we least expect.",
+        "popularity": 3.5996,
+        "poster_path": "/3neHR1oPnC0OpcYhLn0TEdSHoEp.jpg",
+        "release_date": "1998-12-30",
+        "softcore": false,
+        "title": "Playing by Heart",
+        "video": false,
+        "vote_average": 6.646,
+        "vote_count": 257
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:28.937682+00:00",
+  "source": "TMDb"
+}

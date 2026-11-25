@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086999?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iy7vybBK8pRUKaip9sIfUbxl3Fd.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 17464,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breakin' 2: Electric Boogaloo",
+        "overview": "The dance crew from \"Breakin'\" bands together to save a community center from a greedy developer bent on building a shopping center in its place.",
+        "popularity": 2.2356,
+        "poster_path": "/3RV0NNZ8p3XcdVnrr8bLILuH1x9.jpg",
+        "release_date": "1984-12-21",
+        "softcore": false,
+        "title": "Breakin' 2: Electric Boogaloo",
+        "video": false,
+        "vote_average": 5.412,
+        "vote_count": 102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:08.306792+00:00",
+  "source": "TMDb"
+}

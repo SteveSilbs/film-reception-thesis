@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118859?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/slTy1EziUzZJAhTIFzgvE8XkzDu.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 18420,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "City of Industry",
+        "overview": "A retired thief swears revenge on the lunatic who murdered his brother and partner, while going on the run with the loot they stole.",
+        "popularity": 2.9956,
+        "poster_path": "/8sLhOGSCTVeaihjXIy0OjL520F2.jpg",
+        "release_date": "1997-03-14",
+        "softcore": false,
+        "title": "City of Industry",
+        "video": false,
+        "vote_average": 5.516,
+        "vote_count": 94
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:45.218618+00:00",
+  "source": "TMDb"
+}

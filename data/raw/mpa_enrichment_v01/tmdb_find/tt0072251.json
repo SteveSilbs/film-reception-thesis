@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072251?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wDLUp63wIE6NeWHAcJkCijhI3M8.jpg",
+        "genre_ids": [
+          80,
+          53,
+          28,
+          35
+        ],
+        "id": 8333,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Taking of Pelham One Two Three",
+        "overview": "In New York, armed men hijack a subway car and demand a ransom for the passengers while the authorities question about the method of their escape.",
+        "popularity": 3.374,
+        "poster_path": "/vNhywp9w1DVG6BytxKp4kjtaaGC.jpg",
+        "release_date": "1974-10-02",
+        "softcore": false,
+        "title": "The Taking of Pelham One Two Three",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 652
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:47.238553+00:00",
+  "source": "TMDb"
+}

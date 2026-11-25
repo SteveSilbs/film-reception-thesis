@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089276?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qYQmznfMC433HrX5m58MJB0QOlK.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 29263,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "La historia oficial",
+        "overview": "Buenos Aires, Argentina, 1983. In the last and turbulent days of the military dictatorship, Alicia, a high school history teacher, begins to ask uncomfortable questions about the dark origins of Gaby, her adopted daughter.",
+        "popularity": 1.8853,
+        "poster_path": "/kkeUKaETggOrR0eW9nzPOIoZkZH.jpg",
+        "release_date": "1985-04-03",
+        "softcore": false,
+        "title": "The Official Story",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 211
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:34.955906+00:00",
+  "source": "TMDb"
+}

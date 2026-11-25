@@ -1,0 +1,39 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0124901?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kz8uFk8AYDu4an8PhkdGLbVJXMi.jpg",
+        "genre_ids": [
+          53,
+          28,
+          35,
+          80,
+          18,
+          9648
+        ],
+        "id": 9812,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thursday",
+        "overview": "A former Los Angeles drug dealer moves far away to Texas, making a new life for himself as a married architect in the suburbs. His old crime partner unexpectedly shows up with heroin and gangster business, attracting a slew of violent unsavory characters.",
+        "popularity": 3.7588,
+        "poster_path": "/pbfBCMSzmKlAHZUDwsrtmG7GZP3.jpg",
+        "release_date": "1998-09-25",
+        "softcore": false,
+        "title": "Thursday",
+        "video": false,
+        "vote_average": 6.906,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:44.240082+00:00",
+  "source": "TMDb"
+}

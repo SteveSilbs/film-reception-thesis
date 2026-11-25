@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099810?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5jCpCFrku6wmCZOYZWhHOC2j8IU.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 1669,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hunt for Red October",
+        "overview": "A new technologically-superior Soviet nuclear sub, the Red October, is heading for the U.S. coast under the command of Captain Marko Ramius. The American government thinks Ramius is planning to attack. Lone CIA analyst Jack Ryan has a different idea: he thinks Ramius is planning to defect, but he has only a few hours to find him and prove it - because the entire Russian naval and air commands are trying to find Ramius, too. The hunt is on!",
+        "popularity": 9.2746,
+        "poster_path": "/yVl7zidse4KiWtGMqHFtZCx4X3N.jpg",
+        "release_date": "1990-03-02",
+        "softcore": false,
+        "title": "The Hunt for Red October",
+        "video": false,
+        "vote_average": 7.388,
+        "vote_count": 3755
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:41.801773+00:00",
+  "source": "TMDb"
+}

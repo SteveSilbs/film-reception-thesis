@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084335?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/49rQkLwYxUK7zQP69e87MspS4E2.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 15600,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Missing",
+        "overview": "Based on the real-life experiences of Ed Horman. A conservative American businessman travels to Chile to investigate the sudden disappearance of his son after a military takeover. Accompanied by his son's wife he uncovers a trail of cover-ups that implicate the US State department which supports the dictatorship.",
+        "popularity": 2.6989,
+        "poster_path": "/fAAhC4RkpXu7SJgIESWQwVxcelo.jpg",
+        "release_date": "1982-02-12",
+        "softcore": false,
+        "title": "Missing",
+        "video": false,
+        "vote_average": 7.248,
+        "vote_count": 440
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:30.531387+00:00",
+  "source": "TMDb"
+}

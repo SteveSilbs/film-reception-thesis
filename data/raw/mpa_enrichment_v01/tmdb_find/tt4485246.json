@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4485246?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a5WufTRhakSX8SFLzCpGz6xoUNq.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 324264,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Danny Says",
+        "overview": "DANNY SAYS is a documentary unveiling the amazing journey of Danny Fields. Fields has played a pivotal role in music and culture with seminal acts including: the Doors, the Velvet Underground, the Stooges, MC5, Nico, the Ramones and beyond.",
+        "popularity": 1.5113,
+        "poster_path": "/oWrWgrWuXM2dAkZzqjuyleH4IOh.jpg",
+        "release_date": "2015-03-18",
+        "softcore": false,
+        "title": "Danny Says",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:31.979389+00:00",
+  "source": "TMDb"
+}

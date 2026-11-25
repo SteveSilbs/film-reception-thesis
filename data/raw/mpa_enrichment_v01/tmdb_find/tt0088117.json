@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088117?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x2vgmjG6yPh6dT6U4057KqsWXKh.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 27414,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Silent Night, Deadly Night",
+        "overview": "After a man dressed as Santa Claus brutally murders Billy Chapman's parents, little Billy then endures the cruelty of a sadistic nun at his orphanage. Years later, when adult Billy has to fill in for an absent in-store Santa, his childhood trauma brings him to the breaking point.",
+        "popularity": 2.362,
+        "poster_path": "/ypj2JwAN4vWcc4zSqFCTgUwMbJV.jpg",
+        "release_date": "1984-11-09",
+        "softcore": false,
+        "title": "Silent Night, Deadly Night",
+        "video": false,
+        "vote_average": 5.915,
+        "vote_count": 453
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:42.936528+00:00",
+  "source": "TMDb"
+}

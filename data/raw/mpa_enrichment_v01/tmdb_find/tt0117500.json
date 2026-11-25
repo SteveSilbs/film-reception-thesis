@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117500?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qDVdTL1KqGmGLGsy7UPA3vksku7.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 9802,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rock",
+        "overview": "When vengeful General Francis X. Hummel seizes control of Alcatraz Island and threatens to launch missiles loaded with deadly chemical weapons into San Francisco, only a young FBI chemical weapons expert and notorious Federal prisoner have the skills to penetrate the impregnable island fortress and take him down.",
+        "popularity": 12.1091,
+        "poster_path": "/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg",
+        "release_date": "1996-06-07",
+        "softcore": false,
+        "title": "The Rock",
+        "video": false,
+        "vote_average": 7.157,
+        "vote_count": 5369
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:26.610483+00:00",
+  "source": "TMDb"
+}

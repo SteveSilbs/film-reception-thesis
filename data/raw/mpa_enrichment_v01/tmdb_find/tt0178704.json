@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0178704?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          80,
+          53,
+          18,
+          28
+        ],
+        "id": 45564,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Life Before This",
+        "overview": "Several innocent persons are hurt after two robbers, fleeing from the police, run into a neighborhood cafe.",
+        "popularity": 1.0815,
+        "poster_path": "/kFBQVN5ykfFMpPsAW0rkPZI632r.jpg",
+        "release_date": "1999-09-15",
+        "softcore": false,
+        "title": "The Life Before This",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:44.515817+00:00",
+  "source": "TMDb"
+}

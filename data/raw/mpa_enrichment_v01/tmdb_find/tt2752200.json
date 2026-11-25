@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2752200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6NQqojkmxGe3sxs9bNx6Mi9BuOd.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 184314,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Jeune & Jolie",
+        "overview": "Isabelle, a 17-year-old student, loses her virginity during a quick holiday romance. When she returns home, she begins a secret life as a prostitute for a year.",
+        "popularity": 1.6617,
+        "poster_path": "/4RSjzqKIqL5g2OxVIEZQ6ksP1MW.jpg",
+        "release_date": "2013-08-21",
+        "softcore": false,
+        "title": "Young & Beautiful",
+        "video": false,
+        "vote_average": 6.513,
+        "vote_count": 1352
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:58.452964+00:00",
+  "source": "TMDb"
+}

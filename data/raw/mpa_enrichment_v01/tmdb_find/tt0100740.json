@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100740?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fGEOTZQHYrfB509jdhmfo1rpref.jpg",
+        "genre_ids": [
+          53,
+          35,
+          14,
+          27
+        ],
+        "id": 20701,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tales from the Darkside: The Movie",
+        "overview": "A young boy tells three stories of horror to distract a witch who plans to eat him.",
+        "popularity": 3.9025,
+        "poster_path": "/5q8WK4gW45Knxhpb29IVOCbbfI7.jpg",
+        "release_date": "1990-05-03",
+        "softcore": false,
+        "title": "Tales from the Darkside: The Movie",
+        "video": false,
+        "vote_average": 6.19,
+        "vote_count": 439
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:20.570700+00:00",
+  "source": "TMDb"
+}

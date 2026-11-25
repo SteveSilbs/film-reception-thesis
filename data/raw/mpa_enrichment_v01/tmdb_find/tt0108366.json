@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108366?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mNaZmb5bCZXdbKL0mh57J5v7pdt.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 33560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Totally F***ed Up",
+        "overview": "Gay, alienated Los Angeles teens have a hard time as their parents kick them out of their homes, they don’t have money, their lovers cheat, and they are harassed by gay-bashers.",
+        "popularity": 1.6888,
+        "poster_path": "/qZBtSTEhlXy0aNTZ40umWLpJr2T.jpg",
+        "release_date": "1994-08-19",
+        "softcore": false,
+        "title": "Totally F***ed Up",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:29.088047+00:00",
+  "source": "TMDb"
+}

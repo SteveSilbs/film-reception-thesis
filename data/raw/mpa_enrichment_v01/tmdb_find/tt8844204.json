@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8844204?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lYDpvUi9HWl2EsArOyZfGlVjz7N.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 544392,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "אישה עובדת",
+        "overview": "While her husband struggles to keep his restaurant in business, a mother of three lands a job as an assistant to a powerful, but sexually harrassive realtor and brings herself to fight back.",
+        "popularity": 1.4092,
+        "poster_path": "/zzJEm8F3CaqXQ62j95WZz7IHRTO.jpg",
+        "release_date": "2019-03-29",
+        "softcore": false,
+        "title": "Working Woman",
+        "video": false,
+        "vote_average": 6.275,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:36.693175+00:00",
+  "source": "TMDb"
+}

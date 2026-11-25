@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102536?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xOeGBXInQnwV9BGlneL8r65nL3q.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 339,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night on Earth",
+        "overview": "A quintet of cabbies in five cities and their remarkable fares on the same eventful night.",
+        "popularity": 4.759,
+        "poster_path": "/ktejUHCo6c8DekpOtR3uSb6oDXr.jpg",
+        "release_date": "1991-12-12",
+        "softcore": false,
+        "title": "Night on Earth",
+        "video": false,
+        "vote_average": 7.511,
+        "vote_count": 1089
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:29.426738+00:00",
+  "source": "TMDb"
+}

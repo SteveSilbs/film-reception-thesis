@@ -1,0 +1,45 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/48678/release_dates",
+  "response": {
+    "id": 48678,
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Toronto International Film Festival",
+            "release_date": "2003-09-08T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "14A",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Ontario",
+            "release_date": "2003-11-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2005-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:59.573207+00:00",
+  "source": "TMDb"
+}

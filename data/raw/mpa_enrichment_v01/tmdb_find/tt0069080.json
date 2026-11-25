@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069080?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2dJyusaMWzFoEodHgGThQpypoxp.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 107774,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pete 'n' Tillie",
+        "overview": "A fun-loving bachelor woos and weds a secretary, but the bonds of this marriage aren't strong enough to stop his philandering from continuing.",
+        "popularity": 1.4001,
+        "poster_path": "/itWUkwLlltZZdrmzSqBhPYdGdD9.jpg",
+        "release_date": "1972-12-17",
+        "softcore": false,
+        "title": "Pete 'n' Tillie",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:58.798647+00:00",
+  "source": "TMDb"
+}

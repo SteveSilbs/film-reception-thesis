@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4372240?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4WGqXK1FHXKWlDXNkYlhWJmj6ME.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 359749,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "78/52",
+        "overview": "The most famous murder scene in movie history comprises 78 camera settings and 52 cuts: the shower scene in Alfred Hitchcock's Psycho. 78/52 tells the story of the man behind the curtain and his greatest obsession.",
+        "popularity": 2.7183,
+        "poster_path": "/mJb3OTY0rc4dTUStQnxSeRacsTV.jpg",
+        "release_date": "2017-10-13",
+        "softcore": false,
+        "title": "78/52",
+        "video": false,
+        "vote_average": 7.141,
+        "vote_count": 153
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:06.068280+00:00",
+  "source": "TMDb"
+}

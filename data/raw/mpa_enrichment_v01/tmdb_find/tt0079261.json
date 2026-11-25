@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079261?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4yeRx7cGDMIzIkzLRhcw1LymSYC.jpg",
+        "genre_ids": [
+          10402,
+          18,
+          35
+        ],
+        "id": 10654,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hair",
+        "overview": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
+        "popularity": 3.4782,
+        "poster_path": "/z0ctToyPWCB2RgIkMpD6RhRKAeH.jpg",
+        "release_date": "1979-03-15",
+        "softcore": false,
+        "title": "Hair",
+        "video": false,
+        "vote_average": 7.245,
+        "vote_count": 766
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:43.578380+00:00",
+  "source": "TMDb"
+}

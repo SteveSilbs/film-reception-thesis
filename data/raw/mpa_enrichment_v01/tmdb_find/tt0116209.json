@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116209?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/em5kAUF8QbwThG5BCqVgFomxNT5.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 409,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The English Patient",
+        "overview": "In the 1930s, Count Almásy is a Hungarian map maker employed by the Royal Geographical Society to chart the vast expanses of the Sahara Desert along with several other prominent explorers. As World War II unfolds, Almásy enters into a world of love, betrayal, and politics.",
+        "popularity": 9.1746,
+        "poster_path": "/8eHHqMg8qEYtVw8LQLygsHXSR2q.jpg",
+        "release_date": "1996-11-14",
+        "softcore": false,
+        "title": "The English Patient",
+        "video": false,
+        "vote_average": 7.129,
+        "vote_count": 2462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:53.160639+00:00",
+  "source": "TMDb"
+}

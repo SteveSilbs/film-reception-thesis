@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6417256?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iZ8h9UgK7A5s5wnSdrniyPAud5U.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 499181,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Misguided",
+        "overview": "After planning to leave the city with his girlfriend, a young man must first betray her in order to save his brother from a deadly situation.",
+        "popularity": 2.451,
+        "poster_path": "/ocB8wkd8Rv1yT9wES1HQ7y9tVYt.jpg",
+        "release_date": "2017-11-10",
+        "softcore": false,
+        "title": "The Misguided",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:03.644654+00:00",
+  "source": "TMDb"
+}

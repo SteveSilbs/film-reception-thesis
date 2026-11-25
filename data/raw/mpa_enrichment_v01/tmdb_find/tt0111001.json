@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111001?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ykiw5tftmlCsAXa8dMFA3rDbMKR.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 10467,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Road to Wellville",
+        "overview": "An unhappy young couple visit the infamous Kellogg spa in Battle Creek, Michigan while a young hustler tries get into the breakfast-cereal business and compete against John Kellogg's corn flakes.",
+        "popularity": 2.5158,
+        "poster_path": "/zh7OVdFMpqpZ027z9RgVIwzxYjZ.jpg",
+        "release_date": "1994-10-28",
+        "softcore": false,
+        "title": "The Road to Wellville",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 202
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:20.156229+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090182?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g49r83xwdZ0T5ziq4apxRyL5J2n.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 76406,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Tokyo-Ga",
+        "overview": "German director Wim Wenders tries to explore the Tokyo that was depicted in the films of Yasujiro Ozu and finds a very different city.",
+        "popularity": 1.3863,
+        "poster_path": "/uNH1TqJPFuoxW0YZmwBuiZqSBU1.jpg",
+        "release_date": "1985-04-24",
+        "softcore": false,
+        "title": "Tokyo-Ga",
+        "video": false,
+        "vote_average": 7.085,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:21.034498+00:00",
+  "source": "TMDb"
+}

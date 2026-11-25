@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090713?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b7ywYnXH05b1PJjsw3upv9Sb5VR.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 30653,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Best of Times",
+        "overview": "A small-town loser determines to have one more shot at the big time by winning a football game.",
+        "popularity": 2.2907,
+        "poster_path": "/9KSuob3tStXyxaQ52Fceu9Mc015.jpg",
+        "release_date": "1986-01-31",
+        "softcore": false,
+        "title": "The Best of Times",
+        "video": false,
+        "vote_average": 5.68,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:43.311711+00:00",
+  "source": "TMDb"
+}

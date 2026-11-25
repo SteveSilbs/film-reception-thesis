@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106387?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yTbwPaqmoxtQtTnJsqgAdnK7zp4.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 4104,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Benny & Joon",
+        "overview": "A mentally ill young woman finds love with an eccentric man who models himself after Buster Keaton.",
+        "popularity": 3.8803,
+        "poster_path": "/iX4xSwwLk4ypTiwFnfx0TSctsJV.jpg",
+        "release_date": "1993-04-16",
+        "softcore": false,
+        "title": "Benny & Joon",
+        "video": false,
+        "vote_average": 7.031,
+        "vote_count": 858
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:46.071668+00:00",
+  "source": "TMDb"
+}

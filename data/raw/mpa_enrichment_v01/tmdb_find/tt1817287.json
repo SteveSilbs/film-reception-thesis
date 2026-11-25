@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1817287?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tMHHtJ1ISUKR5xDASpadO8Cmorg.jpg",
+        "genre_ids": [
+          99,
+          16
+        ],
+        "id": 167502,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Is the Man Who Is Tall Happy?",
+        "overview": "A series of interviews featuring linguist, philosopher and activist Noam Chomsky done in hand-drawn animation.",
+        "popularity": 1.43,
+        "poster_path": "/y9yAjpCQRqtzcR5GdSVHuLdxuV0.jpg",
+        "release_date": "2013-11-22",
+        "softcore": false,
+        "title": "Is the Man Who Is Tall Happy?",
+        "video": false,
+        "vote_average": 6.892,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:15.191095+00:00",
+  "source": "TMDb"
+}

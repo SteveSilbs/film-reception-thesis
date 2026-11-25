@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082507?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u3GuVAdzlaX0PCbQlywGkVknVdy.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          878
+        ],
+        "id": 73247,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heartbeeps",
+        "overview": "Two domestic robots fall in love and run off together.",
+        "popularity": 1.3829,
+        "poster_path": "/zxK1jyN8apEUyYerMLStaHIM2z8.jpg",
+        "release_date": "1981-12-18",
+        "softcore": false,
+        "title": "Heartbeeps",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:17.482862+00:00",
+  "source": "TMDb"
+}

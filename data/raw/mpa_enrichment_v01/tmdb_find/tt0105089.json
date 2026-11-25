@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105089?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          36,
+          10752
+        ],
+        "id": 41773,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Panama Deception",
+        "overview": "This winner of the 1993 Academy Award for Best Documentary Feature details the case that the 1989 invasion of Panama by the US was motivated not by the need to protect American soldiers, restore democracy or even capture Noriega. It was to force Panama to submit the will of the United States after Noriega had exhausted his usefulness.",
+        "popularity": 0.9647,
+        "poster_path": "/6ZN3WG2X2Flv4iyx0y9Jva7m7O3.jpg",
+        "release_date": "1992-07-31",
+        "softcore": false,
+        "title": "The Panama Deception",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:00.471970+00:00",
+  "source": "TMDb"
+}

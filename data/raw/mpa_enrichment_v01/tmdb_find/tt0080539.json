@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080539?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v3OBPtCS4iHOGKNBwiO22QFfMQ1.jpg",
+        "genre_ids": [
+          35,
+          12,
+          14
+        ],
+        "id": 11936,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "La città delle donne",
+        "overview": "The charismatic Snaporaz encounters an alluring woman on a train and pursues her through a forest. He ends up at a hotel populated by women gathered for a feminist conference, where he is an unwanted presence. Snaporaz soon discovers he’s entered a phantasmagoric world where women have taken power.",
+        "popularity": 2.6046,
+        "poster_path": "/hSX2YnpQebGlw5ljNlr1jnNSt5q.jpg",
+        "release_date": "1980-03-28",
+        "softcore": false,
+        "title": "City of Women",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 299
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:38.362401+00:00",
+  "source": "TMDb"
+}

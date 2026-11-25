@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082622?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kmZI8YxyYC0XDSEfehARUnCxAss.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 22167,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Knightriders",
+        "overview": "A medieval reenactment troupe struggles to maintain its family-like dynamic amid pressure from local authorities, interest from talent agents, and their so-called king's delusions of grandeur.",
+        "popularity": 2.3131,
+        "poster_path": "/lawtQYZvwrjHMNkvrKWAF93tIoK.jpg",
+        "release_date": "1981-04-10",
+        "softcore": false,
+        "title": "Knightriders",
+        "video": false,
+        "vote_average": 6.155,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:21.786696+00:00",
+  "source": "TMDb"
+}

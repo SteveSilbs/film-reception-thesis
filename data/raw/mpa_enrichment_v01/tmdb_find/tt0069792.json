@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069792?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mkXgr4XmqA1ZvgKJmpS619jbrzO.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 22029,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Black Caesar",
+        "overview": "Raised in Harlem, Tommy Gibbs becomes a successful mob boss but he clashes with the rival Mafia and his old enemy, dirty cop McKinney.",
+        "popularity": 2.6345,
+        "poster_path": "/yq07GtsZiN1Ot2QkTWsKQypq65m.jpg",
+        "release_date": "1973-02-07",
+        "softcore": false,
+        "title": "Black Caesar",
+        "video": false,
+        "vote_average": 5.892,
+        "vote_count": 93
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:18.561398+00:00",
+  "source": "TMDb"
+}

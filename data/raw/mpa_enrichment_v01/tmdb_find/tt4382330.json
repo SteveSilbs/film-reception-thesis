@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4382330?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          18,
+          10751
+        ],
+        "id": 438225,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Swim Team",
+        "overview": "SWIM TEAM chronicles the overwhelming struggles and extraordinary triumphs of 3 young athletes with autism and shows how a swim team can bring hope to a community.",
+        "popularity": 0.5148,
+        "poster_path": "/nHDB1mf8UBzqWVB4t8NmVT0WvOJ.jpg",
+        "release_date": "2016-10-09",
+        "softcore": false,
+        "title": "Swim Team",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:11.805429+00:00",
+  "source": "TMDb"
+}

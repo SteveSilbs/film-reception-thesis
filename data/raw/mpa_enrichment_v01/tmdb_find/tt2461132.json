@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2461132?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k3OfhFR2ej3RC4Ec5xOjVJz9Hta.jpg",
+        "genre_ids": [
+          80,
+          35
+        ],
+        "id": 277432,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Happy New Year",
+        "overview": "Six would-be thieves enter a prestigious dance competition as a cover for their larger goal of pulling off a major heist.",
+        "popularity": 3.6276,
+        "poster_path": "/5kv0trpR00030JmZbLnLMBKIrtD.jpg",
+        "release_date": "2014-10-24",
+        "softcore": false,
+        "title": "Happy New Year",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 305
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:38.190429+00:00",
+  "source": "TMDb"
+}

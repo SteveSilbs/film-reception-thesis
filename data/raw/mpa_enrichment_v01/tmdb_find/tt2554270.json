@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2554270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f5LwI17I4F2QxJRw3JEUzfJ55Bh.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 154030,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "타워",
+        "overview": "Tower Sky, a luxurious building complex, has organised a lavish Christmas party for its VIP guests. However, things go awry when a fire breaks out and thousands of lives are endangered.",
+        "popularity": 3.7038,
+        "poster_path": "/bt6OTuiq8ANbhIsOmZFztTw3Y2X.jpg",
+        "release_date": "2012-12-25",
+        "softcore": false,
+        "title": "The Tower",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 321
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:16.941978+00:00",
+  "source": "TMDb"
+}

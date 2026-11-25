@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0283431?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2LdpiR2Se0xhxSLA9r2al4YSYYj.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 28171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Safar e Ghandehar",
+        "overview": "After an Afghanistan-born woman who lives in Canada receives a letter from her suicidal sister, she takes a perilous journey through Afghanistan to try to find her.",
+        "popularity": 1.5791,
+        "poster_path": "/uTeYg3RPKlGYbyvEYKq5Ht5QGch.jpg",
+        "release_date": "2001-05-11",
+        "softcore": false,
+        "title": "Kandahar",
+        "video": false,
+        "vote_average": 6.286,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:40.235667+00:00",
+  "source": "TMDb"
+}

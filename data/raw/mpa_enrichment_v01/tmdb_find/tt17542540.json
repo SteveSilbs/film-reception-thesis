@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt17542540?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n569s8HOGmnISqisZqBMrVxI2ES.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 934559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Christmas with the Campbells",
+        "overview": "When Jesse is dumped right before the holidays by her boyfriend, Shawn, his parents convince her to still spend Christmas with them, and Shawn's handsome cousin, while Shawn is away.",
+        "popularity": 2.9731,
+        "poster_path": "/eZATja47WCrQNJqZw34Qa8OeHwT.jpg",
+        "release_date": "2022-12-02",
+        "softcore": false,
+        "title": "Christmas with the Campbells",
+        "video": false,
+        "vote_average": 5.563,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:39.658362+00:00",
+  "source": "TMDb"
+}

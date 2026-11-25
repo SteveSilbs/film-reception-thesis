@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115640?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2qGHNcU8YBIbvNc8HR1YczBeejA.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10938,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beautiful Thing",
+        "overview": "During a long, hot summer on the Thamesmead Estate in Southeast London, three teenagers edge towards adulthood.",
+        "popularity": 2.2067,
+        "poster_path": "/34fPI0phWQ189lc5O7aNf12jWPm.jpg",
+        "release_date": "1996-06-21",
+        "softcore": false,
+        "title": "Beautiful Thing",
+        "video": false,
+        "vote_average": 7.24,
+        "vote_count": 359
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:21.241684+00:00",
+  "source": "TMDb"
+}

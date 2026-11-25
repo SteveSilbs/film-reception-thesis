@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083193?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tiGvJOIp8Z4oIBMGLt3HWKf8rdg.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          99
+        ],
+        "id": 109264,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "This Is Elvis",
+        "overview": "Though several actors portray Elvis Presley at different stages of his life, this documentary is comprised mostly of actual performance footage and interviews with Elvis, his fans and those close to him. This biographical docu-drama features rare footage of Elvis and dramatically recreated scenes from Elvis' life.",
+        "popularity": 1.3943,
+        "poster_path": "/1pJGeuZVtc9NSOpLude7Ce9tid3.jpg",
+        "release_date": "1981-04-03",
+        "softcore": false,
+        "title": "This Is Elvis",
+        "video": false,
+        "vote_average": 7.028,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:56.089356+00:00",
+  "source": "TMDb"
+}

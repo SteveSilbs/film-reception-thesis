@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0156820?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 91598,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Nain rouge",
+        "overview": "Lucien is a dwarf, who works hard in a large legal office. His only friend is trapeze circus artist Isis. One day he gets the attention of singer Paola Bendoni and falls in love with her.",
+        "popularity": 1.0919,
+        "poster_path": "/3xUBmPGoYzEFDX3nrNTpvZt6uva.jpg",
+        "release_date": "1998-12-23",
+        "softcore": false,
+        "title": "The Red Dwarf",
+        "video": false,
+        "vote_average": 6.346,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:07.337887+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095488?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eeBXjRQikfiIlagI0EWTAE1ymLr.jpg",
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 11347,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lair of the White Worm",
+        "overview": "When an archaeologist uncovers a strange skull in a foreign land, the residents of a nearby town begin to disappear, leading to further inexplicable occurrences.",
+        "popularity": 3.1208,
+        "poster_path": "/mHY7MwqrsCJNEAPt6K5PcNXmAfL.jpg",
+        "release_date": "1988-09-21",
+        "softcore": false,
+        "title": "The Lair of the White Worm",
+        "video": false,
+        "vote_average": 5.943,
+        "vote_count": 326
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:01.201519+00:00",
+  "source": "TMDb"
+}

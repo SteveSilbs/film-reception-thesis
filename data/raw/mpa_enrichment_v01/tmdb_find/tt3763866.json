@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3763866?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kcL2OpXBnkp0Z8J0bgrbU6MET00.jpg",
+        "genre_ids": [
+          16,
+          35,
+          18
+        ],
+        "id": 351065,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Zoom",
+        "overview": "A multi-dimensional interface between a comic book artist, a novelist, and a film director. Each lives in a separate reality but authors a story about one of the others.",
+        "popularity": 2.5366,
+        "poster_path": "/gbyJSsrJyIOyr9o12B5A2Zsix4T.jpg",
+        "release_date": "2016-03-31",
+        "softcore": false,
+        "title": "Zoom",
+        "video": false,
+        "vote_average": 5.854,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:31.443274+00:00",
+  "source": "TMDb"
+}

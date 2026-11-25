@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11795652?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xa6VgSN4kLaFymJKCemXag8irMU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 856496,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wildhood",
+        "overview": "Link and his brother flee their abusive father and embark on a journey where Link discovers his sexuality and rediscovers his Mi’kmaw heritage.",
+        "popularity": 1.7506,
+        "poster_path": "/y6ShzPuitNifo5XkWuSC7ZQ04x.jpg",
+        "release_date": "2022-06-17",
+        "softcore": false,
+        "title": "Wildhood",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:00.178337+00:00",
+  "source": "TMDb"
+}

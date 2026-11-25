@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082869?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ahkWMsdPUQwmMX3fKUFXfZczFO6.jpg",
+        "genre_ids": [
+          878,
+          28,
+          53,
+          80,
+          37
+        ],
+        "id": 10540,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Outland",
+        "overview": "On the sunless moon Io, Marshall William T. O’Niel goes toe-to-toe with the corrupt manager of a mining colony and his gang of roughnecks while investigating a rash of worker suicides.",
+        "popularity": 5.3161,
+        "poster_path": "/qmjlDkV8CfCboa8WV06ytZaThqx.jpg",
+        "release_date": "1981-05-22",
+        "softcore": false,
+        "title": "Outland",
+        "video": false,
+        "vote_average": 6.422,
+        "vote_count": 727
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:35.696792+00:00",
+  "source": "TMDb"
+}

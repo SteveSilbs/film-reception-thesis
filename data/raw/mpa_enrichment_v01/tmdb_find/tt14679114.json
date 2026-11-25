@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14679114?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4mUBh8HqYaaFa1RZNdeUQXdBaoF.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 916427,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dreaming Walls: Inside the Chelsea Hotel",
+        "overview": "The end of an eight-year upmarket renovation of the legendary Chelsea Hotel is partly longed for and partly dreaded by the artists who still live there. The film grants us access to their apartments and interweaves the past with the present.",
+        "popularity": 1.8524,
+        "poster_path": "/iGiVGkMxplHpYRpg4OuMVOLnCjo.jpg",
+        "release_date": "2022-07-08",
+        "softcore": false,
+        "title": "Dreaming Walls",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:06.152246+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076729?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5P7uWjqxprRWVbKJFgxZs4iJOrU.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35
+        ],
+        "id": 11006,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Smokey and the Bandit",
+        "overview": "A race car driver tries to transport an illegal beer shipment from Texas to Atlanta in under 28 hours, picking up a reluctant bride-to-be on the way.",
+        "popularity": 6.1813,
+        "poster_path": "/w4RqNZtVHB5Uzlnl6zQlMHft7QI.jpg",
+        "release_date": "1977-05-27",
+        "softcore": false,
+        "title": "Smokey and the Bandit",
+        "video": false,
+        "vote_average": 7.002,
+        "vote_count": 831
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:11.619981+00:00",
+  "source": "TMDb"
+}

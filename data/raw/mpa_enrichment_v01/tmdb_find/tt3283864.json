@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3283864?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nTJ7G3zoXA8fIjsCqo0S5L6nQS5.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 402464,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Some Freaks",
+        "overview": "A charming romance develops between a boy with one eye and an overweight girl, though when she loses weight after going to college, their relationship is tested in devastating ways they never dreamed would happen.",
+        "popularity": 1.1541,
+        "poster_path": "/v3S6tJCLfJ1HcDPOU8JtXn5c0xx.jpg",
+        "release_date": "2016-07-24",
+        "softcore": false,
+        "title": "Some Freaks",
+        "video": false,
+        "vote_average": 6.108,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:23.237667+00:00",
+  "source": "TMDb"
+}

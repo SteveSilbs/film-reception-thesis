@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076890?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5JY98xaoEwexW0oPShQC7ooGb2w.jpg",
+        "genre_ids": [
+          12,
+          28,
+          35,
+          53
+        ],
+        "id": 56533,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Viva Knievel!",
+        "overview": "The legendary stuntman plans his most incredible stunt yet while battling the mob in this action-adventure.",
+        "popularity": 1.1577,
+        "poster_path": "/6ZZiFHcZJ9tXm3HuIhFTG9droGu.jpg",
+        "release_date": "1977-06-10",
+        "softcore": false,
+        "title": "Viva Knievel!",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:17.971882+00:00",
+  "source": "TMDb"
+}

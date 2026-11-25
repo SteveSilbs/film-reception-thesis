@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13033424?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fDFAg5q9OUmlsHuQapIHo2dRMpY.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 911988,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buried: The 1982 Alpine Meadows Avalanche",
+        "overview": "In 1982, a massive avalanche descended on Alpine Meadows Ski Resort in Lake Tahoe, California, that triggered a desperate five-day search for eight missing people.",
+        "popularity": 0.8879,
+        "poster_path": "/y1QD3mYDwLHquVGmS6yOOG196Yp.jpg",
+        "release_date": "2022-09-23",
+        "softcore": false,
+        "title": "Buried: The 1982 Alpine Meadows Avalanche",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:05.004727+00:00",
+  "source": "TMDb"
+}

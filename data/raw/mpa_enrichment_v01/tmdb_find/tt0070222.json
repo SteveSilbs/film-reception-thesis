@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070222?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8A0spwCdHvII4EYAryvIiT9nBxV.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 27084,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Invasion of the Bee Girls",
+        "overview": "A powerful cosmic force is turning Earth women into queen bees who kill men by wearing them out sexually.",
+        "popularity": 1.7106,
+        "poster_path": "/wIE6Fsq9KHTwBUOWwy1q9HwOXz3.jpg",
+        "release_date": "1973-06-01",
+        "softcore": false,
+        "title": "Invasion of the Bee Girls",
+        "video": false,
+        "vote_average": 4.66,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:37.913800+00:00",
+  "source": "TMDb"
+}

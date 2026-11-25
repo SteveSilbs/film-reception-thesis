@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101625?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8jzKxUSKvT31tVphKfD9ylFLfid.jpg",
+        "genre_ids": [
+          80,
+          35,
+          9648
+        ],
+        "id": 27465,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Once Upon a Crime",
+        "overview": "On their way to Monte Carlo, Monaco, Marilyn and her husband, Neil, meet several other married couples, including Julian and Phoebe, who are traveling with a lost dog they plan to return to its wealthy owner for a large reward. But, when the dog's mistress is murdered, the travelers become the prime suspects, and Inspector Bonnard is determined to track them all down.",
+        "popularity": 2.9316,
+        "poster_path": "/13zU7il6WMJ0QlXTMokJyBYSsYE.jpg",
+        "release_date": "1992-03-06",
+        "softcore": false,
+        "title": "Once Upon a Crime",
+        "video": false,
+        "vote_average": 5.725,
+        "vote_count": 130
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:48.577679+00:00",
+  "source": "TMDb"
+}

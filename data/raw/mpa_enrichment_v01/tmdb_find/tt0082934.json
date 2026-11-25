@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082934?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nd6CVurZnDebDXYOuWI5eNjnFLb.jpg",
+        "genre_ids": [
+          80,
+          10749,
+          18,
+          53
+        ],
+        "id": 11027,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Postman Always Rings Twice",
+        "overview": "The sensuous wife of a lunch wagon proprietor and a rootless drifter begin a sordidly steamy affair and conspire to murder her Greek husband.",
+        "popularity": 4.4247,
+        "poster_path": "/k52pPgVOHPwjIyMdvNZZi3Z7zFR.jpg",
+        "release_date": "1981-03-20",
+        "softcore": false,
+        "title": "The Postman Always Rings Twice",
+        "video": false,
+        "vote_average": 6.504,
+        "vote_count": 575
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:40.116975+00:00",
+  "source": "TMDb"
+}

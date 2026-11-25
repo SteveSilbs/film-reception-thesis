@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072272?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2Y2fa6toXK1NJrhE9jBCOaJvred.jpg",
+        "genre_ids": [
+          99,
+          10751,
+          10402
+        ],
+        "id": 33740,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "That's Entertainment!",
+        "overview": "Various MGM stars from yesterday present their favorite musical moments from the studio's 50 year history.",
+        "popularity": 1.9045,
+        "poster_path": "/uao9fRNFxBXC6mqA8WyO01RU4dJ.jpg",
+        "release_date": "1974-06-21",
+        "softcore": false,
+        "title": "That's Entertainment!",
+        "video": false,
+        "vote_average": 7.373,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:48.877181+00:00",
+  "source": "TMDb"
+}

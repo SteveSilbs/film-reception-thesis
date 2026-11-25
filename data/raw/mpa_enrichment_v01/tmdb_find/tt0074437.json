@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074437?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zg73StIhidGmkvK8ugxrFN52MOa.jpg",
+        "genre_ids": [
+          36,
+          28,
+          53,
+          18
+        ],
+        "id": 86194,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Drum",
+        "overview": "A mid-19th century mulatto slave is torn between his success as a pit-fighter and the injustices of white society.",
+        "popularity": 2.0752,
+        "poster_path": "/tKJUvemUAd0oXwyDuV4cpVzpkxh.jpg",
+        "release_date": "1976-07-30",
+        "softcore": false,
+        "title": "Drum",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:55.437202+00:00",
+  "source": "TMDb"
+}

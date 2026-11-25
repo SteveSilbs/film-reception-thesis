@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094291?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v46Uq29FXcl4huvu1Nh7tJ5qAjZ.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 10673,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wall Street",
+        "overview": "A young and impatient stockbroker is willing to do anything to get to the top, including trading on illegal inside information taken through a ruthless and greedy corporate raider, who takes the youth under his wing.",
+        "popularity": 7.9451,
+        "poster_path": "/2tQYq9ntzn2dEwDIGLBSipYPenv.jpg",
+        "release_date": "1987-12-10",
+        "softcore": false,
+        "title": "Wall Street",
+        "video": false,
+        "vote_average": 7.164,
+        "vote_count": 2321
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:59.352851+00:00",
+  "source": "TMDb"
+}

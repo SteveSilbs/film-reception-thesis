@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108101?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nna1FWMle9WUd0lg3qJWog1NBbe.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 10445,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shadowlands",
+        "overview": "C.S. Lewis, a world-renowned writer and professor, leads a passionless life until he meets spirited poet Joy Gresham.",
+        "popularity": 2.6183,
+        "poster_path": "/5jTWY1M2O4Zhid4rLOpftzazRGn.jpg",
+        "release_date": "1993-12-25",
+        "softcore": false,
+        "title": "Shadowlands",
+        "video": false,
+        "vote_average": 6.893,
+        "vote_count": 317
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:14.838810+00:00",
+  "source": "TMDb"
+}

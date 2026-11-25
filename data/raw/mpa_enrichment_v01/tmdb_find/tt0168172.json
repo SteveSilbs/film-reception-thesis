@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0168172?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gFDmoSH4tpe911zZD9iU5ke1ZZi.jpg",
+        "genre_ids": [
+          28,
+          35,
+          53
+        ],
+        "id": 32305,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Simon Sez",
+        "overview": "A tattooed Interpol agent helps an old classmate find the kidnapped daughter of a computer software tycoon.",
+        "popularity": 2.2043,
+        "poster_path": "/uJG7oSRQxacXC2GvzPF2nDoWXIW.jpg",
+        "release_date": "1999-09-24",
+        "softcore": false,
+        "title": "Simon Sez",
+        "video": false,
+        "vote_average": 2.851,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:09.289940+00:00",
+  "source": "TMDb"
+}

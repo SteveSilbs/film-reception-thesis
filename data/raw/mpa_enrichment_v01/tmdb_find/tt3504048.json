@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3504048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3haw0ndhE0MihQHvyIbU9etWpoN.jpg",
+        "genre_ids": [
+          27,
+          35,
+          53
+        ],
+        "id": 253306,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Housebound",
+        "overview": "When Kylie Bucknell is sentenced to home detention, she's forced to come to terms with her unsociable behaviour, her blabbering mother and a hostile spirit who seems less than happy about the new living arrangement.",
+        "popularity": 3.1518,
+        "poster_path": "/jPKEeHmUuoDnIaRs6VUqSr4qRGR.jpg",
+        "release_date": "2014-09-04",
+        "softcore": false,
+        "title": "Housebound",
+        "video": false,
+        "vote_average": 6.567,
+        "vote_count": 936
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:15.177210+00:00",
+  "source": "TMDb"
+}

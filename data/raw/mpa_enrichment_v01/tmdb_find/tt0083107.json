@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083107?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vFf0mpQdZWNVLBQ5ahnZBcsoddT.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 37607,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Some Kind of Hero",
+        "overview": "A Vietnam vet returns home from a prisoner of war camp and is greeted as a hero, but is quickly forgotten and soon discovers how tough survival is in his own country.",
+        "popularity": 2.2643,
+        "poster_path": "/4TV2IIkGsRj3r1YzQtJ5BR6c3X0.jpg",
+        "release_date": "1982-04-02",
+        "softcore": false,
+        "title": "Some Kind of Hero",
+        "video": false,
+        "vote_average": 5.594,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:50.663206+00:00",
+  "source": "TMDb"
+}

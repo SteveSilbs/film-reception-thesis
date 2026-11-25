@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bGBHVnde3HQ7WIkWxA1tcHQKU9m.jpg",
+        "genre_ids": [
+          18,
+          53,
+          36
+        ],
+        "id": 47493,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "To Kill a Priest",
+        "overview": "A young priest speaks out against the Communist regime in Poland and is killed for it.",
+        "popularity": 1.4784,
+        "poster_path": "/ogfmZi2EtQUTTdc85g7N86HkK8R.jpg",
+        "release_date": "1988-09-07",
+        "softcore": false,
+        "title": "To Kill a Priest",
+        "video": false,
+        "vote_average": 6.161,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:52.470488+00:00",
+  "source": "TMDb"
+}

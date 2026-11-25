@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0167059?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r7dK0bukw0BOe4QMwRTIBii90RV.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 23522,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Book of Life",
+        "overview": "New Year's Eve takes on new meaning when the Devil, Jesus Christ, and Christ's assistant Magdalena discuss and debate the End of the World.",
+        "popularity": 1.5521,
+        "poster_path": "/802XKT8qeUP4QLQgrbixgF9qLai.jpg",
+        "release_date": "1998-08-22",
+        "softcore": false,
+        "title": "The Book of Life",
+        "video": false,
+        "vote_average": 6.363,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:06.475601+00:00",
+  "source": "TMDb"
+}

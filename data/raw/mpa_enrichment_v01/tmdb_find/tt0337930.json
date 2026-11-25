@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0337930?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/doUBcqc4dT4kJO5UHAj1jpwNHhr.jpg",
+        "genre_ids": [
+          18,
+          28,
+          35,
+          53
+        ],
+        "id": 11556,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Nicotina",
+        "overview": "A hacker who is spying on a pretty neighbour messes up his assignment to break into Swiss bank accounts for Russian mobsters.",
+        "popularity": 1.2407,
+        "poster_path": "/Y5O3hU5DpH4Kz1wcPDumGjTkxb.jpg",
+        "release_date": "2003-10-03",
+        "softcore": false,
+        "title": "Nicotina",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 95
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:52.435238+00:00",
+  "source": "TMDb"
+}

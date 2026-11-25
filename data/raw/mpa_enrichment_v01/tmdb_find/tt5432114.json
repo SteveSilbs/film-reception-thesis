@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5432114?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oIhfWjYXHdBmoGwy296BnY2dR7j.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 381008,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Claire in Motion",
+        "overview": "Claire is sure of herself, her work and family, until — like a bad dream — her husband disappears, leaving a trail of puzzling secrets that shatter her certainty.",
+        "popularity": 1.5197,
+        "poster_path": "/iXqc04lJcUTHACxMhAlChLp1BFB.jpg",
+        "release_date": "2017-01-13",
+        "softcore": false,
+        "title": "Claire in Motion",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:22.770979+00:00",
+  "source": "TMDb"
+}

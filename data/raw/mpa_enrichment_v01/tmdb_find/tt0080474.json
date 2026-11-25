@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080474?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1mrub90uU3Q36Nvnwz2fzZdItwl.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 1623,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Brubaker",
+        "overview": "The new warden of a small prison farm in Arkansas tries to clean it up of corruption after initially posing as an inmate.",
+        "popularity": 4.5446,
+        "poster_path": "/fjf3elnOC32m1BdNyxiL8CzNc6t.jpg",
+        "release_date": "1980-06-20",
+        "softcore": false,
+        "title": "Brubaker",
+        "video": false,
+        "vote_average": 7.094,
+        "vote_count": 528
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:33.949381+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080455?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bk2fTuIhQIvdAA3RbnrnvLvuaTc.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          80
+        ],
+        "id": 525,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Blues Brothers",
+        "overview": "Jake Blues, just released from prison, puts his old band back together to save the Catholic home where he and his brother Elwood were raised.",
+        "popularity": 9.2488,
+        "poster_path": "/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg",
+        "release_date": "1980-06-16",
+        "softcore": false,
+        "title": "The Blues Brothers",
+        "video": false,
+        "vote_average": 7.716,
+        "vote_count": 4662
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:32.320787+00:00",
+  "source": "TMDb"
+}

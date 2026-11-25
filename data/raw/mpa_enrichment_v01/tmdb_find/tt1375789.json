@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1375789?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yi9FwtjLkY8MUObaiEThf3LJO9Y.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 44749,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "रेस 2",
+        "overview": "Ranvir Singh encounters the Indian mafia in Turkey as he carries out a mission to avenge his lover's death.",
+        "popularity": 1.7965,
+        "poster_path": "/tUe3rzMvVsbi63z3EKA8egjFBv8.jpg",
+        "release_date": "2013-01-25",
+        "softcore": false,
+        "title": "Race 2",
+        "video": false,
+        "vote_average": 5.454,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:38.804480+00:00",
+  "source": "TMDb"
+}

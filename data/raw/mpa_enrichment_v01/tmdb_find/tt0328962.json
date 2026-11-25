@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0328962?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pHxgGdEXEz8QKc3K92gYwg2nxUg.jpg",
+        "genre_ids": [
+          35,
+          99
+        ],
+        "id": 19973,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Comedian",
+        "overview": "A look at the work of two stand-up comics, Jerry Seinfeld and a lesser-known newcomer, detailing the effort and frustration behind putting together a successful act and career while living a life on the road.",
+        "popularity": 1.5585,
+        "poster_path": "/tktajWQ91P09zTV7HdefzeVw1UV.jpg",
+        "release_date": "2002-10-11",
+        "softcore": false,
+        "title": "Comedian",
+        "video": false,
+        "vote_average": 6.654,
+        "vote_count": 94
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:31.852664+00:00",
+  "source": "TMDb"
+}

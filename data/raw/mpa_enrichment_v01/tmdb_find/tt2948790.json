@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2948790?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nFPT1iucVA0qkmkJktYNeYzXhLc.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 333381,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Return to Sender",
+        "overview": "A nurse mistakes a stranger who pays her a visit for her blind date and soon, the man rapes her and turns her life upside down. The woman works to reclaim her life and exact revenge on her assailant after he's paroled from prison.",
+        "popularity": 4.7871,
+        "poster_path": "/mBIRSvt2ebgdztuX7F7GwR0iPM0.jpg",
+        "release_date": "2015-05-31",
+        "softcore": false,
+        "title": "Return to Sender",
+        "video": false,
+        "vote_average": 6.108,
+        "vote_count": 1291
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:44.657254+00:00",
+  "source": "TMDb"
+}

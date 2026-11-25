@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8080302?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9c1rYqUGEgee9xGNGiafiX341cN.jpg",
+        "genre_ids": [
+          99,
+          10751
+        ],
+        "id": 508802,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Penguins",
+        "overview": "The story of Steve, an Adélie penguin, on a quest to find a life partner and start a family. When Steve meets with Wuzzo the emperor penguin they become friends. But nothing comes easy in the icy Antarctic.",
+        "popularity": 3.2511,
+        "poster_path": "/eMSuKJ2e5VgYFr4SwOTLnnl5L15.jpg",
+        "release_date": "2019-04-17",
+        "softcore": false,
+        "title": "Penguins",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:41.704493+00:00",
+  "source": "TMDb"
+}

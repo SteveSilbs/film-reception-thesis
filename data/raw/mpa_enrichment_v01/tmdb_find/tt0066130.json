@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066130?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6umXaC6mx34HDkKkZAd50dD8rgp.jpg",
+        "genre_ids": [
+          18,
+          28,
+          37
+        ],
+        "id": 38978,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ned Kelly",
+        "overview": "Unable to support his family in the Australian outback, a man turns to stealing horses in order to make money. He gets more deeply drawn into the outlaw life, and eventually becomes involved in murders. Based on the life of famed 19th-century Australian outlaw Ned Kelly.",
+        "popularity": 1.4942,
+        "poster_path": "/dnOunMa3i3L915F5eBxJvjkMCYS.jpg",
+        "release_date": "1970-06-10",
+        "softcore": false,
+        "title": "Ned Kelly",
+        "video": false,
+        "vote_average": 4.786,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:02.329384+00:00",
+  "source": "TMDb"
+}

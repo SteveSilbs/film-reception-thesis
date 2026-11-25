@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13395224?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m65MJQxPubQCW6aY0f6M3TRsoZq.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 952504,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Country Gold",
+        "overview": "It’s 1994 and two country-music legends meet in Nashville. Troyal, an up-and-comer from Oklahoma who likes his steaks well done, and the washed-up, viper-tongued George Jones, who has decided that he wants to have himself cryogenically frozen.",
+        "popularity": 0.8617,
+        "poster_path": "/3e4Ngqd4CDUemeqajbPRPZNs0wl.jpg",
+        "release_date": "2022-07-21",
+        "softcore": false,
+        "title": "Country Gold",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:57.844141+00:00",
+  "source": "TMDb"
+}

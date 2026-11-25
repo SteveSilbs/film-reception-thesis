@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8206398?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8tRDmaAXSoX1l57PvtUdd0byxWC.jpg",
+        "genre_ids": [
+          12,
+          14,
+          10402,
+          10751
+        ],
+        "id": 818110,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Magic Flute - Das Vermächtnis der Zauberflöte",
+        "overview": "A seventeen year old travels from London to the Austrian Alps to attend the legendary Mozart boarding school. There, he discovers a centuries-old forgotten passageway into the fantastic world of Mozart's \"The Magic Flute\".",
+        "popularity": 5.1564,
+        "poster_path": "/AeIKugiQy1e3RZTrwXH1a84D8eo.jpg",
+        "release_date": "2022-09-30",
+        "softcore": false,
+        "title": "The Magic Flute",
+        "video": false,
+        "vote_average": 6.304,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:55.425827+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084749?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2UPzDBkfOsClubCtG6Hk44jI2rT.jpg",
+        "genre_ids": [
+          28,
+          12,
+          14,
+          27
+        ],
+        "id": 13945,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Sword and the Sorcerer",
+        "overview": "A mercenary with a three-bladed sword rediscovers his royal heritage when he is recruited to help a princess foil a brutal tyrant and a powerful sorcerer's plans to conquer the land.",
+        "popularity": 2.6973,
+        "poster_path": "/3804sBcpgNvpNpLc53hb4MMB6f7.jpg",
+        "release_date": "1982-04-01",
+        "softcore": false,
+        "title": "The Sword and the Sorcerer",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 145
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:35.748045+00:00",
+  "source": "TMDb"
+}

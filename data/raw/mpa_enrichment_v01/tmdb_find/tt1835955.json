@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1835955?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          53,
+          18
+        ],
+        "id": 121565,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Errors of the Human Body",
+        "overview": "Canadian scientist, Dr Geoff Burton takes up a position at a new institute in wintry Dresden in order to contribute to their most important project—a human regeneration gene—that also has the potential to make something miraculous out of a personal tragedy that has haunted him for years.",
+        "popularity": 1.5611,
+        "poster_path": "/yDQpXQqmce6vSi43bHR0Wx3EJW2.jpg",
+        "release_date": "2012-09-23",
+        "softcore": false,
+        "title": "Errors of the Human Body",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:30.654665+00:00",
+  "source": "TMDb"
+}

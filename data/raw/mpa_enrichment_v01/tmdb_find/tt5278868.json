@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5278868?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/82DuNnn0uJjM1BW8abVulbqPfMM.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 373355,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lovers and the Despot",
+        "overview": "Hong Kong, 1978. South Korean actress Choi Eun-hee is kidnapped by North Korean operatives following orders from dictator Kim Jong-il.",
+        "popularity": 1.9415,
+        "poster_path": "/sHrGyxpPL6rsJpPY9qz7GZ3qjqA.jpg",
+        "release_date": "2016-09-22",
+        "softcore": false,
+        "title": "The Lovers and the Despot",
+        "video": false,
+        "vote_average": 6.955,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:08.742136+00:00",
+  "source": "TMDb"
+}

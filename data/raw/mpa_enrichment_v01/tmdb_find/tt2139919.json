@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2139919?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hDqCT55tKH5qEWoI6DsNNaboy3S.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 97607,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gimme the Loot",
+        "overview": "When their latest work is buffed by a rival crew, two determined graffiti writers embark on an elaborate plan to bomb the ultimate location: the New York Mets' Home Run Apple.",
+        "popularity": 1.5084,
+        "poster_path": "/fsNWyUVWskfrhLhOjtUSYjWfJh7.jpg",
+        "release_date": "2012-10-12",
+        "softcore": false,
+        "title": "Gimme the Loot",
+        "video": false,
+        "vote_average": 6.231,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:22.789763+00:00",
+  "source": "TMDb"
+}

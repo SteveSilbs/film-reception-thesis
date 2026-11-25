@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102202?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7pgWbror7QscZu4YLU5ZKUWffAQ.jpg",
+        "genre_ids": [
+          28,
+          12
+        ],
+        "id": 24993,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kickboxer 2: The Road Back",
+        "overview": "In this rousing sequel to Kickboxer, Tong Po broods about his defeat at the hands of Kurt Sloan. Po and his managers resort to drastic measures to goad Kurt's brother into the ring for a rematch.",
+        "popularity": 3.1895,
+        "poster_path": "/pNvuLT77H9eSStoqmB7EMLdlffv.jpg",
+        "release_date": "1991-01-30",
+        "softcore": false,
+        "title": "Kickboxer 2: The Road Back",
+        "video": false,
+        "vote_average": 5.563,
+        "vote_count": 208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:16.533729+00:00",
+  "source": "TMDb"
+}

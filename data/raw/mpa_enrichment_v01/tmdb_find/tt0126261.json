@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0126261?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p647Ybydodyr4Qli20LV8olPX2z.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 41730,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Desert Blue",
+        "overview": "An academic obsessed with roadside attractions and his tv-star daughter stop at a small desert town to see the world's largest ice cream cone, where, because of an accident that spilled an unknown substance all over the highway, they are forced to spend a few days with the towns eccentric residents.",
+        "popularity": 1.5255,
+        "poster_path": "/m81tA5hmjJ4Xzp3Yxs0dcnl8B1q.jpg",
+        "release_date": "1999-06-04",
+        "softcore": false,
+        "title": "Desert Blue",
+        "video": false,
+        "vote_average": 5.663,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:49.193728+00:00",
+  "source": "TMDb"
+}

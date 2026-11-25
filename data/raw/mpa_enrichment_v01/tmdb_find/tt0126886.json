@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0126886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lNPPNnYM3j0cb8IZ9CsJiDt0BK9.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 9451,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Election",
+        "overview": "A high school teacher meets his match in an over-achieving student politician.",
+        "popularity": 3.7484,
+        "poster_path": "/fbo0IYzBc32dD5SjFzKIgfp4O4F.jpg",
+        "release_date": "1999-04-23",
+        "softcore": false,
+        "title": "Election",
+        "video": false,
+        "vote_average": 6.868,
+        "vote_count": 1236
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:52.721600+00:00",
+  "source": "TMDb"
+}

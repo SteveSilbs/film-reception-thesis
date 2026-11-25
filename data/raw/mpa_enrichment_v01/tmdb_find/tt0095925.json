@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095925?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vCNXAsuDHxHT1ylHqTDSDqaehUG.jpg",
+        "genre_ids": [
+          14,
+          27
+        ],
+        "id": 26515,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pumpkinhead",
+        "overview": "When a group of teenagers inadvertently kill his only son, Ed Harley seeks the powers of a backwoods witch to bring the child back to life.",
+        "popularity": 2.8141,
+        "poster_path": "/gx7Gej5Srp3E13oqy1Kghtox2VZ.jpg",
+        "release_date": "1988-06-09",
+        "softcore": false,
+        "title": "Pumpkinhead",
+        "video": false,
+        "vote_average": 6.439,
+        "vote_count": 565
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:27.927901+00:00",
+  "source": "TMDb"
+}

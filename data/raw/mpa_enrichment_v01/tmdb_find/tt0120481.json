@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120481?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iW2wbSu2ZmzaE7dv8VrjrfcR1mG.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 45019,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Washington Square",
+        "overview": "In 1870s New York, spinster heiress Catherine Sloper is courted by the much younger, penniless Morris Townsend, much to the chagrin of her overprotective father. Catherine must decide whether to spend the rest of her life alone, or marry a man interested in her solely for her inheritence.",
+        "popularity": 1.9746,
+        "poster_path": "/3LIn7bskDwsmyxMWTNWRIPSCm2X.jpg",
+        "release_date": "1997-10-10",
+        "softcore": false,
+        "title": "Washington Square",
+        "video": false,
+        "vote_average": 6.21,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:09.695741+00:00",
+  "source": "TMDb"
+}

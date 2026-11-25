@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1124377?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aswmZ0JixLRM0eRiPHGXT6eaTJ.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 5937,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "John Rabe",
+        "overview": "A true-story account of a German businessman who saved more than 200,000 Chinese during the Nanjing massacre in 1937-38.",
+        "popularity": 3.0228,
+        "poster_path": "/y0zOMcRghgJv0CecTRoAFAU9xBh.jpg",
+        "release_date": "2009-04-02",
+        "softcore": false,
+        "title": "John Rabe",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 132
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:29.758833+00:00",
+  "source": "TMDb"
+}

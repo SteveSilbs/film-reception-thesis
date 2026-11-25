@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119237?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mLdMnoIE4SjMkTkgxayaHH9DS4.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 18415,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gummo",
+        "overview": "Teenagers Solomon and Tummler kill time in Xenia, Ohio, a small town that has never recovered from the tornado that ravaged the community in the 1970s.",
+        "popularity": 2.7768,
+        "poster_path": "/tMdoCRx0XIPR5uYBwxbxR7WCNBb.jpg",
+        "release_date": "1997-10-17",
+        "softcore": false,
+        "title": "Gummo",
+        "video": false,
+        "vote_average": 6.596,
+        "vote_count": 741
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:23.618977+00:00",
+  "source": "TMDb"
+}

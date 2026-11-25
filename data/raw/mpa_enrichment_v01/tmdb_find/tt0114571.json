@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114571?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hNWte9XlfxBeNuLW7CxwnZHuY1J.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 28033,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stuart Saves His Family",
+        "overview": "A self-help advocate struggles to put his dysfunctional family in its place.",
+        "popularity": 1.4929,
+        "poster_path": "/80YaWpUokDoPynsJi0ittpts3J0.jpg",
+        "release_date": "1995-04-12",
+        "softcore": false,
+        "title": "Stuart Saves His Family",
+        "video": false,
+        "vote_average": 5.179,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:54.817685+00:00",
+  "source": "TMDb"
+}

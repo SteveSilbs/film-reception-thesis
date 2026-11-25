@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089572?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sR8OooMcYWktkeYHJbbLNOzXnBB.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 31652,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mean Season",
+        "overview": "A routine investigation of a shocking murder takes a bizarre twist when the killer contacts the reporter and appoints him his personal spokesman. As the killer's calls and clues increase, the reporter is lured into a deadly trap.",
+        "popularity": 3.1172,
+        "poster_path": "/dCPzsNt2Hznkr54J6wfGzpnE1Z4.jpg",
+        "release_date": "1985-02-15",
+        "softcore": false,
+        "title": "The Mean Season",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:48.448628+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3457486?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iY0qqJmAcwKsNhx5sNKmQ0AyJNB.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 266882,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Closer to God",
+        "overview": "A man on the cutting edge of science becomes the first to successfully clone a person, but events unravel when the news leaks out before his team could prepare for what's to come.",
+        "popularity": 1.3809,
+        "poster_path": "/Ajrosqx1RWbNl6G9C1V5BeCDR7S.jpg",
+        "release_date": "2014-07-25",
+        "softcore": false,
+        "title": "Closer to God",
+        "video": false,
+        "vote_average": 5.25,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:59.165327+00:00",
+  "source": "TMDb"
+}

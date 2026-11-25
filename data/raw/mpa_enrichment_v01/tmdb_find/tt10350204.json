@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10350204?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9lbAg4AVBPZzd4Y9sLNyXrF1IVU.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 813152,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buckley's Chance",
+        "overview": "A fish-out-of-water story of a young boy Ridley who becomes lost in the harsh Australian outback with nothing but his camcorder and new friend, a wayward Dingo.",
+        "popularity": 1.654,
+        "poster_path": "/y37uK3Woe0uohtAVPZX3HwDkndI.jpg",
+        "release_date": "2021-06-24",
+        "softcore": false,
+        "title": "Buckley's Chance",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:48.390698+00:00",
+  "source": "TMDb"
+}

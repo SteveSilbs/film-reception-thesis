@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2sDMMLK2A1aHh52abYRnzlTBy6t.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 31121,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shampoo",
+        "overview": "On Election Day, 1968, irresponsible hairdresser and ladies' man George Roundy is too busy cutting hair and dealing with his girlfriends and mistress Felicia Karpf, whose husband Lester is having an affair with his ex-girlfriend Jackie.",
+        "popularity": 3.0073,
+        "poster_path": "/6jmFvXPV6OhtX3AkAVnH7rwdeUJ.jpg",
+        "release_date": "1975-02-11",
+        "softcore": false,
+        "title": "Shampoo",
+        "video": false,
+        "vote_average": 6.05,
+        "vote_count": 248
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:35.162094+00:00",
+  "source": "TMDb"
+}

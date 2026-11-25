@@ -1,0 +1,40 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/201445/release_dates",
+  "response": {
+    "id": 201445,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Source: IMDB (Sundance Film Festival)",
+            "release_date": "1996-01-18T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "USA Film Festival",
+            "release_date": "1996-04-20T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "South by Southwest Film Festival",
+            "release_date": "1996-03-01T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:48.488814+00:00",
+  "source": "TMDb"
+}

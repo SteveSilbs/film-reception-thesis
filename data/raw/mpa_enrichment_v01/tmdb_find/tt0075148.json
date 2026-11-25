@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075148?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 1366,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rocky",
+        "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
+        "popularity": 14.9833,
+        "poster_path": "/xSI0dbKLDETwhiVUy6hGE8KXUln.jpg",
+        "release_date": "1976-12-03",
+        "softcore": false,
+        "title": "Rocky",
+        "video": false,
+        "vote_average": 7.799,
+        "vote_count": 8875
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:23.188276+00:00",
+  "source": "TMDb"
+}

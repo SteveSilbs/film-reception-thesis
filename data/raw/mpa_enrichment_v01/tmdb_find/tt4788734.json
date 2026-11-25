@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4788734?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h0DNUAuZjfuyaQj5KDzuwnCSa7c.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          18,
+          27
+        ],
+        "id": 484907,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Homebound",
+        "overview": "A young woman arrives at the home of her new husband's estranged family to find the children behaving in increasingly unnerving ways.",
+        "popularity": 2.3752,
+        "poster_path": "/8ceAveKWI7PoYGGOFz2WW7xjtYF.jpg",
+        "release_date": "2022-04-01",
+        "softcore": false,
+        "title": "Homebound",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:30.652120+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0342300?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 54973,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dopamine",
+        "overview": "Rand is a computer animator, who has created an artificial intelligence creature designed to interact with children and teach them responsibility. When his prototype is forced into practice at a school, Rand encounters Sarah, a teacher he was inexplicably drawn to, at his favorite bar one fateful evening. Sparks fly between them, but fundamental differences in their approaches to love and relationships slow them down to a halt.",
+        "popularity": 0.9285,
+        "poster_path": "/oF5ItQosgv0izFPq7cv9pSnqbBW.jpg",
+        "release_date": "2003-10-03",
+        "softcore": false,
+        "title": "Dopamine",
+        "video": false,
+        "vote_average": 5.188,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:04.808572+00:00",
+  "source": "TMDb"
+}

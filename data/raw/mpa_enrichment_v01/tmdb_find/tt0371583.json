@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0371583?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jEXCm2fFyCy422XESl1C2GbnmcF.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 206065,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bonhoeffer",
+        "overview": "Dramatic documentary about the young German pacifist and theologian Dietrich Bonhoeffer who resisted the Nazi regime and was hanged two weeks before World War II was over.",
+        "popularity": 1.735,
+        "poster_path": "/5rwm6aD1336BvHPdH2rIgh5er3J.jpg",
+        "release_date": "2003-06-19",
+        "softcore": false,
+        "title": "Bonhoeffer",
+        "video": false,
+        "vote_average": 6.333,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:22.241422+00:00",
+  "source": "TMDb"
+}

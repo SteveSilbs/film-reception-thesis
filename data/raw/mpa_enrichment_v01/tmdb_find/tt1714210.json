@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1714210?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ebPtSNrQ92Cgwje29WjvXKQbl9m.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 79120,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Weekend",
+        "overview": "After a drunken house party with his straight mates, Russell heads out to a gay club. Just before closing time he picks up Glen but what's expected to be just a one-night stand becomes something else, something special.",
+        "popularity": 3.2417,
+        "poster_path": "/ksg3QX2iMLzEkvS6AwIGh5A9CXT.jpg",
+        "release_date": "2011-10-23",
+        "softcore": false,
+        "title": "Weekend",
+        "video": false,
+        "vote_average": 7.256,
+        "vote_count": 584
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:15.389456+00:00",
+  "source": "TMDb"
+}

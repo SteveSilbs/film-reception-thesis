@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082846?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ydGY4z0hN8XebemBOJgnTD4ceiJ.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 11816,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "On Golden Pond",
+        "overview": "For Norman and Ethel Thayer, this summer on golden pond is filled with conflict and resolution. When their daughter Chelsea arrives, the family is forced to renew the bonds of love and overcome the generational friction that has existed for years.",
+        "popularity": 3.7488,
+        "poster_path": "/ic4f03J6pnf9cpQmVDABFhUpbCU.jpg",
+        "release_date": "1981-12-04",
+        "softcore": false,
+        "title": "On Golden Pond",
+        "video": false,
+        "vote_average": 7.275,
+        "vote_count": 525
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:34.074607+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118570?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tTUOXTIKnBLOaoNbelpWomPKdho.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 20737,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Air Bud",
+        "overview": "A lonely boy befriends a stray dog who has a natural talent for basketball and together they experience the highs and lows of life as their friendship remains solid through a series of escapades.",
+        "popularity": 5.059,
+        "poster_path": "/kDfzh6QdX2tseTwwyB7lp2RP7iE.jpg",
+        "release_date": "1997-08-01",
+        "softcore": false,
+        "title": "Air Bud",
+        "video": false,
+        "vote_average": 5.577,
+        "vote_count": 532
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:08.354464+00:00",
+  "source": "TMDb"
+}

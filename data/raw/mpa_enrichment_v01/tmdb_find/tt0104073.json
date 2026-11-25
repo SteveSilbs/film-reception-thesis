@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104073?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1igdOZ4SzSaomRaKkCKMlK45f05.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 20676,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Deep Cover",
+        "overview": "Black police officer Russell Stevens applies for a special anti-drug squad which targets the highest boss of cocaine delivery to LA—the Colombian foreign minister's nephew. Russell works his way up from the bottom undercover, until he reaches the boss.",
+        "popularity": 5.3113,
+        "poster_path": "/etr2mCm7gMufAJkSLuB23XocDtd.jpg",
+        "release_date": "1992-04-15",
+        "softcore": false,
+        "title": "Deep Cover",
+        "video": false,
+        "vote_average": 6.816,
+        "vote_count": 276
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:36.771596+00:00",
+  "source": "TMDb"
+}

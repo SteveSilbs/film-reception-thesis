@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2226162?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4obIhFZBUxn0aRL1hO1wMyPca8o.jpg",
+        "genre_ids": [
+          27,
+          53,
+          9648
+        ],
+        "id": 759902,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hunter Hunter",
+        "overview": "A fur trapper leaves his wife and daughter behind to kill a rogue wolf in the remote wilderness, but they soon become increasingly worried when their peaceful existence is disrupted.",
+        "popularity": 4.6975,
+        "poster_path": "/j52lKBGoHGmUJNUMsDV5kHOkMfC.jpg",
+        "release_date": "2020-12-18",
+        "softcore": false,
+        "title": "Hunter Hunter",
+        "video": false,
+        "vote_average": 6.408,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:06.412387+00:00",
+  "source": "TMDb"
+}

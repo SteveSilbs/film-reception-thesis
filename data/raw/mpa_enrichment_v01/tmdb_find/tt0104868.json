@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104868?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5Im6DRMxV9tnrPL5B9OCVP32AkO.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 10414,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mighty Ducks",
+        "overview": "After reckless young lawyer Gordon Bombay gets arrested for drunk driving, he must coach a kids hockey team for his community service. Gordon has experience on the ice, but isn't eager to return to hockey, a point hit home by his tense dealings with his own former coach, Jack Reilly. The reluctant Gordon eventually grows to appreciate his team, which includes promising young Charlie Conway, and leads them to take on Reilly's tough players.",
+        "popularity": 4.7834,
+        "poster_path": "/zxaCHxKDFNi6frh1Q0dj19L216o.jpg",
+        "release_date": "1992-10-02",
+        "softcore": false,
+        "title": "The Mighty Ducks",
+        "video": false,
+        "vote_average": 6.608,
+        "vote_count": 1010
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:51.868118+00:00",
+  "source": "TMDb"
+}

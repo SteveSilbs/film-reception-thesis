@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10564446?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rNfIjdGyOqPRHxNiFJeX8ahEa4W.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 640293,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "只有芸知道",
+        "overview": "The film revolves around a Chinese man who returns to New Zealand following the death of his wife and begins to discover that she harbored a number of secrets.",
+        "popularity": 1.0859,
+        "poster_path": "/meYkMv0tOWjwBnfnRF84jW7h6nU.jpg",
+        "release_date": "2019-12-20",
+        "softcore": false,
+        "title": "Only Cloud Knows",
+        "video": false,
+        "vote_average": 4.857,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:29.861270+00:00",
+  "source": "TMDb"
+}

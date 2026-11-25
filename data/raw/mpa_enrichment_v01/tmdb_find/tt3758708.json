@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3758708?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oPc24kKGypbbdudP9QaOLuBcX70.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 442750,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hippopotamus",
+        "overview": "Disgraced poet Ted Wallace is summoned to his friend's country manor to investigate a series of unexplained miracles.",
+        "popularity": 2.0184,
+        "poster_path": "/t22HMoKaltblnHEEoCI560u8A7r.jpg",
+        "release_date": "2017-03-08",
+        "softcore": false,
+        "title": "The Hippopotamus",
+        "video": false,
+        "vote_average": 6.374,
+        "vote_count": 119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:27.347560+00:00",
+  "source": "TMDb"
+}

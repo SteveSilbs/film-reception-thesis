@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5936866?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/w8VKCJuzbRRvhxYvGkBqK9HcNwj.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 412157,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Dark Place",
+        "overview": "When a young boy turns up dead in a sleepy Pennsylvania town, a local sanitation truck driver, Donald, plays detective, embarking on a precarious and obsessive investigation to prove the boy was murdered.",
+        "popularity": 3.54,
+        "poster_path": "/7QqFn9UzuSnh1uOPeSfYL1MFjkB.jpg",
+        "release_date": "2018-10-07",
+        "softcore": false,
+        "title": "A Dark Place",
+        "video": false,
+        "vote_average": 6.011,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:58.824216+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2141751?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yMh8badxy3ekUavcBNW37hjWE1d.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 245859,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "God Help the Girl",
+        "overview": "Eve is a catastrophe—low on self-esteem but high on fantasy, especially when it comes to music. Over the course of one Glasgow summer, she meets two similarly rootless souls: posh Cass and fastidious James, and together they form a band.",
+        "popularity": 3.0176,
+        "poster_path": "/7HvJyWDP5OhgAjrg1qs1dHPV9rd.jpg",
+        "release_date": "2014-08-22",
+        "softcore": false,
+        "title": "God Help the Girl",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 235
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:25.862009+00:00",
+  "source": "TMDb"
+}

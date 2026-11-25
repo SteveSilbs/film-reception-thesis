@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2213054?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uvtQQMCMR50e8Ahs6RRpOrAYk1Y.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 168245,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "कई पो छे!",
+        "overview": "Three friends growing up in India at the turn of the millennium set out to open a training academy to produce the country's next cricket stars.",
+        "popularity": 1.2315,
+        "poster_path": "/cAlv5vmDXzpVmTCk4DmggUbW7cd.jpg",
+        "release_date": "2013-02-13",
+        "softcore": false,
+        "title": "Kai Po Che!",
+        "video": false,
+        "vote_average": 7.077,
+        "vote_count": 155
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:02.296597+00:00",
+  "source": "TMDb"
+}

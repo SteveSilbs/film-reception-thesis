@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081759?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oXMNPKfdPygnpJaeUHH0IYtnspI.jpg",
+        "genre_ids": [
+          27,
+          18,
+          53
+        ],
+        "id": 83857,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Windows",
+        "overview": "A shy woman and her police protector are watched by her admirer, a weird woman with a telescope.",
+        "popularity": 1.0695,
+        "poster_path": "/j4xaABkDbVOJRb1xllsfN3z2CPB.jpg",
+        "release_date": "1980-01-18",
+        "softcore": false,
+        "title": "Windows",
+        "video": false,
+        "vote_average": 4.967,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:38.778425+00:00",
+  "source": "TMDb"
+}

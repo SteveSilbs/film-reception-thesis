@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082817?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ivc30gIDwLfAJLNDqjiVpX9Cn62.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 21610,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nighthawks",
+        "overview": "When one of Europe's most lethal terrorists shows up in New York, an elite undercover cop is assigned to take him down by any means necessary.",
+        "popularity": 4.7407,
+        "poster_path": "/2QgpCgOmlgvOPMMC0OrgCv5EKIf.jpg",
+        "release_date": "1981-03-17",
+        "softcore": false,
+        "title": "Nighthawks",
+        "video": false,
+        "vote_average": 6.369,
+        "vote_count": 510
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:33.153359+00:00",
+  "source": "TMDb"
+}

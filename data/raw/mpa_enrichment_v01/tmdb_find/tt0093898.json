@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093898?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g1wNQMP7JQUsSoMEzg3hjEcvU86.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 27738,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Russkies",
+        "overview": "A group of American boys discovers a Russian sailor washed up on the coast of Florida and decide to befriend him, assuming that he is friendly and will bring them no danger and thus go against the ideas of their parents, as well as the government.",
+        "popularity": 1.6216,
+        "poster_path": "/A7utYbyrvaKKIbGTH3tsPeSZA20.jpg",
+        "release_date": "1987-11-06",
+        "softcore": false,
+        "title": "Russkies",
+        "video": false,
+        "vote_average": 5.191,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:39.075889+00:00",
+  "source": "TMDb"
+}

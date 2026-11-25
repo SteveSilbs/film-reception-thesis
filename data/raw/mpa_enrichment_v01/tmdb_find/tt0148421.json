@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0148421?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2OF9jSTvVfGpIDs8cZkQ3BXlNtv.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 174412,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Looking for an Echo",
+        "overview": "The lead singer of an oldies group reminisces about the good ol' days and a potential comeback.",
+        "popularity": 1.0804,
+        "poster_path": "/2f8C53CUtHbWUvQ9PzbNU7bEXSs.jpg",
+        "release_date": "2000-11-10",
+        "softcore": false,
+        "title": "Looking for an Echo",
+        "video": false,
+        "vote_average": 3.75,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:38.871055+00:00",
+  "source": "TMDb"
+}

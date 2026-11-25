@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068931?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/thMdGESFFPyMTt14AACD0qk9v0m.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 19403,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mechanic",
+        "overview": "Arthur Bishop is a veteran hit man who, owing to his penchant for making his targets' deaths seem like accidents, thinks himself an artist. It's made him very rich, but as he hits middle age, he's so depressed and lonely that he takes on one of his victim's sons, Steve McKenna, as his apprentice. Arthur puts him through a rigorous training period and brings him on several hits. As Steven improves, Arthur worries that he'll discover who killed his father.",
+        "popularity": 4.5962,
+        "poster_path": "/hizE0MwFJOBlfLSFqFNKv7cSxkT.jpg",
+        "release_date": "1972-10-06",
+        "softcore": false,
+        "title": "The Mechanic",
+        "video": false,
+        "vote_average": 6.665,
+        "vote_count": 358
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:57.773518+00:00",
+  "source": "TMDb"
+}

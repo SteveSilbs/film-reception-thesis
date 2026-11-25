@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108265?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1nJozcSOKcSqjN46hMU1xnWJRZ4.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 10419,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Swing Kids",
+        "overview": "The story of a close-knit group of young kids in Nazi Germany who listen to banned swing music from the US. Soon dancing and fun leads to more difficult choices as the Nazis begin tightening the grip on Germany. Each member of the group is forced to face some tough choices about right, wrong, and survival.",
+        "popularity": 2.8081,
+        "poster_path": "/o85xTgX5ByDewuYo5yOLIsP02CX.jpg",
+        "release_date": "1993-03-05",
+        "softcore": false,
+        "title": "Swing Kids",
+        "video": false,
+        "vote_average": 6.691,
+        "vote_count": 256
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:22.942782+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2298384?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mOzQklElA7ZBg3dSniCG7Npot7U.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 168055,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Amour & turbulences",
+        "overview": "Antoine is a lawyer living in New York. On his way back to France for the final round of a job interview, Antoine finds himself sitting right next to his ex-girlfriend Julie. With a seven-hour flight ahead of them, they are going to have to speak to each other.",
+        "popularity": 3.2804,
+        "poster_path": "/46jTvszYJJMRXWQV8YISrJVUUi8.jpg",
+        "release_date": "2013-04-02",
+        "softcore": false,
+        "title": "Love Is in the Air",
+        "video": false,
+        "vote_average": 5.955,
+        "vote_count": 442
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:41.843540+00:00",
+  "source": "TMDb"
+}

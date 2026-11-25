@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11804758?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oMMzIe4H58ZBGMc64zFZFSYBAvF.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 692982,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jimmy Carter: Rock & Roll President",
+        "overview": "This rockumentary-style presidential portrait shows how Jimmy Carter reinvigorated a post-Watergate America—with the music of the counterculture, including the Allman Brothers, Bob Dylan, Willie Nelson, and Jimmy Buffett.",
+        "popularity": 2.7713,
+        "poster_path": "/sDcxBbKis5WwOwJm0XwmYXK5Qex.jpg",
+        "release_date": "2020-09-09",
+        "softcore": false,
+        "title": "Jimmy Carter: Rock & Roll President",
+        "video": false,
+        "vote_average": 6.909,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:02.226450+00:00",
+  "source": "TMDb"
+}

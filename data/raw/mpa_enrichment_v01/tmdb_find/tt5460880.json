@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5460880?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ku8W8VGN4RxpBAUw1c1ZJgQtqQp.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 399725,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ideal Home",
+        "overview": "A couple is going through marital troubles made worse when a previously unknown grandson shows up.",
+        "popularity": 4.5694,
+        "poster_path": "/bmXBT2uL4HQGimyfy5iu4ESnEaJ.jpg",
+        "release_date": "2018-06-21",
+        "softcore": false,
+        "title": "Ideal Home",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 283
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:31.174414+00:00",
+  "source": "TMDb"
+}

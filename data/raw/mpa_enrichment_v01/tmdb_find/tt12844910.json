@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12844910?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9wRAIQeOv2qzcgpfvA4dYZKeezl.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 864692,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "पठान",
+        "overview": "A soldier caught by enemies and presumed dead comes back to complete his mission, accompanied by old companions and foes.",
+        "popularity": 4.6908,
+        "poster_path": "/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
+        "release_date": "2023-01-25",
+        "softcore": false,
+        "title": "Pathaan",
+        "video": false,
+        "vote_average": 6.388,
+        "vote_count": 276
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:47.801396+00:00",
+  "source": "TMDb"
+}

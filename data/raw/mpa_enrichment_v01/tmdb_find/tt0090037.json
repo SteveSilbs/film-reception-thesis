@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090037?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bAt0ilmt37IxSIn6TFGkdy4cf29.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          53
+        ],
+        "id": 33766,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Smooth Talk",
+        "overview": "Connie, the fifteen-year-old black sheep of her family, finds her summertime idyll of beach trips, mall hangouts, and innocent flirtations shattered by an encounter with a mysterious stranger.",
+        "popularity": 1.8602,
+        "poster_path": "/tPfGFKRXD0sVOGhwjxPHadTa8Y1.jpg",
+        "release_date": "1985-11-17",
+        "softcore": false,
+        "title": "Smooth Talk",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:13.663738+00:00",
+  "source": "TMDb"
+}

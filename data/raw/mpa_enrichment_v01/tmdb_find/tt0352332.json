@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0352332?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ch7GVOHMxMuDpNlTO3pOKRqJfPq.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 22618,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La face cachée de la lune",
+        "overview": "After the death of his mother, a man tries to discover a meaning to his life, to the universe and to rebuild a relationship with the only family he has left: his gay brother.",
+        "popularity": 0.9518,
+        "poster_path": "/sq4pT3u7r7Os6TVqHtJPSIHzYJs.jpg",
+        "release_date": "2003-09-09",
+        "softcore": false,
+        "title": "Far Side of the Moon",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:29.299614+00:00",
+  "source": "TMDb"
+}

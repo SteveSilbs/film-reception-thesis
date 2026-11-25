@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084728?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qpHLqaaqE59dI87jjjOMFYteL6a.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 49409,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Starstruck",
+        "overview": "A Sydney teen tries to make it as a rock singer, with help from her odd 14-year-old cousin.",
+        "popularity": 2.757,
+        "poster_path": "/lFa9lMfMwo1DX8dLLyIRPPuP5c3.jpg",
+        "release_date": "1982-04-08",
+        "softcore": false,
+        "title": "Starstruck",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:34.914433+00:00",
+  "source": "TMDb"
+}

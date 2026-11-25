@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068240?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/61jP8dg2Ui0GFjJm3HqayUmjQUt.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 12530,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Avanti!",
+        "overview": "A successful businessman travels to Italy to arrange for the return of his tycoon father's body, only to learn that dear old dad died with his longtime mistress.",
+        "popularity": 3.1851,
+        "poster_path": "/dxhQzsBIjWMRu7rqprX4I2WzyEo.jpg",
+        "release_date": "1972-12-17",
+        "softcore": false,
+        "title": "Avanti!",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 275
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:21.728224+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4935446?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/24fWJGdv3eLZvqgy9OMC5GMN4dx.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 352197,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heart of a Dog",
+        "overview": "Musician and performance artist Laurie Anderson reflects on the deaths of her husband Lou Reed, her mother and her beloved dog.",
+        "popularity": 3.1963,
+        "poster_path": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "release_date": "2015-10-21",
+        "softcore": false,
+        "title": "Heart of a Dog",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:48.647657+00:00",
+  "source": "TMDb"
+}

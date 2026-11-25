@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2309224?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ynWCPMkcx8VO4BmTlTnosbrLw8p.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53,
+          27,
+          18
+        ],
+        "id": 171540,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "מי מפחד מהזאב הרע",
+        "overview": "The twisted paths of three very different men brutally collide due to a chain of unspeakable murders: a grieving father who has been doomed to seek vengeance and a police detective who boldly crosses the narrow boundary between law and crime meet a religion teacher suspected of being the murderer.",
+        "popularity": 2.2955,
+        "poster_path": "/7SEdoH6qBIYNhIV7H9cFSRe3wO1.jpg",
+        "release_date": "2013-04-21",
+        "softcore": false,
+        "title": "Big Bad Wolves",
+        "video": false,
+        "vote_average": 6.623,
+        "vote_count": 435
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:50.034314+00:00",
+  "source": "TMDb"
+}

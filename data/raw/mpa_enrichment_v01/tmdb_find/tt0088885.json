@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088885?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ne2WgRhr1SAytggoZ3vAInbpqqq.jpg",
+        "genre_ids": [
+          12,
+          14,
+          16,
+          35,
+          10751
+        ],
+        "id": 11243,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Care Bears Movie",
+        "overview": "The Care Bears team up with a troubled brother and sister who just moved to a new town to help a neglected young magician's apprentice whose evil spell book causes sinister things to happen.",
+        "popularity": 3.077,
+        "poster_path": "/hInHHG8oiKLLXPtO87aUZ9txX4q.jpg",
+        "release_date": "1985-03-23",
+        "softcore": false,
+        "title": "The Care Bears Movie",
+        "video": false,
+        "vote_average": 6.296,
+        "vote_count": 164
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:15.428233+00:00",
+  "source": "TMDb"
+}

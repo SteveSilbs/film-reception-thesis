@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1480658?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 100275,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Eddie: The Sleepwalking Cannibal",
+        "overview": "A once-famous painter rediscovers inspiration when he befriends a sleepwalking cannibal.",
+        "popularity": 2.1011,
+        "poster_path": "/2B4wSzrsbK2nnZs5HcZ3LSALQkh.jpg",
+        "release_date": "2012-04-22",
+        "softcore": false,
+        "title": "Eddie: The Sleepwalking Cannibal",
+        "video": false,
+        "vote_average": 5.939,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:18.030351+00:00",
+  "source": "TMDb"
+}

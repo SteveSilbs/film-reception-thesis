@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090555?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fdyRR3R1urnk6oYiChCMu6bFaFb.jpg",
+        "genre_ids": [
+          12,
+          35
+        ],
+        "id": 9671,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Crocodile Dundee",
+        "overview": "When a New York reporter plucks crocodile hunter Mick Dundee from the Australian Outback for a visit to the Big Apple, it's a clash of cultures and a recipe for good-natured comedy as naïve Dundee negotiates the concrete jungle. He proves that his instincts are quite useful in the city and adeptly handles everything from wily muggers to high-society snoots without breaking a sweat.",
+        "popularity": 6.6619,
+        "poster_path": "/pduPduL1ub5kok3lPYT15ryC9L6.jpg",
+        "release_date": "1986-09-26",
+        "softcore": false,
+        "title": "Crocodile Dundee",
+        "video": false,
+        "vote_average": 6.447,
+        "vote_count": 2202
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:35.780196+00:00",
+  "source": "TMDb"
+}

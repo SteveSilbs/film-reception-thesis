@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084088?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bffk4DDqj1353BOKz9TnD1v6nj6.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 37917,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Honkytonk Man",
+        "overview": "During the Great Depression, a young boy leaves his family's Oklahoma farm to travel with his country musician uncle who is trying out for the Grand Ole Opry.",
+        "popularity": 2.5707,
+        "poster_path": "/aRTtUYJrg53jhK8DiHu4SC31yfp.jpg",
+        "release_date": "1982-12-15",
+        "softcore": false,
+        "title": "Honkytonk Man",
+        "video": false,
+        "vote_average": 6.346,
+        "vote_count": 208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:26.195933+00:00",
+  "source": "TMDb"
+}

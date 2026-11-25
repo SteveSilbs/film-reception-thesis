@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0281820?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/glPLQhUruqkHuqwcN5DNwAjAlzi.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 6016,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Good Thief",
+        "overview": "An aging gambler on a losing streak attempts to rob a casino in Monte Carlo. But someone's already tipped off the cops before he even makes a move.",
+        "popularity": 2.9434,
+        "poster_path": "/TMlSiPuj9LymfwPiKFiRRnhkRq.jpg",
+        "release_date": "2003-02-28",
+        "softcore": false,
+        "title": "The Good Thief",
+        "video": false,
+        "vote_average": 6.074,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:35.112743+00:00",
+  "source": "TMDb"
+}

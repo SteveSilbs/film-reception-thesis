@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101587?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6aavXoygR0nZP4kIKQLdaXLO3z0.jpg",
+        "genre_ids": [
+          35,
+          37
+        ],
+        "id": 1406,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "City Slickers",
+        "overview": "Three New York businessmen decide to take a \"Wild West\" vacation that turns out not to be the relaxing vacation they had envisioned.",
+        "popularity": 5.7895,
+        "poster_path": "/9DVZpm9pQNB3M17cRo752zqUYhL.jpg",
+        "release_date": "1991-06-07",
+        "softcore": false,
+        "title": "City Slickers",
+        "video": false,
+        "vote_average": 6.454,
+        "vote_count": 908
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:44.537575+00:00",
+  "source": "TMDb"
+}

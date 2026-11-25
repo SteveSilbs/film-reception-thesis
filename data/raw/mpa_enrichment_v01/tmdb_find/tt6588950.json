@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6588950?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/49NAPNszOrFtKmil2UKbkt42fdu.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 762888,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Senior Moment",
+        "overview": "After drag racing his vintage convertible around Palm Springs, a retired NASA test pilot loses his license. Forced to take public transportation, he meets Caroline and learns to navigate love and life again.",
+        "popularity": 2.8381,
+        "poster_path": "/4JNDLdLXMoM9cKmMsKsMyN2JXYQ.jpg",
+        "release_date": "2021-03-26",
+        "softcore": false,
+        "title": "Senior Moment",
+        "video": false,
+        "vote_average": 5.63,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:44.857772+00:00",
+  "source": "TMDb"
+}

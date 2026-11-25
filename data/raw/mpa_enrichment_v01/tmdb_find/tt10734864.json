@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10734864?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gLthCYKUEqB2urQiqOfiWVgOS2N.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 675575,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Honeydew",
+        "overview": "Strange cravings and hallucinations befall a young couple after seeking shelter in the home of an aging farmer and her peculiar son.",
+        "popularity": 1.2353,
+        "poster_path": "/r3Dy8RTD8M5j9e1uaRMxZK235aB.jpg",
+        "release_date": "2021-03-12",
+        "softcore": false,
+        "title": "Honeydew",
+        "video": false,
+        "vote_average": 4.89,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:41.636083+00:00",
+  "source": "TMDb"
+}

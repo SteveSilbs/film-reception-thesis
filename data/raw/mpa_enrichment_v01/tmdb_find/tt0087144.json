@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087144?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tIqcAOe23mIGghMUQR7sT6Y2WMj.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 46088,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Diagonale du fou",
+        "overview": "During the Cold War, the World Chess Championship clashed complete opposites - personal and political.",
+        "popularity": 1.3856,
+        "poster_path": "/erbO9GYdVc7ska0fpzQ8qqLrgC6.jpg",
+        "release_date": "1984-04-15",
+        "softcore": false,
+        "title": "Dangerous Moves",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 45
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:08:56.400724+00:00",
+  "source": "TMDb"
+}

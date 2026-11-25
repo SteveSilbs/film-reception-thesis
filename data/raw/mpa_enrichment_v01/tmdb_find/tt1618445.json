@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1618445?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vuRvXTB653e6418W10EVhMlEslq.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 109391,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The We and the I",
+        "overview": "The We and the I is the heartfelt and comical story of the final bus ride home for a group of young high school students and graduates.",
+        "popularity": 1.4114,
+        "poster_path": "/djoIALNKsNFHfr9Ln0GGxI3if2M.jpg",
+        "release_date": "2012-09-12",
+        "softcore": false,
+        "title": "The We and the I",
+        "video": false,
+        "vote_average": 5.304,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:22.829306+00:00",
+  "source": "TMDb"
+}

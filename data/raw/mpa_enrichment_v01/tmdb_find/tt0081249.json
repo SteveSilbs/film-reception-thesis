@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081249?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6a3ujnxG9ssrxPHO9NzBs3Cg8v5.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          9648
+        ],
+        "id": 26200,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Nude Bomb",
+        "overview": "When KAOS develops a bomb that can dissolve all clothing, Maxwell Smart is brought in to foil the evil plot.",
+        "popularity": 2.1282,
+        "poster_path": "/1Cw5dYefeLfQ2NkMSEuRoWfsXt9.jpg",
+        "release_date": "1980-05-09",
+        "softcore": false,
+        "title": "The Nude Bomb",
+        "video": false,
+        "vote_average": 5.346,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:12.562154+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087635?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l6w9H8tS3eK9zTBpJiy01jkKgCn.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 27171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lonely Guy",
+        "overview": "A writer for a greeting card company learns the true meaning of loneliness when he comes home to find his girlfriend in bed with another man.",
+        "popularity": 2.6612,
+        "poster_path": "/y6HWtKt6m41SMZuUeFcs94nWfHs.jpg",
+        "release_date": "1984-01-27",
+        "softcore": false,
+        "title": "The Lonely Guy",
+        "video": false,
+        "vote_average": 6.207,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:15.798790+00:00",
+  "source": "TMDb"
+}

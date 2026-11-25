@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120142?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jACcAsj1fAZQsDBvnU6xjBUDe9y.jpg",
+        "genre_ids": [
+          14,
+          18,
+          35
+        ],
+        "id": 36807,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The 6th Man",
+        "overview": "A college athlete returns from the dead to help his brother's basketball team win the NCAA title.",
+        "popularity": 3.0976,
+        "poster_path": "/c08PAB0kWE38zrOGl376D9qqdEc.jpg",
+        "release_date": "1997-03-28",
+        "softcore": false,
+        "title": "The 6th Man",
+        "video": false,
+        "vote_average": 6.115,
+        "vote_count": 179
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:40.657390+00:00",
+  "source": "TMDb"
+}

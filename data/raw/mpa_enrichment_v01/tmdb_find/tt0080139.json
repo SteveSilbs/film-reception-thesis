@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080139?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2u0VxcEoI9RqnV7yugE5Dihlkc6.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53,
+          35
+        ],
+        "id": 42178,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Winter Kills",
+        "overview": "The younger brother of an assassinated US President is led down a rabbit hole of conspiracies and dead ends after learning of a man claiming to be the real shooter.",
+        "popularity": 1.7401,
+        "poster_path": "/qDGAY2FCuRX82VOfi0Lr47SCnTl.jpg",
+        "release_date": "1979-05-11",
+        "softcore": false,
+        "title": "Winter Kills",
+        "video": false,
+        "vote_average": 5.71,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:19.009428+00:00",
+  "source": "TMDb"
+}

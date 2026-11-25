@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085970?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4Z3xBx4lps4ZeLxREt8uHG5r7de.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 13105,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Mom",
+        "overview": "Jack and Caroline are a couple making a decent living when Jack suddenly loses his job. They agree that he should stay at home and look after the house while Caroline works. It's just that he's never done it before, and really doesn't have a clue...",
+        "popularity": 3.9816,
+        "poster_path": "/QuTlgKKykL7j0PnZZd3LNFVhCX.jpg",
+        "release_date": "1983-07-22",
+        "softcore": false,
+        "title": "Mr. Mom",
+        "video": false,
+        "vote_average": 6.58,
+        "vote_count": 361
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:24.490739+00:00",
+  "source": "TMDb"
+}

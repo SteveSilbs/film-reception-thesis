@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105793?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lAvf5zzyOgTZmpRBRJFa7IVVqCK.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 8872,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wayne's World",
+        "overview": "The adventures of two amiably aimless metal-head friends, Wayne and Garth. From Wayne's basement, the pair broadcast a talk-show called \"Wayne's World\" on local public access television. The show comes to the attention of a sleazy network executive who wants to produce a big-budget version of \"Wayne's World\"—and he also wants Wayne's girlfriend, a rock singer named Cassandra. Wayne and Garth have to battle the executive not only to save their show, but also Cassandra.",
+        "popularity": 6.1779,
+        "poster_path": "/fHwZnFNWR7PaS9t5EBwTvGPeoYQ.jpg",
+        "release_date": "1992-02-14",
+        "softcore": false,
+        "title": "Wayne's World",
+        "video": false,
+        "vote_average": 6.685,
+        "vote_count": 2544
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:32.498840+00:00",
+  "source": "TMDb"
+}

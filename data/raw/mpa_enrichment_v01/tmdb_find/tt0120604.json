@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120604?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9bdTdaqxT2ZEVGZwXsMvG7410cT.jpg",
+        "genre_ids": [
+          12,
+          14,
+          28,
+          27
+        ],
+        "id": 5470,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beowulf",
+        "overview": "Beowulf is a wanderer who learns about a man-eating creature called Grendel, which comes in the night to devour warriors trapped at the Outpost. The Outpost is ruled by Hrothgar. He has a daughter, whose husband may have been murdered by the Outpost's master of arms.",
+        "popularity": 2.6258,
+        "poster_path": "/ktX5naCHfERaoDVaCUOITPIFrFd.jpg",
+        "release_date": "1999-03-31",
+        "softcore": false,
+        "title": "Beowulf",
+        "video": false,
+        "vote_average": 4.372,
+        "vote_count": 262
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:23.732554+00:00",
+  "source": "TMDb"
+}

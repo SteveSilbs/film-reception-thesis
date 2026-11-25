@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086205?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zHgwtQg21Ct9BCcUedx0uPZIrho.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 77074,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Romantic Comedy",
+        "overview": "Jason is in need of a collaborator to give him inspiration. Phoebe is a small-town English teacher with an urge to write. On the day Jason is being married, Jason and Phoebe meet and form a partnership.",
+        "popularity": 1.7238,
+        "poster_path": "/hzYgSiro6m9QJfcpJeQxv6hpOim.jpg",
+        "release_date": "1983-10-07",
+        "softcore": false,
+        "title": "Romantic Comedy",
+        "video": false,
+        "vote_average": 5.179,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:31.852692+00:00",
+  "source": "TMDb"
+}

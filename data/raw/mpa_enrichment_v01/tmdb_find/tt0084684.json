@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084684?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8PKqcN6IREm2Xy43lzhPZ2ORzQi.jpg",
+        "genre_ids": [
+          28,
+          27,
+          878,
+          10749
+        ],
+        "id": 27150,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Silent Rage",
+        "overview": "A mentally ill man in a small Texas town goes on a killing rampage and is fatally wounded by police. When doctors use an experimental serum to bring him back to life, the killer develops superhuman strength and the town sheriff must pursue him.",
+        "popularity": 3.6385,
+        "poster_path": "/fEC99jHKmt6FczEe1Kv2fKzVMHh.jpg",
+        "release_date": "1982-04-02",
+        "softcore": false,
+        "title": "Silent Rage",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 192
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:32.550492+00:00",
+  "source": "TMDb"
+}

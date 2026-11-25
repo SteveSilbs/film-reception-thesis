@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070358?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eGqZyH83bQ1x5MKD5SggEfarPa.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 44741,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Malizia",
+        "overview": "A widower and two of his sons become infatuated by their beautiful housekeeper, and all three set out to seduce her using their own unique methods.",
+        "popularity": 7.7398,
+        "poster_path": "/s1ioOR6IZ6pRN59wEIYCPcY6vW8.jpg",
+        "release_date": "1973-03-29",
+        "softcore": false,
+        "title": "Malicious",
+        "video": false,
+        "vote_average": 7.32,
+        "vote_count": 373
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:43.033974+00:00",
+  "source": "TMDb"
+}

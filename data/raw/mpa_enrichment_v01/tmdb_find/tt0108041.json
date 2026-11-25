@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108041?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8Kg9PV1NRIwS6emC46NcUwHCmDW.jpg",
+        "genre_ids": [
+          18,
+          14,
+          36,
+          878
+        ],
+        "id": 68351,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sankofa",
+        "overview": "On a photo shoot in Ghana, an American model slips back in time, becomes enslaved on a plantation and bears witness to the agony of her ancestral past.",
+        "popularity": 1.1152,
+        "poster_path": "/t5PTcnhZgHzL7HUZKQP95UQDD5o.jpg",
+        "release_date": "1993-05-28",
+        "softcore": false,
+        "title": "Sankofa",
+        "video": false,
+        "vote_average": 5.833,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:12.369981+00:00",
+  "source": "TMDb"
+}

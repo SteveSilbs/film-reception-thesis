@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6284256?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2oI5YyrFV7L5nZgYAHQnHgPh0WR.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 466174,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Knuckleball",
+        "overview": "Alone, and targeted on an isolated farm, 12 year old Henry finds himself at the center of a maelstrom of terror, and a dark family legacy, when his secretive grandfather dies suddenly in the night.",
+        "popularity": 1.8431,
+        "poster_path": "/sAxyuS0A9527vBSiv3IZCpqi38R.jpg",
+        "release_date": "2018-04-17",
+        "softcore": false,
+        "title": "Knuckleball",
+        "video": false,
+        "vote_average": 5.939,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:28.113925+00:00",
+  "source": "TMDb"
+}

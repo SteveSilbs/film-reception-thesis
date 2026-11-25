@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102690?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/waIOV7MBwHzFkAUe4a4CRFBzrop.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 39875,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Popcorn",
+        "overview": "While holding a horror film festival, a group of students are stalked by a madman who may have a sinister connection to a cult leader.",
+        "popularity": 2.1914,
+        "poster_path": "/o6peTotMLdRLQ5Hq2oJI5EYurIR.jpg",
+        "release_date": "1991-02-01",
+        "softcore": false,
+        "title": "Popcorn",
+        "video": false,
+        "vote_average": 5.77,
+        "vote_count": 163
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:35.696126+00:00",
+  "source": "TMDb"
+}

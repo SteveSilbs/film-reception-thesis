@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1461238?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/agcdajWVvha6JCDfcDCgAjJUJmN.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 485432,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kurt Vonnegut: Unstuck in Time",
+        "overview": "A documentary 33 years in the making. A director and friend of Kurt Vonnegut seeks through his archives to create the first film featuring the revolutionary late writer.",
+        "popularity": 1.4022,
+        "poster_path": "/9bhe233DhxetlmCxb85264nxnFw.jpg",
+        "release_date": "2021-11-19",
+        "softcore": false,
+        "title": "Kurt Vonnegut: Unstuck in Time",
+        "video": false,
+        "vote_average": 6.846,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:00.213048+00:00",
+  "source": "TMDb"
+}

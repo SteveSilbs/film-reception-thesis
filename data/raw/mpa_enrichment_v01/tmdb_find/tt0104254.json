@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104254?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fO8NAJnOiZyCbSbfgJYuGNGXTkn.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          16,
+          12
+        ],
+        "id": 13225,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "FernGully: The Last Rainforest",
+        "overview": "When a sprite named Crysta shrinks a human boy, Zak, down to her size, he vows to help the magical fairy folk stop a greedy logging company from destroying their home: the pristine rainforest known as FernGully. Zak and his new friends fight to defend FernGully from lumberjacks — and the vengeful spirit they accidentally unleash after chopping down a magic tree.",
+        "popularity": 5.0253,
+        "poster_path": "/xkJxdeaibcrcsi1XHvT0IuOjdzB.jpg",
+        "release_date": "1992-04-10",
+        "softcore": false,
+        "title": "FernGully: The Last Rainforest",
+        "video": false,
+        "vote_average": 6.411,
+        "vote_count": 660
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:39.229905+00:00",
+  "source": "TMDb"
+}

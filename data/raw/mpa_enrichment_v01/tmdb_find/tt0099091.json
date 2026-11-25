@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099091?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c29gQq9hAV2ODfyxb1CoIjZpkGz.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 24249,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bad Influence",
+        "overview": "Wimpy young executive Michael is about to get pulverized by a jealous boyfriend in a bar when a handsome, mysterious stranger steps in—and then disappears. Later that night, Michael runs into a stranger on a pier, who wheedles his way into Michael's life and turns it upside down.",
+        "popularity": 3.0708,
+        "poster_path": "/8s4TwiCCBVnikc140osRlhjFFS0.jpg",
+        "release_date": "1990-03-09",
+        "softcore": false,
+        "title": "Bad Influence",
+        "video": false,
+        "vote_average": 5.99,
+        "vote_count": 202
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:10.479682+00:00",
+  "source": "TMDb"
+}

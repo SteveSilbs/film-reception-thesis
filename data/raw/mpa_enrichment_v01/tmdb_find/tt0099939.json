@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099939?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oQMuvptruDYovmB9VFpnYDnVk5j.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 9558,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "King of New York",
+        "overview": "A former drug lord returns from prison determined to wipe out all his competition and distribute the profits of his operations to New York's poor and lower classes in this stylish and ultra violent modern twist on Robin Hood.",
+        "popularity": 4.9957,
+        "poster_path": "/1MyH4MJAJZJbb6wDVeOc2bTECtK.jpg",
+        "release_date": "1990-07-18",
+        "softcore": false,
+        "title": "King of New York",
+        "video": false,
+        "vote_average": 6.763,
+        "vote_count": 819
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:47.422184+00:00",
+  "source": "TMDb"
+}

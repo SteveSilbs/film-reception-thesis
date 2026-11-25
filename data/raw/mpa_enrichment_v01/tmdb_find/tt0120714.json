@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120714?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1uoPMtx4VHqdfFS33Mxo14W9Xny.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          18
+        ],
+        "id": 19846,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Interview",
+        "overview": "A duel between a suspected murderer and a detective pressed by people who want results. But whose skin is really wanted?",
+        "popularity": 2.4202,
+        "poster_path": "/yW462Tqs3pGcYFaNAAYlsfeDpcG.jpg",
+        "release_date": "1998-03-03",
+        "softcore": false,
+        "title": "The Interview",
+        "video": false,
+        "vote_average": 6.798,
+        "vote_count": 171
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:43.423935+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5144348?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gSXGTnrUv5hDlaAdzm8i0WKvI8D.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 390343,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Burden",
+        "overview": "A probing portrait of Chris Burden, an artist who took creative expression to the limits and risked his life in the name of art.",
+        "popularity": 1.5742,
+        "poster_path": "/p7wdcEF9DAZAVPZ4mH0GwBfrzxd.jpg",
+        "release_date": "2016-04-16",
+        "softcore": false,
+        "title": "Burden",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:36.504570+00:00",
+  "source": "TMDb"
+}

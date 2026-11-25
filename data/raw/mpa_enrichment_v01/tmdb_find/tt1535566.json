@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1535566?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          53,
+          9648,
+          18
+        ],
+        "id": 45347,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Bleeding House",
+        "overview": "The Smiths  -- a  family with a secret past -- are visited by a sweet-talking southern gentleman who is looking for small town humanity. But they'll soon find out that kindness towards strangers is not always rewarded, and the secretive stranger will find redemption does not always come easy.",
+        "popularity": 1.1612,
+        "poster_path": "/vGjZZ3yiSwdRhrNUjFGWnjNM2uu.jpg",
+        "release_date": "2011-04-20",
+        "softcore": false,
+        "title": "The Bleeding House",
+        "video": false,
+        "vote_average": 5.053,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:13.839493+00:00",
+  "source": "TMDb"
+}

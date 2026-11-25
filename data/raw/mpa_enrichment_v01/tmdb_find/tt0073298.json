@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073298?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6SuOxhp79bAdisY61ItOxqSVgbi.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          36
+        ],
+        "id": 67298,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lisztomania",
+        "overview": "In the 19th century, Romantic composer/pianist Franz Liszt tries to end his hedonistic ways but keeps getting sucked back in by his seductive fellow composer Richard Wagner.",
+        "popularity": 1.5981,
+        "poster_path": "/slkgkRL8hu0Sj4sOkcb8NSkwdGd.jpg",
+        "release_date": "1975-10-01",
+        "softcore": false,
+        "title": "Lisztomania",
+        "video": false,
+        "vote_average": 5.85,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:21.440533+00:00",
+  "source": "TMDb"
+}

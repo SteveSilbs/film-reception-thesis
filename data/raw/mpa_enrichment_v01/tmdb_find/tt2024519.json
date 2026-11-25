@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2024519?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gjoZgt6jErl2p3VXIzBvvZY7Taw.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 137182,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "The Broken Circle Breakdown",
+        "overview": "The loss of their young daughter threatens to destroy the love and faith of two married musicians.",
+        "popularity": 5.3798,
+        "poster_path": "/pK6rj84KasaoiczKhEQCyuNOit5.jpg",
+        "release_date": "2012-10-09",
+        "softcore": false,
+        "title": "The Broken Circle Breakdown",
+        "video": false,
+        "vote_average": 7.674,
+        "vote_count": 1153
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:59.947537+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101523?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gRJ9kS0PMBaU7O8xmJuKwZsmAoV.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749
+        ],
+        "id": 20096,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Butcher's Wife",
+        "overview": "A clairvoyant woman thinks that she's met her future husband because she's seen him in a dream. They marry and he takes her back to his butcher shop in New York city, where her powers tend to influence everyone she meets while working in the shop. Through her advice, she helps others and eventually finds the true man of her dreams.",
+        "popularity": 2.7685,
+        "poster_path": "/oKwvnb2bypMyXD2UraWdXxUoqLY.jpg",
+        "release_date": "1991-10-25",
+        "softcore": false,
+        "title": "The Butcher's Wife",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 185
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:42.925122+00:00",
+  "source": "TMDb"
+}

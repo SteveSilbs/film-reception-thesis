@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093105?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mbgJEkrJ0uBOakLwpufdmW4K8Im.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10752
+        ],
+        "id": 801,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Good Morning, Vietnam",
+        "overview": "A disk jockey goes to Vietnam to work for the Armed Forces Radio Service. While he becomes popular among the troops, his superiors disapprove of his humor.",
+        "popularity": 5.4499,
+        "poster_path": "/sreISlFUn5TyR41QNjlfAdX5SEW.jpg",
+        "release_date": "1987-12-23",
+        "softcore": false,
+        "title": "Good Morning, Vietnam",
+        "video": false,
+        "vote_average": 7.304,
+        "vote_count": 3097
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:44.609353+00:00",
+  "source": "TMDb"
+}

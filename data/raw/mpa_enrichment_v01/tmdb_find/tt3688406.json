@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3688406?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5EUDK7bqRCJ5QA42KxPmo08dohX.jpg",
+        "genre_ids": [
+          27,
+          14
+        ],
+        "id": 311539,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Christmas Horror Story",
+        "overview": "Christmas is supposed to be a time of joy, peace and goodwill. But for some folks in the small town of Bailey Downs, it turns into something much less festive.",
+        "popularity": 2.4374,
+        "poster_path": "/v7GkDorZgmD090U4Uhf0g6gng05.jpg",
+        "release_date": "2015-07-20",
+        "softcore": false,
+        "title": "A Christmas Horror Story",
+        "video": false,
+        "vote_average": 5.765,
+        "vote_count": 379
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:05.945358+00:00",
+  "source": "TMDb"
+}

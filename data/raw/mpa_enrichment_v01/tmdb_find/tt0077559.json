@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077559?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5kLaqaOeo8GNrImR2zLEpreoQe3.jpg",
+        "genre_ids": [
+          28,
+          18,
+          9648,
+          14
+        ],
+        "id": 13481,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "五毒",
+        "overview": "A dying master sends his last student to check up on five former pupils, who each know a special style of kung-fu.",
+        "popularity": 2.514,
+        "poster_path": "/z446TqbbOb7emtN1S8iOrwTHz7Y.jpg",
+        "release_date": "1978-08-12",
+        "softcore": false,
+        "title": "The Five Venoms",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 172
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:41.523622+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120856?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/seBLWU1Zf6hr1Y7THEiunUYU5Ab.jpg",
+        "genre_ids": [
+          12,
+          28
+        ],
+        "id": 38618,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tarzan and the Lost City",
+        "overview": "Tarzan returns to his homeland of Africa to save his home from destruction.",
+        "popularity": 1.6749,
+        "poster_path": "/kp4gfmC7O10lAuBCDn1cbnPdudU.jpg",
+        "release_date": "1998-04-24",
+        "softcore": false,
+        "title": "Tarzan and the Lost City",
+        "video": false,
+        "vote_average": 4.286,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:11.478576+00:00",
+  "source": "TMDb"
+}

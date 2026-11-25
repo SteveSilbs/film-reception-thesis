@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4IrOhjmbvDcl4czUTB15CLfKtL0.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 53113,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "One True Thing",
+        "overview": "A career woman reassesses her parents' lives after she is forced to care for her cancer-stricken mother.",
+        "popularity": 2.6447,
+        "poster_path": "/hOYQIMtrqVeHUBe999V1KIqO7Gf.jpg",
+        "release_date": "1998-09-18",
+        "softcore": false,
+        "title": "One True Thing",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:54.874946+00:00",
+  "source": "TMDb"
+}

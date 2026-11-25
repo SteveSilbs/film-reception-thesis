@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g5EQiNuY71DguRWo1V4FBmTFQIM.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          80
+        ],
+        "id": 18943,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ernest Goes to Jail",
+        "overview": "Bumbling bank janitor Ernest P. Worrell is assigned to jury duty, and soon finds himself in trouble when he is covertly switched with a look-a-like crime boss. Ernest must escape from jail to expose the mix-up.",
+        "popularity": 3.0698,
+        "poster_path": "/w1k8SgODFQOk9wHjX4mi8QdkYAO.jpg",
+        "release_date": "1990-04-06",
+        "softcore": false,
+        "title": "Ernest Goes to Jail",
+        "video": false,
+        "vote_average": 5.036,
+        "vote_count": 182
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:28.057238+00:00",
+  "source": "TMDb"
+}

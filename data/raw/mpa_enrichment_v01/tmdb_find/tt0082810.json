@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082810?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3SKYSCndT6SeqcSUz16RVgFUdVQ.jpg",
+        "genre_ids": [
+          12,
+          18,
+          28
+        ],
+        "id": 58995,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night Crossing",
+        "overview": "Two men want to escape from East Germany (under Communist rule) but they will only go if they can take their families with them. Based on a true story.",
+        "popularity": 2.3759,
+        "poster_path": "/t0m54hI5yUK5lFJENP4yMoyrFfi.jpg",
+        "release_date": "1982-02-05",
+        "softcore": false,
+        "title": "Night Crossing",
+        "video": false,
+        "vote_average": 6.143,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:32.333880+00:00",
+  "source": "TMDb"
+}

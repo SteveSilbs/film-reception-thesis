@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6451304?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ehtMTb2IzDl1coSvfuKDfSA3cjt.jpg",
+        "genre_ids": [
+          16,
+          80
+        ],
+        "id": 437220,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "大世界",
+        "overview": "Three parties pursue the million dollars that driver Xiao Zhang stole to help out his girlfriend.",
+        "popularity": 1.5963,
+        "poster_path": "/hDgqrlBmyFlD2MBu2Zave6S4Z80.jpg",
+        "release_date": "2018-01-12",
+        "softcore": false,
+        "title": "Have a Nice Day",
+        "video": false,
+        "vote_average": 5.623,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:08.866604+00:00",
+  "source": "TMDb"
+}

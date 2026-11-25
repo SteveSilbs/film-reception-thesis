@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2093270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oPfD5GVMDTWEzER8PwQY9k7eQZv.jpg",
+        "genre_ids": [
+          27,
+          53,
+          18
+        ],
+        "id": 227094,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Returned",
+        "overview": "In a post-zombie world, where the infected live normal lives, their retroviral drug is running out.",
+        "popularity": 2.0107,
+        "poster_path": "/gMdNeOFGmYXdan1ov835HOio1Qn.jpg",
+        "release_date": "2013-11-15",
+        "softcore": false,
+        "title": "The Returned",
+        "video": false,
+        "vote_average": 6.028,
+        "vote_count": 236
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:46.744262+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087589?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/idiObYae7RaWeQv3waFl8dgHewt.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53,
+          28
+        ],
+        "id": 56821,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lassiter",
+        "overview": "A handsome jewel thief is arrested and in order to avoid prison, must break into the heavily guarded German Embassy to steal millions in gems.",
+        "popularity": 2.5099,
+        "poster_path": "/2VUCOHBd6YwtzJpZrYx25R1bCNZ.jpg",
+        "release_date": "1984-02-17",
+        "softcore": false,
+        "title": "Lassiter",
+        "video": false,
+        "vote_average": 5.43,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:13.645073+00:00",
+  "source": "TMDb"
+}

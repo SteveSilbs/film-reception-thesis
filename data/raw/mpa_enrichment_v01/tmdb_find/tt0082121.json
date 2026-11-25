@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082121?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xsxK9qHfB2qYyZI4ls4Qv5ZaEWA.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 31361,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bustin' Loose",
+        "overview": "After ex-con Joe Braxton violates his probation, he is given a second chance. All he has to do is drive a group of special kids across the country.",
+        "popularity": 2.6261,
+        "poster_path": "/dOs3shYBvRjXG0XSdyKfh47iyYQ.jpg",
+        "release_date": "1981-05-22",
+        "softcore": false,
+        "title": "Bustin' Loose",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 55
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:48.200408+00:00",
+  "source": "TMDb"
+}

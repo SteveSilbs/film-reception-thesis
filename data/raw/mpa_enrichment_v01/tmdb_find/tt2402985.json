@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2402985?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2Oq3s9XabKVgMzisEDtelthiDgC.jpg",
+        "genre_ids": [
+          35,
+          18,
+          36,
+          10751
+        ],
+        "id": 246011,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ping Pong Summer",
+        "overview": "In 1985 a summer vacation in Ocean City, Md., changes the life of a shy white teen who's obsessed with table tennis and hip-hop music.",
+        "popularity": 1.6177,
+        "poster_path": "/o2GYdbshaBeWZn0V4tFLyiyg0BS.jpg",
+        "release_date": "2014-06-06",
+        "softcore": false,
+        "title": "Ping Pong Summer",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:59.741869+00:00",
+  "source": "TMDb"
+}

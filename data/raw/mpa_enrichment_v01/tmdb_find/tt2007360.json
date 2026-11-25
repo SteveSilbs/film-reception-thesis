@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2007360?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aYPE1Srh7zqai4mAyQC5lYJHZC.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 158743,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Computer Chess",
+        "overview": "At the American Computer Chess Convention, enthusiasts gather to pit their programs against other computer chess programs and human players in a tournament for a grand prize of $7500.",
+        "popularity": 2.5507,
+        "poster_path": "/sjmzVdWkgB46ZXrNCflC9aorzog.jpg",
+        "release_date": "2013-07-17",
+        "softcore": false,
+        "title": "Computer Chess",
+        "video": false,
+        "vote_average": 6.086,
+        "vote_count": 116
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:47.966136+00:00",
+  "source": "TMDb"
+}

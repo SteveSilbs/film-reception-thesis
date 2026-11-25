@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110889?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7kxUMxyE3uTVRUEOmnxsmyEQp64.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 40156,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Priest",
+        "overview": "The deeply held religious convictions of an idealistic young priest are challenged when he must face extraordinary events within his own congregation.",
+        "popularity": 2.9941,
+        "poster_path": "/yCZ2eGJb78HzaYthNwVF8R0G6BG.jpg",
+        "release_date": "1995-03-24",
+        "softcore": false,
+        "title": "Priest",
+        "video": false,
+        "vote_average": 6.317,
+        "vote_count": 153
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:12.000159+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093010?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2UlBdiveZcOVrlNe5MYcI6TYeA7.jpg",
+        "genre_ids": [
+          53,
+          18,
+          10749
+        ],
+        "id": 10998,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fatal Attraction",
+        "overview": "A married man's one-night stand comes back to haunt him when that lover begins to stalk him and his family.",
+        "popularity": 8.7509,
+        "poster_path": "/vjB9XwJKnYqFKKjhWcE6WpAf5Ki.jpg",
+        "release_date": "1987-09-18",
+        "softcore": false,
+        "title": "Fatal Attraction",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 1751
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:38.626782+00:00",
+  "source": "TMDb"
+}

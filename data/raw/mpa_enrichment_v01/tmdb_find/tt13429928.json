@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13429928?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6fYTLy4QE55BgMiHF3Co7bErjry.jpg",
+        "genre_ids": [
+          10752,
+          53,
+          28,
+          12
+        ],
+        "id": 1018494,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Operation Seawolf",
+        "overview": "During the last days of World War II, Germany, desperate for any last grasp to defeat the allied powers, looked to their last remaining weapons and soldiers. The German Navy and the last remaining U-Boats were formed together for one desperate last mission – a mission to attack the United States Homeland, known as Operation Seawolf. Captain Hans Kessler, a grizzled submarine commander from both World Wars, is called into service to make one mission a success and help turn the tide of the war.",
+        "popularity": 2.9885,
+        "poster_path": "/eqm5EAyC9hJCN5qutuW4Ka1xYbU.jpg",
+        "release_date": "2022-10-07",
+        "softcore": false,
+        "title": "Operation Seawolf",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:01.714550+00:00",
+  "source": "TMDb"
+}

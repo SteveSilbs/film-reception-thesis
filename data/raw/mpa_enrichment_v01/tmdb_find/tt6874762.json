@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6874762?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ve2QEOTgOUfjGZosMFbb3ts3Us.jpg",
+        "genre_ids": [
+          80,
+          27,
+          53
+        ],
+        "id": 711963,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coming Home in the Dark",
+        "overview": "A school teacher is forced to confront a brutal act from his past when a pair of ruthless drifters takes him and his family on a nightmare road-trip.",
+        "popularity": 3.4821,
+        "poster_path": "/ubDpUo7z5Kz8HMz2qv2bS66Y9uo.jpg",
+        "release_date": "2021-08-12",
+        "softcore": false,
+        "title": "Coming Home in the Dark",
+        "video": false,
+        "vote_average": 5.725,
+        "vote_count": 229
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:33.703156+00:00",
+  "source": "TMDb"
+}

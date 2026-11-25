@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0164108?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vJd0ZCeGeuG5lzolUNlhoaoPaCK.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749
+        ],
+        "id": 37718,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Muse",
+        "overview": "With his career on the skids, a Hollywood screenwriter enlists the aid of a modern-day muse, who proves to test his patience.",
+        "popularity": 2.5164,
+        "poster_path": "/hmtvDW52V3EuFmbhTOLjaGMYCDx.jpg",
+        "release_date": "1999-08-27",
+        "softcore": false,
+        "title": "The Muse",
+        "video": false,
+        "vote_average": 5.227,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:52.291952+00:00",
+  "source": "TMDb"
+}

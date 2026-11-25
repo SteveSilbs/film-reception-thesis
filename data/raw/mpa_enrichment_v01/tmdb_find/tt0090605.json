@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090605?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 679,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Aliens",
+        "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+        "popularity": 18.8357,
+        "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+        "release_date": "1986-07-18",
+        "softcore": false,
+        "title": "Aliens",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 11171
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:39.366015+00:00",
+  "source": "TMDb"
+}

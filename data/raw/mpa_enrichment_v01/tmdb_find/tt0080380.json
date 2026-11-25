@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080380?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3L05HQS4GiR8PXCq0JjqXShoLRF.jpg",
+        "genre_ids": [
+          14,
+          35,
+          878,
+          10402
+        ],
+        "id": 49069,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Apple",
+        "overview": "In a pseudo-futuristic 1994, a square couple enter the corrupt world of the music industry, and subsequently a maze of drugs, sex, and temptation.",
+        "popularity": 2.1875,
+        "poster_path": "/yQxFFhPzH3hzzmlEeCU0aKyOC4T.jpg",
+        "release_date": "1980-11-21",
+        "softcore": false,
+        "title": "The Apple",
+        "video": false,
+        "vote_average": 4.531,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:27.712766+00:00",
+  "source": "TMDb"
+}

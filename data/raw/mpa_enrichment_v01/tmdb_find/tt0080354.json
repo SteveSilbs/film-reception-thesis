@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080354?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5zd5IfpPcN11HkIJ1BxPYcKsQHr.jpg",
+        "genre_ids": [
+          27,
+          878,
+          53
+        ],
+        "id": 33518,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alligator",
+        "overview": "A baby alligator is flushed down a toilet and survives by eating discarded lab animals that have been injected with growth hormones. The now gigantic animal escapes the city sewers and goes on a rampage, pursued by a cop and a big-game hunter.",
+        "popularity": 3.7016,
+        "poster_path": "/bWANAIIeNPzwEmrYUvZFECTbBX6.jpg",
+        "release_date": "1980-11-14",
+        "softcore": false,
+        "title": "Alligator",
+        "video": false,
+        "vote_average": 6.046,
+        "vote_count": 400
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:24.128719+00:00",
+  "source": "TMDb"
+}

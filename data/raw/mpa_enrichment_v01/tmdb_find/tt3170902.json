@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3170902?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fCO18PpHSdrjs0YHigztBmv5XuE.jpg",
+        "genre_ids": [
+          12,
+          53,
+          18
+        ],
+        "id": 287628,
+        "media_type": "movie",
+        "original_language": "ar",
+        "original_title": "ذيب",
+        "overview": "Set in the Arabian Desert of 1916, the film follows Theeb, a young Bedouin boy, and his brother Hussein as they leave the safety of their tribe to venture on a treacherous journey at the dawn of the Great Revolt. If Theeb is to survive he must quickly learn about adulthood, trust and betrayal.",
+        "popularity": 1.3342,
+        "poster_path": "/qixAor6q0GDPXcMEVgVi2fnWMb9.jpg",
+        "release_date": "2014-10-26",
+        "softcore": false,
+        "title": "Theeb",
+        "video": false,
+        "vote_average": 6.728,
+        "vote_count": 195
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:44.735183+00:00",
+  "source": "TMDb"
+}

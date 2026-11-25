@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5294198?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aXrw7OZmS2dNEa1Vcj1RYirAASa.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 408272,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Catfight",
+        "overview": "The rivalry between two former college friends comes to a head when they both attend the same glamorous event.",
+        "popularity": 3.8812,
+        "poster_path": "/j3kLVDNJlU6IIMmtMmFjtSBat7y.jpg",
+        "release_date": "2017-03-03",
+        "softcore": false,
+        "title": "Catfight",
+        "video": false,
+        "vote_average": 5.557,
+        "vote_count": 211
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:12.900845+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097372?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jQzQm6YPBab5ucysHaGnGzfXKCh.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 20423,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "For All Mankind",
+        "overview": "A testament to NASA's Apollo program of the 1960s and '70s. Composed of actual NASA footage of the missions and astronaut interviews, the documentary offers the viewpoint of the individuals who braved the remarkable journey to the moon and back.",
+        "popularity": 2.2753,
+        "poster_path": "/7k8ylisWiEGxdRSlAf6v4PWiAjH.jpg",
+        "release_date": "1989-11-01",
+        "softcore": false,
+        "title": "For All Mankind",
+        "video": false,
+        "vote_average": 7.78,
+        "vote_count": 164
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:43.190956+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087755?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t97xZTGkK1bBzIhjxoRdGnF9tcl.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          10751
+        ],
+        "id": 11899,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Muppets Take Manhattan",
+        "overview": "When the Muppets graduate from Danhurst College, they take their song-filled senior revue to New York City, only to learn that it isn't easy to find a producer who's willing to back a show starring a frog and a pig. Of course, Kermit the Frog and Miss Piggy won't take no for an answer, launching a search for someone to take them to Broadway.",
+        "popularity": 3.4672,
+        "poster_path": "/nMPm9TNoW8zwNibTFJAePryXUgT.jpg",
+        "release_date": "1984-06-27",
+        "softcore": false,
+        "title": "The Muppets Take Manhattan",
+        "video": false,
+        "vote_average": 6.62,
+        "vote_count": 435
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:21.125577+00:00",
+  "source": "TMDb"
+}

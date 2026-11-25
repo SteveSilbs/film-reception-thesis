@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0260775?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/snzQ7fJmXlV20YowUsOrPsQyjMc.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 115810,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Calle 54",
+        "overview": "A film featuring performances of several stars of the Latin Jazz music scene.",
+        "popularity": 2.2128,
+        "poster_path": "/34P4f0I1hI9MHfiDa32iOquslrR.jpg",
+        "release_date": "2000-09-15",
+        "softcore": false,
+        "title": "Calle 54",
+        "video": false,
+        "vote_average": 7.775,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:01.733108+00:00",
+  "source": "TMDb"
+}

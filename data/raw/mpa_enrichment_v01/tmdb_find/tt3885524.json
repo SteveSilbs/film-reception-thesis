@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3885524?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wRoyzJlIJA90mJNebCI8SuBckR7.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 390512,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Phenom",
+        "overview": "A rookie pitcher undergoes psychotherapy to overcome the yips.",
+        "popularity": 2.6962,
+        "poster_path": "/q57R5r0uElNqnyx6TnqdNF0aM4I.jpg",
+        "release_date": "2016-06-24",
+        "softcore": false,
+        "title": "The Phenom",
+        "video": false,
+        "vote_average": 5.404,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:54.485041+00:00",
+  "source": "TMDb"
+}

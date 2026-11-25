@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106833?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6BnVhHr7FlAXpslomRaQIymajHY.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 61807,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Ethan Frome",
+        "overview": "Married couple, Ethan and Zeena, are in need an extra hand around the house due to Zeena's debilitated body and constant illness. The young woman who joins them is a beautiful, spirited person. She and Ethan fall in love much to the dismay of Zeena.",
+        "popularity": 2.7469,
+        "poster_path": "/wsXL08E4gQHWW5pRX4qpIyyeBfs.jpg",
+        "release_date": "1993-03-12",
+        "softcore": false,
+        "title": "Ethan Frome",
+        "video": false,
+        "vote_average": 5.581,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:02.145535+00:00",
+  "source": "TMDb"
+}

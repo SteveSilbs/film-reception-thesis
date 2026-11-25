@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106505?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/55sNqPoGPyVCkNNA2W8KquRL9uD.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 117553,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Calendar Girl",
+        "overview": "Three young men go on an end of the summer trip to Hollywood, California. Their quest: to fulfill the fantasy of meeting Marilyn Monroe.",
+        "popularity": 1.6467,
+        "poster_path": "/ljSqZTl5oophHsH1Qtyv7AF2BW6.jpg",
+        "release_date": "1993-09-03",
+        "softcore": false,
+        "title": "Calendar Girl",
+        "video": false,
+        "vote_average": 5.191,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:50.029989+00:00",
+  "source": "TMDb"
+}

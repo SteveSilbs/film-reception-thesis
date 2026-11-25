@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092965?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xt7boIC763DdceVQIGJdnmKlDVu.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 10110,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Empire of the Sun",
+        "overview": "Jamie Graham, a privileged English boy, is living in Shanghai when the Japanese invade and force all foreigners into prison camps. Jamie is captured with an American sailor, who looks out for him while they are in the camp together. Even though he is separated from his parents and in a hostile environment, Jamie maintains his dignity and youthful spirit, providing a beacon of hope for the others held captive with him.",
+        "popularity": 6.2355,
+        "poster_path": "/gEaCzjwHoPgyQFcwHql7o5YLHAU.jpg",
+        "release_date": "1987-12-09",
+        "softcore": false,
+        "title": "Empire of the Sun",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 2198
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:35.588536+00:00",
+  "source": "TMDb"
+}

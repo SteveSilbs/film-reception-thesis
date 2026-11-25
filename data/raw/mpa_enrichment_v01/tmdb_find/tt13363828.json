@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13363828?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aEuqobdECu21h7Wy0wkCbjXMWZN.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 769364,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "We Need to Do Something",
+        "overview": "Seeking shelter from a storm, a family finds themselves trapped in a bathroom for days with no sign of rescue and untold evils lurking just beyond the walls.",
+        "popularity": 2.2617,
+        "poster_path": "/g0qiyVdMRaEdXfdR10TVveDProY.jpg",
+        "release_date": "2021-09-03",
+        "softcore": false,
+        "title": "We Need to Do Something",
+        "video": false,
+        "vote_average": 5.205,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:51.699779+00:00",
+  "source": "TMDb"
+}

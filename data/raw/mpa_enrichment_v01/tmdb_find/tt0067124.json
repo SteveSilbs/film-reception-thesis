@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067124?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7dPdrt7Rgh10ppP6LE8j2wdVTeZ.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 59226,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Gang That Couldn't Shoot Straight",
+        "overview": "A Brooklyn mobster and his gang try to rub out their rivals.",
+        "popularity": 1.2234,
+        "poster_path": "/AmecTGLXTRXDfFUFqlTuXn6p7GO.jpg",
+        "release_date": "1971-12-22",
+        "softcore": false,
+        "title": "The Gang That Couldn't Shoot Straight",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:43.595987+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102913?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/liUNcihiGtCOASdrK0sio882kQX.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 25674,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Shout",
+        "overview": "A new music teacher in a 1955 West Texas home for wayward boys brings new vision and hope for many of the interned boys.",
+        "popularity": 2.0117,
+        "poster_path": "/fgHhbol55iYeFl8I1f3ubtBSdTu.jpg",
+        "release_date": "1991-10-04",
+        "softcore": false,
+        "title": "Shout",
+        "video": false,
+        "vote_average": 5.834,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:52.468900+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7476236?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wXsDDQ4JEdvzL19DUsbsKzlPq9f.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 489985,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Minding the Gap",
+        "overview": "Three young men bond together to escape volatile families in their Rust Belt hometown. As they face adult responsibilities, unexpected revelations threaten their decade-long friendship.",
+        "popularity": 2.1138,
+        "poster_path": "/uOu2YgrryHD1UlngykzTodAxGdC.jpg",
+        "release_date": "2018-08-17",
+        "softcore": false,
+        "title": "Minding the Gap",
+        "video": false,
+        "vote_average": 7.702,
+        "vote_count": 205
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:51.633637+00:00",
+  "source": "TMDb"
+}

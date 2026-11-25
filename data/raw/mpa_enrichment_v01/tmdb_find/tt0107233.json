@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107233?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k8szl9ql1GHgsGyyrXr0vfFOsUc.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 75976,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "It's All True",
+        "overview": "A documentary about Orson Welles's unfinished three-part film about South America.",
+        "popularity": 1.0075,
+        "poster_path": "/qarauvltBL8kbK8EBRBti2XF06X.jpg",
+        "release_date": "1993-10-17",
+        "softcore": false,
+        "title": "It's All True",
+        "video": false,
+        "vote_average": 7.639,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:29.593516+00:00",
+  "source": "TMDb"
+}

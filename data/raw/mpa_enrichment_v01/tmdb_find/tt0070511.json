@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070511?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fmd17jnQxHanXC6wqqXRLocm60O.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 5924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Papillon",
+        "overview": "A man befriends a fellow criminal as the two of them begin serving their sentence on a dreadful prison island, which inspires the man to plot his escape.",
+        "popularity": 6.521,
+        "poster_path": "/356oqQpug682OERsWV0bGZ0YxwQ.jpg",
+        "release_date": "1973-12-16",
+        "softcore": false,
+        "title": "Papillon",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 2178
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:48.256130+00:00",
+  "source": "TMDb"
+}

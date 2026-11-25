@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114148?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fDZ2DCKW2D7J0ABNr9EICdD2H1s.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751,
+          10749
+        ],
+        "id": 10530,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pocahontas",
+        "overview": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia.",
+        "popularity": 9.0747,
+        "poster_path": "/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
+        "release_date": "1995-06-16",
+        "softcore": false,
+        "title": "Pocahontas",
+        "video": false,
+        "vote_average": 6.913,
+        "vote_count": 6196
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:39.048628+00:00",
+  "source": "TMDb"
+}

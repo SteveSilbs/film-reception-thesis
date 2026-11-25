@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120917?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751,
+          14
+        ],
+        "id": 11688,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Emperor's New Groove",
+        "overview": "When the self‑absorbed Emperor Kuzco is accidentally transformed into a llama, he must rely on a humble villager to survive the jungle and reclaim his throne.",
+        "popularity": 17.814,
+        "poster_path": "/wwbgkXQBEKtnyIJapk6gUgWkVw8.jpg",
+        "release_date": "2000-12-15",
+        "softcore": false,
+        "title": "The Emperor's New Groove",
+        "video": false,
+        "vote_average": 7.565,
+        "vote_count": 7463
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:20.879991+00:00",
+  "source": "TMDb"
+}

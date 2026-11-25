@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3138558?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yZHzTJDP9gWDNfcXNiogxgL7rzn.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 265019,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Preservation",
+        "overview": "Three family members head deep into the woods for a hunting trip that doubles as a distraction from their troubles at home. When all of their gear is stolen, they turn on each other, but soon realize there are much more treacherous forces at work.",
+        "popularity": 2.3126,
+        "poster_path": "/ppoOXtJZBPXq9Qf2v9pxaa8UeQg.jpg",
+        "release_date": "2014-08-22",
+        "softcore": false,
+        "title": "Preservation",
+        "video": false,
+        "vote_average": 4.888,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:34.597189+00:00",
+  "source": "TMDb"
+}

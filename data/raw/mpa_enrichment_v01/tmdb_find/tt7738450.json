@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7738450?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g9uDiHKpk2LvzG3RlmtYZ3ybYZS.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 502422,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thunder Road",
+        "overview": "A police officer faces a personal meltdown following a divorce and the death of his mother.",
+        "popularity": 2.6824,
+        "poster_path": "/ynljTdiGVUCJJ6THSZi22SBoQAR.jpg",
+        "release_date": "2018-09-12",
+        "softcore": false,
+        "title": "Thunder Road",
+        "video": false,
+        "vote_average": 6.765,
+        "vote_count": 464
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:11.496804+00:00",
+  "source": "TMDb"
+}

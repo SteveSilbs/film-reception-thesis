@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3499048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fZFEyWOC6ahwhKfw0czx3oexp9w.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 256057,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Güeros",
+        "overview": "Set amidst the 1999 student strikes in Mexico City, this coming-of-age tale finds two brothers venturing through the city in a sentimental search for an aging legendary musician. Shot in black-and-white, Güeros brims with youthful exuberance.",
+        "popularity": 1.0853,
+        "poster_path": "/7JRxlC4CjaKeLN57mDK52uvkmIv.jpg",
+        "release_date": "2014-04-17",
+        "softcore": false,
+        "title": "Güeros",
+        "video": false,
+        "vote_average": 7.552,
+        "vote_count": 165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:13.484447+00:00",
+  "source": "TMDb"
+}

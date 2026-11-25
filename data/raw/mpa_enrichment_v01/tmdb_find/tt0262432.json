@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0262432?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5ZVRnltdsQXrRWhYCw7zHU4lruz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 18292,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "George Washington",
+        "overview": "During an innocent game in an abandoned amusement park, a member of the group dies. Narrated by one of the children, the film follows the kids as they struggle to balance their own ambitions and relationships against a tragic lie.",
+        "popularity": 1.7799,
+        "poster_path": "/g9nZi8u5LqSrVKEpSm199EM4hk5.jpg",
+        "release_date": "2000-10-27",
+        "softcore": false,
+        "title": "George Washington",
+        "video": false,
+        "vote_average": 6.709,
+        "vote_count": 129
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:03.781707+00:00",
+  "source": "TMDb"
+}

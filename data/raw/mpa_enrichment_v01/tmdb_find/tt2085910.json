@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2085910?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pYxLP0MWvhMG1Sx852N2PT8F3zf.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 84330,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Room 237",
+        "overview": "A subjective documentary that explores various theories about hidden meanings in Stanley Kubrick's classic film The Shining. Five very different points of view are illuminated through voice over, film clips, animation and dramatic reenactments.",
+        "popularity": 3.8185,
+        "poster_path": "/wPXxJSz36VjAkxa4MZ0C28uOdwA.jpg",
+        "release_date": "2012-10-26",
+        "softcore": false,
+        "title": "Room 237",
+        "video": false,
+        "vote_average": 6.13,
+        "vote_count": 539
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:40.248819+00:00",
+  "source": "TMDb"
+}

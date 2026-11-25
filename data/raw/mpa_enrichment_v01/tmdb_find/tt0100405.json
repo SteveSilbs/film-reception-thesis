@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100405?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rleTwPqymtOpeD2bR7asJGEmldV.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 114,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pretty Woman",
+        "overview": "Vivian is a carefree, streetwise diamond in the rough when she meets sophisticated billionaire Edward in a chance encounter that turns into a week-long business arrangement. But Vivian's energetic spirit challenges Edward's no-nonsense approach to life, and soon they are teaching each other – and falling in love!",
+        "popularity": 14.0271,
+        "poster_path": "/oVKX1Pt1q7jXTkTk51mu2S0sAB0.jpg",
+        "release_date": "1990-03-23",
+        "softcore": false,
+        "title": "Pretty Woman",
+        "video": false,
+        "vote_average": 7.441,
+        "vote_count": 9165
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:08.436437+00:00",
+  "source": "TMDb"
+}

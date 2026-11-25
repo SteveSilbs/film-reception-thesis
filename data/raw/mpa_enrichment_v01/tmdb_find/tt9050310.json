@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9050310?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vruRG9oFSC2QI3F6vLAsj1ND14S.jpg",
+        "genre_ids": [
+          878,
+          28,
+          53,
+          27
+        ],
+        "id": 934194,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Slash/Back",
+        "overview": "In a remote Arctic community, a group of Inuit girls fight off an alien invasion, all while trying to make it to the coolest party in town.",
+        "popularity": 2.9251,
+        "poster_path": "/fmmRFQtsRrNOpmcfoxVIyE1LxxT.jpg",
+        "release_date": "2022-06-24",
+        "softcore": false,
+        "title": "Slash/Back",
+        "video": false,
+        "vote_average": 6.427,
+        "vote_count": 124
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:59.706204+00:00",
+  "source": "TMDb"
+}

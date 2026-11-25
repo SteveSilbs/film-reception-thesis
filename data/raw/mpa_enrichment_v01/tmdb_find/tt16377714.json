@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt16377714?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z2uev1XKsWAKoPNmJ2mKRLiMCua.jpg",
+        "genre_ids": [
+          14,
+          35,
+          28,
+          18
+        ],
+        "id": 913689,
+        "media_type": "movie",
+        "original_language": "tl",
+        "original_title": "Ang Pagbabalik ng Kwago",
+        "overview": "Fiction and reality blur when Leonor, a retired filmmaker, falls into a coma after a television lands on her head, compelling her to become the action hero of her unfinished screenplay.",
+        "popularity": 1.7183,
+        "poster_path": "/1RhMTthNne58E2P0moPWZcJjpkC.jpg",
+        "release_date": "2022-11-25",
+        "softcore": false,
+        "title": "Leonor Will Never Die",
+        "video": false,
+        "vote_average": 6.935,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:30.766212+00:00",
+  "source": "TMDb"
+}

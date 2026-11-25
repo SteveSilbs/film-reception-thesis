@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5039860?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6WqaHRr7Kuv46vfP9s100mjGkMa.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 382595,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Dalida",
+        "overview": "Based on the true story of acclaimed music icon \"Dalida\" born in Cairo, who gained celebrity in the 50s, singing in French, Spanish, Arabic, Hebrew, German, Italian, playing in awarded Youssef Chahine's picture \"Le Sixième Jour\", and who later committed suicide in 1987 in Paris, after selling more than 130 million records worldwide.",
+        "popularity": 2.7301,
+        "poster_path": "/fZx4PGZBXePgMmo0HyBcHPbidZU.jpg",
+        "release_date": "2017-01-11",
+        "softcore": false,
+        "title": "Dalida",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 275
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:14.376270+00:00",
+  "source": "TMDb"
+}

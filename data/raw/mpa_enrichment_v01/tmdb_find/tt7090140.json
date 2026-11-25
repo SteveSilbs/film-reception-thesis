@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7090140?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s9fgTEFyxtvfYFuIesQJ4Wg9kH8.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 528761,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coda",
+        "overview": "A famous pianist at the twilight of his career meets a free-spirited music critic who soon becomes his rock as his mental state deteriorates.",
+        "popularity": 4.4278,
+        "poster_path": "/v8w80VLACr7wz97dlGK8GvNIGbP.jpg",
+        "release_date": "2020-01-31",
+        "softcore": false,
+        "title": "Coda",
+        "video": false,
+        "vote_average": 6.032,
+        "vote_count": 95
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:00.557729+00:00",
+  "source": "TMDb"
+}

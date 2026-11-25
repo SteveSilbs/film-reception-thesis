@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9892094?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2ORCF7OtyRsTd1O2WcI63WzDKG6.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 665764,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mogul Mowgli",
+        "overview": "Zed, a young British rapper, is about to start his first world tour, when a crippling illness strikes him down, forcing him to move back in with his family. He tries to find himself between an international music career and Pakistani family traditions.",
+        "popularity": 2.5481,
+        "poster_path": "/n65YDWlWUoNFOYGdFIAs3TlyWo3.jpg",
+        "release_date": "2020-10-30",
+        "softcore": false,
+        "title": "Mogul Mowgli",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:34:04.553108+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5047400?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aWKQ39znATJAlQjQGKpy0uO5Ay7.jpg",
+        "genre_ids": [
+          27,
+          18,
+          53
+        ],
+        "id": 424284,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Desolation",
+        "overview": "A mother takes her son on a trip into remote wilderness to scatter his father's ashes; they must confront their worst fears when a lone hiker begins following them.",
+        "popularity": 1.5389,
+        "poster_path": "/djUmP2H5Xuh5ulKFcUEiVF4UFEs.jpg",
+        "release_date": "2017-12-15",
+        "softcore": false,
+        "title": "Desolation",
+        "video": false,
+        "vote_average": 4.778,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:15.400336+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5841344?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5134ndPOU5p99hTPeI8J5nClqqb.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 428589,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Competition",
+        "overview": "A romantic comedy about a woman who thinks all people eventually cheat and a man who challenges her to a competition to prove that she's wrong.",
+        "popularity": 1.9623,
+        "poster_path": "/c7DtOmvuptoZz4s0vdg7BcAWbDS.jpg",
+        "release_date": "2018-01-26",
+        "softcore": false,
+        "title": "The Competition",
+        "video": false,
+        "vote_average": 4.094,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:37.730801+00:00",
+  "source": "TMDb"
+}

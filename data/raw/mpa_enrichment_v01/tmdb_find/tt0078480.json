@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078480?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fcp2yZ6ZzrV7RVVbU8BSKhOmpzN.jpg",
+        "genre_ids": [
+          12,
+          16,
+          18
+        ],
+        "id": 11837,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Watership Down",
+        "overview": "When the warren belonging to a community of rabbits is threatened, a brave group led by Fiver, Bigwig, Blackberry and Hazel leave their homeland in a search of a safe new haven.",
+        "popularity": 6.5517,
+        "poster_path": "/q9ZcNxfquJbMTd6UfhAlJbmLBts.jpg",
+        "release_date": "1978-10-14",
+        "softcore": false,
+        "title": "Watership Down",
+        "video": false,
+        "vote_average": 7.192,
+        "vote_count": 730
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:12.551012+00:00",
+  "source": "TMDb"
+}

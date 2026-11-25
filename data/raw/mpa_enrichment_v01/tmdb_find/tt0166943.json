@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0166943?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1RQj9GlPMU1iHoGVDal3G5NOQRF.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 26149,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Music of the Heart",
+        "overview": "After Roberta Guaspari separates from her husband, she receives encouragement from her mother to take up a job of a music teacher at the Central Park East School in East Harlem.",
+        "popularity": 1.8165,
+        "poster_path": "/knbONQ6d24XtWpRv9Q9D2DyHogo.jpg",
+        "release_date": "1999-10-29",
+        "softcore": false,
+        "title": "Music of the Heart",
+        "video": false,
+        "vote_average": 6.716,
+        "vote_count": 232
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:05.589597+00:00",
+  "source": "TMDb"
+}

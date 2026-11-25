@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1100048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/adTOBZgIPow1QT4sqzEzwJo1RBC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 26191,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "35 Rhums",
+        "overview": "A widower and his daughter witness the retirement of a colleague of his and the closing of her department at her university.",
+        "popularity": 1.2673,
+        "poster_path": "/joOoCuOaiZXZZRiS4JpontBL3Gz.jpg",
+        "release_date": "2009-02-18",
+        "softcore": false,
+        "title": "35 Shots of Rum",
+        "video": false,
+        "vote_average": 6.808,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:37:01.092874+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11832046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a17F3zXnmuwqxfiDa46mtlosjrv.jpg",
+        "genre_ids": [
+          28,
+          12,
+          16,
+          35,
+          10751
+        ],
+        "id": 675445,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "PAW Patrol: The Movie",
+        "overview": "Ryder and the pups are called to Adventure City to stop Mayor Humdinger from turning the bustling metropolis into a state of chaos.",
+        "popularity": 18.6582,
+        "poster_path": "/jXavWyam2VPR6bOhLwwuP3K2Hw4.jpg",
+        "release_date": "2021-08-09",
+        "softcore": false,
+        "title": "PAW Patrol: The Movie",
+        "video": false,
+        "vote_average": 7.306,
+        "vote_count": 1289
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:04.172241+00:00",
+  "source": "TMDb"
+}

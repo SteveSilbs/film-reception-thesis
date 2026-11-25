@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1663655?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aMAIOGMVAtwNRtlMvGPDIkGchk9.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 362057,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Martyrs",
+        "overview": "A woman and her childhood friend seek out revenge on those who victimized and abused them.",
+        "popularity": 4.0472,
+        "poster_path": "/pkBWgdlFClVrr39iLpUTdzqvgz8.jpg",
+        "release_date": "2015-10-09",
+        "softcore": false,
+        "title": "Martyrs",
+        "video": false,
+        "vote_average": 5.098,
+        "vote_count": 336
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:51.287865+00:00",
+  "source": "TMDb"
+}

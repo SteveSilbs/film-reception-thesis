@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115988?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iGjePiIOMhy8FZyVZaXkbw5lc2d.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 20539,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Crucible",
+        "overview": "A Salem resident attempts to frame her ex-lover's wife for being a witch in the middle of the 1692 witchcraft trials.",
+        "popularity": 3.7316,
+        "poster_path": "/zv69Rev43me5gQ68x7fk1mQzhHn.jpg",
+        "release_date": "1996-11-27",
+        "softcore": false,
+        "title": "The Crucible",
+        "video": false,
+        "vote_average": 6.579,
+        "vote_count": 577
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:42.536517+00:00",
+  "source": "TMDb"
+}

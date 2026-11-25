@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101516?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t353Hj5sFXWQFriVzB1GiT3TSlm.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 10337,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bugsy",
+        "overview": "New York gangster Ben 'Bugsy' Siegel takes a brief business trip to Los Angeles. A sharp-dressing womanizer with a foul temper, Siegel doesn't hesitate to kill or maim anyone crossing him. In L.A. the life, the movies, and most of all strong-willed Virginia Hill detain him while his family wait back home. Then a trip to a run-down gambling joint at a spot in the desert known as Las Vegas gives him his big idea.",
+        "popularity": 3.3343,
+        "poster_path": "/hSGncpMByW8zx2aOSXdZB0e70yA.jpg",
+        "release_date": "1991-12-10",
+        "softcore": false,
+        "title": "Bugsy",
+        "video": false,
+        "vote_average": 6.342,
+        "vote_count": 464
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:42.120443+00:00",
+  "source": "TMDb"
+}

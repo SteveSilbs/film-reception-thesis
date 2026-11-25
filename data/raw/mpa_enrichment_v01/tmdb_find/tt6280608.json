@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6280608?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vuKJf92ob2EgmEdlCj83KQo8KTZ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 478427,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Postcards from London",
+        "overview": "Jim is a young man from Essex who moves to Soho with dreams of fame and fortune. When he joins a group of luxury male escorts, he finds himself embarking on a psychedelic journey of decadence.",
+        "popularity": 1.9647,
+        "poster_path": "/pLvWH7CGy4VyyYQTvAUkPVGyiXB.jpg",
+        "release_date": "2018-11-09",
+        "softcore": false,
+        "title": "Postcards from London",
+        "video": false,
+        "vote_average": 5.333,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:27.088861+00:00",
+  "source": "TMDb"
+}

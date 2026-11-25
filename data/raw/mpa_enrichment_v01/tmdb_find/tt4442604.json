@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4442604?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aVRftyaWV96LtWKwZ4SonTgBxtY.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 381009,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Donald Cried",
+        "overview": "Returning home to working class Warwick, Rhode Island, Peter Latang encounters childhood friend Donald Treebeck for what starts as a simple favor and turns into a long van ride into two friends past.",
+        "popularity": 2.166,
+        "poster_path": "/ew6S4JzNPO14g6ATb7uDQiOtTvt.jpg",
+        "release_date": "2017-03-03",
+        "softcore": false,
+        "title": "Donald Cried",
+        "video": false,
+        "vote_average": 6.28,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:25.012679+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0198386?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9Cf8ZsWLbBu4d8872SRl3GtgswP.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 19150,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Crew",
+        "overview": "Four retired mobsters plan one last crime to save their retirement home.",
+        "popularity": 2.8562,
+        "poster_path": "/kdQOz5enVVz113zZQcuoqh3oACy.jpg",
+        "release_date": "2000-08-21",
+        "softcore": false,
+        "title": "The Crew",
+        "video": false,
+        "vote_average": 5.508,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:23.632858+00:00",
+  "source": "TMDb"
+}

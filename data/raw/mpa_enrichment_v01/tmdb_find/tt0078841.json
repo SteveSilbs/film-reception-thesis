@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078841?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hddFwpiSpmAsVtCvKuKEUEmXAlr.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10322,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Being There",
+        "overview": "A simple-minded gardener named Chance has spent all his life in the Washington D.C. house of an old man. When the man dies, Chance is put out on the street with no knowledge of the world except what he has learned from television.",
+        "popularity": 3.5803,
+        "poster_path": "/yFHi5wiCB45loSa1D1O6KAFMC3A.jpg",
+        "release_date": "1979-12-19",
+        "softcore": false,
+        "title": "Being There",
+        "video": false,
+        "vote_average": 7.593,
+        "vote_count": 1158
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:24.736475+00:00",
+  "source": "TMDb"
+}

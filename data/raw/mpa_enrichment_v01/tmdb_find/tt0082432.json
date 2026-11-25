@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082432?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cQtEnazTk07zcfcf2MYLCiPRfY.jpg",
+        "genre_ids": [
+          10752,
+          36,
+          18
+        ],
+        "id": 11646,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gallipoli",
+        "overview": "Two Australian sprinters face the brutal realities of war when they are sent to fight in the Gallipoli campaign in the Ottoman Empire during World War I.",
+        "popularity": 4.0723,
+        "poster_path": "/un7VCqTmjrq3u75mQ204a8tofD4.jpg",
+        "release_date": "1981-08-13",
+        "softcore": false,
+        "title": "Gallipoli",
+        "video": false,
+        "vote_average": 7.049,
+        "vote_count": 567
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:13.288173+00:00",
+  "source": "TMDb"
+}

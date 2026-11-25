@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118127?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g7j9G2epV6iOnzbBfXJ0mLycUS3.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 107743,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wedding Bell Blues",
+        "overview": "Micki, Tanya and Jasmine have 24 hours to get divorced. There's just one problem...They're still single.  When Jasmine, Tanya and Micki decide they'd rather be divorced than unmarried, they take off to Las Vegas in search of the perfect ex.",
+        "popularity": 1.1396,
+        "poster_path": "/a4juFEw1qG3dI8XaoV3AruFaqa9.jpg",
+        "release_date": "1996-10-18",
+        "softcore": false,
+        "title": "Wedding Bell Blues",
+        "video": false,
+        "vote_average": 4.375,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:58.217381+00:00",
+  "source": "TMDb"
+}

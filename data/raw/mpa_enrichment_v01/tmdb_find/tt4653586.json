@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4653586?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/45e2hqAi4jjqGmbD6rqrWn6rANP.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 420260,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Drowning",
+        "overview": "A psychiatrist faces his past, present and future when he finds himself involved in the treatment of a young man recently released from prison for a murder committed when the boy was just 11 years old.",
+        "popularity": 2.4369,
+        "poster_path": "/2wBAtIPUvBK4FORbXXAocy2qxFL.jpg",
+        "release_date": "2016-10-08",
+        "softcore": false,
+        "title": "The Drowning",
+        "video": false,
+        "vote_average": 4.515,
+        "vote_count": 133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:01.364902+00:00",
+  "source": "TMDb"
+}

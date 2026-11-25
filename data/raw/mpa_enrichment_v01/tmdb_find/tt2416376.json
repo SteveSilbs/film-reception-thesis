@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2416376?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pVbpe8FdMtUKIyv9RlROTZ5VJC6.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 169817,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Swim Little Fish Swim",
+        "overview": "Between surrealism, unusual characters, art and magic tricks, \"Swim Little Fish Swim\" is a dreamlike journey from childhood to adulthood.",
+        "popularity": 2.1059,
+        "poster_path": "/uOwv5rAXNceBdL8IGkE8E9DZUNN.jpg",
+        "release_date": "2014-01-22",
+        "softcore": false,
+        "title": "Swim Little Fish Swim",
+        "video": false,
+        "vote_average": 4.579,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:15.806920+00:00",
+  "source": "TMDb"
+}

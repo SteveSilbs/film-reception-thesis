@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115530?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nkVsFtaCZTIgGwCTTkjqzMPGeAk.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 31546,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "American Buffalo",
+        "overview": "Three inner-city losers plan a robbery of a valuable coin in a seedy second-hand junk shop.",
+        "popularity": 1.6002,
+        "poster_path": "/tkIMquxwzMzZUrnAv43e3w0eX0F.jpg",
+        "release_date": "1996-09-13",
+        "softcore": false,
+        "title": "American Buffalo",
+        "video": false,
+        "vote_average": 5.37,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:17.857583+00:00",
+  "source": "TMDb"
+}

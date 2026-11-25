@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106400?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jogunsbDpMehAPdeLdt6puRJAwB.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 11041,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beverly Hillbillies",
+        "overview": "Mild-mannered dirt-poor hill-dweller Jed Clampett strikes it rich when oil is discovered on his property. At cousin Pearl's insistence, he moves his family to Beverly Hills to better enjoy his newfound wealth.",
+        "popularity": 4.2041,
+        "poster_path": "/refYLEQvzkY63i2IHronCPQODex.jpg",
+        "release_date": "1993-10-15",
+        "softcore": false,
+        "title": "The Beverly Hillbillies",
+        "video": false,
+        "vote_average": 6.325,
+        "vote_count": 618
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:47.094957+00:00",
+  "source": "TMDb"
+}

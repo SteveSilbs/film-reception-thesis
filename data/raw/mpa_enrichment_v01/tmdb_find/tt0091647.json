@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091647?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f0aKdbxNRcUX4YrTSN3s06w8fMz.jpg",
+        "genre_ids": [
+          18,
+          14,
+          53
+        ],
+        "id": 26725,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nomads",
+        "overview": "One night, in a Los Angeles hospital, Dr. Flax attends to a seriously injured man who, apparently crazed, whispers mysterious and disconcerting words in French into her ear.",
+        "popularity": 2.6982,
+        "poster_path": "/rqPl4jsFmBvl2odkYHtUeTqBCjT.jpg",
+        "release_date": "1986-03-07",
+        "softcore": false,
+        "title": "Nomads",
+        "video": false,
+        "vote_average": 4.824,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:35.434103+00:00",
+  "source": "TMDb"
+}

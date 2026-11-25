@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1820592?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4K7Yh7tl89ZCwZfARx3Y5B7ze4o.jpg",
+        "genre_ids": [
+          12,
+          37,
+          99
+        ],
+        "id": 109415,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Patagonia Rising",
+        "overview": "A documentary that chronicles a plan to build five large hydroelectric dams on two of the world's purest free-flowing rivers in Patagonia, Chile.",
+        "popularity": 2.4036,
+        "poster_path": "/7eu1DFVbh9JKmETXBngqGS0bT4A.jpg",
+        "release_date": "2012-06-08",
+        "softcore": false,
+        "title": "Patagonia Rising",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:17.227910+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt22099068?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5XzXnCsb3I0ZH8CQQnlDxd5rKK6.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 1021166,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "कोड नेम: तिरंगा",
+        "overview": "Tasked with capturing a wanted criminal, a fierce undercover agent wrestles with perilously high stakes when her heart is pulled into the mission.",
+        "popularity": 1.0322,
+        "poster_path": "/mAcdxgmbLvflTz9cASmsURO09N2.jpg",
+        "release_date": "2022-10-14",
+        "softcore": false,
+        "title": "Code Name: Tiranga",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:59.244485+00:00",
+  "source": "TMDb"
+}

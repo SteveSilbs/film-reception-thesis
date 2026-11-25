@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2407380?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xySCWwZVuU03xOsJfs1Qk8yG2DF.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 226979,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Test",
+        "overview": "San Francisco, 1985. Two opposites attract at a modern dance company. Together, their courage and resilience are tested as they navigate a world full of risks and promise, against the backdrop of a disease no one seems to know anything about.",
+        "popularity": 2.7945,
+        "poster_path": "/tTWRomgIMOoIB3CJLPlVbqSawEm.jpg",
+        "release_date": "2013-06-29",
+        "softcore": false,
+        "title": "Test",
+        "video": false,
+        "vote_average": 6.714,
+        "vote_count": 231
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:08.668907+00:00",
+  "source": "TMDb"
+}

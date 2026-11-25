@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0339579?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vrmr04EM1BuZ424lbz7InitoPAO.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 5493,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "リターナー",
+        "overview": "A young woman from the future forces a local gunman to help her stop an impending alien invasion which will wipe out the human race.",
+        "popularity": 1.4508,
+        "poster_path": "/vM5VswPvFBhDd5tuQlQb21RKlqf.jpg",
+        "release_date": "2002-08-31",
+        "softcore": false,
+        "title": "Returner",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 260
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:59.706189+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2357377?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hiib86sJwcqFlCJAPK8yhk63QcY.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 160704,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "베를린",
+        "overview": "When an illicit arms deal goes bad, North Korean spy Pyo Jong-seong finds himself targeted not just by the South Koreans but also his own bosses.",
+        "popularity": 2.9415,
+        "poster_path": "/bX8OXtPoxbJWcHszHmYQGhLtTmm.jpg",
+        "release_date": "2013-01-30",
+        "softcore": false,
+        "title": "The Berlin File",
+        "video": false,
+        "vote_average": 6.675,
+        "vote_count": 231
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:29.481729+00:00",
+  "source": "TMDb"
+}

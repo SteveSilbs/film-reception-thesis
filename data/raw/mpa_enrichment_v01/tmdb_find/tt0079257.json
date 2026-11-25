@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079257?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8SIXWtGRhQvtcjABNoDo2vvY30m.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 59181,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "H.O.T.S.",
+        "overview": "Four girls spurned by the popular Sorority on campus decide to start their own and steal all the men on campus away from the house that rejected them.",
+        "popularity": 1.6434,
+        "poster_path": "/vOnW3QMCeJDPoc8VMCkb8sbM19u.jpg",
+        "release_date": "1979-05-01",
+        "softcore": false,
+        "title": "H.O.T.S.",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:42.656676+00:00",
+  "source": "TMDb"
+}

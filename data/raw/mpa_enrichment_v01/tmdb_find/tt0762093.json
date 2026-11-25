@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0762093?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          35
+        ],
+        "id": 278796,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Doorman",
+        "overview": "A nightclub gatekeeper can't shake the documentary film crew following him.",
+        "popularity": 0.5111,
+        "poster_path": null,
+        "release_date": "2008-07-18",
+        "softcore": false,
+        "title": "The Doorman",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:22.519836+00:00",
+  "source": "TMDb"
+}

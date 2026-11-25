@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097441?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3yHddfnAwI1kWOGjoQXZoqhnU5Z.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 9665,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Glory",
+        "overview": "Robert Gould Shaw leads the US Civil War's first all-black volunteer company, fighting prejudices of both his own Union army and the Confederates.",
+        "popularity": 6.6902,
+        "poster_path": "/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
+        "release_date": "1989-12-15",
+        "softcore": false,
+        "title": "Glory",
+        "video": false,
+        "vote_average": 7.491,
+        "vote_count": 1867
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:48.455395+00:00",
+  "source": "TMDb"
+}

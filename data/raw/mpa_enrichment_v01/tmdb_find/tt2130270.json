@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2130270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9U15pABdYbqDRQrlJNtnjeleCR7.jpg",
+        "genre_ids": [
+          80,
+          35,
+          53
+        ],
+        "id": 253272,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mule",
+        "overview": "In 1983, a naive man is detained by Australian Federal Police with lethal narcotics hidden in his stomach. After being apprehended, ‘The Mule’ makes a desperate choice... to defy his bodily functions and withhold the evidence – literally.",
+        "popularity": 2.1047,
+        "poster_path": "/qwMZYSkLofFC27oBeZ1hZWgliXw.jpg",
+        "release_date": "2014-03-10",
+        "softcore": false,
+        "title": "The Mule",
+        "video": false,
+        "vote_average": 6.258,
+        "vote_count": 155
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:14.700709+00:00",
+  "source": "TMDb"
+}

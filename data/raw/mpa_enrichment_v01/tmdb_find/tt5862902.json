@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5862902?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vj0hnbPo4QM4Oh8ixTX0SEhvTse.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 420915,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Yardie",
+        "overview": "Jamaica, 1973. When a young boy witnesses his brother’s assassination, a powerful Don gives him a home. But 10 years later, when he’s sent to London, his past catches up to him.",
+        "popularity": 1.9788,
+        "poster_path": "/toK5rixhrjA98ENLb2wSOV10eJw.jpg",
+        "release_date": "2018-08-31",
+        "softcore": false,
+        "title": "Yardie",
+        "video": false,
+        "vote_average": 5.818,
+        "vote_count": 66
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:44.795768+00:00",
+  "source": "TMDb"
+}

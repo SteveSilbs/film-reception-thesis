@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107613?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ryFVXPn95BESMqomIHElOyeyNzD.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 31911,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Wonderful",
+        "overview": "Electrician Gus gets the chance to fulfil a childhood dream by buying an old bowling-alley with some of his friends, but first he must find his ex-wife a new husband so he can stop paying alimony.",
+        "popularity": 1.7395,
+        "poster_path": "/AtUjyMEXPR41JWZzGfHEzgmrrHq.jpg",
+        "release_date": "1993-10-15",
+        "softcore": false,
+        "title": "Mr. Wonderful",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:47.000331+00:00",
+  "source": "TMDb"
+}

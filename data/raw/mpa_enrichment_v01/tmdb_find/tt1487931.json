@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1487931?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bBvVy858Xt03Lm4AWJCekslC92A.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751
+        ],
+        "id": 172391,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Khumba",
+        "overview": "A half-striped zebra is blamed for the drought and leaves his herd in search of his missing stripes. He is joined on his quest by an overprotective wildebeest and a flamboyant ostrich; they defeat the tyrannical leopard and save his herd.",
+        "popularity": 6.2378,
+        "poster_path": "/bG32hRPM9LguHXj2tbyeILJisOK.jpg",
+        "release_date": "2013-07-18",
+        "softcore": false,
+        "title": "Khumba",
+        "video": false,
+        "vote_average": 6.022,
+        "vote_count": 278
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:24.993740+00:00",
+  "source": "TMDb"
+}

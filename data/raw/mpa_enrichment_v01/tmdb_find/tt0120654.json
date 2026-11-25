@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120654?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kFS9s5jBpGkEBIMXEvLkkmhpts5.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 14577,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dirty Work",
+        "overview": "Unemployed and recently dumped, Mitch and his buddy Sam start a revenge-for-hire business to raise the $50,000 that Sam's father needs to get a heart transplant.",
+        "popularity": 3.5047,
+        "poster_path": "/r6OcS6TQCHal2wHooJhHWSlFzfd.jpg",
+        "release_date": "1998-06-12",
+        "softcore": false,
+        "title": "Dirty Work",
+        "video": false,
+        "vote_average": 6.223,
+        "vote_count": 316
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:33.523797+00:00",
+  "source": "TMDb"
+}

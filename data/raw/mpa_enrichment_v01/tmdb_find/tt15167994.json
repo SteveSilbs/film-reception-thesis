@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15167994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rdTqe7zpT8zuldEIfSCUURj6cOY.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 860860,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Private Property",
+        "overview": "Kathryn, a struggling actress and unfulfilled housewife, becomes friendly with her new gardener, Ben. He gives her the attention and sensitivity she craves; however, he is not who he seems.",
+        "popularity": 2.5686,
+        "poster_path": "/60rP1PaT21gnDbGMZlL6oC1weev.jpg",
+        "release_date": "2022-05-13",
+        "softcore": false,
+        "title": "Private Property",
+        "video": false,
+        "vote_average": 4.651,
+        "vote_count": 53
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:54.587940+00:00",
+  "source": "TMDb"
+}

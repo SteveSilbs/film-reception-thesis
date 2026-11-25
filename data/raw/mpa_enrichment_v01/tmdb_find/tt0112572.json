@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112572?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aKKJttuN9RD8yTU8NHL9UkdJwip.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          10749
+        ],
+        "id": 9066,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Brady Bunch Movie",
+        "overview": "The original '70s TV family is now placed in the 1990s, where they're even more square and out of place than ever.",
+        "popularity": 2.9023,
+        "poster_path": "/kbJfBJh5vEf5356Jlm6P37H48hD.jpg",
+        "release_date": "1995-02-16",
+        "softcore": false,
+        "title": "The Brady Bunch Movie",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 336
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:11.495596+00:00",
+  "source": "TMDb"
+}

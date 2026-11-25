@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120865?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dEqga9uQjXEBaizh44XEAd9JQAq.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 25232,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "This Is My Father",
+        "overview": "When schoolteacher Kieran Johnson discovers that his father was not a French sailor (as he had been led to believe) but rather an Irish farmer, he looks to his mother for answers. When she refuses to provide any, Kieran travels to Ireland.",
+        "popularity": 1.253,
+        "poster_path": "/xKOdv0qSUFLcMpHftpk19M0G5DA.jpg",
+        "release_date": "1999-05-07",
+        "softcore": false,
+        "title": "This Is My Father",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:15.642465+00:00",
+  "source": "TMDb"
+}

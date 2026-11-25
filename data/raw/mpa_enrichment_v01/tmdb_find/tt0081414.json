@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081414?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oOSRhoplrujWiPgxG1ww6b9dbR5.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 98864,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Resurrection",
+        "overview": "The story of a woman who survives the car accident which kills her husband, but discovers that she has the power to heal other people. She becomes an unwitting celebrity, the hope of those in desperate need of healing, and a lightning rod for religious beliefs and skeptics.",
+        "popularity": 2.3637,
+        "poster_path": "/8Oq0lF2a0Cqzp5NA8spLPola0lN.jpg",
+        "release_date": "1980-09-26",
+        "softcore": false,
+        "title": "Resurrection",
+        "video": false,
+        "vote_average": 6.531,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:20.448868+00:00",
+  "source": "TMDb"
+}

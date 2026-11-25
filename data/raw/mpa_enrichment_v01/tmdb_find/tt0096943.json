@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096943?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1LLSYj84EA8nrdPclinJXFd1JRm.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 22711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blaze",
+        "overview": "A middle-aged Louisiana governor falls in love with a young stripper, which jeopardizes his political career and the radical policies which have made him a controversial figure.",
+        "popularity": 1.5937,
+        "poster_path": "/upb42GxljtsmhoLxXbD6REm5Iwg.jpg",
+        "release_date": "1989-12-15",
+        "softcore": false,
+        "title": "Blaze",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:14.204356+00:00",
+  "source": "TMDb"
+}

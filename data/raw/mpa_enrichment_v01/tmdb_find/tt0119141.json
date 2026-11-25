@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119141?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9f5wCpkbbEtqEUQU9UJGV3zQEyz.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 1968,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fools Rush In",
+        "overview": "After a one night stand with Alex, Isabel realizes that she is pregnant and they decide to get married. However, along with the marriage comes compromise of one's own cultural traditions.",
+        "popularity": 4.6432,
+        "poster_path": "/tcRaMjWoF8K7h1LqOH7FOOLRQ3e.jpg",
+        "release_date": "1997-02-14",
+        "softcore": false,
+        "title": "Fools Rush In",
+        "video": false,
+        "vote_average": 6.494,
+        "vote_count": 624
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:12.560111+00:00",
+  "source": "TMDb"
+}

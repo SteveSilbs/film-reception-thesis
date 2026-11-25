@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6133524?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f8E8SwwmpoTwTjk3BrGtrd1OSYz.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 697930,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Monuments",
+        "overview": "A young widower sidesteps grief, loss, and familial dysfunction when he steals his wife's ashes and sets off on an impulsive odyssey through America's heartland to find something he'd lost long before her death.",
+        "popularity": 1.373,
+        "poster_path": "/fMn0SQzI4ESTtCJ8wlQIEb2ulkN.jpg",
+        "release_date": "2021-06-04",
+        "softcore": false,
+        "title": "Monuments",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:41.523499+00:00",
+  "source": "TMDb"
+}

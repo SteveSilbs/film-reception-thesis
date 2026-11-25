@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14950412?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vtsqIXoDGM8ZS6rcQ1TKfdOycjC.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 893228,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Section 8",
+        "overview": "After avenging the murder of his family, a former soldier is sprung from prison and recruited by a shadowy government agency.",
+        "popularity": 3.8709,
+        "poster_path": "/3rJDTaxBKLZ6XLvcVK7V20Eaj2d.jpg",
+        "release_date": "2022-09-23",
+        "softcore": false,
+        "title": "Section 8",
+        "video": false,
+        "vote_average": 6.117,
+        "vote_count": 141
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:30.113731+00:00",
+  "source": "TMDb"
+}

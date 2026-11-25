@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116583?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k4HIk81b03lLeNo7I0dHxD3VPKD.jpg",
+        "genre_ids": [
+          18,
+          16,
+          10751
+        ],
+        "id": 10545,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hunchback of Notre Dame",
+        "overview": "Isolated in the bell tower of Notre Dame, Quasimodo longs to experience the world beyond the cathedral walls, despite the wishes of his stern guardian, the Judge of Paris Claude Frollo. His first venture into the city leads him to Esmeralda, a fearless Romani woman whose defiance of Frollo's tyranny draws her—and Quasimodo—into his dangerous obsession.",
+        "popularity": 12.942,
+        "poster_path": "/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg",
+        "release_date": "1996-06-21",
+        "softcore": false,
+        "title": "The Hunchback of Notre Dame",
+        "video": false,
+        "vote_average": 7.135,
+        "vote_count": 5475
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:26.821252+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1325743?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4TXzyinNJ4JWNerEHbwUIm4Mf5z.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 82938,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Five Star Day",
+        "overview": "One man's journey to disprove the theory of astrology leads him to answer some bigger question about life, love, fate and destiny.",
+        "popularity": 1.778,
+        "poster_path": "/dZuMhxGQgBTrBnNCSlezg2fWsCX.jpg",
+        "release_date": "2010-04-22",
+        "softcore": false,
+        "title": "Five Star Day",
+        "video": false,
+        "vote_average": 5.043,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:35.520444+00:00",
+  "source": "TMDb"
+}

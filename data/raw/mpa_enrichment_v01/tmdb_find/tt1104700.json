@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1104700?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 250808,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Orthodox Stance",
+        "overview": "Dmitriy Salita is a Russian immigrant, professional boxer and a religious Jew. ORTHODOX STANCE portrays Dmitriy's maturation in each of these disparate communities, and the seemingly incompatible cultures and characters working together to support his rare and remarkable devotion to both Orthodox Judaism and the pursuit of a professional boxing title. In the end the film is about more than just boxing and religion, but about a young man's search for meaning in life.",
+        "popularity": 1.5337,
+        "poster_path": null,
+        "release_date": "2008-01-25",
+        "softcore": false,
+        "title": "Orthodox Stance",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:00.572035+00:00",
+  "source": "TMDb"
+}

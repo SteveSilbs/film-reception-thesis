@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1433540?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xK7GbENFsJqqMUs6orrGAqEpO29.jpg",
+        "genre_ids": [
+          12,
+          16,
+          35,
+          10751,
+          14
+        ],
+        "id": 40623,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Panique au village",
+        "overview": "Cowboy and Indian's only wish was to come up with a brilliant idea for Mr Horse's birthday, but when their plan ends up in utter disaster, they'll need to travel the world and back to make things right again.",
+        "popularity": 1.643,
+        "poster_path": "/9Q1jtFU1zutKsAR9lwAl6YMkgZM.jpg",
+        "release_date": "2009-06-17",
+        "softcore": false,
+        "title": "A Town Called Panic",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 223
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:35.636866+00:00",
+  "source": "TMDb"
+}

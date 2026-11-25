@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076085?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6d7ymk1OWX6AkfkhOnSEfwiqo2y.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 42229,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Una giornata particolare",
+        "overview": "Two neighbours — a persecuted journalist and a resigned housewife — forge a strong bond on the day of Adolf Hitler's historic 1938 visit to Rome.",
+        "popularity": 2.7017,
+        "poster_path": "/jzRn7N1mFowkQ5IkUkfWoxXJtYU.jpg",
+        "release_date": "1977-08-11",
+        "softcore": false,
+        "title": "A Special Day",
+        "video": false,
+        "vote_average": 8.06,
+        "vote_count": 787
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:48.582924+00:00",
+  "source": "TMDb"
+}

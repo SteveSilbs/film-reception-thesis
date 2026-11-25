@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3042626?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7rZPfOZEwNGaDnR4l14G6lwkK1y.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 280922,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Asthma",
+        "overview": "A young musician takes a beautiful tattoo artist on a ride in a stolen classic car.",
+        "popularity": 1.2547,
+        "poster_path": "/k88Dza68BhQXsEImgrXHVbRQ6M5.jpg",
+        "release_date": "2015-10-23",
+        "softcore": false,
+        "title": "Asthma",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:11.863770+00:00",
+  "source": "TMDb"
+}

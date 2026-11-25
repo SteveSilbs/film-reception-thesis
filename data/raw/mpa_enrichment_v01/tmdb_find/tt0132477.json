@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0132477?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c6uIPrMgvDzhEGSKuZc8aw6NfC.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10751
+        ],
+        "id": 13466,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "October Sky",
+        "overview": "The true story of Homer Hickam, a coal miner's son who was inspired by the first Sputnik launch to take up rocketry against his father's wishes.",
+        "popularity": 5.6362,
+        "poster_path": "/umWrXCIWdcYPf764ruvMRCpG3cA.jpg",
+        "release_date": "1999-02-19",
+        "softcore": false,
+        "title": "October Sky",
+        "video": false,
+        "vote_average": 7.68,
+        "vote_count": 1495
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:21.637080+00:00",
+  "source": "TMDb"
+}

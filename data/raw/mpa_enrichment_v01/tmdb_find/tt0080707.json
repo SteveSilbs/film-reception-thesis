@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080707?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lmTbufMBEvi6ZNwvdbvz9wQkyXy.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 37835,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Exterminator",
+        "overview": "When a man's best friend is killed on the streets of New York, he transforms into a violent killer, turning New York into a war zone.",
+        "popularity": 2.0312,
+        "poster_path": "/8u49TsGXYYR3mkiuJ12GswGtkCA.jpg",
+        "release_date": "1980-09-10",
+        "softcore": false,
+        "title": "The Exterminator",
+        "video": false,
+        "vote_average": 5.477,
+        "vote_count": 154
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:45.428378+00:00",
+  "source": "TMDb"
+}

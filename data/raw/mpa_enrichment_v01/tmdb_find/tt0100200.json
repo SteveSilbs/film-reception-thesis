@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/egl2Z6XhIaUcDo1MnCIDQ4OQpjk.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 111815,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. & Mrs. Bridge",
+        "overview": "Set during World War II, an upper-class family begins to fall apart due to the conservative nature of the patriarch and the progressive values of his children.",
+        "popularity": 2.1327,
+        "poster_path": "/e7YO2jyW4jmLGZybpTWIKtN7F1.jpg",
+        "release_date": "1990-11-23",
+        "softcore": false,
+        "title": "Mr. & Mrs. Bridge",
+        "video": false,
+        "vote_average": 6.079,
+        "vote_count": 82
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:59.643238+00:00",
+  "source": "TMDb"
+}

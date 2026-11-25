@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101700?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A3qvUUd36LUF5sfPYOHEd3ahDp2.jpg",
+        "genre_ids": [
+          35,
+          878,
+          14
+        ],
+        "id": 892,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Delicatessen",
+        "overview": "In a post-apocalyptic world, the residents of an apartment above the butcher shop receive an occasional delicacy of meat, something that is in low supply. A young man new in town falls in love with the butcher's daughter, which causes conflicts in her family, who need the young man for other business-related purposes.",
+        "popularity": 3.5225,
+        "poster_path": "/gNtOgQHxE5B8e08zuNRAdDpmK5Z.jpg",
+        "release_date": "1991-04-17",
+        "softcore": false,
+        "title": "Delicatessen",
+        "video": false,
+        "vote_average": 7.313,
+        "vote_count": 1689
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:52.575934+00:00",
+  "source": "TMDb"
+}

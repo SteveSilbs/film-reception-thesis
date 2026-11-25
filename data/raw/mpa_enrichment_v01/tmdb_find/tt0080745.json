@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fU92iWyQbysjAQmkfkuFxNlWzz1.jpg",
+        "genre_ids": [
+          878,
+          12,
+          28,
+          10751
+        ],
+        "id": 3604,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flash Gordon",
+        "overview": "A football player and his mates travel to the planet Mongo and find themselves fighting the tyranny of Ming the Merciless to save Earth.",
+        "popularity": 6.355,
+        "poster_path": "/eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg",
+        "release_date": "1980-12-05",
+        "softcore": false,
+        "title": "Flash Gordon",
+        "video": false,
+        "vote_average": 6.276,
+        "vote_count": 1131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:51.367183+00:00",
+  "source": "TMDb"
+}

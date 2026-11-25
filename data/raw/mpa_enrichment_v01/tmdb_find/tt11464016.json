@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11464016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5iqk9TjyF71PdmVoJLCvUIP2if9.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 664601,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gunda",
+        "overview": "A glimpse into the raw and simple power of nature through encounters with farm animals: the eponymous Gunda, a mother pig; two cows, and a one-legged chicken.",
+        "popularity": 2.5672,
+        "poster_path": "/XMlouldLxRt0RkH34GdGst9pxo.jpg",
+        "release_date": "2021-04-15",
+        "softcore": false,
+        "title": "Gunda",
+        "video": false,
+        "vote_average": 7.164,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:12.459298+00:00",
+  "source": "TMDb"
+}

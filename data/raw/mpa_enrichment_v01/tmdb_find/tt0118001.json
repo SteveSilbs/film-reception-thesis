@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118001?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sUv3nQ9Z2I2drYOnIlFWpYnJR0E.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 46029,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Two Much",
+        "overview": "A struggling Miami art gallerist incurs the wrath of a mobster when he becomes accidentally engaged to his flighty ex-wife, but he falls in love with the woman's sister, so he invents a twin brother and plays both parts to satisfy the women.",
+        "popularity": 2.005,
+        "poster_path": "/65WB70Jhi3G2c5C41PyL5pl9L9p.jpg",
+        "release_date": "1995-12-01",
+        "softcore": false,
+        "title": "Two Much",
+        "video": false,
+        "vote_average": 5.466,
+        "vote_count": 179
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:49.819957+00:00",
+  "source": "TMDb"
+}

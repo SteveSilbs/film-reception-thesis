@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118073?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6PktHOB9WiszclMWMNE8mbh4ww2.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 12606,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Very Brady Sequel",
+        "overview": "A man claiming to be Carol Brady's long-lost first husband, Roy Martin, shows up at the suburban Brady residence one evening. An impostor, the man is actually determined to steal the Bradys' familiar horse statue, a $20-million ancient Asian artifact.",
+        "popularity": 2.4503,
+        "poster_path": "/7xqOkzAQvXCLkDtmlWU6HZnOhru.jpg",
+        "release_date": "1996-08-23",
+        "softcore": false,
+        "title": "A Very Brady Sequel",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 183
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:54.478253+00:00",
+  "source": "TMDb"
+}

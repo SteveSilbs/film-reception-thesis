@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104057?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l8ofJ0ErKaL5F3JKmYVn4aa4i1w.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 68427,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Daughters of the Dust",
+        "overview": "In 1902, a Gullah family on the Sea Islands off South Carolina decide whether to migrate to the mainland, risking their unique cultural heritage.",
+        "popularity": 1.4047,
+        "poster_path": "/sk5qednzLeDZMIhto6Oa9QFKOon.jpg",
+        "release_date": "1991-01-24",
+        "softcore": false,
+        "title": "Daughters of the Dust",
+        "video": false,
+        "vote_average": 6.284,
+        "vote_count": 58
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:34.724257+00:00",
+  "source": "TMDb"
+}

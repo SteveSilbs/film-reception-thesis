@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2936180?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/boHbhtXnKprUrJBnZyy1eTXQBCh.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 283708,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Loin des hommes",
+        "overview": "A French teacher in a small Algerian village during the Algerian War forms an unexpected bond with a dissident who is ordered to be turned in to the authorities.",
+        "popularity": 2.5003,
+        "poster_path": "/wREvEplB0wUf9eGLVTWpCR4Dz8o.jpg",
+        "release_date": "2015-01-14",
+        "softcore": false,
+        "title": "Far from Men",
+        "video": false,
+        "vote_average": 6.817,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:40.484776+00:00",
+  "source": "TMDb"
+}

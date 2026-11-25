@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073341?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 983,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Man Who Would Be King",
+        "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+        "popularity": 4.4921,
+        "poster_path": "/1FCpHiZSez9iaLpDmvyrNt9lBua.jpg",
+        "release_date": "1975-12-03",
+        "softcore": false,
+        "title": "The Man Who Would Be King",
+        "video": false,
+        "vote_average": 7.49,
+        "vote_count": 733
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:24.099606+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097027?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/asg9dWAGNVjgztjOIhbaWQIYqrr.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 10142,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Casualties of War",
+        "overview": "During the Vietnam War, a soldier finds himself the outsider of his own squad when they unnecessarily kidnap a female villager.",
+        "popularity": 4.6583,
+        "poster_path": "/3SerZUDoU9TMCXMsQqiXvSWm0uL.jpg",
+        "release_date": "1989-08-18",
+        "softcore": false,
+        "title": "Casualties of War",
+        "video": false,
+        "vote_average": 7.162,
+        "vote_count": 1044
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:16.079784+00:00",
+  "source": "TMDb"
+}

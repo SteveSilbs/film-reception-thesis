@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6304046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zqCxkgcgg0BqcF2VCYZa6uHBG4C.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53
+        ],
+        "id": 401898,
+        "media_type": "movie",
+        "original_language": "no",
+        "original_title": "Thelma",
+        "overview": "A college student starts to experience extreme seizures. She soon learns that the violent episodes are a symptom of inexplicable abilities.",
+        "popularity": 6.2076,
+        "poster_path": "/fN2Qq5riCrBiVLfKqgODHC0SwVx.jpg",
+        "release_date": "2017-09-15",
+        "softcore": false,
+        "title": "Thelma",
+        "video": false,
+        "vote_average": 6.797,
+        "vote_count": 1173
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:32.209041+00:00",
+  "source": "TMDb"
+}

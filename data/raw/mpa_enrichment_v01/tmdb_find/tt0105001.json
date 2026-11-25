@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105001?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8xzT2QUSaAzSCXEgSVj44M4xwHZ.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 36288,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night and the City",
+        "overview": "Looking to get rich quick, an unsuccessful lawyer uses dishonest means to try to become a boxing promoter.",
+        "popularity": 2.2212,
+        "poster_path": "/tyImRcDzTdwIhRReKla6CFpXnPX.jpg",
+        "release_date": "1992-10-16",
+        "softcore": false,
+        "title": "Night and the City",
+        "video": false,
+        "vote_average": 5.716,
+        "vote_count": 81
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:58.114114+00:00",
+  "source": "TMDb"
+}

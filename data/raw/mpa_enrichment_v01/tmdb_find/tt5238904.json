@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5238904?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hfwbqmZZBb0qdPVY5e6wT8tdk3E.jpg",
+        "genre_ids": [
+          27,
+          53,
+          878
+        ],
+        "id": 528985,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Assimilate",
+        "overview": "Three friends making a web series about their town discover that their neighbors are being killed and replaced by creatures who are perfect copies of their victims.",
+        "popularity": 3.3369,
+        "poster_path": "/jbMZEbL9FuhvHOS5Yivz5Vwbbhk.jpg",
+        "release_date": "2019-05-24",
+        "softcore": false,
+        "title": "Assimilate",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 302
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:53.408826+00:00",
+  "source": "TMDb"
+}

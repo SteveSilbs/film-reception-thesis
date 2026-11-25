@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10245776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/scSJnzi3OXCNHe7CAsFs7BbGXVH.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 797764,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Canyonlands",
+        "overview": "After 5 people win a rafting trip down the Colorado in Utah, their adventure takes a deadly turn when they camp off the river for the night, and find out they aren't the only ones out in the remote rugged canyon lands.",
+        "popularity": 0.8972,
+        "poster_path": "/fskrZ1Uq3HPD5tJQD1xBhva1xyO.jpg",
+        "release_date": "2021-03-05",
+        "softcore": false,
+        "title": "The Canyonlands",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:33.024528+00:00",
+  "source": "TMDb"
+}

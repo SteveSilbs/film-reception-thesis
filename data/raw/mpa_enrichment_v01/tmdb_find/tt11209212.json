@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11209212?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tzNx4y7kYf1Xw3F3T6QxrE7PPwb.jpg",
+        "genre_ids": [
+          80,
+          27,
+          53
+        ],
+        "id": 825808,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "See for Me",
+        "overview": "When blind former Olympic skier Sophie Scott cat-sits in a secluded mansion, she gets caught in the crossfire of a home invasion scheme. She must rely on a sighted Army veteran via the See for Me app to help her survive the night.",
+        "popularity": 4.5814,
+        "poster_path": "/qk1ZERG6yhwAJqTobmDgw8jRL2C.jpg",
+        "release_date": "2022-01-07",
+        "softcore": false,
+        "title": "See for Me",
+        "video": false,
+        "vote_average": 5.99,
+        "vote_count": 262
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:23.614324+00:00",
+  "source": "TMDb"
+}

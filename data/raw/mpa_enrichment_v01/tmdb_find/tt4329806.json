@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4329806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fBHfuMIp43iKo2mH1AbenNS9jIT.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 467405,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Don't Sleep",
+        "overview": "After moving into a cottage together, two young lovers confront horrors of a forgotten childhood.",
+        "popularity": 2.0439,
+        "poster_path": "/jP0fjDDZaYGpuwD9as6tNn0ePPz.jpg",
+        "release_date": "2017-09-29",
+        "softcore": false,
+        "title": "Don't Sleep",
+        "video": false,
+        "vote_average": 5.359,
+        "vote_count": 138
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:55.967538+00:00",
+  "source": "TMDb"
+}

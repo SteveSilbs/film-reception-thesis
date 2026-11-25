@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091167?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jx6jUMCLhRWB05ngVjaGxPpLq5x.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 5143,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hannah and Her Sisters",
+        "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
+        "popularity": 3.5911,
+        "poster_path": "/gARgIRb2QFRFVrsziwWE389u1pK.jpg",
+        "release_date": "1986-02-07",
+        "softcore": false,
+        "title": "Hannah and Her Sisters",
+        "video": false,
+        "vote_average": 7.456,
+        "vote_count": 1201
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:07.990256+00:00",
+  "source": "TMDb"
+}

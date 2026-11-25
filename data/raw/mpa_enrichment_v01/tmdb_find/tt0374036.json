@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0374036?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gnhz0ghuG150ZRilL8Z7GwYkxv2.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 44278,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "מדורת השבט",
+        "overview": "The story of one woman's personal battle for acceptance, but also a portrait of a political movement that has forever affected millions of lives in the Middle East.",
+        "popularity": 1.8185,
+        "poster_path": "/eOAP3ne2DLcc8C4Z764lAAcUsCu.jpg",
+        "release_date": "2004-09-02",
+        "softcore": false,
+        "title": "Campfire",
+        "video": false,
+        "vote_average": 6.333,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:28.282843+00:00",
+  "source": "TMDb"
+}

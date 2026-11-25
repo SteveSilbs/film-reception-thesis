@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3409848?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9JqIR7bBO0uofsJiONgYAX2yw1R.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 326382,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Zama",
+        "overview": "In a remote South American colony in the late 18th century, officer Zama of the Spanish crown waits in vain for a transfer to a more prestigious location. He suffers small humiliations and petty politicking as he increasingly succumbs to lust and paranoia.",
+        "popularity": 3.1692,
+        "poster_path": "/kpp9R6iYKSIXxfyW0feVYrk0jsg.jpg",
+        "release_date": "2017-09-28",
+        "softcore": false,
+        "title": "Zama",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 185
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:52.626258+00:00",
+  "source": "TMDb"
+}

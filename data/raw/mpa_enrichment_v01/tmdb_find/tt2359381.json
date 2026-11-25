@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2359381?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xUWoTRXN1a2N6wFpBClfyBjktvu.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 241432,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Days and Nights",
+        "overview": "Reckless desire wreaks havoc over Memorial Day weekend as a family confronts the volatile and fragile nature of love. A modern retelling of Anton Chekhov's \"The Seagull\", set in rural New England.",
+        "popularity": 2.67,
+        "poster_path": "/4zaSBhPhaTrEQQOMlFCuoFdU90D.jpg",
+        "release_date": "2014-09-26",
+        "softcore": false,
+        "title": "Days and Nights",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:31.406457+00:00",
+  "source": "TMDb"
+}

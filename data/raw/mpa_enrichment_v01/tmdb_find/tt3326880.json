@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3326880?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rn9kyvc4ha4ChO2afSQdQIm8Aw1.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 331378,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Laugh Killer Laugh",
+        "overview": "A jewel thief named Frank Stone is a very deeply disturbed, anti social, milquetoast who finds no joy or humor in anything - until he awakens from a deep coma.",
+        "popularity": 1.8291,
+        "poster_path": "/Acz5Ogbky6yCYU9wTgwYWmtDJw1.jpg",
+        "release_date": "2015-04-25",
+        "softcore": false,
+        "title": "Laugh Killer Laugh",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:35.422931+00:00",
+  "source": "TMDb"
+}

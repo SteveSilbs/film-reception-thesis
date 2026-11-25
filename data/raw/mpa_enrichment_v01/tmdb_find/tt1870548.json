@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1870548?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gRQU2W314mPleHCmxKr1WclJj67.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 355389,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "This Changes Everything",
+        "overview": "Based on Naomi Klein's book This Changes Everything: Capitalism vs. the Climate, a look at how people in various communities around the world play a role in the ongoing climate change debate and how they're affecting change in trying to prevent the environmental destruction of our planet.",
+        "popularity": 1.7381,
+        "poster_path": "/hYPovk5AvsTH8Izh0SDgSKUjei8.jpg",
+        "release_date": "2015-09-10",
+        "softcore": false,
+        "title": "This Changes Everything",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:50.007506+00:00",
+  "source": "TMDb"
+}

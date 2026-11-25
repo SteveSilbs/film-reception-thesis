@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0146990?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2NZI1lo3xIcIW6TWgCCmSs8cxJB.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 21001,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Like It Is",
+        "overview": "A young, bare-knuckle boxer Craig moves from Blackpool to London, where he falls for a twenty-something music producer, Matt. Trouble ensues when shy, awkward Craig tries squeezing into Matt's glib lifestyle and Matt's scheming boss tries to break up the couple.",
+        "popularity": 1.2817,
+        "poster_path": "/20dQoDekwtFekePrnUkV8aHNgAD.jpg",
+        "release_date": "1998-04-17",
+        "softcore": false,
+        "title": "Like It Is",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:33.954755+00:00",
+  "source": "TMDb"
+}

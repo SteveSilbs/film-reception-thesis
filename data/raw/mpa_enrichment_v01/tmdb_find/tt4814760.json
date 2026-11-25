@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4814760?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/htB4lYcSFjMcs3ukSVUbfNhJMT3.jpg",
+        "genre_ids": [
+          27,
+          53,
+          878
+        ],
+        "id": 390582,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Here Alone",
+        "overview": "A woman struggles to survive on her own in the wake of a mysterious epidemic, which has decimated society and forced her deep into the unforgiving wild.",
+        "popularity": 4.3914,
+        "poster_path": "/A975uoqpADhIXvREe6fNtTW3KBN.jpg",
+        "release_date": "2016-09-16",
+        "softcore": false,
+        "title": "Here Alone",
+        "video": false,
+        "vote_average": 5.413,
+        "vote_count": 254
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:32.597736+00:00",
+  "source": "TMDb"
+}

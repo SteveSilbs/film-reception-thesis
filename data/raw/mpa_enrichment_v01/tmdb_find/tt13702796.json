@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13702796?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ccE09Tf0W38uPV1GoQJKvopg0R0.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 691214,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Pacifiction - Tourment sur les îles",
+        "overview": "Island of Tahiti. French government official De Roller is a calculating man with impeccable manners, capable of dealing with both high society and the locals he frequents in shady joints.",
+        "popularity": 3.6075,
+        "poster_path": "/kElJcT1oteDCyRzw0XNqrTZcCvA.jpg",
+        "release_date": "2022-09-02",
+        "softcore": false,
+        "title": "Pacifiction",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 163
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:35.732391+00:00",
+  "source": "TMDb"
+}

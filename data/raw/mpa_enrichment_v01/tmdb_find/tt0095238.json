@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095238?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bHbs6KE30piRLJntPjazfVpuYMg.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 104301,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Good Mother",
+        "overview": "After finding a sexually liberated boyfriend, a divorced woman gets sued over daughter's custody, by her ex, who claims that her lover has a bad influence on the kid.",
+        "popularity": 1.8178,
+        "poster_path": "/13AsjChBPvhefDsAazSqukmNCSu.jpg",
+        "release_date": "1988-11-04",
+        "softcore": false,
+        "title": "The Good Mother",
+        "video": false,
+        "vote_average": 5.734,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:49.891754+00:00",
+  "source": "TMDb"
+}

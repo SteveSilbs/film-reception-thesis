@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1XVfmGPQslh25GMJeaggGtYPc9E.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 25018,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Leatherface: The Texas Chainsaw Massacre III",
+        "overview": "Two college students driving coast to coast are lured off the main highway and onto a deserted Texas road where they are stalked by the menacing Leatherface and his family.",
+        "popularity": 3.7116,
+        "poster_path": "/4Vhv0vRqirhvbudRcNctFgxoFtI.jpg",
+        "release_date": "1990-01-12",
+        "softcore": false,
+        "title": "Leatherface: The Texas Chainsaw Massacre III",
+        "video": false,
+        "vote_average": 5.425,
+        "vote_count": 667
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:48.237335+00:00",
+  "source": "TMDb"
+}

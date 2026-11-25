@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3541262?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3KB32UjT3iL6YziK7760YzSiOEI.jpg",
+        "genre_ids": [
+          10752,
+          28,
+          18,
+          36
+        ],
+        "id": 282631,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "명량",
+        "overview": "Admiral Yi Sun-sin faces a tough challenge when he is forced to defend his nation with just 13 battleships against 300 Japanese enemy ships in the Battle of Myeongryang.",
+        "popularity": 4.1537,
+        "poster_path": "/xx701fnV2e4BlQGwgISLYUG0DsG.jpg",
+        "release_date": "2014-07-30",
+        "softcore": false,
+        "title": "The Admiral: Roaring Currents",
+        "video": false,
+        "vote_average": 6.975,
+        "vote_count": 341
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:26.660189+00:00",
+  "source": "TMDb"
+}

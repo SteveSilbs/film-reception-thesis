@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0452659?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rrateWMYcfVhewuYm3qRLwFREa3.jpg",
+        "genre_ids": [
+          99,
+          10752
+        ],
+        "id": 37705,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Occupation: Dreamland",
+        "overview": "This documentary of American soldiers in Falluja offers a revealing and complex portrait of Army life.",
+        "popularity": 0.9729,
+        "poster_path": "/7G9XUmRvNijf1i2kVJFFi9SN5lr.jpg",
+        "release_date": "2005-03-11",
+        "softcore": false,
+        "title": "Occupation: Dreamland",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:28.834913+00:00",
+  "source": "TMDb"
+}

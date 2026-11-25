@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093428?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ebaq0ecL1Tu39rIExfHwE4ToFl2.jpg",
+        "genre_ids": [
+          28,
+          12,
+          53
+        ],
+        "id": 708,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Living Daylights",
+        "overview": "After a defecting Russian general reveals a plot to assassinate foreign spies, James Bond is assigned a secret mission to dispatch the new head of the KGB to prevent an escalation of tensions between the Soviet Union and the West.",
+        "popularity": 8.3412,
+        "poster_path": "/1oRlmWX9hewpn2B44wawBjHd7dx.jpg",
+        "release_date": "1987-06-29",
+        "softcore": false,
+        "title": "The Living Daylights",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 2094
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:10.785276+00:00",
+  "source": "TMDb"
+}

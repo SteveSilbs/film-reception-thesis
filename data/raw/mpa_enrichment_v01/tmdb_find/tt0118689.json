@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118689?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xvBvwR3NWn1K8YcByJJhB7pYoKu.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35
+        ],
+        "id": 1281,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bean",
+        "overview": "Childlike Englishman, Mr. Bean, is an incompetent watchman at the Royal National Gallery. After the museum's board of directors' attempt to have him fired is blocked by the chairman, who has taken a liking to Bean, they send him to Los Angeles to act as their ambassador for the unveiling of a historic painting to humiliate him. Fooled, Mr. Bean must now successfully unveil the painting or risk his and a hapless Los Angeles curator's termination.",
+        "popularity": 6.5612,
+        "poster_path": "/IwrDPrB4d2DMcpnGkvan46yINL.jpg",
+        "release_date": "1997-07-03",
+        "softcore": false,
+        "title": "Bean",
+        "video": false,
+        "vote_average": 6.478,
+        "vote_count": 2663
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:22.591068+00:00",
+  "source": "TMDb"
+}

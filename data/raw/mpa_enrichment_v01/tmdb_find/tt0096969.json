@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096969?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y9QjSsIH4vBIIqGmAFT1zJzsqPh.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 2604,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Born on the Fourth of July",
+        "overview": "Paralyzed in the Vietnam war, Ron Kovic becomes an anti-war and pro-human rights political activist after feeling betrayed by the country he fought for.",
+        "popularity": 11.4916,
+        "poster_path": "/c5gSie6ZA90iBs62yNM5MV4y9R7.jpg",
+        "release_date": "1989-12-20",
+        "softcore": false,
+        "title": "Born on the Fourth of July",
+        "video": false,
+        "vote_average": 7.004,
+        "vote_count": 1944
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:15.137316+00:00",
+  "source": "TMDb"
+}

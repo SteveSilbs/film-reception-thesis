@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077807?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9y3FHVPq9xlKFbseaT9GHx9w7RR.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 20863,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "King of the Gypsies",
+        "overview": "Zharko, leader of the Romanis in NYC,  passes his position of leadership on to his unwilling grandson, Dave, leading to infighting between Dave and his father.",
+        "popularity": 1.6061,
+        "poster_path": "/3wLk1iApQx5lxMiB0p6F7iS91c3.jpg",
+        "release_date": "1978-12-20",
+        "softcore": false,
+        "title": "King of the Gypsies",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:55.245746+00:00",
+  "source": "TMDb"
+}

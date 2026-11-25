@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0430063?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5S0dfWKO2lqJGsHEEbaWvbP6Wma.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 47554,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ethan Mao",
+        "overview": "After being kicked out of his house for being gay, Ethan returns home to steal and ends up holding his family hostage on a fateful Thanksgiving Day.",
+        "popularity": 1.5771,
+        "poster_path": "/kFAMvJHzJQnK0Luch1IS88ETlxT.jpg",
+        "release_date": "2004-11-14",
+        "softcore": false,
+        "title": "Ethan Mao",
+        "video": false,
+        "vote_average": 4.769,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:57.440179+00:00",
+  "source": "TMDb"
+}

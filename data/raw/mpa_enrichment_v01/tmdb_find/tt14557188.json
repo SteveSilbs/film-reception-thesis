@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14557188?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aAK25IGWGCk33c2rO2eYcek9rIB.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 934131,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Soft & Quiet",
+        "overview": "Taking place in real time, elementary school teacher Emily organizes a mixer of like-minded women, but an altercation between a woman from Emily’s past and the group leads to a volatile chain of events.",
+        "popularity": 3.1914,
+        "poster_path": "/atNLWJm8KO44xeVGxG4LAByr5tm.jpg",
+        "release_date": "2022-11-04",
+        "softcore": false,
+        "title": "Soft & Quiet",
+        "video": false,
+        "vote_average": 6.39,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:55.092988+00:00",
+  "source": "TMDb"
+}

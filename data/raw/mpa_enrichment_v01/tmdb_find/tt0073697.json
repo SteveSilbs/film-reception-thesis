@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073697?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uNexIq6VpyC3WjCFINdIQewc3tS.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 34459,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sheba, Baby",
+        "overview": "Sheba, a Chicago private detective returns back home to Louisville, Kentucky, to help her father fight mobsters.",
+        "popularity": 2.3872,
+        "poster_path": "/f1EWm3EoomLEMBJqIZzq61O0GBx.jpg",
+        "release_date": "1975-03-26",
+        "softcore": false,
+        "title": "Sheba, Baby",
+        "video": false,
+        "vote_average": 5.723,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:35.981504+00:00",
+  "source": "TMDb"
+}

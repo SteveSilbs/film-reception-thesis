@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0283003?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/57CjdO0N8erYJq234HCyYwkhq5K.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 12079,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spun",
+        "overview": "Over the course of three days Ross, a college dropout addicted to crystal-meth, encounters a variety of oddball folks - including a stripper named Nikki and her boyfriend, the local meth producer, The Cook - but all he really wants to do is hook up with his old girlfriend, Amy.",
+        "popularity": 3.3015,
+        "poster_path": "/jiwNobUsd29ooowQyTeh0cvPBFL.jpg",
+        "release_date": "2003-02-07",
+        "softcore": false,
+        "title": "Spun",
+        "video": false,
+        "vote_average": 6.557,
+        "vote_count": 545
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:37.163586+00:00",
+  "source": "TMDb"
+}

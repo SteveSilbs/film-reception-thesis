@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5097070?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pfpkKAVBHNoXuQH3bd6F1GuKqgu.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 411201,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dancer",
+        "overview": "Sergei Polunin is a breathtaking ballet talent who questions his existence and his commitment to dance just as he is about to become a legend.",
+        "popularity": 1.5408,
+        "poster_path": "/4PtRUBuAn2EX8HGX36LWR4PLeq6.jpg",
+        "release_date": "2016-09-16",
+        "softcore": false,
+        "title": "Dancer",
+        "video": false,
+        "vote_average": 7.247,
+        "vote_count": 75
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:25.537372+00:00",
+  "source": "TMDb"
+}

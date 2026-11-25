@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1621444?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4HF5VEbnPlc4AdqDxebQmwYsbBE.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 55244,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bill Cunningham New York",
+        "overview": "Doubling as a cartography of the ever-changing city, Bill Cunningham New York portrays the secluded pioneer of street fashion with grace and heart.",
+        "popularity": 1.5791,
+        "poster_path": "/ex1m4lIAcdxJLBojN90fD3HoxlU.jpg",
+        "release_date": "2011-03-16",
+        "softcore": false,
+        "title": "Bill Cunningham New York",
+        "video": false,
+        "vote_average": 7.561,
+        "vote_count": 99
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:26.025433+00:00",
+  "source": "TMDb"
+}

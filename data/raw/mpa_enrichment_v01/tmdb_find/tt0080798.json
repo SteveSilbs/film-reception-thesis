@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080798?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/393vpNuxZfveyfz219qV8wZJDhH.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 10889,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gloria",
+        "overview": "When a young boy's family is killed by the mob, their tough neighbor Gloria becomes his reluctant guardian. In possession of a book that the gangsters want, the pair go on the run in New York.",
+        "popularity": 2.0514,
+        "poster_path": "/mrYZInXp0JEoZYXs0Z108l2jN0C.jpg",
+        "release_date": "1980-10-01",
+        "softcore": false,
+        "title": "Gloria",
+        "video": false,
+        "vote_average": 6.898,
+        "vote_count": 274
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:55.667863+00:00",
+  "source": "TMDb"
+}

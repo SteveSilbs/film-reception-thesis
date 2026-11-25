@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066999?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 984,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dirty Harry",
+        "overview": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
+        "popularity": 8.2103,
+        "poster_path": "/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
+        "release_date": "1971-12-23",
+        "softcore": false,
+        "title": "Dirty Harry",
+        "video": false,
+        "vote_average": 7.454,
+        "vote_count": 2833
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:37.656976+00:00",
+  "source": "TMDb"
+}

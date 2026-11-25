@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078326?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pEZ2w4DGCJD4DoK7ifQZLUDT7oK.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 23397,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Straight Time",
+        "overview": "After being released on parole, a burglar attempts to go straight, get a regular job, and just go by the rules. He soon finds himself back in jail at the hands of a power-hungry parole officer.",
+        "popularity": 4.2531,
+        "poster_path": "/qht8SAqj7dEeEzv9yXalFB35ycb.jpg",
+        "release_date": "1978-03-18",
+        "softcore": false,
+        "title": "Straight Time",
+        "video": false,
+        "vote_average": 7.14,
+        "vote_count": 218
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:06.519216+00:00",
+  "source": "TMDb"
+}

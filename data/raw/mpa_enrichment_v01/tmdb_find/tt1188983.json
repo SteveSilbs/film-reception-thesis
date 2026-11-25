@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1188983?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l5EJbCalhOnGeSo3iJ4SGCU57xS.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 15576,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Bellamy",
+        "overview": "A well known Parisian inspector becomes involved in an investigation while on holiday.",
+        "popularity": 2.1452,
+        "poster_path": "/l1BSVVS4byoPRqm9MeYvlTZin3G.jpg",
+        "release_date": "2009-02-25",
+        "softcore": false,
+        "title": "Bellamy",
+        "video": false,
+        "vote_average": 5.689,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:17.279647+00:00",
+  "source": "TMDb"
+}

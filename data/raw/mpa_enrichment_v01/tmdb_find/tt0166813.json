@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0166813?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751,
+          18,
+          37
+        ],
+        "id": 9023,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spirit: Stallion of the Cimarron",
+        "overview": "A captured mustang remains determined to return to his herd no matter what.",
+        "popularity": 13.0073,
+        "poster_path": "/jTS4o0Yj1RoA2OGzl8USZyAJqYK.jpg",
+        "release_date": "2002-05-24",
+        "softcore": false,
+        "title": "Spirit: Stallion of the Cimarron",
+        "video": false,
+        "vote_average": 7.708,
+        "vote_count": 5018
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:03.988604+00:00",
+  "source": "TMDb"
+}

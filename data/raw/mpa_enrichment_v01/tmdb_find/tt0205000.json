@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0205000?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/per5h5iqTtwQ27nrk6YF2Hwe39T.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 10402,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Deuce Bigalow: Male Gigolo",
+        "overview": "Deuce Bigalow is a less than attractive, down on his luck aquarium cleaner. One day he wrecks the house of a gigolo and needs quick money to repair it. The only way he can make it is to become a gigolo himself, taking on an unusual mix of female clients. He encounters a couple of problems, though. He falls in love with one of his unusual clients, and a sleazy police officer is hot on his trail.",
+        "popularity": 5.9783,
+        "poster_path": "/w0UKAcY4fAPuQW2GhAoIMwutIA5.jpg",
+        "release_date": "1999-12-10",
+        "softcore": false,
+        "title": "Deuce Bigalow: Male Gigolo",
+        "video": false,
+        "vote_average": 5.974,
+        "vote_count": 1594
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:31.596605+00:00",
+  "source": "TMDb"
+}

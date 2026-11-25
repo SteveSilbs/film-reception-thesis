@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11290556?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r1BmcsQb41zARDGgRSSP2qRthVV.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 729779,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Way I See It",
+        "overview": "Former Chief Official White House Photographer Pete Souza's journey as a person with top secret clearance and total access to the President.",
+        "popularity": 2.6272,
+        "poster_path": "/jxbjC3Pzs9WTD7yz7aMMzm6fBIE.jpg",
+        "release_date": "2020-09-18",
+        "softcore": false,
+        "title": "The Way I See It",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:40.920108+00:00",
+  "source": "TMDb"
+}

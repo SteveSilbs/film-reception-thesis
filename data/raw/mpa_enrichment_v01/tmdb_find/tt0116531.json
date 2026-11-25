@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116531?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aXMQIcZ7RFYnE2PC50952msVq2E.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749
+        ],
+        "id": 9308,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "High School High",
+        "overview": "Richard Clark has just left the well-known Wellington Academy to teach at Marion Barry High School. Now, he will try to inspire the D-average students into making good grades and try to woo a fellow teacher.",
+        "popularity": 2.1602,
+        "poster_path": "/rVaKt2stFzTfae2VEuTz3hlF3yC.jpg",
+        "release_date": "1996-10-25",
+        "softcore": false,
+        "title": "High School High",
+        "video": false,
+        "vote_average": 5.52,
+        "vote_count": 228
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:24.213228+00:00",
+  "source": "TMDb"
+}

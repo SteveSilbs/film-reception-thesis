@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098283?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6SeuiEnzCF6zspp8DdRrlXvj01G.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 120518,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "See You in the Morning",
+        "overview": "Two divorcees who fall in love must help their children cope with the changes in their families as they try to learn how to make own relationship survive.",
+        "popularity": 1.3628,
+        "poster_path": "/nly0595sW2LMxWw8EMDFWFbbE9D.jpg",
+        "release_date": "1989-04-14",
+        "softcore": false,
+        "title": "See You in the Morning",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:33.644973+00:00",
+  "source": "TMDb"
+}

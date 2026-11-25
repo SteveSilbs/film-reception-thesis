@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3547682?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9EzKM0ZLySzARIXIzg0XSfxaJ1J.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 356326,
+        "media_type": "movie",
+        "original_language": "da",
+        "original_title": "Sorgenfri",
+        "overview": "A family of four is quarantined in their home as a virulent strand of the flu spreads into town and they are forced to the extreme to escape alive.",
+        "popularity": 2.5857,
+        "poster_path": "/lz7B1aLKidzrfPS0pUseDGdMbIn.jpg",
+        "release_date": "2015-09-29",
+        "softcore": false,
+        "title": "What We Become",
+        "video": false,
+        "vote_average": 5.507,
+        "vote_count": 208
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:27.648333+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118125?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/l0YhkeRNks3mPdjxd2VgAFtKplB.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 44479,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Watermelon Woman",
+        "overview": "A young black lesbian filmmaker probes into the life of The Watermelon Woman, a 1930s black actress who played 'mammy' archetypes.",
+        "popularity": 1.517,
+        "poster_path": "/mBBqKfkvzSk6Rk7bfRXU9kR916N.jpg",
+        "release_date": "1997-03-05",
+        "softcore": false,
+        "title": "The Watermelon Woman",
+        "video": false,
+        "vote_average": 6.98,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:57.195241+00:00",
+  "source": "TMDb"
+}

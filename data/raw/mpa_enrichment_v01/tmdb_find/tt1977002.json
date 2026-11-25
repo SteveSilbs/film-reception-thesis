@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1977002?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ycxfC2YUi936AvUehQMoA2XkJMM.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 87737,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Autoerotic",
+        "overview": "Four interconnected Chicago couples explore the boundaries of self-pleasure and sexual exploration.",
+        "popularity": 1.4252,
+        "poster_path": "/rGZA3ibYT4YLejD2JiurKeTgKvq.jpg",
+        "release_date": "2011-07-22",
+        "softcore": false,
+        "title": "Autoerotic",
+        "video": false,
+        "vote_average": 4.1,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:34.756824+00:00",
+  "source": "TMDb"
+}

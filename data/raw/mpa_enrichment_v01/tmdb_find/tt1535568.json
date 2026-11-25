@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1535568?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 45321,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Douchebag",
+        "overview": "On the verge of getting married, Sam Nussbaum insists he escort his younger brother, Tom, on a wild goose chase of a journey to find Tom's fifth grade girlfriend.",
+        "popularity": 1.0884,
+        "poster_path": "/cxPmlYk7oTKiG7IjjYMteYb1NJo.jpg",
+        "release_date": "2010-10-01",
+        "softcore": false,
+        "title": "Douchebag",
+        "video": false,
+        "vote_average": 1.5,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:14.863878+00:00",
+  "source": "TMDb"
+}

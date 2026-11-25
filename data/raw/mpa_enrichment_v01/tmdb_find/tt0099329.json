@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099329?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2PQTdo555CTsSfgPWCHv7sxmDxR.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 9768,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cry-Baby",
+        "overview": "A prim and proper schoolgirl goes against her society grandmother's wishes when she dates a motorcycle-riding juvenile delinquent.",
+        "popularity": 3.8852,
+        "poster_path": "/o3zl5Nd1L5OVv5HTVcMBF23OSy2.jpg",
+        "release_date": "1990-04-06",
+        "softcore": false,
+        "title": "Cry-Baby",
+        "video": false,
+        "vote_average": 6.534,
+        "vote_count": 1591
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:18.453737+00:00",
+  "source": "TMDb"
+}

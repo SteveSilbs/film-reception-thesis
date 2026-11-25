@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5589362?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uC7Lh0J7FlC0PWDRbjQAIiud7oh.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 527659,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "One Last Night",
+        "overview": "A man and a woman start to fall for each other after they get locked inside a movie theater on their first date.",
+        "popularity": 1.0675,
+        "poster_path": "/31eIh96haDmdfslI8RWhlPwxT0j.jpg",
+        "release_date": "2019-08-16",
+        "softcore": false,
+        "title": "One Last Night",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:49.123244+00:00",
+  "source": "TMDb"
+}

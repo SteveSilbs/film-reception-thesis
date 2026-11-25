@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068718?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aWCVLOsrSOzdbT4zIg4AIpnNopR.jpg",
+        "genre_ids": [
+          80,
+          35
+        ],
+        "id": 46059,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hot Rock",
+        "overview": "Dortmunder and his pals plan to steal a huge diamond from a museum. But this turns out to be only the first time they have to steal it...",
+        "popularity": 2.7741,
+        "poster_path": "/vzfGNqmANfRbavk5XdQTsfnjmeH.jpg",
+        "release_date": "1972-01-26",
+        "softcore": false,
+        "title": "The Hot Rock",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:50.094842+00:00",
+  "source": "TMDb"
+}

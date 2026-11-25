@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15829724?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/PFJ2wNS3m5A85CFNPszc3bbDsc.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          28,
+          80,
+          18
+        ],
+        "id": 1075519,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Locksmith",
+        "overview": "A thief fresh out of prison, tries to work his way back into the life of his daughter and ex-fiancé. Determined, he is forced to use the skills he has as a gifted locksmith. Things take a tumultuous turn after an unexpected disappearance.",
+        "popularity": 4.5605,
+        "poster_path": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "release_date": "2023-02-03",
+        "softcore": false,
+        "title": "The Locksmith",
+        "video": false,
+        "vote_average": 5.887,
+        "vote_count": 111
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:00.231295+00:00",
+  "source": "TMDb"
+}

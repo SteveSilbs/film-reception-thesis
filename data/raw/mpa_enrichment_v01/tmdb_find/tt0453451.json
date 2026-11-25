@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0453451?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e8FC87nMR1Bv2Q8k79j6cAVcJo.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 1268,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Bean's Holiday",
+        "overview": "Mr. Bean wins a trip to Cannes where he unwittingly separates a young boy from his father and must help the two reunite. On the way he discovers France, bicycling and true love, among other things.",
+        "popularity": 12.3063,
+        "poster_path": "/bSSx9Sq6irWwN9NTQmoT9KE8kXn.jpg",
+        "release_date": "2007-03-22",
+        "softcore": false,
+        "title": "Mr. Bean's Holiday",
+        "video": false,
+        "vote_average": 6.402,
+        "vote_count": 3216
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:31.275810+00:00",
+  "source": "TMDb"
+}

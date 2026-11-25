@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071650?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6l3neUmnMyf2Vu8BAAEVI1dTrBd.jpg",
+        "genre_ids": [
+          53,
+          10752,
+          27
+        ],
+        "id": 20850,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ilsa: She Wolf of the SS",
+        "overview": "Ilsa, a warden at a Nazi death camp that conducts experiments on prisoners, strives to prove that women can withstand more pain and suffering than men, and therefore should be allowed to fight on the frontlines.",
+        "popularity": 2.9856,
+        "poster_path": "/toiyTNxp1DiCMK5wS63Q9eZcS2N.jpg",
+        "release_date": "1975-10-01",
+        "softcore": false,
+        "title": "Ilsa: She Wolf of the SS",
+        "video": false,
+        "vote_average": 5.966,
+        "vote_count": 399
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:31.572864+00:00",
+  "source": "TMDb"
+}

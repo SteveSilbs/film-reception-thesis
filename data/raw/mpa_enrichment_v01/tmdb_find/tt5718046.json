@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5718046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cPutJK9a0uqs3rd0Hx3mbapp2ow.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 434596,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "An Actor Prepares",
+        "overview": "After suffering a heart attack, a world-famous and hard-drinking actor is forced to drive across country with his estranged son—who testified against him in his parents' divorce—on one last madcap adventure.",
+        "popularity": 2.7945,
+        "poster_path": "/8rSc59ajnmV9EsNWdLFSjRlFfT3.jpg",
+        "release_date": "2018-08-31",
+        "softcore": false,
+        "title": "An Actor Prepares",
+        "video": false,
+        "vote_average": 5.794,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:15.266834+00:00",
+  "source": "TMDb"
+}

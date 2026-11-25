@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4181232?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3mXeu5FReWQw0DSYLBLmS33ll3.jpg",
+        "genre_ids": [
+          28,
+          18,
+          80
+        ],
+        "id": 835961,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Snakehead",
+        "overview": "Sister Tse is brought to New York by a Snakehead, a human smuggler. Although she is indebted to the crime family responsible for her transport, her survival instincts help her gain favor with the matriarch, and she rises quickly in the ranks. Soon Tse must reconcile her success with her real reason for coming to America—to find the child that was taken from her. In the end, Sister Tse must draw on the strength she found in transforming her victimhood into power.",
+        "popularity": 2.3822,
+        "poster_path": "/4EbeUgW9V5X4fabqWejxSZa4wtC.jpg",
+        "release_date": "2021-10-29",
+        "softcore": false,
+        "title": "Snakehead",
+        "video": false,
+        "vote_average": 5.893,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:13.741959+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070731?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2o5SmmoMe01rFdSzQgwmtOxanjO.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 74057,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Steelyard Blues",
+        "overview": "A group of misfits who want to find a happier life somewhere out of society decide to leave town on a PBY flying boat. The problem is that their transport needs a lot of work before they can fly it.",
+        "popularity": 1.2123,
+        "poster_path": "/crLQEgW0EzN3iHFEIAKjKNH4j9p.jpg",
+        "release_date": "1973-01-31",
+        "softcore": false,
+        "title": "Steelyard Blues",
+        "video": false,
+        "vote_average": 4.957,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:58.291880+00:00",
+  "source": "TMDb"
+}

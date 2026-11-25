@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073440?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lHH8o3YWBjoteijAI8yTxG3qqpX.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10402
+        ],
+        "id": 3121,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nashville",
+        "overview": "The intersecting stories of twenty-four characters—from country star to wannabe to reporter to waitress—connect to the music business in Nashville, Tennessee.",
+        "popularity": 3.4636,
+        "poster_path": "/twl4ovyjb8muFKvZmcCDzPR0hy1.jpg",
+        "release_date": "1975-06-11",
+        "softcore": false,
+        "title": "Nashville",
+        "video": false,
+        "vote_average": 7.259,
+        "vote_count": 475
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:24.921770+00:00",
+  "source": "TMDb"
+}

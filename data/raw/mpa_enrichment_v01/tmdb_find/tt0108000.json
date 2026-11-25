@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108000?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zcPBI0vCuYkG9ml8E3loZPtI7Ye.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 47889,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ruby in Paradise",
+        "overview": "Reeling from her mother's recent death, Ruby Lee Gissing relocates to Florida to start anew. After finding a job at a souvenir store, Ruby becomes friends with the shop's owner, Mildred Chambers, and slowly acclimates to her new surroundings. Before long, she's juggling the affections of Mildred's Lothario son, Ricky, and the good-natured Mike. As she wavers between Ricky and Mike, Ruby also tries to come to terms with her past.",
+        "popularity": 1.5404,
+        "poster_path": "/gk0vbIVYwpXxSf1wQbS2r9IsBoV.jpg",
+        "release_date": "1993-10-08",
+        "softcore": false,
+        "title": "Ruby in Paradise",
+        "video": false,
+        "vote_average": 5.975,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:09.091048+00:00",
+  "source": "TMDb"
+}

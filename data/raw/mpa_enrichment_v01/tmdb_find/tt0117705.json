@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117705?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          878,
+          14,
+          35
+        ],
+        "id": 2300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Space Jam",
+        "overview": "With their freedom on the line, the Looney Tunes seek the help of NBA superstar Michael Jordan to win a basketball game against a team of moronic aliens.",
+        "popularity": 10.3446,
+        "poster_path": "/4RN5El3Pj2W4gpwgiAGLVfSJv2g.jpg",
+        "release_date": "1996-11-15",
+        "softcore": false,
+        "title": "Space Jam",
+        "video": false,
+        "vote_average": 6.809,
+        "vote_count": 6554
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:35.893822+00:00",
+  "source": "TMDb"
+}

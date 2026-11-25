@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4939066?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7kyhEU4T9SnUiB6qseTPQjClTuz.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10752,
+          28
+        ],
+        "id": 407887,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "인천상륙작전",
+        "overview": "A squad of soldiers fight in the Korean War's crucial Battle of Incheon.",
+        "popularity": 4.3339,
+        "poster_path": "/c9Md7hQTNjFUZF0LgpWpVCS1GcI.jpg",
+        "release_date": "2016-07-27",
+        "softcore": false,
+        "title": "Operation Chromite",
+        "video": false,
+        "vote_average": 5.814,
+        "vote_count": 231
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:53.078542+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084556?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/16ipaP7TnijuXopfVeZG5LGVRG5.jpg",
+        "genre_ids": [
+          80,
+          27,
+          9648
+        ],
+        "id": 27726,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Q",
+        "overview": "A fleeing gangland flunky discovers the New York nest of Aztec deity Quetzalcoatl, the man-eating flying serpent.",
+        "popularity": 2.2336,
+        "poster_path": "/uFdZ1e96OaV27Khii02JrYcm4uU.jpg",
+        "release_date": "1982-09-08",
+        "softcore": false,
+        "title": "Q",
+        "video": false,
+        "vote_average": 5.709,
+        "vote_count": 500
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:39.610738+00:00",
+  "source": "TMDb"
+}

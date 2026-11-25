@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104952?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uEoaOfvWibpvjBNxFoj4MxWn0OH.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 10377,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Cousin Vinny",
+        "overview": "Two carefree pals traveling through rural Alabama on their way back to college are mistakenly arrested and charged with murder. Fortunately, one of them has a cousin who's a lawyer - Vincent Gambini, a former auto mechanic from Brooklyn who has just passed his bar exam after his sixth try. When he arrives with his leather-clad girlfriend to try his first case, it's a real shock - for him and the Deep South!",
+        "popularity": 7.7827,
+        "poster_path": "/iwSURa8nS2ujwrU3s1lfxxX7voH.jpg",
+        "release_date": "1992-03-13",
+        "softcore": false,
+        "title": "My Cousin Vinny",
+        "video": false,
+        "vote_average": 7.504,
+        "vote_count": 1975
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:55.962498+00:00",
+  "source": "TMDb"
+}

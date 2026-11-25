@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2267554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/79M6A7wTvR1vkgXl3flnrDEyjJJ.jpg",
+        "genre_ids": [
+          18,
+          14,
+          10749
+        ],
+        "id": 665824,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wanting Mare",
+        "overview": "In Whithren, a line of women pass a recurring dream through multiple generations.",
+        "popularity": 1.5859,
+        "poster_path": "/oFEouDsesIwswXzgpnwqX0ZIACs.jpg",
+        "release_date": "2021-02-05",
+        "softcore": false,
+        "title": "The Wanting Mare",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:30.850620+00:00",
+  "source": "TMDb"
+}

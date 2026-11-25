@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5664502?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7esZaHGZ7WTOFNiFveTxc1skcQA.jpg",
+        "genre_ids": [
+          80,
+          28,
+          12
+        ],
+        "id": 414779,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The River Thief",
+        "overview": "A reckless teenage drifter endangers the lives of a man and his granddaughter after stealing money from a drug dealer.",
+        "popularity": 1.0506,
+        "poster_path": "/1ZFWiAvUleSPXaEnBCssmJdRV6t.jpg",
+        "release_date": "2016-10-14",
+        "softcore": false,
+        "title": "The River Thief",
+        "video": false,
+        "vote_average": 5.143,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:09.162089+00:00",
+  "source": "TMDb"
+}

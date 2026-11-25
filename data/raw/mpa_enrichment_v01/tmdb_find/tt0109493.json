@@ -1,0 +1,39 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109493?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iI8vFLKngsJ2iJhNYmRdpOAyLiB.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          18,
+          53,
+          37
+        ],
+        "id": 19176,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cowboy Way",
+        "overview": "Two championship rodeo partners travel to New York to find their missing friend, Nacho Salazar who went missing there.",
+        "popularity": 3.5844,
+        "poster_path": "/5oBVSzbWD85zRCKIWm0KvhypUZU.jpg",
+        "release_date": "1994-06-03",
+        "softcore": false,
+        "title": "The Cowboy Way",
+        "video": false,
+        "vote_average": 5.697,
+        "vote_count": 170
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:08.695730+00:00",
+  "source": "TMDb"
+}

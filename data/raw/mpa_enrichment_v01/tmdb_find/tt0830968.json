@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0830968?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 35237,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Suicide Killers",
+        "overview": "A documentary that examines the psychopathology behind suicide bombers - which ultimately reveals what makes them tick!",
+        "popularity": 2.2417,
+        "poster_path": "/uz1k2449Sos0Of7qFxilDUlgiPb.jpg",
+        "release_date": "2006-08-27",
+        "softcore": false,
+        "title": "Suicide Killers",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:52.470456+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5147214?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sEyYwNHJ6AO1Wnh0JuRTBmlZ8No.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18
+        ],
+        "id": 403605,
+        "media_type": "movie",
+        "original_language": "id",
+        "original_title": "Headshot",
+        "overview": "A young man washes ashore, his memory gone - but his past comes back to haunt him after he is nursed back to health and his killing ability is needed when he takes on a powerful drug lord.",
+        "popularity": 4.2685,
+        "poster_path": "/lGamnocYl4omp1txOs21OjEmgux.jpg",
+        "release_date": "2016-09-24",
+        "softcore": false,
+        "title": "Headshot",
+        "video": false,
+        "vote_average": 6.406,
+        "vote_count": 508
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:37.329518+00:00",
+  "source": "TMDb"
+}

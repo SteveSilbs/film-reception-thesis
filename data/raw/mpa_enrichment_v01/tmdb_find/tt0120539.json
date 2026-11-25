@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120539?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4tODjTeNOvM1XUqGtSzFrG2rHKo.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 62422,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Year of the Horse",
+        "overview": "A document of Neil Young and Crazy Horse's 1996 concert tour. Director Jarmusch conducts interviews about the band's long history, interspersed with backstage footage from the 1970s and 1980s.",
+        "popularity": 1.3053,
+        "poster_path": "/kLO7UAx8OalCeW2JqTAispzNBJr.jpg",
+        "release_date": "1997-10-08",
+        "softcore": false,
+        "title": "Year of the Horse",
+        "video": false,
+        "vote_average": 6.417,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:16.222658+00:00",
+  "source": "TMDb"
+}

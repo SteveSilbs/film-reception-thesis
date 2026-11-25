@@ -1,0 +1,59 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13846414?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kQTPNUtXSowT14cY0FnV3CaBDli.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          36
+        ],
+        "id": 620498,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Fabian oder der Gang vor die Hunde",
+        "overview": "In 1930s Berlin, Dr. Jakob Fabian, who works by day in advertising for a cigarette company and by night wanders the streets of the city, falls in love with an actress. As her career begins to blossom, prospects for his future begin to wane.",
+        "popularity": 5.5362,
+        "poster_path": "/kfrHq2hg24ZMpesf8xfXUt3wAKb.jpg",
+        "release_date": "2021-08-05",
+        "softcore": false,
+        "title": "Fabian: Going to the Dogs",
+        "video": false,
+        "vote_average": 6.478,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gGYg9iV5CO980HAVQlVm96Yxi0d.jpg",
+        "first_air_date": "2023-04-01",
+        "genre_ids": [
+          18
+        ],
+        "id": 325417,
+        "media_type": "tv",
+        "name": "Fabian oder der Gang vor die Hunde",
+        "origin_country": [
+          "DE"
+        ],
+        "original_language": "de",
+        "original_name": "Fabian oder der Gang vor die Hunde",
+        "overview": "",
+        "popularity": 1.2269,
+        "poster_path": "/wY7Z1k35th3DfnSXo0JK7884HID.jpg",
+        "softcore": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:49.146656+00:00",
+  "source": "TMDb"
+}

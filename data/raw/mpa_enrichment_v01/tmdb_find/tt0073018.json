@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073018?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ffI5k9rPEkEKRTYm4bS4da3Yh20.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 10711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "French Connection II",
+        "overview": "\"Popeye\" Doyle travels to Marseilles to find Alain Charnier, the drug smuggler that eluded him in New York.",
+        "popularity": 3.6134,
+        "poster_path": "/55slIJqWAJSd8JdNnmq2oYlqBkX.jpg",
+        "release_date": "1975-05-18",
+        "softcore": false,
+        "title": "French Connection II",
+        "video": false,
+        "vote_average": 6.777,
+        "vote_count": 487
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:12.839150+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0827498?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vFM9L9xioqt25pFdqXu8qTIaJZH.jpg",
+        "genre_ids": [
+          16,
+          14,
+          53
+        ],
+        "id": 39510,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blood Tea and Red String",
+        "overview": "The aristocratic White Mice and the rustic Creatures Who Dwell Under the Oak battle over the doll of their hearts' desire.",
+        "popularity": 1.0334,
+        "poster_path": "/uLjGWaK6riaa8jSuSmaE5FNFRtR.jpg",
+        "release_date": "2006-10-04",
+        "softcore": false,
+        "title": "Blood Tea and Red String",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:50.421595+00:00",
+  "source": "TMDb"
+}

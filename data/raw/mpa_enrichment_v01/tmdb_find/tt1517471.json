@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1517471?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qqBdVJjG0xDXBcn4x2il45svDUd.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 299780,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dough",
+        "overview": "An old Jewish baker struggles to keep his business afloat until his young Muslim apprentice accidentally drops cannabis in the dough and sends sales sky high.",
+        "popularity": 2.0403,
+        "poster_path": "/7ke8MS7oa97ScXMFHbsvWmAI5Ln.jpg",
+        "release_date": "2015-04-14",
+        "softcore": false,
+        "title": "Dough",
+        "video": false,
+        "vote_average": 5.762,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:57.660705+00:00",
+  "source": "TMDb"
+}

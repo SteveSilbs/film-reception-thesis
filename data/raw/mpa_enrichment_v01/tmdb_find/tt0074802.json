@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074802?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3j5JiRvHlvmsBABBxoPDlJXV0CI.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 59809,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lipstick",
+        "overview": "A top fashion model seeks justice after getting sexually assaulted by her teenage sister's obsessive music teacher.",
+        "popularity": 1.8925,
+        "poster_path": "/kJadg3azo3gHNhrVkJppFqJO62j.jpg",
+        "release_date": "1976-04-02",
+        "softcore": false,
+        "title": "Lipstick",
+        "video": false,
+        "vote_average": 5.379,
+        "vote_count": 62
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:08.339645+00:00",
+  "source": "TMDb"
+}

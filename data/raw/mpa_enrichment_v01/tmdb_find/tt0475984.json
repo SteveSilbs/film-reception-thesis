@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0475984?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/75qqVcvbeJ6PWL5sJ5a7ZE3gRsd.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 16135,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mister Lonely",
+        "overview": "In Paris, a young American working as a Michael Jackson lookalike meets Marilyn Monroe, who invites him to her commune in Scotland, where she lives with Charlie Chaplin and her daughter, Shirley Temple.",
+        "popularity": 1.6829,
+        "poster_path": "/2r9QMXMePZ1Ggx8mySiOleNLWPj.jpg",
+        "release_date": "2008-02-02",
+        "softcore": false,
+        "title": "Mister Lonely",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 143
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:50.198715+00:00",
+  "source": "TMDb"
+}

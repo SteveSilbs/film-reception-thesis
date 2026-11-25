@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117102?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sNMFqW8HCorpOQYpAOGXb7ADQSV.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 47475,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Wrong",
+        "overview": "A single and lonely woman finds the seemingly perfect man to date, but soon regrets it when his deranged and possessive other personality emerges and worst still, she cannot convince anyone else of his Jekyll/Hyde true nature.",
+        "popularity": 1.6699,
+        "poster_path": "/csSkKS6rcGjG8jjpwKZPVCD7Kiq.jpg",
+        "release_date": "1996-02-16",
+        "softcore": false,
+        "title": "Mr. Wrong",
+        "video": false,
+        "vote_average": 4.119,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:05.685629+00:00",
+  "source": "TMDb"
+}

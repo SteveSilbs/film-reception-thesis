@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2070852?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          27,
+          35
+        ],
+        "id": 189755,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Happy House",
+        "overview": "Their relationship on the rocks, a young Brooklyn couple heads to a remote B&amp;B to work things out. But from the moment they arrive at The Happy House it's one disaster after another, and they soon begin to suspect they've wandered into a real life horror movie. Events escalate from weird to terrifying as they contend with the house's batty owner, her imposing son, a moody Swedish lepidopterist, a pedantic English professor, an extraordinarily rare butterfly, the world's best blueberry muffins, a .44 Magnum, a demented serial killer, and one very strict rulebook.",
+        "popularity": 1.0541,
+        "poster_path": "/qi78BQaA2Y21qFJZ4uQdd17X6Mf.jpg",
+        "release_date": "2013-05-05",
+        "softcore": false,
+        "title": "The Happy House",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:18.174756+00:00",
+  "source": "TMDb"
+}

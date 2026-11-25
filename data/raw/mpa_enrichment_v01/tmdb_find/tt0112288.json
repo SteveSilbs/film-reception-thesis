@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112288?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ndAmeEZWX3xTAZVEphdKC3uLTc.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 34996,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Addiction",
+        "overview": "A vampiric doctoral student tries to follow the philosophy of a nocturnal comrade and control her thirst for blood.",
+        "popularity": 3.3837,
+        "poster_path": "/1Yy8H2tKQ16mffLFRfxcBHKBdyF.jpg",
+        "release_date": "1995-10-06",
+        "softcore": false,
+        "title": "The Addiction",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 323
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:50.810829+00:00",
+  "source": "TMDb"
+}

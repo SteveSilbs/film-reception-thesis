@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100157?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rUAn3Ul1tL7JXMjZ951UOI3F0UA.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 1700,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Misery",
+        "overview": "After an accident, acclaimed novelist Paul Sheldon is rescued by a nurse who claims to be his biggest fan.  Her obsession takes a dark turn when she holds him captive in her remote Colorado home and forces him to write back to life the popular literary character he killed off.",
+        "popularity": 10.5869,
+        "poster_path": "/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg",
+        "release_date": "1990-11-30",
+        "softcore": false,
+        "title": "Misery",
+        "video": false,
+        "vote_average": 7.754,
+        "vote_count": 5407
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:56.469863+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5120400?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sNhjLp71llwf6jRWwMKrnQZ67o8.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 399372,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Red Christmas",
+        "overview": "A mother must protect her family on Christmas Day from a demented stranger who is hell bent on tearing them apart.",
+        "popularity": 1.7554,
+        "poster_path": "/ciIw38jSMd2jFHfCMIBuo9k0zmJ.jpg",
+        "release_date": "2016-06-17",
+        "softcore": false,
+        "title": "Red Christmas",
+        "video": false,
+        "vote_average": 4.18,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:29.633933+00:00",
+  "source": "TMDb"
+}

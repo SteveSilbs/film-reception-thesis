@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077248?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rLA4Dr4r9JNcc43OLNwMGy1cnFB.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 14839,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blue Collar",
+        "overview": "Fed up with mistreatment at the hands of both management and union brass, and coupled with financial hardships on each man's end, three auto assembly line workers hatch a plan to rob a safe at union headquarters.",
+        "popularity": 3.0715,
+        "poster_path": "/7WBBcgzESyX1qEq9x7tg22dlORL.jpg",
+        "release_date": "1978-02-10",
+        "softcore": false,
+        "title": "Blue Collar",
+        "video": false,
+        "vote_average": 7.333,
+        "vote_count": 210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:25.856866+00:00",
+  "source": "TMDb"
+}

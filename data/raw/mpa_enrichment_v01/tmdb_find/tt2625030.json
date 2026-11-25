@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2625030?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6UnVwCA6F29erZK29PKqRyHqFA.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18,
+          28
+        ],
+        "id": 165213,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "신세계",
+        "overview": "An undercover cop has his loyalties tested when the boss of the corporate gang he's spent years infiltrating dies.",
+        "popularity": 6.0122,
+        "poster_path": "/v6wvLIF2X9juSXsBb5Ch6tU2LOK.jpg",
+        "release_date": "2013-02-21",
+        "softcore": false,
+        "title": "New World",
+        "video": false,
+        "vote_average": 7.439,
+        "vote_count": 567
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:30.488060+00:00",
+  "source": "TMDb"
+}

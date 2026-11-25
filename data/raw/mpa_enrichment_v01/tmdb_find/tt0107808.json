@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107808?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xTZvY5qVsOKinCuYgx9GZ9opXiM.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 9559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Perfect World",
+        "overview": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
+        "popularity": 7.5429,
+        "poster_path": "/kWX2CYM5TbWaZwll4ysh7OjVUmJ.jpg",
+        "release_date": "1993-11-24",
+        "softcore": false,
+        "title": "A Perfect World",
+        "video": false,
+        "vote_average": 7.502,
+        "vote_count": 1923
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:58.366165+00:00",
+  "source": "TMDb"
+}

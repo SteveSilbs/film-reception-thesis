@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2407418?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2pgc3MkhPxZaDZwri0WS5QtL4U1.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 217129,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sample This",
+        "overview": "A documentary that reveals how a forgotten record by the Incredible Bongo Band helped cement the foundation of hip hop when DJ Herc extended its percussion by playing them back to back, creating an anthem on the streets of the Bronx.",
+        "popularity": 1.441,
+        "poster_path": "/nqyvHb62i0mv7aP3pFOyO2R6iDh.jpg",
+        "release_date": "2013-09-12",
+        "softcore": false,
+        "title": "Sample This",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:11.741690+00:00",
+  "source": "TMDb"
+}

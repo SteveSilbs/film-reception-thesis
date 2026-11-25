@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067541?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6EHp4gjYmXaevHMnlYnH1abTEdt.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 26405,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wake in Fright",
+        "overview": "A young schoolteacher descends into personal moral degradation after finding himself stranded in a brutal, menacing town in outback Australia.",
+        "popularity": 2.478,
+        "poster_path": "/5XwMDn2acQZ3CHuJ3EDXLg348G3.jpg",
+        "release_date": "1971-07-21",
+        "softcore": false,
+        "title": "Wake in Fright",
+        "video": false,
+        "vote_average": 7.244,
+        "vote_count": 353
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:54.489547+00:00",
+  "source": "TMDb"
+}

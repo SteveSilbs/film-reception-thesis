@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075686?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8n9dYsTbXTykzm2Nuy7R2ftapXQ.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 703,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Annie Hall",
+        "overview": "New York comedian Alvy Singer falls in love with the ditsy Annie Hall.",
+        "popularity": 5.8822,
+        "poster_path": "/dEtjPywhDbAXYjoFfhBC4U9unU7.jpg",
+        "release_date": "1977-04-19",
+        "softcore": false,
+        "title": "Annie Hall",
+        "video": false,
+        "vote_average": 7.716,
+        "vote_count": 4337
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:39.161659+00:00",
+  "source": "TMDb"
+}

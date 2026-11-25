@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2048877?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n2tnW96keyOuLas9snn9EVxJSoP.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 84172,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ambassador",
+        "overview": "Danish journalist Mads Brügger goes undercover as a Liberian Ambassador to embark on a dangerous yet hysterical journey to uncover the blood diamond trade in Africa.",
+        "popularity": 1.2377,
+        "poster_path": "/cgxu7aVRwQ3e1IlrKQOQEi1jeMT.jpg",
+        "release_date": "2011-10-05",
+        "softcore": false,
+        "title": "The Ambassador",
+        "video": false,
+        "vote_average": 6.617,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:10.085170+00:00",
+  "source": "TMDb"
+}

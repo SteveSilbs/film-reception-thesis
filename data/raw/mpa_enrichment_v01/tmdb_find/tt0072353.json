@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072353?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v6WUPGU0tBOIO0jAkHsDNZVw1S.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 4031,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Les Valseuses",
+        "overview": "Two whimsical, aimless thugs harass and assault women, steal, murder, and alternately charm, fight, or sprint their way out of trouble. They take whatever the bourgeoisie holds dear, whether it’s cars, peace of mind, or daughters. Marie-Ange, a jaded, passive hairdresser, joins them as lover, cook, and mother confessor. She’s on her own search for seemingly unattainable sexual pleasure.",
+        "popularity": 6.7873,
+        "poster_path": "/1evmnMMSgUXORoECRwiMiqjwmN.jpg",
+        "release_date": "1974-03-20",
+        "softcore": false,
+        "title": "Going Places",
+        "video": false,
+        "vote_average": 6.674,
+        "vote_count": 503
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:53.997051+00:00",
+  "source": "TMDb"
+}

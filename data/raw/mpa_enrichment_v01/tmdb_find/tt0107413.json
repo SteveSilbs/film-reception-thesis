@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107413?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wvg3tUVZ4iv7xjBRlyyWyvzLshA.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 42580,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Life with Mikey",
+        "overview": "Michael Chapman, a former child TV star, runs a struggling talent agency specilizing in child acts. When a young girl off the street puts on a real performance after he catches her picking his pocket, he may have just found the next big thing.",
+        "popularity": 2.6624,
+        "poster_path": "/dKsvF5t5xsm17HG3GJzQQGJpJzP.jpg",
+        "release_date": "1993-06-04",
+        "softcore": false,
+        "title": "Life with Mikey",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 161
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:35.838148+00:00",
+  "source": "TMDb"
+}

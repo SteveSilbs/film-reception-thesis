@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0238247?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gMdehfRUWiz6bhyIltO1fmxPGci.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 18778,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "God's Army",
+        "overview": "A newly ordained Mormon missionary struggles with a tragic past and a tough mentor.",
+        "popularity": 1.1022,
+        "poster_path": "/m7UfcHtoWnfdptmpT7zuqOLqAlg.jpg",
+        "release_date": "2000-03-10",
+        "softcore": false,
+        "title": "God's Army",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:30.603457+00:00",
+  "source": "TMDb"
+}

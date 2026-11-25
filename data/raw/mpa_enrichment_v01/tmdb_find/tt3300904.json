@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3300904?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/27Dxd9y2glnqXfu2nQoFVZn9hOt.jpg",
+        "genre_ids": [
+          12,
+          9648
+        ],
+        "id": 246575,
+        "media_type": "movie",
+        "original_language": "bn",
+        "original_title": "চাঁদের পাহাড়",
+        "overview": "Chander Pahar follows Shankar Choudhury, a 20 year-old that takes a job working for the Uganda Railway, and winds up quitting his job in search of diamonds and the Kenya's Mountain of the Moon. Based on the popular Bengali adventure novel of the same name.",
+        "popularity": 0.8591,
+        "poster_path": "/lDrEIaeeEJsOb00rmlpcyIv4QOR.jpg",
+        "release_date": "2013-12-20",
+        "softcore": false,
+        "title": "Mountains of the Moon",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:28.303505+00:00",
+  "source": "TMDb"
+}

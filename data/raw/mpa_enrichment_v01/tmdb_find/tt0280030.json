@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0280030?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tz0MjeUUGgyfNfBPiIksaqEgos6.jpg",
+        "genre_ids": [
+          12,
+          14,
+          16,
+          10751
+        ],
+        "id": 16690,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Return to Never Land",
+        "overview": "In 1940, the world is besieged by World War II. Wendy, all grown up, has two children; including Jane, who does not believe Wendy's stories about Peter Pan.",
+        "popularity": 6.1857,
+        "poster_path": "/wB3r2b8sxUZspqNyr8copMlt7se.jpg",
+        "release_date": "2002-02-14",
+        "softcore": false,
+        "title": "Return to Never Land",
+        "video": false,
+        "vote_average": 6.47,
+        "vote_count": 2421
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:31.941354+00:00",
+  "source": "TMDb"
+}

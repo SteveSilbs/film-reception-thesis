@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7942736?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pPWuqPZSUl81m1QHY7YPwQ2mm7P.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 513413,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spider in the Web",
+        "overview": "A young operative is sent on a mission to follow an older agent who's behavior has come into question.",
+        "popularity": 4.7874,
+        "poster_path": "/3io8GqRA8bAvASHcU4NJbBbrZor.jpg",
+        "release_date": "2019-04-20",
+        "softcore": false,
+        "title": "Spider in the Web",
+        "video": false,
+        "vote_average": 4.996,
+        "vote_count": 125
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:20.610335+00:00",
+  "source": "TMDb"
+}

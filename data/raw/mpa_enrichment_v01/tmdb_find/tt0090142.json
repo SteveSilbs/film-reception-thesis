@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090142?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d1RYJQcljAlSOwTizaGS3oWnPEk.jpg",
+        "genre_ids": [
+          35,
+          14,
+          10749
+        ],
+        "id": 11824,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Teen Wolf",
+        "overview": "When a shy teenager's new-found powers help him score at basketball - and with the popular girls - he has some pretty hairy decisions to make.",
+        "popularity": 7.5792,
+        "poster_path": "/bv9rY9eoue2Hat6tcvrKVQ0ow8v.jpg",
+        "release_date": "1985-08-23",
+        "softcore": false,
+        "title": "Teen Wolf",
+        "video": false,
+        "vote_average": 6.209,
+        "vote_count": 1296
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:18.989381+00:00",
+  "source": "TMDb"
+}

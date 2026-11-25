@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107212?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4ZRyBQI9clbKxb9rsCqJkXdRIut.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 33506,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Indian Summer",
+        "overview": "A group of childhood friends, now in their thirties, reunite at Camp Tamakwa. Only a few of the original campers show up, but they still have a good time reminiscing. The people share experiences and grow while at the camp. They are dismayed to discover that the camp's owner, Unca Lou, is going to close the camp down.",
+        "popularity": 2.01,
+        "poster_path": "/A1gUvZbQ25wsnj7HD8bDwTxOSWy.jpg",
+        "release_date": "1993-04-23",
+        "softcore": false,
+        "title": "Indian Summer",
+        "video": false,
+        "vote_average": 6.273,
+        "vote_count": 75
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:28.570899+00:00",
+  "source": "TMDb"
+}

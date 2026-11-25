@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11638942?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pm8F3rTk4N3NXSQeM9xQdM9uURm.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 664596,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Funny Face",
+        "overview": "In a Brooklyn threatened by disfigurement from greedy urban developers, two young people meet in a late-night bodega. Their unexpected bond takes on a romantic tone and brings solace to these two superheroes who are powerless in the face of oppression.",
+        "popularity": 2.3509,
+        "poster_path": "/fD2ZAcCt4BEhKGpTxdBFoSRCn1Y.jpg",
+        "release_date": "2021-03-30",
+        "softcore": false,
+        "title": "Funny Face",
+        "video": false,
+        "vote_average": 4.733,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:32.014798+00:00",
+  "source": "TMDb"
+}

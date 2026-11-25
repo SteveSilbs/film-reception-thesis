@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2566644?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gyc9bpaHW2GSc63OYpiT7sXUY4N.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 310001,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Seoul Searching",
+        "overview": "In the 1980s a group of foreign-born Korean teenagers who meet at a Seoul summer camp to learn what it means to be Korean. The three boys, from the U.S., Mexico, and Germany, then meet three girls who rock their world.",
+        "popularity": 1.5289,
+        "poster_path": "/484oHzBz4ymDS5x1zvoH17DbECA.jpg",
+        "release_date": "2015-01-30",
+        "softcore": false,
+        "title": "Seoul Searching",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:21.909663+00:00",
+  "source": "TMDb"
+}

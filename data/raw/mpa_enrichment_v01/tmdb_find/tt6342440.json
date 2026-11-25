@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6342440?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u5X866QieA2Y2umcgcpPCiXit87.jpg",
+        "genre_ids": [
+          16,
+          18,
+          36
+        ],
+        "id": 515353,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Funan",
+        "overview": "Cambodia, once the ancient kingdom of Funan, April 17th, 1975. The entire country falls under the tyranny of Angkar, the communist party of the Khmer Rouge. The cities are abandoned, the population is thrown to the roads and forced to walk towards an uncertain future…",
+        "popularity": 2.1024,
+        "poster_path": "/3qYbFI52dvNpfAtfvYP13iGIXez.jpg",
+        "release_date": "2019-03-06",
+        "softcore": false,
+        "title": "Funan",
+        "video": false,
+        "vote_average": 6.938,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:49.462658+00:00",
+  "source": "TMDb"
+}

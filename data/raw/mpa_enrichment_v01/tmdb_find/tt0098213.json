@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098213?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1TFrt5rlgbAS7WdHfCp142NPt4s.jpg",
+        "genre_ids": [
+          99,
+          36,
+          35
+        ],
+        "id": 1779,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Roger & Me",
+        "overview": "A documentary about the closure of General Motors' plant at Flint, Michigan, which resulted in the loss of 30,000 jobs. Details the attempts of filmmaker Michael Moore to get an interview with GM CEO Roger Smith.",
+        "popularity": 1.9781,
+        "poster_path": "/vSi4YK4E63geptUAxtizRUeTCFu.jpg",
+        "release_date": "1989-09-01",
+        "softcore": false,
+        "title": "Roger & Me",
+        "video": false,
+        "vote_average": 7.097,
+        "vote_count": 326
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:31.254176+00:00",
+  "source": "TMDb"
+}

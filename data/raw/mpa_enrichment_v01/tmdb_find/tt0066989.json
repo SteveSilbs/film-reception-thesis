@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066989?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tXoYHLjqZYNIWeLc6g8QCaMNsG8.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 42513,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Les Deux Anglaises et le Continent",
+        "overview": "In the early 20th-century, Frenchman Claude meets Englishwoman Ann in Paris. Ann invites him to her family home, intending him for her sister Muriel. Claude falls for Muriel, but families demand year-long separation before approving marriage.",
+        "popularity": 1.5019,
+        "poster_path": "/2fc5hjuzJbkVKXLy0SoAr2Hbdy2.jpg",
+        "release_date": "1971-11-18",
+        "softcore": false,
+        "title": "Two English Girls",
+        "video": false,
+        "vote_average": 6.962,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:35.097919+00:00",
+  "source": "TMDb"
+}

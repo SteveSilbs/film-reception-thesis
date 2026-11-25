@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10551420?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1PtfA41VdB1yvXRq8RXGh9Mw8mA.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 620210,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "花椒之味",
+        "overview": "After her father died, a Hong Kong girl discovers she has two hitherto unknown sisters, one in Taiwan and one in China. To settle her father's debt, she must reunite with them to run the family's hot pot restaurant.",
+        "popularity": 2.3427,
+        "poster_path": "/hduVNQFEppWNinP1r34BPPmBDy8.jpg",
+        "release_date": "2019-09-06",
+        "softcore": false,
+        "title": "Fagara",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:27.914097+00:00",
+  "source": "TMDb"
+}

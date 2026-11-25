@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117979?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2ZWD2t48CbjxcxzaZ8tqqDiY85f.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 8866,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Truth About Cats & Dogs",
+        "overview": "A successful veterinarian and radio show host with low self-esteem asks her model friend to impersonate her when a handsome man wants to see her.",
+        "popularity": 1.6761,
+        "poster_path": "/4T2edRWgD8QlW62Ja6w5uSFteRH.jpg",
+        "release_date": "1996-04-26",
+        "softcore": false,
+        "title": "The Truth About Cats & Dogs",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 352
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:47.704534+00:00",
+  "source": "TMDb"
+}

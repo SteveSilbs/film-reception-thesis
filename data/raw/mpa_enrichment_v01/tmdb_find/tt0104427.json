@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104427?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dineJzDZLuEXNNy261vFcJgqhxr.jpg",
+        "genre_ids": [
+          80,
+          36,
+          18
+        ],
+        "id": 10410,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hoffa",
+        "overview": "A portrait of union leader James R. Hoffa, as seen through the eyes of his friend, Bobby Ciaro. The film follows Hoffa through his countless battles with the RTA and President Roosevelt.",
+        "popularity": 4.3697,
+        "poster_path": "/aMGhaSkhkFwz33hKEsBrJ3ptx3g.jpg",
+        "release_date": "1992-12-25",
+        "softcore": false,
+        "title": "Hoffa",
+        "video": false,
+        "vote_average": 6.263,
+        "vote_count": 375
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:44.002730+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120603?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53,
+          9648
+        ],
+        "id": 39437,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beloved",
+        "overview": "After Paul D. finds his old slave friend Sethe in Ohio and moves in with her and her daughter Denver, a strange girl comes along by the name of \"Beloved\". Sethe and Denver take her in and then strange things start to happen...",
+        "popularity": 2.8262,
+        "poster_path": "/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+        "release_date": "1998-10-16",
+        "softcore": false,
+        "title": "Beloved",
+        "video": false,
+        "vote_average": 5.835,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:22.916806+00:00",
+  "source": "TMDb"
+}

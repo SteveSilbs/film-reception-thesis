@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0176415?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/21ZJvlxIv49YO6tz0gnVvQiar06.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 69851,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El abuelo",
+        "overview": "After his son dies, an elderly man comes back to Spain from the US and hopes to find out which of his granddaughters is true, and which one is bastard.",
+        "popularity": 0.8857,
+        "poster_path": "/63OYLpAPcHWMIHr96VDmqQUdJ5s.jpg",
+        "release_date": "1998-10-16",
+        "softcore": false,
+        "title": "The Grandfather",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:39.396934+00:00",
+  "source": "TMDb"
+}

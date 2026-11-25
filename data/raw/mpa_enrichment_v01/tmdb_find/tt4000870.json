@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4000870?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9MArKFeNR5DqjKHZJ0nwZGnQy4f.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 301629,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Addicted to Fresno",
+        "overview": "Two co-dependent sisters, a recovering sex addict and a lonely lesbian who work as hotel maids in Fresno, go to ludicrous lengths to cover up an accidental crime.",
+        "popularity": 2.0629,
+        "poster_path": "/lFoDP8JBZFA0r0wMgPGvQyi6IrA.jpg",
+        "release_date": "2015-10-02",
+        "softcore": false,
+        "title": "Addicted to Fresno",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:25.612979+00:00",
+  "source": "TMDb"
+}

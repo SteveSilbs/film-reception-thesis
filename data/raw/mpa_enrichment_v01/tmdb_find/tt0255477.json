@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0255477?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nM0rBV35ESYTDF4KWXZsN8vTuw7.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          14
+        ],
+        "id": 10599,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Pinocchio",
+        "overview": "Roberto Benigni adapts the classic children's tale by Carlo Collodi for the big-budget family-oriented comedy Pinocchio.",
+        "popularity": 2.7614,
+        "poster_path": "/aN2Pa9FnbJA2g4mnHPCWajwtdQ4.jpg",
+        "release_date": "2002-10-11",
+        "softcore": false,
+        "title": "Pinocchio",
+        "video": false,
+        "vote_average": 5.737,
+        "vote_count": 796
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:55.793787+00:00",
+  "source": "TMDb"
+}

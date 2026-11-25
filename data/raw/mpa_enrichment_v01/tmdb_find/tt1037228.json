@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1037228?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/UupaJ5hncoJCS8xMwLoNWHceut.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 8906,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Wolke 9",
+        "overview": "A romantic drama about a woman who enters into an affair after 30 years of marriage.",
+        "popularity": 1.4838,
+        "poster_path": "/qMy6iMc4aygfw3wuCtCdbRyjG5a.jpg",
+        "release_date": "2008-05-17",
+        "softcore": false,
+        "title": "Cloud 9",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:56.579716+00:00",
+  "source": "TMDb"
+}

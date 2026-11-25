@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116075?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/25pNPKtYHtZFLsJ71SC5skiXJAe.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 9568,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Dentist",
+        "overview": "Dr. Alan Feinstone has everything: a beautiful wife and a successful career in dentistry. However, when he discovers his wife's affair, he realizes that behind every clean, white surface lies the stench of decay.",
+        "popularity": 3.897,
+        "poster_path": "/4jKZXQy0OJW3B0tt8AdQ8epI9sU.jpg",
+        "release_date": "1996-06-07",
+        "softcore": false,
+        "title": "The Dentist",
+        "video": false,
+        "vote_average": 5.501,
+        "vote_count": 342
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:46.632106+00:00",
+  "source": "TMDb"
+}

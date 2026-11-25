@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2301592?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vcZg3tjspOOIKlDQGfXZtxOqrBt.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 137698,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "La danza de la realidad",
+        "overview": "'Having broken away from my illusory self, I was desperately seeking a path and a meaning to life.' This phrase perfectly sums up Alejandro Jodorowsky’s biographical project: reconstituting the incredible adventure of his life. He was born in 1929 Tocopilla, a coastal town on edge of the Chilean desert, where he discovered the fundamentals of reality, as he underwent an unhappy and alienated childhood as part of an uprooted family.",
+        "popularity": 2.0613,
+        "poster_path": "/2qbsG9t943DciYTHITISzXQltqt.jpg",
+        "release_date": "2013-06-19",
+        "softcore": false,
+        "title": "The Dance of Reality",
+        "video": false,
+        "vote_average": 7.217,
+        "vote_count": 212
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:44.914880+00:00",
+  "source": "TMDb"
+}

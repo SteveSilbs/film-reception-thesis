@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0205461?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xi599nzibNpzTaS2Kb78PhoftmN.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          12,
+          35
+        ],
+        "id": 16110,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thomas and the Magic Railroad",
+        "overview": "Mr. Conductor's supply of magic gold dust, which allows him to travel between Shining Time and Thomas's island, is critically low. Unfortunately, he doesn't know how to get more. Meanwhile, Thomas is fending off attacks by the nasty diesel engines. Getting more gold dust will require help from Mr. C's slacker cousin, his new friend Lily and her morose grandfather, plus the secret engine.",
+        "popularity": 2.7343,
+        "poster_path": "/aPEJ36e8a7gLu28KVfsGDQdmruk.jpg",
+        "release_date": "2000-07-14",
+        "softcore": false,
+        "title": "Thomas and the Magic Railroad",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 105
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:33.361301+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112641?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 524,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Casino",
+        "overview": "In Las Vegas, two best friends--a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
+        "popularity": 12.8478,
+        "poster_path": "/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+        "release_date": "1995-11-22",
+        "softcore": false,
+        "title": "Casino",
+        "video": false,
+        "vote_average": 7.999,
+        "vote_count": 6726
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:15.587723+00:00",
+  "source": "TMDb"
+}

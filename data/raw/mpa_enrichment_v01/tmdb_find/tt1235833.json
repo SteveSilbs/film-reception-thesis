@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1235833?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tZtSLNsYaouFdklC3plZMKjBCjh.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 172162,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "बॉम्बे समर",
+        "overview": "Bombay Summer explores the fleeting and delicate friendship between three young people in Mumbai, India. The film follows their journey of discovery, love and loss.",
+        "popularity": 0.9889,
+        "poster_path": "/rhRmclxltjCKV0lKua8RrY5AT5V.jpg",
+        "release_date": "2009-09-18",
+        "softcore": false,
+        "title": "Bombay Summer",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:59.878272+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0197311?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yE9p3YKObUoznzN2gRV2QIAkysE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 125694,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Boesman and Lena",
+        "overview": "Intense love and hate bring a man and woman through personal tragedy.",
+        "popularity": 1.2309,
+        "poster_path": "/6WI2i8XKuf2KDDTylgnN9LJ2Cvh.jpg",
+        "release_date": "2000-11-03",
+        "softcore": false,
+        "title": "Boesman and Lena",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:22.651233+00:00",
+  "source": "TMDb"
+}

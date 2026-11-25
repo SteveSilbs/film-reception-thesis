@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111282?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 2164,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stargate",
+        "overview": "An interstellar teleportation device, found in Egypt, leads to a planet with humans resembling ancient Egyptians who worship the god Ra.",
+        "popularity": 9.7988,
+        "poster_path": "/4T6Po0XnZlevmhfPh3ZfEs5butR.jpg",
+        "release_date": "1994-10-28",
+        "softcore": false,
+        "title": "Stargate",
+        "video": false,
+        "vote_average": 7.035,
+        "vote_count": 3969
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:31.558652+00:00",
+  "source": "TMDb"
+}

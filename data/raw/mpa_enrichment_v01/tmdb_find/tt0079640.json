@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079640?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8m4dh4E4PzqnndK6Gv5LdvWGbLv.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 29786,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "North Dallas Forty",
+        "overview": "A semi-fictional account of life as a professional football player. Loosely based on the Dallas Cowboys team of the early 1970s.",
+        "popularity": 1.6901,
+        "poster_path": "/v5TjfmQT81YTJYs398ZbKWWoEKV.jpg",
+        "release_date": "1979-08-03",
+        "softcore": false,
+        "title": "North Dallas Forty",
+        "video": false,
+        "vote_average": 6.654,
+        "vote_count": 81
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:00.269573+00:00",
+  "source": "TMDb"
+}

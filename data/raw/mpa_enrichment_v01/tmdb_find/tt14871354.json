@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14871354?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/61TVd6OaI7JbqRRpzJeWeS3ldSv.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 872201,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Simchas and Sorrows",
+        "overview": "An atheist actress attempts to convert to Judaism to marry the man she loves.",
+        "popularity": 1.267,
+        "poster_path": "/ueIwAVaA73HAJONZIGrOeNxUXBN.jpg",
+        "release_date": "2022-09-16",
+        "softcore": false,
+        "title": "Simchas and Sorrows",
+        "video": false,
+        "vote_average": 3.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:23.969682+00:00",
+  "source": "TMDb"
+}

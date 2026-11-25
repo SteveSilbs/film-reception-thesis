@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071219?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ecIp5PjuT6hkz3TduDloAvRX8nx.jpg",
+        "genre_ids": [
+          18,
+          99
+        ],
+        "id": 142195,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Bigger Splash",
+        "overview": "After a difficult break-up, Hockney is left unable to paint, much to the concern of his friends.",
+        "popularity": 1.153,
+        "poster_path": "/2yQ5Sx1cNTnRQUjDeMZdbOuTIIP.jpg",
+        "release_date": "1973-10-31",
+        "softcore": false,
+        "title": "A Bigger Splash",
+        "video": false,
+        "vote_average": 6.206,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:10.169760+00:00",
+  "source": "TMDb"
+}

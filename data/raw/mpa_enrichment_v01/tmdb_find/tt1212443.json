@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1212443?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z9EpH3ZG1P8mouywvZhh594Hqh0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 47280,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spoken Word",
+        "overview": "A San Francisco spoken word artist returns to New Mexico to be with his dying father, only to find he loses his \"voice\" as he is sucked back in to the dysfunctional life of drugs and violence he left behind.",
+        "popularity": 1.1366,
+        "poster_path": "/Atv7Mj6zG37wLPTYhBUVpSsGbpR.jpg",
+        "release_date": "2009-07-17",
+        "softcore": false,
+        "title": "Spoken Word",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:40.665234+00:00",
+  "source": "TMDb"
+}

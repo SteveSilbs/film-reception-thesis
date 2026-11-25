@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4242100?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lMi56zUF9lFRCw3SepFxouqapXu.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 381645,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Father, Die",
+        "overview": "Deaf and mute since having his hearing knocked out at the age of 12, Asher has been training for almost two decades to avenge himself on Ivan, the man that killed his older brother, 21 years ago. And now that his nemesis is out of prison, he gets his chance. But Asher's target also happens to be his father.",
+        "popularity": 1.603,
+        "poster_path": "/7siBDSXdkmiXUjfFsStxtZ4PVzD.jpg",
+        "release_date": "2016-03-12",
+        "softcore": false,
+        "title": "My Father, Die",
+        "video": false,
+        "vote_average": 5.676,
+        "vote_count": 54
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:31.622628+00:00",
+  "source": "TMDb"
+}

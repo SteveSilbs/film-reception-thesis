@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 850,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Christmas Story",
+        "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s.",
+        "popularity": 8.4258,
+        "poster_path": "/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
+        "release_date": "1983-11-18",
+        "softcore": false,
+        "title": "A Christmas Story",
+        "video": false,
+        "vote_average": 7.237,
+        "vote_count": 1465
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:55.311271+00:00",
+  "source": "TMDb"
+}

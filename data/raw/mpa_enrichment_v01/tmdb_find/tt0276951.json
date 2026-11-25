@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0276951?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 125700,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Faat Kiné",
+        "overview": "A forty-year-old woman refuses to give into the stigma of unwed motherhood and climbs the ladder of success in a male dominated field.",
+        "popularity": 4.9264,
+        "poster_path": "/tTABUbRei4KBO34nHRnBd4KYMLS.jpg",
+        "release_date": "2001-02-11",
+        "softcore": false,
+        "title": "Faat Kiné",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:26.821737+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0462579?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uPfrUbgTVtfRnSODTQIjZVNJiFr.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 46902,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Treatment",
+        "overview": "Jake Singer is at loose ends in NYC, and neck deep in psychoanalysis with the outrageous Dr. Morales when he meets the enigmatic and beautiful widow Allegra Marshall.",
+        "popularity": 1.0973,
+        "poster_path": "/hY6alobh8na9gCWvIL4Pyzs90kh.jpg",
+        "release_date": "2007-05-04",
+        "softcore": false,
+        "title": "The Treatment",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:40.323722+00:00",
+  "source": "TMDb"
+}

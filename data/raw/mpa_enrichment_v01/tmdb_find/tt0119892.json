@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119892?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h0pxtAQCGWcArbPxqudW5NbmUNc.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80
+        ],
+        "id": 28047,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Phoenix",
+        "overview": "Gambling fever -- along with a brutal bookie -- leads three crooked cops into a double-dealing scheme that lands them in hot water way over their heads.",
+        "popularity": 2.1817,
+        "poster_path": "/tkppRmx4iBvAeKlopfNTO8hnKxK.jpg",
+        "release_date": "1998-09-04",
+        "softcore": false,
+        "title": "Phoenix",
+        "video": false,
+        "vote_average": 5.481,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:24.252230+00:00",
+  "source": "TMDb"
+}

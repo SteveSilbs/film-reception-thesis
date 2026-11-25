@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0311361?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/chTzuvknyHTc0jqjQjGsEjmg5DG.jpg",
+        "genre_ids": [
+          28,
+          35,
+          27
+        ],
+        "id": 16209,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jesus Christ Vampire Hunter",
+        "overview": "The second coming is upon us, and Jesus has returned to earth. But before he can get down to the serious business of judging the living and the dead, he has to contend with an army of vampires that can walk in the daylight.",
+        "popularity": 1.0604,
+        "poster_path": "/iYAiPgkzaCAlMwQ7hyAr0h3D2uF.jpg",
+        "release_date": "2001-06-10",
+        "softcore": false,
+        "title": "Jesus Christ Vampire Hunter",
+        "video": false,
+        "vote_average": 4.915,
+        "vote_count": 118
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:43.109851+00:00",
+  "source": "TMDb"
+}

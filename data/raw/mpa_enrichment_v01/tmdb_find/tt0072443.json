@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072443?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 1396,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Зеркало",
+        "overview": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+        "popularity": 4.9558,
+        "poster_path": "/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg",
+        "release_date": "1975-03-07",
+        "softcore": false,
+        "title": "Mirror",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 1119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:56.454668+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119079?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vCqwlvpnK3UMLMLguz2shQr8VcA.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 30237,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Onegin",
+        "overview": "A virtuous and passionate girl falls in love with a cynical but a dashing aristocrat.",
+        "popularity": 1.9332,
+        "poster_path": "/nG5c0Jwy8vxFXZcDMMcrbSCEsrp.jpg",
+        "release_date": "1999-12-22",
+        "softcore": false,
+        "title": "Onegin",
+        "video": false,
+        "vote_average": 6.099,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:03.446106+00:00",
+  "source": "TMDb"
+}

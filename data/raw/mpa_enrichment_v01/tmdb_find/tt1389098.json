@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1389098?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tKONjlLiKBhEuIEOWmhULdZ15bv.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 434072,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mapplethorpe",
+        "overview": "A look at the life of photographer Robert Mapplethorpe from his rise to fame in the 1970s to his untimely death in 1989.",
+        "popularity": 2.8967,
+        "poster_path": "/ztRHEGTaQht07AuT8V1QVEpHXgx.jpg",
+        "release_date": "2019-03-01",
+        "softcore": false,
+        "title": "Mapplethorpe",
+        "video": false,
+        "vote_average": 6.25,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:59.079330+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0146336?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sWYtXkNr4iGDd2khTqBxtoAM555.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 9877,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Urban Legend",
+        "overview": "A college campus is plagued by a vicious serial killer murdering students in ways that correspond to various urban legends.",
+        "popularity": 4.8375,
+        "poster_path": "/dUvZDNU9G0njhM628NA5phASntq.jpg",
+        "release_date": "1998-09-25",
+        "softcore": false,
+        "title": "Urban Legend",
+        "video": false,
+        "vote_average": 5.738,
+        "vote_count": 1514
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:30.885348+00:00",
+  "source": "TMDb"
+}

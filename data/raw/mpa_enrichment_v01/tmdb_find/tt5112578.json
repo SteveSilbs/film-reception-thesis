@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5112578?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/EaGrw1TSRdYxZADDGjJKB40YKV.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 396940,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Super Dark Times",
+        "overview": "Teenagers Zach and Josh have been best friends their whole lives, but when a gruesome accident leads to a cover-up, the secret drives a wedge between them and propels them down a rabbit hole of escalating paranoia and violence.",
+        "popularity": 3.0248,
+        "poster_path": "/7sJoNicLJ9EZwetp5ucjS8qQ9g1.jpg",
+        "release_date": "2017-09-29",
+        "softcore": false,
+        "title": "Super Dark Times",
+        "video": false,
+        "vote_average": 6.484,
+        "vote_count": 697
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:27.585332+00:00",
+  "source": "TMDb"
+}

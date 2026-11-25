@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100802?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/x2wOlXuK4NzPDQ0OBZiJjNNOp6Y.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 861,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Total Recall",
+        "overview": "Construction worker Douglas Quaid's obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid's memory implant procedure, his life turns upside down, leading him to question what is reality and what isn't.",
+        "popularity": 13.498,
+        "poster_path": "/wVbeL6fkbTKSmNfalj4VoAUUqJv.jpg",
+        "release_date": "1990-06-01",
+        "softcore": false,
+        "title": "Total Recall",
+        "video": false,
+        "vote_average": 7.329,
+        "vote_count": 6680
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:23.774020+00:00",
+  "source": "TMDb"
+}

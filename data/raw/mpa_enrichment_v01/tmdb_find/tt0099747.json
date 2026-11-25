@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099747?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bLqwSi2rAcm05XjsbWieOh3zKOh.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 22189,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Havana",
+        "overview": "During the revolution, a high-stakes gambler arrives in Cuba seeking to win big in poker games. Along the way, he meets and falls in love with the wife of a Communist revolutionary.",
+        "popularity": 2.4115,
+        "poster_path": "/7R7p63t7aQ7I6OHPgJDwD68PRLj.jpg",
+        "release_date": "1990-12-11",
+        "softcore": false,
+        "title": "Havana",
+        "video": false,
+        "vote_average": 5.78,
+        "vote_count": 168
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:38.488586+00:00",
+  "source": "TMDb"
+}

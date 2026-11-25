@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0448124?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aN5soKp3KMT5Z0LmA9lAu44V3R9.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 313,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Snow Cake",
+        "overview": "A drama focused on the friendship between a high-functioning autistic woman and a man who is traumatized after a fatal car accident.",
+        "popularity": 2.2101,
+        "poster_path": "/dzKNKUqaDu9JCUmjhuoDd8KQBBs.jpg",
+        "release_date": "2006-09-08",
+        "softcore": false,
+        "title": "Snow Cake",
+        "video": false,
+        "vote_average": 7.131,
+        "vote_count": 199
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:20.613751+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070122?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5KPRH4vvVVsAC5y0d0g5qNw6AT3.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 39264,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "ゴジラ対メガロ",
+        "overview": "Inventor Goro Ibuki creates a humanoid robot named Jet Jaguar. It is soon seized by an undersea race of people called the Seatopians. Using Jet Jaguar as a guide, the Seatopians send Megalon as vengeance for the nuclear tests that have devastated their society.",
+        "popularity": 4.5476,
+        "poster_path": "/au8CGZeCjgoxHe33gZWO0DDvndL.jpg",
+        "release_date": "1973-03-17",
+        "softcore": false,
+        "title": "Godzilla vs. Megalon",
+        "video": false,
+        "vote_average": 6.191,
+        "vote_count": 249
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:33.613189+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,54 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094631?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bsPZIQNhyqRZ5TbQbTGjbaUCdxt.jpg",
+        "genre_ids": [
+          878,
+          80,
+          53,
+          28
+        ],
+        "id": 10128,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alien Nation",
+        "overview": "A few years from now, Earth will have the first contact with an alien civilization. These aliens, known as Newcomers, slowly begin to be integrated into human society after years of quarantine.",
+        "popularity": 3.0914,
+        "poster_path": "/2wEyQkFXX6ReyW44YQa1kLQYkCg.jpg",
+        "release_date": "1988-10-07",
+        "softcore": false,
+        "title": "Alien Nation",
+        "video": false,
+        "vote_average": 6.109,
+        "vote_count": 348
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [
+      {
+        "air_date": "1988-06-02",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 7010780,
+        "media_type": "tv_episode",
+        "name": "Alien Nation (Theatrical Movie)",
+        "overview": "A few years from now, Earth will have the first contact with an alien civilisation. These aliens, known as Newcomers, slowly begin to be integrated into human society after years of quarantine but are victims of a new type of discrimination. When the first Newcomer police officer, Sam Francisco is assigned his new partner, he is given Matthew Sykes , a mildly racist veteran, the animosity between them soon gives way to respect as they investigate the Newcomer underworld, and especially Newcomer leader William Harcourt.",
+        "production_code": "",
+        "runtime": 89,
+        "season_number": 0,
+        "show_id": 5383,
+        "still_path": null,
+        "vote_average": 6.6,
+        "vote_count": 5
+      }
+    ],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:09.078277+00:00",
+  "source": "TMDb"
+}

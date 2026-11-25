@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2548208?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gYhho9k4wM72JivOQfySzRLmfuf.jpg",
+        "genre_ids": [
+          53,
+          28,
+          80,
+          27
+        ],
+        "id": 298093,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Poker Night",
+        "overview": "When a new detective is caught by a vicious psychopath and locked in a basement, he must use the knowledge he learned from some of the best detectives at Poker Night, then match wits against his captor.",
+        "popularity": 2.936,
+        "poster_path": "/xMwrmcAxJ2CpDnPXZVXTRiw7tsv.jpg",
+        "release_date": "2014-12-20",
+        "softcore": false,
+        "title": "Poker Night",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 232
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:12.722856+00:00",
+  "source": "TMDb"
+}

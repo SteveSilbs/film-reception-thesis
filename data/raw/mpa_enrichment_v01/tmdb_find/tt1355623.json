@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1355623?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ijiKTBq83oSWg1FpouegVqlut65.jpg",
+        "genre_ids": [
+          14,
+          18,
+          53
+        ],
+        "id": 41499,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Barbe Bleue",
+        "overview": "Anne reads her younger sister, Marie-Catherine, the story of Bluebeard. In 17th-century France, another set of sisters — also named Anne and Marie-Catherine — are left impoverished by their father's death. Marie-Catherine dreams of marrying into money, and soon falls for wealthy divorcé Bluebeard. Grateful for the chance at a life of comfort, Marie-Catherine marries Bluebeard — in spite of rumors that he has made a hobby of murdering his wives.",
+        "popularity": 2.2392,
+        "poster_path": "/d2AvtBdNGXvKvDKlix9dTMKi4M5.jpg",
+        "release_date": "2010-03-26",
+        "softcore": false,
+        "title": "Bluebeard",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:16.685328+00:00",
+  "source": "TMDb"
+}

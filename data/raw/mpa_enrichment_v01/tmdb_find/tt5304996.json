@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5304996?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/svlMtjtTjzrJscBddEvZ7sFACum.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 516630,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Standoff at Sparrow Creek",
+        "overview": "After a mass shooting at a police funeral, reclusive ex-cop Gannon finds himself unwittingly forced out of retirement when he realizes that the killer belongs to the same militia he joined after quitting the force.",
+        "popularity": 3.6624,
+        "poster_path": "/uCyDJGQ54vcCclNqa6nLcSqH3DQ.jpg",
+        "release_date": "2019-01-18",
+        "softcore": false,
+        "title": "The Standoff at Sparrow Creek",
+        "video": false,
+        "vote_average": 6.039,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:13.726714+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0250067?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/soFSQhZQL7eawOuRWDtV8tBSfUj.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 15850,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Trip",
+        "overview": "When 19-year-old gay-rights activist Tommy and 24-year-old Alan first meet in 1973, they find themselves on the opposite sides of the political coin...",
+        "popularity": 1.3212,
+        "poster_path": "/9eaNr0CYiEaofbw5MF5Nsr2MnOI.jpg",
+        "release_date": "2002-11-01",
+        "softcore": false,
+        "title": "The Trip",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:49.957153+00:00",
+  "source": "TMDb"
+}

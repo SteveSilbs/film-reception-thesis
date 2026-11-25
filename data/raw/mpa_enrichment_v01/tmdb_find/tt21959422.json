@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt21959422?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xwBYcq3MyUBU7tkyGlwudk0KxkZ.jpg",
+        "genre_ids": [
+          99,
+          10752,
+          36
+        ],
+        "id": 1019391,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Retrograde",
+        "overview": "The story of the last months of the 20-year war in Afghanistan through the intimate relationship between American Green Berets and the Afghan officers they trained.",
+        "popularity": 2.2062,
+        "poster_path": "/nAGQeVriV1LqAFKdIPr3QxceTJH.jpg",
+        "release_date": "2022-10-17",
+        "softcore": false,
+        "title": "Retrograde",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:50.130881+00:00",
+  "source": "TMDb"
+}

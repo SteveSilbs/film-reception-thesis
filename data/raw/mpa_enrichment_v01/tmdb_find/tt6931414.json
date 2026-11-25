@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6931414?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oGe84ddxe2R90hFwvCDxOINE8qL.jpg",
+        "genre_ids": [
+          10752,
+          36,
+          28
+        ],
+        "id": 535389,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "안시성",
+        "overview": "Kingdom of Goguryeo, ancient Korea, 645. The ruthless Emperor Taizong of Tang invades the country and leads his armies towards the capital, achieving one victory after another, but on his way is the stronghold of Ansi, protected by General Yang Man-chu, who will do everything possible to stop the invasion, even if his troops are outnumbered by thousands of enemies.",
+        "popularity": 4.0722,
+        "poster_path": "/gv5ByLHZfn7MUKpjJovRTr5URGg.jpg",
+        "release_date": "2018-09-19",
+        "softcore": false,
+        "title": "The Great Battle",
+        "video": false,
+        "vote_average": 6.734,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:42.510401+00:00",
+  "source": "TMDb"
+}

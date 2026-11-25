@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1540803?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f1l3Qb1urqpITHBn74au1c6h9ZN.jpg",
+        "genre_ids": [
+          35,
+          99
+        ],
+        "id": 48375,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Brother's Justice",
+        "overview": "Motivated by Box Office statistics, Dax Shepard has made a decision to leave comedy to pursue his dream of becoming an international Martial Arts action star.",
+        "popularity": 1.4779,
+        "poster_path": "/pjGaUzA4qlYSFR92Jlx1BBpMqqw.jpg",
+        "release_date": "2010-10-22",
+        "softcore": false,
+        "title": "Brother's Justice",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:18.959253+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120724?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cQrq7h8Giz6pDg1jH6kCAjLqI7m.jpg",
+        "genre_ids": [
+          28,
+          80,
+          35,
+          12
+        ],
+        "id": 37498,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Knock Off",
+        "overview": "A fashion designer and his CIA agent business partner must join forces to stop a group of terrorists from smuggling explosives in counterfeit jeans during the handover of Hong Kong.",
+        "popularity": 3.4046,
+        "poster_path": "/hK7hKDA51FCbtFCuXZNiQ6gPq3S.jpg",
+        "release_date": "1998-09-04",
+        "softcore": false,
+        "title": "Knock Off",
+        "video": false,
+        "vote_average": 5.369,
+        "vote_count": 413
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:45.054443+00:00",
+  "source": "TMDb"
+}

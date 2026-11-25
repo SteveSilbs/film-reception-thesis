@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0295743?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4TwBMvs4CUWU7U79KwgFs0JRQXY.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 45044,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Vendredi soir",
+        "overview": "The night before she is to move in with her boyfriend, a young Parisian woman picks up a male hitchhiker, leading to a highly charged and impossibly erotic detour.",
+        "popularity": 3.0262,
+        "poster_path": "/oBLkiNfPaXGKQHwSd8I9Ta36UTZ.jpg",
+        "release_date": "2002-09-11",
+        "softcore": false,
+        "title": "Friday Night",
+        "video": false,
+        "vote_average": 6.171,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:09.934698+00:00",
+  "source": "TMDb"
+}

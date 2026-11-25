@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0063876?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z0E3Mvwf1AKQ2TZ4mshfXF5Jj0Y.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 104193,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "少年",
+        "overview": "A family of four lives off of scams in which they pretend to be injured by automobiles.",
+        "popularity": 1.3913,
+        "poster_path": "/tY2yQaF9MrsICq5EwmfGaaYKOos.jpg",
+        "release_date": "1969-07-26",
+        "softcore": false,
+        "title": "Boy",
+        "video": false,
+        "vote_average": 7.19,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:25.009058+00:00",
+  "source": "TMDb"
+}

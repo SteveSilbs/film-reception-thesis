@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120751?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dkNjhkEk2tw7hoxx7Ik1YQsdenZ.jpg",
+        "genre_ids": [
+          12,
+          10751,
+          28,
+          14
+        ],
+        "id": 9822,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mighty Joe Young",
+        "overview": "As a child living in Africa, Jill Young saw her mother killed while protecting wild gorillas from poachers led by Andrei Strasser. Now an adult, Jill cares for an orphaned gorilla named Joe -- who, due to a genetic anomaly, is 15 feet tall. When Gregg O'Hara arrives from California and sees the animal, he convinces Jill that Joe would be safest at his wildlife refuge. But Strasser follows them to the U.S., intent on capturing Joe for himself.",
+        "popularity": 5.9386,
+        "poster_path": "/jM39MOyLOxCD6Njz4vfQkGaKkY1.jpg",
+        "release_date": "1998-12-25",
+        "softcore": false,
+        "title": "Mighty Joe Young",
+        "video": false,
+        "vote_average": 6.319,
+        "vote_count": 904
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:49.121553+00:00",
+  "source": "TMDb"
+}

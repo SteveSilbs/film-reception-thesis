@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15331186?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aDGdMJW1fd1evTijkvm85YXLSTf.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 865686,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Good Mourning",
+        "overview": "Movie star London Clash gets his world turned upside down when he must choose between pursuing his one true love and landing a life-changing starring role in a major motion picture.",
+        "popularity": 3.8191,
+        "poster_path": "/sCKD2tbldX3jDtsOVU2QVGTw6Ua.jpg",
+        "release_date": "2022-05-20",
+        "softcore": false,
+        "title": "Good Mourning",
+        "video": false,
+        "vote_average": 4.5,
+        "vote_count": 53
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:09.743088+00:00",
+  "source": "TMDb"
+}

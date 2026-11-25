@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102888?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iC4q3nGAiarsBU052z3XMT1JrQM.jpg",
+        "genre_ids": [
+          99,
+          35
+        ],
+        "id": 123937,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sex, Drugs, Rock & Roll",
+        "overview": "A filmed record of Eric Bogosian's acclaimed one-man show.",
+        "popularity": 1.2359,
+        "poster_path": "/wDXbzBfrbyfr1P8guQBZgLWgFB9.jpg",
+        "release_date": "1991-09-06",
+        "softcore": false,
+        "title": "Sex, Drugs, Rock & Roll",
+        "video": false,
+        "vote_average": 6.571,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:49.257369+00:00",
+  "source": "TMDb"
+}

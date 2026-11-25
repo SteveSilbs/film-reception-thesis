@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092068?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/47HERRutkIUYreAyIYXqNv9H4kC.jpg",
+        "genre_ids": [
+          35,
+          80,
+          18
+        ],
+        "id": 3934,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Tenue de soirée",
+        "overview": "A bisexual petty criminal named Bob encounters a married couple arguing in a bar. Bob breaks up the fight and proceeds to seduce first the wife and then the husband. Then Bob teaches the couple how to be burglars and they join him in his criminal exploits.",
+        "popularity": 1.2973,
+        "poster_path": "/3BYCKoekoV93YnkLB1of4D8gVTN.jpg",
+        "release_date": "1986-04-23",
+        "softcore": false,
+        "title": "Ménage",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 256
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:00.549884+00:00",
+  "source": "TMDb"
+}

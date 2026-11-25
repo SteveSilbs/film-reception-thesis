@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110538?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8Ba82CvjOKcmb9ghBIXN5rFW88B.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 24070,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mixed Nuts",
+        "overview": "The events of a crisis hotline business on one crazy night during the Christmas holidays.",
+        "popularity": 3.6194,
+        "poster_path": "/xPdQMqxWnFwCKOIto8dBEorTtGR.jpg",
+        "release_date": "1994-12-21",
+        "softcore": false,
+        "title": "Mixed Nuts",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:56.210485+00:00",
+  "source": "TMDb"
+}

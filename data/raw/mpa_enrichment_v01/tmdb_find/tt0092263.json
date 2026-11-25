@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092263?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mgTZFhBGOE0Qyckynhm81CQLrP2.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 11471,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "英雄本色",
+        "overview": "A reforming ex-gangster tries to reconcile with his estranged policeman brother, but the ties to his former gang are difficult to break.",
+        "popularity": 6.2318,
+        "poster_path": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg",
+        "release_date": "1986-08-02",
+        "softcore": false,
+        "title": "A Better Tomorrow",
+        "video": false,
+        "vote_average": 7.35,
+        "vote_count": 638
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:11.259141+00:00",
+  "source": "TMDb"
+}

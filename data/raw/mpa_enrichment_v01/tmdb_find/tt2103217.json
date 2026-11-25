@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2103217?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/28QWARI48SUXShKXGaLatZkeCO7.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 103620,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maniac",
+        "overview": "As he helps a young artist with her upcoming exhibition, the owner of a mannequin shop's deadly, suppressed desires come to the surface.",
+        "popularity": 4.5232,
+        "poster_path": "/nbDkRvhmbYnHDXkoq0sF0PLeo8j.jpg",
+        "release_date": "2012-12-26",
+        "softcore": false,
+        "title": "Maniac",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 1055
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:54.117188+00:00",
+  "source": "TMDb"
+}

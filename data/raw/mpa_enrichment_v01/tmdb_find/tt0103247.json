@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103247?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1DcKVybwLpvnybtZ3Du8RTOu4MK.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          10751
+        ],
+        "id": 12227,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "White Fang",
+        "overview": "Jack London's classic adventure story about the friendship developed between a Yukon gold hunter and the mixed dog-wolf he rescues from the hands of a man who mistreats him.",
+        "popularity": 4.8886,
+        "poster_path": "/27wg0rVZW8hX7nWeHCwTf9DygGc.jpg",
+        "release_date": "1991-01-18",
+        "softcore": false,
+        "title": "White Fang",
+        "video": false,
+        "vote_average": 6.75,
+        "vote_count": 680
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:08.651528+00:00",
+  "source": "TMDb"
+}

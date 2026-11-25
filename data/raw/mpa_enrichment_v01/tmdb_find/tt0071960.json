@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gzcT8KIf0bDk3RmoUUjsYb8bCAN.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 26762,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Outfit",
+        "overview": "A two-bit criminal takes on the Mafia to avenge his brother's death. Earl Macklin is a small time criminal who is released from prison after an unsuccessful bank robbery only to discover that a pair of gunmen killed his brother.",
+        "popularity": 3.4091,
+        "poster_path": "/wkJyP861TpDbx3i0mV1t1IB6Ro1.jpg",
+        "release_date": "1973-10-19",
+        "softcore": false,
+        "title": "The Outfit",
+        "video": false,
+        "vote_average": 6.738,
+        "vote_count": 103
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:42.221081+00:00",
+  "source": "TMDb"
+}

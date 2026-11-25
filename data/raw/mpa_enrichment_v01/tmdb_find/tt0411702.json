@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0411702?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h96aWNg5t3Dl7jqCHPeAqGXvaFD.jpg",
+        "genre_ids": [
+          18,
+          53,
+          10752
+        ],
+        "id": 11195,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Der neunte Tag",
+        "overview": "During WWII, head priest Henri Kremer is mysteriously freed from Dachau. He learns that he can return home to Luxembourg, for only nine days, during which he'll have to face a persuasive Gestapo chief who will put his faith to the test.",
+        "popularity": 1.8523,
+        "poster_path": "/iKcMiUVOdSrGzkNTSCJN3Fl3yl3.jpg",
+        "release_date": "2004-11-11",
+        "softcore": false,
+        "title": "The Ninth Day",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:28.695639+00:00",
+  "source": "TMDb"
+}

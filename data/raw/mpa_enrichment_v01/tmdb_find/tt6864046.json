@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6864046?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1A0h3Bek2eyxHNRikyZdXDGXxdS.jpg",
+        "genre_ids": [
+          28,
+          10752
+        ],
+        "id": 463319,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "影",
+        "overview": "In a kingdom ruled by a young and unpredictable king, the military commander has a secret weapon: a shadow, a look-alike who can fool both his enemies and the King himself. Now he must use this weapon in an intricate plan that will lead his people to victory in a war that the King does not want.",
+        "popularity": 4.7079,
+        "poster_path": "/h0iIEYdJ65xXiKjwtdUXy0bG07x.jpg",
+        "release_date": "2018-09-30",
+        "softcore": false,
+        "title": "Shadow",
+        "video": false,
+        "vote_average": 6.676,
+        "vote_count": 472
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:30.836340+00:00",
+  "source": "TMDb"
+}

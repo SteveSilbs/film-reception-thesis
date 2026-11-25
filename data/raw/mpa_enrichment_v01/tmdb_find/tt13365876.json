@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13365876?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iDTcJtM7MTRxkOpy1h7FuoS4t7i.jpg",
+        "genre_ids": [
+          35,
+          18,
+          36,
+          10749
+        ],
+        "id": 855262,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pinball: The Man Who Saved the Game",
+        "overview": "The dramatic comedy is based on the true story of writer and pinball wizard Roger Sharpe, chronicling his journey to overturn New York City’s 35-year ban on pinball.",
+        "popularity": 3.392,
+        "poster_path": "/gjGphbx4ZDwAYYWImpY427KGw7B.jpg",
+        "release_date": "2023-03-17",
+        "softcore": false,
+        "title": "Pinball: The Man Who Saved the Game",
+        "video": false,
+        "vote_average": 7.112,
+        "vote_count": 107
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:52.724317+00:00",
+  "source": "TMDb"
+}

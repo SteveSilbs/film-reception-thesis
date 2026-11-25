@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6256978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Jlr5sp6JCetEHP087skYz24S3T.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 544003,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Framing John DeLorean",
+        "overview": "A documentary interspersed with acted scenes, this portrait of John DeLorean covers the brilliant but tragically flawed automaker's rise to stardom and shocking down fall.",
+        "popularity": 2.8591,
+        "poster_path": "/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg",
+        "release_date": "2019-06-07",
+        "softcore": false,
+        "title": "Framing John DeLorean",
+        "video": false,
+        "vote_average": 6.118,
+        "vote_count": 55
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:18.078010+00:00",
+  "source": "TMDb"
+}

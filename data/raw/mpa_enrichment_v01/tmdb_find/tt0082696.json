@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082696?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nYLlApF2ucvJJ2p2yxVYg1bOqql.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 47957,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Madman",
+        "overview": "Madman Marz, an old folklore legend who murdered his family before escaping into the woods, is inadvertently summoned to a campsite to finish the spree he started decades ago.",
+        "popularity": 1.57,
+        "poster_path": "/2pZxY7b22LicdcvWNMCyX8VseVG.jpg",
+        "release_date": "1981-10-30",
+        "softcore": false,
+        "title": "Madman",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 191
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:23.507181+00:00",
+  "source": "TMDb"
+}

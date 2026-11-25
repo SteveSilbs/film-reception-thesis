@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14810692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xbpSvvbd064qT7NAVWMeL7zsl4J.jpg",
+        "genre_ids": [
+          10752,
+          28,
+          53,
+          18,
+          36
+        ],
+        "id": 607844,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "모가디슈",
+        "overview": "Diplomats from the North and South Korean embassies in Somalia attempt a daring joint escape from Mogadishu when the outbreak of civil war leaves them stranded.",
+        "popularity": 4.8155,
+        "poster_path": "/uZj357VwnONzHfQGBHpgDyw8uy6.jpg",
+        "release_date": "2021-07-28",
+        "softcore": false,
+        "title": "Escape from Mogadishu",
+        "video": false,
+        "vote_average": 7.065,
+        "vote_count": 217
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:18.952753+00:00",
+  "source": "TMDb"
+}

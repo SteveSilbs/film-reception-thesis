@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107096?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o0F4QDlH12j8GmGEV8GvSDGmyFT.jpg",
+        "genre_ids": [
+          36,
+          10752,
+          18
+        ],
+        "id": 31642,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heaven & Earth",
+        "overview": "In a small Vietnamese village torn apart by war, a young woman faces unimaginable horrors before deciding to escape to the city. There, she encounters a compassionate Marine who offers her hope and a chance at a new life, igniting the possibility of a future together.",
+        "popularity": 3.8093,
+        "poster_path": "/hvvR7Yf743pc2E2F1VJ2dfZl7OZ.jpg",
+        "release_date": "1993-12-25",
+        "softcore": false,
+        "title": "Heaven & Earth",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 294
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:19.460685+00:00",
+  "source": "TMDb"
+}

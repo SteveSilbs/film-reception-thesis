@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4537888?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lpByVKyDvEaMJAFn7cADocSZJ7c.jpg",
+        "genre_ids": [
+          28,
+          27
+        ],
+        "id": 462036,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Monster Project",
+        "overview": "A group of aspiring filmmakers interview three individuals who claim to be monsters. However, unique incidents start to occur when they start filming.",
+        "popularity": 2.4952,
+        "poster_path": "/1E0JW9zqFwOO7w0HiuEPo6N7HBl.jpg",
+        "release_date": "2017-08-18",
+        "softcore": false,
+        "title": "The Monster Project",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 189
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:43.137768+00:00",
+  "source": "TMDb"
+}

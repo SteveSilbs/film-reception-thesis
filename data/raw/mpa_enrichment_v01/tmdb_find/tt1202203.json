@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1202203?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6tSBfYL7XquMCjxbwZP1V2QcRcY.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 37514,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pray the Devil Back to Hell",
+        "overview": "Pray the Devil Back to Hell chronicles the remarkable story of the Liberian women who came together to end a bloody civil war and bring peace to their shattered country.",
+        "popularity": 1.3097,
+        "poster_path": "/glh1caauBwyV57cVqV61IMNpqpb.jpg",
+        "release_date": "2008-11-07",
+        "softcore": false,
+        "title": "Pray the Devil Back to Hell",
+        "video": false,
+        "vote_average": 7.143,
+        "vote_count": 14
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:33.150750+00:00",
+  "source": "TMDb"
+}

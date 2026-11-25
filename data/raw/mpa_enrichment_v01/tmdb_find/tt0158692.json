@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0158692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Myd8G3Rhdor0Kt7bIteHhNaeLc.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 55257,
+        "media_type": "movie",
+        "original_language": "fi",
+        "original_title": "Juha",
+        "overview": "A farmer's wife is seduced into running away from her stolid older husband by a city slicker, who enslaves her in a brothel.",
+        "popularity": 1.2794,
+        "poster_path": "/idh0ybgYH0ttildtRjxaRrYWWto.jpg",
+        "release_date": "1999-02-26",
+        "softcore": false,
+        "title": "Juha",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 72
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:17.782362+00:00",
+  "source": "TMDb"
+}

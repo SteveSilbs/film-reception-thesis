@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0206226?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gz0OkZ2f6h0yXG2tZgD8kamv9Se.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 27723,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Psycho Beach Party",
+        "overview": "Chicklet is a sixteen-year old tomboy who's desperate to be part of the in-crowd of Malibu beach surfers. She's the typical American girl - except for one little problem: her personality is split into more slices than a pepperoni pizza.",
+        "popularity": 2.0755,
+        "poster_path": "/28mzKFDyVzMVx9nhDrJQ3G2H7It.jpg",
+        "release_date": "2000-08-06",
+        "softcore": false,
+        "title": "Psycho Beach Party",
+        "video": false,
+        "vote_average": 5.711,
+        "vote_count": 109
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:36.433169+00:00",
+  "source": "TMDb"
+}

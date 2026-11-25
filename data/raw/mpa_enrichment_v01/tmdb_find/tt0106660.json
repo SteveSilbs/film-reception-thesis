@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106660?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vXqBQUTEpbuT035JgRS6R72NKyb.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 49299,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dangerous Game",
+        "overview": "A New York film director, working on his latest movie in Los Angeles, begins to reflect the actions in his movie and real life, especially when he begins an affair with the lead actress.",
+        "popularity": 1.9957,
+        "poster_path": "/lHD4z6KAjtDWKIMeChezIFon5bX.jpg",
+        "release_date": "1993-10-13",
+        "softcore": false,
+        "title": "Dangerous Game",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:54.877660+00:00",
+  "source": "TMDb"
+}

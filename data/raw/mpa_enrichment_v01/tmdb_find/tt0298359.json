@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0298359?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 47275,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Her Majesty",
+        "overview": "Her Majesty is a coming-of-age film about a young girl who realizes her lifelong dream when Queen Elizabeth II comes to visit her small hometown.",
+        "popularity": 0.9419,
+        "poster_path": "/5RKp4Y6XgNj4dD7YBenDNTLje69.jpg",
+        "release_date": "2001-10-06",
+        "softcore": false,
+        "title": "Her Majesty",
+        "video": false,
+        "vote_average": 6.333,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:16.076659+00:00",
+  "source": "TMDb"
+}

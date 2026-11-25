@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5989220?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fHN0wnNUQeyjQPkb9a590fWKFp0.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 432507,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Caméra de Claire",
+        "overview": "The story of female friendship as Frenchwoman Claire helps the subject of her photograph, Min-Hee, discover why she was fired without apparent cause.",
+        "popularity": 3.0195,
+        "poster_path": "/kzQQgLsP6rDS5eUubG5xqvi4Ro4.jpg",
+        "release_date": "2018-03-07",
+        "softcore": false,
+        "title": "Claire's Camera",
+        "video": false,
+        "vote_average": 6.244,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:08.858685+00:00",
+  "source": "TMDb"
+}

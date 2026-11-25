@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101393?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sRZjzfBbBwRVI8oO5OtkaCYPFad.jpg",
+        "genre_ids": [
+          18,
+          53,
+          28,
+          80
+        ],
+        "id": 2924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Backdraft",
+        "overview": "Two feuding siblings carrying on a heroic family tradition as Chicago firefighters. But when a puzzling series of arson attacks is reported, they are forced to set aside their differences to solve the mystery surrounding these crimes.",
+        "popularity": 6.7318,
+        "poster_path": "/bymJtYNIdiAiBR1LRetaJXbfryc.jpg",
+        "release_date": "1991-05-24",
+        "softcore": false,
+        "title": "Backdraft",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 1625
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:37.231625+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3697566?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c1fDKwLbInSP6AzTFUtiajJ4uGv.jpg",
+        "genre_ids": [
+          28,
+          53,
+          18
+        ],
+        "id": 265851,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "우는 남자",
+        "overview": "A hitman accidentally kills a little girl. Filled with regret, he wants to quit. But then to tie up loose ends, he is forced to go on another job, to kill the girl's mother.",
+        "popularity": 3.1979,
+        "poster_path": "/t3vtsQtu76xMKLal0g1UYkmZD2e.jpg",
+        "release_date": "2014-06-04",
+        "softcore": false,
+        "title": "No Tears for the Dead",
+        "video": false,
+        "vote_average": 7.291,
+        "vote_count": 309
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:06.969749+00:00",
+  "source": "TMDb"
+}

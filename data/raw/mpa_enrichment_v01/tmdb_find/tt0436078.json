@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0436078?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t3OV9H1RNK5KhbWR7ACmaUAkgx8.jpg",
+        "genre_ids": [
+          35,
+          99
+        ],
+        "id": 15258,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Aristocrats",
+        "overview": "One hundred superstar comedians tell the same very, VERY dirty, filthy joke--one shared privately by comics since Vaudeville.",
+        "popularity": 2.7014,
+        "poster_path": "/Ag25aONVwWspQAuEPwNKmwUOvce.jpg",
+        "release_date": "2005-07-29",
+        "softcore": false,
+        "title": "The Aristocrats",
+        "video": false,
+        "vote_average": 5.924,
+        "vote_count": 184
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:05.659099+00:00",
+  "source": "TMDb"
+}

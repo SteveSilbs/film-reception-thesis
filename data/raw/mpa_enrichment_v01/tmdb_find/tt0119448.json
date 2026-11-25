@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119448?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7rxKreyDYVaHCOm93cZ1GaK5ZeO.jpg",
+        "genre_ids": [
+          36,
+          18
+        ],
+        "id": 17139,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "Karakter",
+        "overview": "In pre-WWII Holland, the penniless, illegitimate son of a powerful bailiff sets out to become a lawyer as he spends a lifetime struggling to prove his worth to his relentlessly spiteful father.",
+        "popularity": 2.0247,
+        "poster_path": "/v7TWGTZ6fNkY72IyoiVIcnlwniU.jpg",
+        "release_date": "1997-04-17",
+        "softcore": false,
+        "title": "Character",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:45.328746+00:00",
+  "source": "TMDb"
+}

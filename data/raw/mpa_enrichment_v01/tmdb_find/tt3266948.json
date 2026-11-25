@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3266948?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmXCdGevDwKTRJUzXOZej9DyLeD.jpg",
+        "genre_ids": [
+          53,
+          18,
+          10749
+        ],
+        "id": 332936,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Any Day",
+        "overview": "Following his release from prison, an ex-fighter meets a woman who helps him put his life back together.",
+        "popularity": 1.8426,
+        "poster_path": "/zerBCSeJmZ1nms75tck4nkvQHAN.jpg",
+        "release_date": "2015-03-27",
+        "softcore": false,
+        "title": "Any Day",
+        "video": false,
+        "vote_average": 5.038,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:12.485100+00:00",
+  "source": "TMDb"
+}

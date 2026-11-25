@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4621872?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lmVtUoozJqZdXRB3pFM5aOzZprk.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 380225,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "La pazza gioia",
+        "overview": "Two mental patients with opposite personalities ditch their Tuscan hospital and embark on an unpredictable exploration of the real world.",
+        "popularity": 4.159,
+        "poster_path": "/pSVdOFu22jGWRHyCoJwIJTYuDBD.jpg",
+        "release_date": "2016-05-17",
+        "softcore": false,
+        "title": "Like Crazy",
+        "video": false,
+        "vote_average": 7.374,
+        "vote_count": 911
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:53.887228+00:00",
+  "source": "TMDb"
+}

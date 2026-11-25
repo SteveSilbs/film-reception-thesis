@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117107?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3RbfSjGLDKHSvoUEVxPZHODJMXS.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53,
+          80
+        ],
+        "id": 10990,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mulholland Falls",
+        "overview": "In 1950s Los Angeles, a special crime squad of the LAPD investigates the murder of a young woman.",
+        "popularity": 3.95,
+        "poster_path": "/tT5rYDXloX5ZxISr8HdlRC9TBcP.jpg",
+        "release_date": "1996-04-26",
+        "softcore": false,
+        "title": "Mulholland Falls",
+        "video": false,
+        "vote_average": 6.031,
+        "vote_count": 337
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:06.708960+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9606374?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7FQHLt4iNh2TZ58cAAYrZK0xogg.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 575417,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "On the Rocks",
+        "overview": "Faced with sudden doubts about her marriage, a young New York mother teams up with her larger-than-life playboy father to tail her husband.",
+        "popularity": 10.0973,
+        "poster_path": "/fcijRCmB7yTtloh4Pumy9b1rkwU.jpg",
+        "release_date": "2020-10-02",
+        "softcore": false,
+        "title": "On the Rocks",
+        "video": false,
+        "vote_average": 6.083,
+        "vote_count": 821
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:44.994912+00:00",
+  "source": "TMDb"
+}

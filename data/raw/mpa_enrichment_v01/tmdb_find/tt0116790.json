@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116790?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q9GAThBRXMeXFLArzxt1tpbjK7E.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 784,
+        "media_type": "movie",
+        "original_language": "cs",
+        "original_title": "Kolja",
+        "overview": "After a fictitious marriage with a Russian emigrant, Cellisten Louka, a Czech man, must suddenly take responsibility for her son. However, it’s not long before the communication barrier is broken between the two new family members.",
+        "popularity": 2.4387,
+        "poster_path": "/fB0cGiEOngfsfyDHXIpFOmEwFgi.jpg",
+        "release_date": "1996-05-15",
+        "softcore": false,
+        "title": "Kolya",
+        "video": false,
+        "vote_average": 7.377,
+        "vote_count": 220
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:47.150385+00:00",
+  "source": "TMDb"
+}

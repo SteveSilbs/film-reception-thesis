@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075144?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qDJGsJ4BBMB6fnxY9MxxIkhRaZM.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 63848,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ritz",
+        "overview": "To escape from a mobster, businessman Gaetano Proclo orders a cab driver to take him to a place where he can't be found. Unfortunately for Gaetano, the place turns out to be a gay bathhouse.",
+        "popularity": 2.5096,
+        "poster_path": "/h5z2AvjDFVMJmGN2EE4vS7tSw1C.jpg",
+        "release_date": "1976-08-12",
+        "softcore": false,
+        "title": "The Ritz",
+        "video": false,
+        "vote_average": 6.024,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:22.368631+00:00",
+  "source": "TMDb"
+}

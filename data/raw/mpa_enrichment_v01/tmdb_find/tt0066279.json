@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066279?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3AADhdnGMABTMOOEb1as4Lt9Zfj.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 37662,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Railway Children",
+        "overview": "At the dawn of the 20th century, following their father's arrest on suspicion of betraying state secrets, the three Waterbury children—Bobbie, Phyllis and Peter—move with their mother to Yorkshire, where they find themselves involved in unexpected dramas along the railway by their new home.",
+        "popularity": 1.5001,
+        "poster_path": "/kusEIHfdngzcypY36yjWJVWMShj.jpg",
+        "release_date": "1970-12-21",
+        "softcore": false,
+        "title": "The Railway Children",
+        "video": false,
+        "vote_average": 6.738,
+        "vote_count": 103
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:07.551017+00:00",
+  "source": "TMDb"
+}

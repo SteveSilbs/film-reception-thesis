@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078902?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yNjrT8bsr5WR9bmRjLsIwIoZtFR.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 20283,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breaking Away",
+        "overview": "Dave, nineteen, has just graduated high school, with his three friends: the comical Cyril, the warm hearted but short-tempered Moocher, and the athletic, spiteful but good-hearted Mike. Now, Dave enjoys racing bikes and hopes to race the Italians one day, and even takes up the Italian culture, much to his friends' and parents' annoyance.",
+        "popularity": 2.7405,
+        "poster_path": "/k7b5GsVJK1hfdwoYqcczN9pBba6.jpg",
+        "release_date": "1979-05-24",
+        "softcore": false,
+        "title": "Breaking Away",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 307
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:28.115804+00:00",
+  "source": "TMDb"
+}

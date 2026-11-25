@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091064?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g1FzhbtWYKk9WMJYi1X26kf2Q4Q.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 9426,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fly",
+        "overview": "When brilliant, eccentric scientist Seth Brundle makes a huge technological breakthrough in teleportation, he decides to test it on himself. Unbeknownst to him, a common housefly manages to get inside the device and the two become one.",
+        "popularity": 18.161,
+        "poster_path": "/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg",
+        "release_date": "1986-08-15",
+        "softcore": false,
+        "title": "The Fly",
+        "video": false,
+        "vote_average": 7.446,
+        "vote_count": 5136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:02.137093+00:00",
+  "source": "TMDb"
+}

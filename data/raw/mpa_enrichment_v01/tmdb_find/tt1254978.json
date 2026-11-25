@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1254978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 140781,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Daylight",
+        "overview": "Young newlyweds Irene and Daniel make the mistake of picking up a hitchhiker – and soon find themselves taken hostage by three dangerous criminals.",
+        "popularity": 2.1092,
+        "poster_path": "/8XsvYrlTgyUqLdpkc0VWnkH0U9K.jpg",
+        "release_date": "2011-07-17",
+        "softcore": false,
+        "title": "Daylight",
+        "video": false,
+        "vote_average": 4.45,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:19.027083+00:00",
+  "source": "TMDb"
+}

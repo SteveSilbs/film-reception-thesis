@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1339268?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fCepmm7rPGrSJMrXHqvllLR8yqF.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 36703,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beeswax",
+        "overview": "Jeannie and her estranged business partner Amanda have a falling out leading to Amanda getting back with an ex and Jeannie bonding more with her non-paralyzed twin Lauren.",
+        "popularity": 1.0703,
+        "poster_path": "/fKhLIS8JC54o4yD2BHRuGhsz7l5.jpg",
+        "release_date": "2009-08-07",
+        "softcore": false,
+        "title": "Beeswax",
+        "video": false,
+        "vote_average": 5.575,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:56.820093+00:00",
+  "source": "TMDb"
+}

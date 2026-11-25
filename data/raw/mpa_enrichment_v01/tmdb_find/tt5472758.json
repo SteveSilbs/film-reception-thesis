@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5472758?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v3bsLir6vYYYw94PGeGMABnRj52.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 406042,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "हैप्पी भाग जाएगी",
+        "overview": "After fleeing an arranged marriage, a feisty Indian woman finds herself stranded in Pakistan where the ex-governor's son helps reunite her with her boyfriend.",
+        "popularity": 1.0679,
+        "poster_path": "/sEWDNSBe5BfUchkJ5BsJV6VUgwF.jpg",
+        "release_date": "2016-08-19",
+        "softcore": false,
+        "title": "Happy Bhag Jayegi",
+        "video": false,
+        "vote_average": 6.308,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:33.221350+00:00",
+  "source": "TMDb"
+}

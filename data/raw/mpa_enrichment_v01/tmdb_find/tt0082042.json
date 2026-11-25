@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qYvRH12odU5VZHZTHgP2iMm418t.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 61653,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Back Roads",
+        "overview": "A prostitute and a drifter find themselves bound together as they make their way through the rural South, doing what they have to do to survive.",
+        "popularity": 1.875,
+        "poster_path": "/gjEnwAqNADksJugIs2F7EgQ5ekp.jpg",
+        "release_date": "1981-03-13",
+        "softcore": false,
+        "title": "Back Roads",
+        "video": false,
+        "vote_average": 5.417,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:42.917151+00:00",
+  "source": "TMDb"
+}

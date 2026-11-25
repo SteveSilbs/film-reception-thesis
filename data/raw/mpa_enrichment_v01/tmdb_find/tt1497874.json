@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1497874?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eeUxTgnKt8ZD6V0AFU6eFN1dd7g.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          35,
+          53
+        ],
+        "id": 55934,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cold Weather",
+        "overview": "A guy who moves back to Portland, Oregon becomes involved in the mystery of his ex-girlfriend's disappearance.",
+        "popularity": 2.4914,
+        "poster_path": "/veV9i4eEeUKvZOyHWrkjwiVIQtp.jpg",
+        "release_date": "2010-03-13",
+        "softcore": false,
+        "title": "Cold Weather",
+        "video": false,
+        "vote_average": 6.181,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:34.209839+00:00",
+  "source": "TMDb"
+}

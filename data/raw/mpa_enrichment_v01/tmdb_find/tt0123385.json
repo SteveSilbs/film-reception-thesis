@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123385?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AnY6qCODxXB81Sn56QvxS6EwwZA.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 39177,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Artemisia",
+        "overview": "The story of Artemisia Gentileschi (1593-1653), one of the first well-known female painters, including her youth, when she was guided and protected by her father, the painter Orazio Gentileschi.",
+        "popularity": 1.505,
+        "poster_path": "/5mMzt0Cw99wNk0xTT7YOdRxaqZp.jpg",
+        "release_date": "1997-09-10",
+        "softcore": false,
+        "title": "Artemisia",
+        "video": false,
+        "vote_average": 6.064,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:31.498166+00:00",
+  "source": "TMDb"
+}

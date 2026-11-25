@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115433?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yqh3mb9jd3GTTs09ZlnW4mxS95z.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 11674,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "101 Dalmatians",
+        "overview": "An evil, high-fashion designer plots to steal Dalmatian puppies in order to make an extravagant fur coat, but instead creates an extravagant mess.",
+        "popularity": 11.7159,
+        "poster_path": "/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg",
+        "release_date": "1996-11-27",
+        "softcore": false,
+        "title": "101 Dalmatians",
+        "video": false,
+        "vote_average": 5.948,
+        "vote_count": 3724
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:15.020394+00:00",
+  "source": "TMDb"
+}

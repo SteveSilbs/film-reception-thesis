@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082748?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2ToE0hZaf16U4cM0D84L4DzQnSx.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 47886,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Mil gritos tiene la noche",
+        "overview": "A frustrated Boston detective searches for the maniac responsible for mutilating a number of university coeds.",
+        "popularity": 2.2431,
+        "poster_path": "/pYviMR1o0g8VMUZJK5WTvnZBS2g.jpg",
+        "release_date": "1982-08-23",
+        "softcore": false,
+        "title": "Pieces",
+        "video": false,
+        "vote_average": 5.933,
+        "vote_count": 291
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:24.343786+00:00",
+  "source": "TMDb"
+}

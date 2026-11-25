@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4625334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eTovTpBgekkg9HZ5wGXUiiWys9M.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 381015,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Other Half",
+        "overview": "A grief-stricken man and a bipolar woman fall in love and attempt to forge a simple life together.",
+        "popularity": 1.6709,
+        "poster_path": "/jZ32u1vf7lb25rpuPl6LWoZAUvD.jpg",
+        "release_date": "2016-12-02",
+        "softcore": false,
+        "title": "The Other Half",
+        "video": false,
+        "vote_average": 6.054,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:55.536508+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12800524?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zlj0zHo67xXoj7hvwGtaKRkSdBV.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          18
+        ],
+        "id": 728526,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Encounter",
+        "overview": "A decorated Marine goes on a rescue mission to save his two young sons from an unhuman threat. As their journey takes them in increasingly dangerous directions, the boys will need to leave their childhoods behind.",
+        "popularity": 4.5868,
+        "poster_path": "/AjRUsn8m2znK4mQuYR5fUguBDQM.jpg",
+        "release_date": "2021-12-03",
+        "softcore": false,
+        "title": "Encounter",
+        "video": false,
+        "vote_average": 6.262,
+        "vote_count": 476
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:42.783696+00:00",
+  "source": "TMDb"
+}

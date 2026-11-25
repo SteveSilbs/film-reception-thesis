@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101889?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3NyCi98Y2lqLawrV41kNCcyo6Ab.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 177,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Fisher King",
+        "overview": "Two troubled men face their terrible destinies and events of their past as they join together on a mission to find the Holy Grail and thus to save themselves.",
+        "popularity": 6.1085,
+        "poster_path": "/hwIYw22HmAUMobV4zsX69MgfVUz.jpg",
+        "release_date": "1991-09-20",
+        "softcore": false,
+        "title": "The Fisher King",
+        "video": false,
+        "vote_average": 7.309,
+        "vote_count": 1515
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:00.513769+00:00",
+  "source": "TMDb"
+}

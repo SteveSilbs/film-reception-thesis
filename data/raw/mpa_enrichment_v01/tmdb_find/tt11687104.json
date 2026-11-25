@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11687104?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cSjccCESfkHq2AltVkY3WRYXqdg.jpg",
+        "genre_ids": [
+          53,
+          18,
+          10749
+        ],
+        "id": 850028,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Alice, Darling",
+        "overview": "Pushed to the breaking point by Simon, her psychologically abusive boyfriend, Alice becomes an unwitting participant in an intervention staged by her two closest friends while on vacation. As she rediscovers the essence of herself and gains some much-needed perspective, she slowly starts to fray the cords of codependency that bind her. However, Simon's vengeance is as inevitable as it is shattering, and once unleashed, it tests her strength, her courage, and the bonds of deep-rooted friendships.",
+        "popularity": 6.8168,
+        "poster_path": "/3QpO7dxLXBdPgWpNLKvRNojz7bv.jpg",
+        "release_date": "2022-12-30",
+        "softcore": false,
+        "title": "Alice, Darling",
+        "video": false,
+        "vote_average": 5.621,
+        "vote_count": 335
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:41.131535+00:00",
+  "source": "TMDb"
+}

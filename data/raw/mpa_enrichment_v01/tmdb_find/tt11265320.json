@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11265320?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2yk1p4atSNCh0DLucGiWd68TL4b.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 739643,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Escape the Field",
+        "overview": "Six strangers suddenly awaken in a remote, endless cornfield. Stripped of their possessions, they are left with only six items: a gun with a single bullet, matches, a lantern, a knife, a compass, and a flask of water. As mysterious sirens blare in the distance and traps appear at every turn, the group realizes it’s been plunged into a cat-and-mouse game with an unseen evil, and survival depends upon solving a diabolical and deadly puzzle.",
+        "popularity": 4.8174,
+        "poster_path": "/3qDumKWwi3YZacMI9u2UoPHWVDi.jpg",
+        "release_date": "2022-05-06",
+        "softcore": false,
+        "title": "Escape the Field",
+        "video": false,
+        "vote_average": 4.87,
+        "vote_count": 142
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:34.878260+00:00",
+  "source": "TMDb"
+}

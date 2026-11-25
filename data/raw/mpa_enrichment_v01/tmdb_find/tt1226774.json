@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1226774?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/baRFkHjBNSEF2frf0Gh8dZBFewl.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 19833,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "In the Loop",
+        "overview": "The US President and the UK Prime Minister are planning on launching a war in the Middle East, but—behind the scenes—government officials and advisers are either promoting the war or are trying to prevent it.",
+        "popularity": 4.4401,
+        "poster_path": "/jL6txnziFSeEifQkqnPBtaPaiXU.jpg",
+        "release_date": "2009-01-22",
+        "softcore": false,
+        "title": "In the Loop",
+        "video": false,
+        "vote_average": 7.016,
+        "vote_count": 808
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:51.788562+00:00",
+  "source": "TMDb"
+}

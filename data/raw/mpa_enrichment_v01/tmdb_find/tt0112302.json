@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112302?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jP8lHNHD89xaRPfAdyz5KEVYcSb.jpg",
+        "genre_ids": [
+          10751,
+          28,
+          12,
+          18
+        ],
+        "id": 45325,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tom and Huck",
+        "overview": "A mischievous young boy, Tom Sawyer, witnesses a murder by the deadly Injun Joe. Tom becomes friends with Huckleberry Finn, a boy with no future and no family. Tom has to choose between honoring a friendship or honoring an oath because the town alcoholic is accused of the murder. Tom and Huck go through several adventures trying to retrieve evidence.",
+        "popularity": 2.4094,
+        "poster_path": "/bMY31ikEOIPOHqQwhPhII8UVBln.jpg",
+        "release_date": "1995-12-22",
+        "softcore": false,
+        "title": "Tom and Huck",
+        "video": false,
+        "vote_average": 5.314,
+        "vote_count": 220
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:51.834498+00:00",
+  "source": "TMDb"
+}

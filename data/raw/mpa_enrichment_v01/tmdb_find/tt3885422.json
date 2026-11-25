@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3885422?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hqS6WKgGBKZITXLCiBBIBfxvE2J.jpg",
+        "genre_ids": [
+          16,
+          14,
+          28,
+          27
+        ],
+        "id": 795522,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Spine of Night",
+        "overview": "When ancient dark magic falls into sinister hands and unleashes ages of suffering onto mankind, a group of heroes from different eras and cultures must band together in order to defeat it at all costs.",
+        "popularity": 3.6266,
+        "poster_path": "/9uERhKRCtgDztLsx5Pg36j61rqC.jpg",
+        "release_date": "2021-10-29",
+        "softcore": false,
+        "title": "The Spine of Night",
+        "video": false,
+        "vote_average": 6.005,
+        "vote_count": 102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:53.561922+00:00",
+  "source": "TMDb"
+}

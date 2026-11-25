@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14336174?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iozxwgTMgaqljPfZ5fE7913mLU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 807862,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Peter von Kant",
+        "overview": "Peter von Kant, a successful, famous director, lives with his assistant Karl, whom he likes to mistreat and humiliate. Through the great actress Sidonie, he meets and falls in love with Amir, a handsome young man of modest means. He offers to share his apartment and help Amir break into the world of cinema. Several months later, Amir becomes a star. But as soon as he acquires fame, he breaks up with Peter, leaving him alone to face himself.",
+        "popularity": 3.7119,
+        "poster_path": "/5ZTjS0XmJHCAcp0jWj6tR64hAeJ.jpg",
+        "release_date": "2022-07-06",
+        "softcore": false,
+        "title": "Peter von Kant",
+        "video": false,
+        "vote_average": 5.774,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:36.532948+00:00",
+  "source": "TMDb"
+}

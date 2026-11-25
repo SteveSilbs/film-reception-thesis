@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066473?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/z2mntgw06VvPybd1YlNBi5prg7N.jpg",
+        "genre_ids": [
+          10752,
+          36,
+          18
+        ],
+        "id": 11165,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tora! Tora! Tora!",
+        "overview": "In the summer of 1941, the United States and Japan seem on the brink of war after constant embargos and failed diplomacy come to no end. \"Tora! Tora! Tora!\", named after the code words used by the lead Japanese pilot to indicate they had surprised the Americans, covers the days leading up to the attack on Pearl Harbor, which plunged America into the Second World War.",
+        "popularity": 6.1705,
+        "poster_path": "/c311sN931DixuZRer0JGYCwpx9N.jpg",
+        "release_date": "1970-01-26",
+        "softcore": false,
+        "title": "Tora! Tora! Tora!",
+        "video": false,
+        "vote_average": 7.181,
+        "vote_count": 622
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:15.126128+00:00",
+  "source": "TMDb"
+}

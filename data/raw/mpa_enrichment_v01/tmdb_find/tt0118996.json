@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118996?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/caaLhZmZm6kQVAnYInjIPiNBIE8.jpg",
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 10347,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Dobermann",
+        "overview": "The charismatic criminal Dobermann, who got his first gun when he was christened, leads a gang of brutal robbers. After a complex and brutal bank robbery, they are being hunted by the Paris police. The hunt is led by the sadistic cop Christini, who only has one goal: to catch Dobermann at any cost.",
+        "popularity": 3.512,
+        "poster_path": "/3rahpIHJBenGJKI1EfAHlGSfKEY.jpg",
+        "release_date": "1997-06-18",
+        "softcore": false,
+        "title": "Dobermann",
+        "video": false,
+        "vote_average": 6.463,
+        "vote_count": 572
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:55.360767+00:00",
+  "source": "TMDb"
+}

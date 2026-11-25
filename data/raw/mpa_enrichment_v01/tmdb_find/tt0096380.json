@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0096380?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/indT0Jfms3lN4nDFuRSSSdpCQ6s.jpg",
+        "genre_ids": [
+          35,
+          14
+        ],
+        "id": 26603,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vice Versa",
+        "overview": "A mysterious oriental skull transforms a father into his son, and vice versa.",
+        "popularity": 3.8122,
+        "poster_path": "/6XOY24NV30EI62sqsCOlmZdmKfh.jpg",
+        "release_date": "1988-02-25",
+        "softcore": false,
+        "title": "Vice Versa",
+        "video": false,
+        "vote_average": 5.762,
+        "vote_count": 210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:58.647217+00:00",
+  "source": "TMDb"
+}

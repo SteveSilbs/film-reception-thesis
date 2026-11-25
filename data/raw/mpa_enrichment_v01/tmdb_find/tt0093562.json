@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093562?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8JGukOOmot89PA8HTMm23V5pYIa.jpg",
+        "genre_ids": [
+          36,
+          18
+        ],
+        "id": 63639,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Month in the Country",
+        "overview": "A destitute WWI veteran is hired to help carry out restoration work on a medieval mural in a rural Yorkshire church. While living in the quiet village, he forms a close friendship with an archaeologist and begins to come to terms with his trauma.",
+        "popularity": 1.9224,
+        "poster_path": "/sbEinEvaz0mWcjbGqAx2764R1Ys.jpg",
+        "release_date": "1987-09-27",
+        "softcore": false,
+        "title": "A Month in the Country",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:19.300427+00:00",
+  "source": "TMDb"
+}

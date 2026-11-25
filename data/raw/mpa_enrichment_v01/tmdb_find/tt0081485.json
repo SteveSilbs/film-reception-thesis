@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081485?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ey11qAO0jST1YP25GuqdAtD4Y3M.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 41034,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Serial",
+        "overview": "A man resists the California fads that his wife, friends and wealthy Marin County neighbors embrace.",
+        "popularity": 1.9983,
+        "poster_path": "/8JxAZlcYOyZtNiUTUtBzgzskFN9.jpg",
+        "release_date": "1980-03-28",
+        "softcore": false,
+        "title": "Serial",
+        "video": false,
+        "vote_average": 5.644,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:23.111930+00:00",
+  "source": "TMDb"
+}

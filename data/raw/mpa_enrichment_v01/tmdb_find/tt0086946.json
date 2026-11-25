@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p0lmNFvKztoVYtiYqQ7aVG0uBvw.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 17667,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beat Street",
+        "overview": "An aspiring DJ, from the South Bronx, and his best friend, a promoter, try to get into show business by exposing people to hip-hop music and culture.",
+        "popularity": 2.4984,
+        "poster_path": "/cn0gXtGgQXT7EVVXKJRhK4E1nOc.jpg",
+        "release_date": "1984-06-08",
+        "softcore": false,
+        "title": "Beat Street",
+        "video": false,
+        "vote_average": 6.851,
+        "vote_count": 97
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:29:00.222027+00:00",
+  "source": "TMDb"
+}

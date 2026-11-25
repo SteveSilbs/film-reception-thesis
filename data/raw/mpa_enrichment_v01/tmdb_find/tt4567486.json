@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4567486?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cQQXvzcX62oEpyzh6aWGBYbTNI4.jpg",
+        "genre_ids": [
+          28,
+          27,
+          878
+        ],
+        "id": 336265,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mind's Eye",
+        "overview": "Zack Connors and Rachel Meadows were born with incredible psychokinetic capabilities. When word of their supernatural talents gets out, they find themselves the prisoners of Michael Slovak, a deranged doctor intent on harvesting their powers.",
+        "popularity": 2.3936,
+        "poster_path": "/vwyhFGCaSpqR9nvWpt9CRnr6oDY.jpg",
+        "release_date": "2015-08-05",
+        "softcore": false,
+        "title": "The Mind's Eye",
+        "video": false,
+        "vote_average": 4.937,
+        "vote_count": 95
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:46.210089+00:00",
+  "source": "TMDb"
+}

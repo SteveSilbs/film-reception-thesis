@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070895?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vcuT4cRrr1e7Pzy0U4qlHiEcYrq.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 25473,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Walking Tall",
+        "overview": "Ex-wrestler and Tennessee Sheriff Buford Pusser walks tall and carries a big stick as he tussles with county-wide corruption and moonshining thugs.",
+        "popularity": 3.1252,
+        "poster_path": "/dG5lP5vbbRnnrzhk9Za7pT1cwzu.jpg",
+        "release_date": "1973-02-22",
+        "softcore": false,
+        "title": "Walking Tall",
+        "video": false,
+        "vote_average": 6.564,
+        "vote_count": 148
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:03.308962+00:00",
+  "source": "TMDb"
+}

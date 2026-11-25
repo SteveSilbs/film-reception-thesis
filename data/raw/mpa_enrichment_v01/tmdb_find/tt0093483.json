@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093483?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uPeLGj9psrkOvvfsgn3isLnZHuJ.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 27342,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Malone",
+        "overview": "Erstwhile C.I.A. assassin Richard Malone hopes for a tranquil retirement in the placid Pacific Northwest, but what he gets is a rumble with a right-wing extremist plotting a secret revolution.",
+        "popularity": 2.2866,
+        "poster_path": "/uA32G48OnKutmWdifMSi9hp2jed.jpg",
+        "release_date": "1987-05-01",
+        "softcore": false,
+        "title": "Malone",
+        "video": false,
+        "vote_average": 5.987,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:12.861463+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2023690?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wNw6IumUIONZcbGjKjnA77GVpfy.jpg",
+        "genre_ids": [
+          35,
+          80,
+          10749,
+          27
+        ],
+        "id": 117974,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sightseers",
+        "overview": "Chris wants to show girlfriend Tina his world, but events soon conspire against the couple and their dream caravan holiday takes a very wrong turn.",
+        "popularity": 4.226,
+        "poster_path": "/l52cpdZcVkEVTaLqga6xxSQoaKX.jpg",
+        "release_date": "2012-11-30",
+        "softcore": false,
+        "title": "Sightseers",
+        "video": false,
+        "vote_average": 6.29,
+        "vote_count": 587
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:58.922880+00:00",
+  "source": "TMDb"
+}

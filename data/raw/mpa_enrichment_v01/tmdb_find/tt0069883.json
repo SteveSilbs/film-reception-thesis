@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069883?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5CmrF7EqhYINcKh5uoS66GVOQyw.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          35
+        ],
+        "id": 84847,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cinderella Liberty",
+        "overview": "A lonely Navy sailor falls in love with a Seattle hooker and becomes a surrogate father figure for her son during an extended liberty due to his service records being lost.",
+        "popularity": 1.5279,
+        "poster_path": "/eySmZJyPAJ4nQDvrpU59NSCbZHI.jpg",
+        "release_date": "1973-12-18",
+        "softcore": false,
+        "title": "Cinderella Liberty",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:20.403507+00:00",
+  "source": "TMDb"
+}

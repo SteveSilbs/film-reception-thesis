@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0412042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/szlYztG8UbXK324XXAN6RnXsdNG.jpg",
+        "genre_ids": [
+          18,
+          53,
+          36
+        ],
+        "id": 62504,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Всадник по имени Смерть",
+        "overview": "In pre-Soviet Russia, Boris Savinkov leads a terrorist faction of Socialist-Revolutionary Party members responsible for the deaths of governors and ministers.",
+        "popularity": 0.992,
+        "poster_path": "/lEMBfTyOgi9jfXYos7qwl8KVM7g.jpg",
+        "release_date": "2004-04-22",
+        "softcore": false,
+        "title": "The Rider Named Death",
+        "video": false,
+        "vote_average": 4.647,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:29.538565+00:00",
+  "source": "TMDb"
+}

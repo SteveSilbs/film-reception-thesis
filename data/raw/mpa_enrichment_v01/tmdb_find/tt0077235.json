@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077235?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e20kROlZYqo2OAewVgdoTn5bNef.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 18387,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Big Wednesday",
+        "overview": "Three 1960s California surfers fool around, drift apart and reunite years later to ride epic waves.",
+        "popularity": 2.6479,
+        "poster_path": "/zMOZoNszmmlf3jUivDUEFgCrReo.jpg",
+        "release_date": "1978-05-26",
+        "softcore": false,
+        "title": "Big Wednesday",
+        "video": false,
+        "vote_average": 6.937,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:23.919071+00:00",
+  "source": "TMDb"
+}

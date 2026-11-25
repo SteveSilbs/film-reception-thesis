@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4819560?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/72d7ea1TARJvbnIo3hkzklTmQsC.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 362154,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "解救吾先生",
+        "overview": "Mr. Wu, a Hong Kong movie star, is kidnapped in Beijing by Zhang Hua's gang. The police quickly form a task force and begin the search, ignoring that detectives in charge have only twenty hours before the deadline.",
+        "popularity": 2.0557,
+        "poster_path": "/anGZgk3iSWxnL2KOgw1SYQwv0ns.jpg",
+        "release_date": "2015-09-30",
+        "softcore": false,
+        "title": "Saving Mr. Wu",
+        "video": false,
+        "vote_average": 6.371,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:33.606807+00:00",
+  "source": "TMDb"
+}

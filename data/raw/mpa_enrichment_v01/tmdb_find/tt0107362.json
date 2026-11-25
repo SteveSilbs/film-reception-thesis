@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107362?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bumIpNTKmLY380bruTgIDTrXfpZ.jpg",
+        "genre_ids": [
+          14,
+          28,
+          35
+        ],
+        "id": 9593,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Last Action Hero",
+        "overview": "After his father's death, a young boy finds solace in action movies featuring an indestructible cop. Given a magic ticket by a theater manager, he is transported into the film and teams up with the cop to stop a villain who escapes into the real world.",
+        "popularity": 8.9163,
+        "poster_path": "/vkhEaWAv5j3qgrOGp3BgMeiYPKj.jpg",
+        "release_date": "1993-06-18",
+        "softcore": false,
+        "title": "Last Action Hero",
+        "video": false,
+        "vote_average": 6.487,
+        "vote_count": 3100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:33.892410+00:00",
+  "source": "TMDb"
+}

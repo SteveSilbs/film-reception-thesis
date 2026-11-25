@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0328880?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sZhY0BAsN1bMAPLIqMRqG1fqb3A.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751
+        ],
+        "id": 10009,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Brother Bear",
+        "overview": "When an impulsive boy named Kenai is magically transformed into a bear, he must literally walk in another's footsteps until he learns some valuable life lessons. His courageous and often zany journey introduces him to a forest full of wildlife, including the lovable bear cub Koda, hilarious moose Rutt and Tuke, woolly mammoths and rambunctious rams.",
+        "popularity": 14.0047,
+        "poster_path": "/otptPbEY0vBostmo95xwiiumMJm.jpg",
+        "release_date": "2003-10-23",
+        "softcore": false,
+        "title": "Brother Bear",
+        "video": false,
+        "vote_average": 7.284,
+        "vote_count": 5863
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:30.828442+00:00",
+  "source": "TMDb"
+}

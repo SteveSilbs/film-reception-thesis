@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072325?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8lbv9a4QivdrSmeFPGXHRrxwe72.jpg",
+        "genre_ids": [
+          18,
+          28,
+          53
+        ],
+        "id": 22121,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Truck Turner",
+        "overview": "Truck Turner and his partner Jerry, who make their living as bounty hunters in Los Angeles, are hired to hunt down Gator, a pimp who has skipped bail.",
+        "popularity": 1.7108,
+        "poster_path": "/lMB0WY73s8AOns9cUmdAT3USreo.jpg",
+        "release_date": "1974-06-26",
+        "softcore": false,
+        "title": "Truck Turner",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:52.256267+00:00",
+  "source": "TMDb"
+}

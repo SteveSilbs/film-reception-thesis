@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3395184?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qniTtPxL7kh899XeCl66SsmxAB2.jpg",
+        "genre_ids": [
+          27,
+          10749,
+          878
+        ],
+        "id": 241855,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spring",
+        "overview": "A young man in a personal tailspin flees the US to Italy, where he sparks up a romance with a woman harboring a dark, primordial secret.",
+        "popularity": 3.1146,
+        "poster_path": "/qPI94JmMga88RB7vuQA83McgFaz.jpg",
+        "release_date": "2014-10-08",
+        "softcore": false,
+        "title": "Spring",
+        "video": false,
+        "vote_average": 6.63,
+        "vote_count": 822
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:48.599678+00:00",
+  "source": "TMDb"
+}

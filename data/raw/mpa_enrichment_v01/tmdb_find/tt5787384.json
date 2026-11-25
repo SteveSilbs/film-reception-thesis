@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5787384?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1TO5YWU7aLGy1IGtc7kfqrRMYGO.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 412205,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "החטאים",
+        "overview": "Two Israeli sisters delve into the dark mystery of their father’s former life in Poland during World War II.",
+        "popularity": 1.4554,
+        "poster_path": "/yVmO6bFZsSBJpSLSky2IXwSU81q.jpg",
+        "release_date": "2016-12-01",
+        "softcore": false,
+        "title": "Past Life",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:27.973575+00:00",
+  "source": "TMDb"
+}

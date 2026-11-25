@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112625?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tMZ2iT1bu4zWNVzeQ8SZ040VQfG.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10824,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Candyman: Farewell to the Flesh",
+        "overview": "Annie, a young schoolteacher struggling to solve the brutal murder of her father, unwittingly summons the \"Candyman\" to New Orleans, where she learns the secret of his power, and discovers the link that connects them.",
+        "popularity": 3.1268,
+        "poster_path": "/2scgM9dFaHEppWb3tS99gCAh8KX.jpg",
+        "release_date": "1995-03-17",
+        "softcore": false,
+        "title": "Candyman: Farewell to the Flesh",
+        "video": false,
+        "vote_average": 5.456,
+        "vote_count": 430
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:14.566693+00:00",
+  "source": "TMDb"
+}

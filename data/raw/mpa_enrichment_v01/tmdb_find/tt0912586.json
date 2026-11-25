@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0912586?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 60076,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Girl 27",
+        "overview": "The reclusive Patricia Douglas comes out of hiding to discuss the 1937 MGM scandal, in which the powerful film studio tricked her and over 100 other underage girls into attending a stag party, where she was raped.",
+        "popularity": 0.8423,
+        "poster_path": "/7uFjsRCJ6fnpNIPSg5UICW7ErSU.jpg",
+        "release_date": "2007-07-27",
+        "softcore": false,
+        "title": "Girl 27",
+        "video": false,
+        "vote_average": 6.382,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:34.967052+00:00",
+  "source": "TMDb"
+}

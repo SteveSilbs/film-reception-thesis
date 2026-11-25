@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089643?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oFKibkbBsT6Uy8Iih4xGyXlwKQg.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 34322,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Murphy's Romance",
+        "overview": "Emma, a divorced single mother seeking to start her life over, moves to a small town in Arizona. She befriends Murphy, the older local pharmacist, but things turn complicated when her ex-husband shows up.",
+        "popularity": 1.5502,
+        "poster_path": "/hCl1X4Fh8LTQV283AJ5sKUanxV7.jpg",
+        "release_date": "1985-12-25",
+        "softcore": false,
+        "title": "Murphy's Romance",
+        "video": false,
+        "vote_average": 6.169,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:49.226964+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10928086?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xzvLxtxJOSP0PI4Tbda3RuHVQjd.jpg",
+        "genre_ids": [
+          53,
+          18,
+          27
+        ],
+        "id": 776565,
+        "media_type": "movie",
+        "original_language": "sv",
+        "original_title": "Knackningar",
+        "overview": "After suffering a traumatic incident, Molly moves into a new apartment to begin her path to recovery, but it’s not long after her arrival that a series of persistent knocks and screams begin to wake her up at night.",
+        "popularity": 0.9874,
+        "poster_path": "/blpgrB5znnSSMl1qISj98C3i4Dl.jpg",
+        "release_date": "2021-10-08",
+        "softcore": false,
+        "title": "Knocking",
+        "video": false,
+        "vote_average": 5.432,
+        "vote_count": 44
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:53.924295+00:00",
+  "source": "TMDb"
+}

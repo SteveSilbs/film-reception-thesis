@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092603?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iFl8eN4vWcMNNozmJk8E7cLgeT9.jpg",
+        "genre_ids": [
+          18,
+          36,
+          35
+        ],
+        "id": 11832,
+        "media_type": "movie",
+        "original_language": "da",
+        "original_title": "Babettes gæstebud",
+        "overview": "A French housekeeper with a mysterious past brings quiet revolution in the form of one exquisite meal to a circle of starkly pious villagers in late 19th century Denmark.",
+        "popularity": 2.9501,
+        "poster_path": "/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg",
+        "release_date": "1987-08-11",
+        "softcore": false,
+        "title": "Babette's Feast",
+        "video": false,
+        "vote_average": 7.189,
+        "vote_count": 453
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:17.737161+00:00",
+  "source": "TMDb"
+}

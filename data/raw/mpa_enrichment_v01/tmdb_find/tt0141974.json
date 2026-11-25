@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0141974?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zPUeLfcy2LdMoGYhJ8rWv9YFPZJ.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 42739,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The War Zone",
+        "overview": "An alienated teenager, saddened that he has moved away from London, must find a way to deal with a dark family secret.",
+        "popularity": 3.5726,
+        "poster_path": "/ziw5h70xBbr1eyNaMX0ONT2GBl6.jpg",
+        "release_date": "1999-06-11",
+        "softcore": false,
+        "title": "The War Zone",
+        "video": false,
+        "vote_average": 6.769,
+        "vote_count": 199
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:09.918625+00:00",
+  "source": "TMDb"
+}

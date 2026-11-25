@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3962848?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A1w44ss0ONMwTMbCvr5kUzbpwMA.jpg",
+        "genre_ids": [
+          53,
+          80,
+          99
+        ],
+        "id": 318973,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Welcome to Leith",
+        "overview": "In September 2012, the tiny prairie town of Leith, North Dakota, sees its population of 24 grow by one. As the new resident's behavior becomes more threatening, tensions soar, and the residents desperately look for ways to expel their unwanted neighbor.",
+        "popularity": 1.2351,
+        "poster_path": "/mNp6jfVGlF2WuGsqsXXr3tzl68y.jpg",
+        "release_date": "2015-09-09",
+        "softcore": false,
+        "title": "Welcome to Leith",
+        "video": false,
+        "vote_average": 6.554,
+        "vote_count": 83
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:14.546916+00:00",
+  "source": "TMDb"
+}

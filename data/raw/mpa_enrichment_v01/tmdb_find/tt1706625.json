@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1706625?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/irgoNSqa5ckzr8ykA3TQSNoq328.jpg",
+        "genre_ids": [
+          80,
+          28,
+          53
+        ],
+        "id": 330220,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Girl Is in Trouble",
+        "overview": "A Lower East Side bartender becomes entangled in a murder mystery involving a desperate woman, a missing drug dealer and the scion of a powerful investment firm.",
+        "popularity": 2.1834,
+        "poster_path": "/wPLnlQQhvD1bdBjI7PHJ7nF6tFH.jpg",
+        "release_date": "2015-03-12",
+        "softcore": false,
+        "title": "The Girl Is in Trouble",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:11.190880+00:00",
+  "source": "TMDb"
+}

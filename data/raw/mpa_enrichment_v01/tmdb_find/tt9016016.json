@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9016016?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aGZLVp1O4SWOGxJ0HeWc3vHQ5Mg.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 576005,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Saint Frances",
+        "overview": "At the start of the summer, Bridget has an abortion just as she lands a much-needed job in affluent Evanston, Illinois — nannying a six-year old.",
+        "popularity": 2.4769,
+        "poster_path": "/mkiI2VzPLyvZvlsX8WD84P16Cee.jpg",
+        "release_date": "2020-02-28",
+        "softcore": false,
+        "title": "Saint Frances",
+        "video": false,
+        "vote_average": 6.548,
+        "vote_count": 105
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:55.944931+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090644?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/huPLaQFhsPf0eWRVEkbw1gK2tx8.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 42002,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Angustia",
+        "overview": "An ophthalmologist's assistant with an unhealthy interest in human eyeballs goes on a killing spree to collect eyeballs for his overbearing mother's collection. Reality soon takes a bizarre turn, both for the characters and the audience.",
+        "popularity": 2.577,
+        "poster_path": "/pcgTyhl00GDmlKyZvEOJ3qDxEgP.jpg",
+        "release_date": "1987-03-23",
+        "softcore": false,
+        "title": "Anguish",
+        "video": false,
+        "vote_average": 6.326,
+        "vote_count": 158
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:40.148058+00:00",
+  "source": "TMDb"
+}

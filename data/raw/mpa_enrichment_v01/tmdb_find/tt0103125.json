@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103125?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ObLgqTlqeey6E8cfyy6xki2rCs.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 13571,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "True Colors",
+        "overview": "Two law school friends find themselves at odds when one becomes a Justice Department lawyer and the other goes into politics.",
+        "popularity": 1.7385,
+        "poster_path": "/iRchyRu07YagzHv9bQ7Jfz1CsAc.jpg",
+        "release_date": "1991-03-15",
+        "softcore": false,
+        "title": "True Colors",
+        "video": false,
+        "vote_average": 6.238,
+        "vote_count": 82
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:06.154037+00:00",
+  "source": "TMDb"
+}

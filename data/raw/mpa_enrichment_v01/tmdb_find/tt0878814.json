@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0878814?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3okQ2xus2KMBkCJBmOsGAhUOHnx.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 220746,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jewtopia",
+        "overview": "Smitten with a Jewish woman, a gentile asks his Jewish pal to advise him on how to act like a member of the community.",
+        "popularity": 1.3546,
+        "poster_path": "/wnPBdEQzCSnNcb42mSGNZFxgzrw.jpg",
+        "release_date": "2012-04-26",
+        "softcore": false,
+        "title": "Jewtopia",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:18.826027+00:00",
+  "source": "TMDb"
+}

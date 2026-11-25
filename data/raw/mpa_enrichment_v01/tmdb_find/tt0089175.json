@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089175?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/36MQ5hJJW4K28urrJIYImz9MOfa.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 11797,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fright Night",
+        "overview": "Charley Brewster, a high school student, accidentally discovers the true and creepy nature of Jerry Dandrige, his dashing and enigmatic new neighbor; but no one seems willing to believe him.",
+        "popularity": 6.4558,
+        "poster_path": "/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+        "release_date": "1985-08-02",
+        "softcore": false,
+        "title": "Fright Night",
+        "video": false,
+        "vote_average": 7.049,
+        "vote_count": 1601
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:28.605284+00:00",
+  "source": "TMDb"
+}

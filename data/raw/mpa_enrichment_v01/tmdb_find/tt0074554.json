@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4cUpxWKuQ4Wr1hKbZM9cRUIfzVi.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 1723,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Front",
+        "overview": "A cashier poses as a writer for blacklisted talents to submit their work through, but the injustice around him pushes him to take a stand.",
+        "popularity": 2.1512,
+        "poster_path": "/dXXNbw7xeW2nuUiSSKJ59xNSf6N.jpg",
+        "release_date": "1976-09-30",
+        "softcore": false,
+        "title": "The Front",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 185
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:01.581580+00:00",
+  "source": "TMDb"
+}

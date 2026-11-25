@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3113696?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tVw2haCE64BDeBp2nNGpfmXmpzz.jpg",
+        "genre_ids": [
+          28,
+          14,
+          27
+        ],
+        "id": 405882,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Don't Kill It",
+        "overview": "Demon hunter Jebediah Huntley teams up with an FBI agent to battle a supernatural force in the southern state of Mississippi.",
+        "popularity": 4.1144,
+        "poster_path": "/iQey3UeqU4uQzr82GQJ1pZMwe40.jpg",
+        "release_date": "2016-08-27",
+        "softcore": false,
+        "title": "Don't Kill It",
+        "video": false,
+        "vote_average": 6.078,
+        "vote_count": 262
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:27.064240+00:00",
+  "source": "TMDb"
+}

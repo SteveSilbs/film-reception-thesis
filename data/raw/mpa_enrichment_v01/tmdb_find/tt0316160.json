@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0316160?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hRUKaB4kyFPbD0YSrYvaumr6Ph7.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 270637,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Last Dance",
+        "overview": "A documentary about the collaboration between dance company Pilobolus and Maurice Sendak, who together created a dance-theater piece about the Holocaust.",
+        "popularity": 0.9441,
+        "poster_path": "/3dvmG7acOKOIWETV5WSbDKXi7rz.jpg",
+        "release_date": "2002-07-12",
+        "softcore": false,
+        "title": "Last Dance",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:59.699161+00:00",
+  "source": "TMDb"
+}

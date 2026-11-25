@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088680?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tV2KZZR5JaqTSXiNKowGqQMQtex.jpg",
+        "genre_ids": [
+          35,
+          53,
+          18
+        ],
+        "id": 10843,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "After Hours",
+        "overview": "Desperate to escape his mind-numbing routine, uptown Manhattan office worker Paul Hackett ventures downtown for a hookup with a mystery woman.",
+        "popularity": 6.4664,
+        "poster_path": "/8upjM945SVY99tu2Z8OG27Jd4m6.jpg",
+        "release_date": "1985-09-13",
+        "softcore": false,
+        "title": "After Hours",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 1828
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:04.950982+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7aobDzV4NBSTVvaltT74EbpkDwO.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 38722,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Family",
+        "overview": "Traces over three generations an immigrant family's trials, tribulations, tragedies, and triumphs. Maria and Jose, the first generation, come to Los Angeles, meet, marry, face deportation all in the 1930s. They establish their family in East L.A., and their children Chucho, Paco, Memo, Irene, Toni, and Jimmy deal with youth culture and the L.A. police in the '50s. As the second generation become adults in the '60s, the focus shifts to Jimmy, his marriage to Isabel (a Salvadorian refugee), their son, and Jimmy's journey to becoming a responsible parent.",
+        "popularity": 3.6885,
+        "poster_path": "/i6t6QF5QyUd3UAQ8JM8eVU1169D.jpg",
+        "release_date": "1995-05-03",
+        "softcore": false,
+        "title": "My Family",
+        "video": false,
+        "vote_average": 7.437,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:25.530331+00:00",
+  "source": "TMDb"
+}

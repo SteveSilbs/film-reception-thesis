@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123221?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sNwm4Z21aoahOGklFyCR3oHsgU2.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 26425,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Just the Ticket",
+        "overview": "Gary Starke is one of the best ticket scalpers in New York City. His girlfriend, Linda, doesn't approve of his criminal lifestyle, though, and dumps him when she gets the opportunity to study cooking in Paris. Gary realizes that he has to give up scalping if he has any chance of winning her back. But before he does, he wants to cash out on one last big score. He gets his chance when the pope announces he'll be performing Easter Mass at Yankee Stadium.",
+        "popularity": 1.7186,
+        "poster_path": "/5vsjad22y8jbjWwENUhF5T3O1RB.jpg",
+        "release_date": "1998-02-01",
+        "softcore": false,
+        "title": "Just the Ticket",
+        "video": false,
+        "vote_average": 5.468,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:29.876773+00:00",
+  "source": "TMDb"
+}

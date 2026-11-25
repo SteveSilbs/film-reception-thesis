@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8745960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Ap81QP1v4x7NZmfosprUUUpBLWi.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 537788,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Daniel Isn't Real",
+        "overview": "A troubled college freshman resurrects his imaginary friend to help him cope with a violent trauma.",
+        "popularity": 4.2923,
+        "poster_path": "/zFYYFEhKS6JZvNW7gXeKeqnbcS7.jpg",
+        "release_date": "2019-12-06",
+        "softcore": false,
+        "title": "Daniel Isn't Real",
+        "video": false,
+        "vote_average": 6.131,
+        "vote_count": 249
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:28.788574+00:00",
+  "source": "TMDb"
+}

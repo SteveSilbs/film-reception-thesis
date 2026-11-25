@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15678902?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lS8RK2B74Ki226hafiaxgB8waJC.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 877513,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Our American Family",
+        "overview": "Addiction is an all-encompassing force, in not only the lives of the afflicted, but also those around them. Our American Family provides an honest, unfiltered look at a close-knit Philadelphia family dealing with generational substance abuse.",
+        "popularity": 0.6957,
+        "poster_path": "/cjuqnvZ6ZQBhsP98LamDpFctv7E.jpg",
+        "release_date": "2022-09-02",
+        "softcore": false,
+        "title": "Our American Family",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 1
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:52.198450+00:00",
+  "source": "TMDb"
+}

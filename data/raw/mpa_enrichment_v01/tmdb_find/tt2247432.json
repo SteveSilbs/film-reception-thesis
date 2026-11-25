@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2247432?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xODQkDIQtdZejYy4XwEmFLinMpE.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 172542,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Go for Sisters",
+        "overview": "Bernice and Fontayne grew up so tight they could ‘go for sisters’. After twenty years apart, they are reunited when Bernice is assigned to be Fontayne’s parole officer — just when she needs help on the wrong side of the law.",
+        "popularity": 1.7621,
+        "poster_path": "/AmG1QOLevjiRUbrS69HGY5c6j3e.jpg",
+        "release_date": "2013-11-08",
+        "softcore": false,
+        "title": "Go for Sisters",
+        "video": false,
+        "vote_average": 6.029,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:19.724636+00:00",
+  "source": "TMDb"
+}

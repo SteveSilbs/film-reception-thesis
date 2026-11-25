@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091187?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ydF3hT1fjrM71AbNAYBZKnq6rtL.jpg",
+        "genre_ids": [
+          10752,
+          18
+        ],
+        "id": 10015,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heartbreak Ridge",
+        "overview": "A hard-nosed, hard-living Marine gunnery sergeant clashes with his superiors and his ex-wife as he takes command of a spoiled recon platoon with a bad attitude.",
+        "popularity": 4.8362,
+        "poster_path": "/aMr99UigkMCTSPnLTpkzJeLmpyc.jpg",
+        "release_date": "1986-12-05",
+        "softcore": false,
+        "title": "Heartbreak Ridge",
+        "video": false,
+        "vote_average": 6.91,
+        "vote_count": 1159
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:09.036395+00:00",
+  "source": "TMDb"
+}

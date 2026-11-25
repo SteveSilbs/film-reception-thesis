@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7693316?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tY36rkGlREg5m9CaguckR8jZCye.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          36
+        ],
+        "id": 653851,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Devotion",
+        "overview": "The harrowing true story of two elite US Navy fighter pilots during the Korean War. Their heroic sacrifices would ultimately make them the Navy's most celebrated wingmen.",
+        "popularity": 7.5117,
+        "poster_path": "/26yQPXymbWeCLKwcmyL8dRjAzth.jpg",
+        "release_date": "2022-11-23",
+        "softcore": false,
+        "title": "Devotion",
+        "video": false,
+        "vote_average": 7.057,
+        "vote_count": 855
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:08.526641+00:00",
+  "source": "TMDb"
+}

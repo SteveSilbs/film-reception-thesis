@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8403168?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 523994,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hesburgh",
+        "overview": "He counseled presidents and popes, served on corporate boards and infuriated Richard Nixon.  He was one of the only friends to whom Ann Landers turned for advice.  During his 35 years as president of the University of Notre Dame, Theodore Hesburgh became one of the most influential and inspiring people of the 20th century.",
+        "popularity": 1.0601,
+        "poster_path": "/veAXBkRPvMwQe09oIGoaiy8etkN.jpg",
+        "release_date": "2019-04-26",
+        "softcore": false,
+        "title": "Hesburgh",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:12.117753+00:00",
+  "source": "TMDb"
+}

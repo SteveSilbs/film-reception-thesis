@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067197?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b8unCoNPOFLRcaBD8fJ9BeF5Kok.jpg",
+        "genre_ids": [
+          878,
+          99
+        ],
+        "id": 17875,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hellstrom Chronicle",
+        "overview": "A scientist explains how the savagery and efficiency of the insect world could result in their taking over the world.",
+        "popularity": 0.8146,
+        "poster_path": "/edCWeH636wCgUc3UmntxzkcQVDu.jpg",
+        "release_date": "1971-05-05",
+        "softcore": false,
+        "title": "The Hellstrom Chronicle",
+        "video": false,
+        "vote_average": 6.514,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:46.870235+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067809?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jX6U13wBH9W2A8FVhzHWz0FUQLr.jpg",
+        "genre_ids": [
+          35,
+          37
+        ],
+        "id": 18287,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Support Your Local Gunfighter",
+        "overview": "A con artist arrives in a mining town controlled by two competing companies. Both companies think he's a famous gunfighter and try to hire him to drive the other out of town.",
+        "popularity": 1.857,
+        "poster_path": "/kDxgzFwLrLubxcKorV7BSQxG3NP.jpg",
+        "release_date": "1971-05-26",
+        "softcore": false,
+        "title": "Support Your Local Gunfighter",
+        "video": false,
+        "vote_average": 6.582,
+        "vote_count": 97
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:07.598131+00:00",
+  "source": "TMDb"
+}

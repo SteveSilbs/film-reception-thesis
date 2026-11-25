@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119123?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iWoQUcMpEZlq5yAALb08LtACr9.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 14289,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fire Down Below",
+        "overview": "When an EPA representative is murdered in a small Appalachian community, EPA undercover agent Jack Taggart is sent in—posing as a handyman working with a Christian relief agency—to determine what happened.",
+        "popularity": 4.9607,
+        "poster_path": "/nflONy2WMEui7uCGCAtkD1r9vnl.jpg",
+        "release_date": "1997-09-05",
+        "softcore": false,
+        "title": "Fire Down Below",
+        "video": false,
+        "vote_average": 5.746,
+        "vote_count": 405
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:10.511891+00:00",
+  "source": "TMDb"
+}

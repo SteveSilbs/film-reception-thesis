@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14686544?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/avI5OoTqJF9gmYFBoil0OVBPdfy.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 843633,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "White Elephant",
+        "overview": "An ex-marine enforcer must battle his conscience and code of honor when he is forced to do things for the mob.",
+        "popularity": 5.1491,
+        "poster_path": "/lG56H40Y1BuHSPoWtEgDJsSgDBZ.jpg",
+        "release_date": "2022-06-03",
+        "softcore": false,
+        "title": "White Elephant",
+        "video": false,
+        "vote_average": 5.757,
+        "vote_count": 179
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:08.200183+00:00",
+  "source": "TMDb"
+}

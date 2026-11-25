@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0450340?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2AnWtbrtWgZBiul29Fe3ArddSsv.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 9828,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Unknown",
+        "overview": "Five men wake up in a locked-down warehouse with no memory of who they are. They are forced to figure out who is good and who is bad to stay alive.",
+        "popularity": 4.4783,
+        "poster_path": "/h6hz8LjwyYM0jrz6pxAYicwwIrj.jpg",
+        "release_date": "2006-11-03",
+        "softcore": false,
+        "title": "Unknown",
+        "video": false,
+        "vote_average": 6.227,
+        "vote_count": 483
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:24.679661+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11426228?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9OBBg24zN26R3xdroLNVK5EY68n.jpg",
+        "genre_ids": [
+          12,
+          10751,
+          14,
+          27
+        ],
+        "id": 961427,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spirit Halloween: The Movie",
+        "overview": "A group of middle schoolers must survive a night inside a haunted Spirit Halloween store.",
+        "popularity": 2.586,
+        "poster_path": "/akWDID6zfsWHJhGCAAcbwbytU55.jpg",
+        "release_date": "2022-09-30",
+        "softcore": false,
+        "title": "Spirit Halloween: The Movie",
+        "video": false,
+        "vote_average": 5.616,
+        "vote_count": 99
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:07.307267+00:00",
+  "source": "TMDb"
+}

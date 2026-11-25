@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4960748?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xFKjWcxEumvwEhovqTDzoDCmD45.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 854239,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Till",
+        "overview": "The true story of Mamie Till Mobley's relentless pursuit of justice for her 14-year-old son, Emmett Till, who, in 1955, was lynched while visiting his cousins in Mississippi.",
+        "popularity": 8.2189,
+        "poster_path": "/cmDs0CYlgioyP2AQQTTmavt3uoO.jpg",
+        "release_date": "2022-10-14",
+        "softcore": false,
+        "title": "Till",
+        "video": false,
+        "vote_average": 7.325,
+        "vote_count": 369
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:57.173417+00:00",
+  "source": "TMDb"
+}

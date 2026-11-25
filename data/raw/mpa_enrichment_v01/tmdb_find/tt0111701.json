@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111701?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/syo8e0MKOFJjjOnYyxO6oRb0hyl.jpg",
+        "genre_ids": [
+          12,
+          10751
+        ],
+        "id": 43643,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "White Fang 2: Myth of the White Wolf",
+        "overview": "A boy and his dog, White Fang, must try to save the noble Haida tribe from evil white men in turn-of-the-century Alaska.",
+        "popularity": 2.8257,
+        "poster_path": "/30KfICHg6aPUiAYy4sy7zA9TFA.jpg",
+        "release_date": "1994-04-15",
+        "softcore": false,
+        "title": "White Fang 2: Myth of the White Wolf",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 148
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:45.689827+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5255524?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/62lwGZIKNAekMkBEt6GM41UjRig.jpg",
+        "genre_ids": [
+          37
+        ],
+        "id": 398265,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Traded",
+        "overview": "In the 1880s western \"Traded\", a father must leave his ranch for Dodge City to save his daughter from an old enemy, putting his reputation as the fastest draw in the west to the test.",
+        "popularity": 2.1505,
+        "poster_path": "/mUEX2vXWGnevzBD8NZQ3pBHfbio.jpg",
+        "release_date": "2016-06-10",
+        "softcore": false,
+        "title": "Traded",
+        "video": false,
+        "vote_average": 5.007,
+        "vote_count": 68
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:02.968374+00:00",
+  "source": "TMDb"
+}

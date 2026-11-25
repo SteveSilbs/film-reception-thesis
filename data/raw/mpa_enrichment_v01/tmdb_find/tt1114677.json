@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1114677?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sGqepjVCkXeG7IDPNnvpT8G3AyW.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751,
+          10402,
+          10749
+        ],
+        "id": 18126,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hannah Montana: The Movie",
+        "overview": "When Miley Stewart (aka pop-star Hannah Montana) gets too caught up in the superstar celebrity lifestyle, her dad decides it's time for a total change of scenery. But sweet niblets! Miley must trade in all the glitz and glamour of Hollywood for some ol' blue jeans on the family farm in Tennessee, and question if she can be both Miley Stewart and Hannah Montana.",
+        "popularity": 7.3435,
+        "poster_path": "/iVQPlpZUeQh4nh8bDnMLLhXifAN.jpg",
+        "release_date": "2009-04-10",
+        "softcore": false,
+        "title": "Hannah Montana: The Movie",
+        "video": false,
+        "vote_average": 6.581,
+        "vote_count": 2130
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:12.556855+00:00",
+  "source": "TMDb"
+}

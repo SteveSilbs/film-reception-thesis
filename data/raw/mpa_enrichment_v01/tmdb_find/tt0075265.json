@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075265?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kPn4M9dw7raRVQt2UPOWY0j2k0o.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 19610,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Star Is Born",
+        "overview": "Drunken, has-been rock star John Norman Howard falls in love with unknown singer Esther Hoffman after seeing her perform at a club. He lets her sing a few songs at one of his shows and she becomes the talk of the music industry. Esther's star begins to rise, while John's continues to fall. She tries desperately to get John to sober up and focus on his music, but it may be too late to save him.",
+        "popularity": 2.3809,
+        "poster_path": "/3Hr63lBDhvYGpSd8HxDpWvowZpY.jpg",
+        "release_date": "1976-12-17",
+        "softcore": false,
+        "title": "A Star Is Born",
+        "video": false,
+        "vote_average": 5.966,
+        "vote_count": 249
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:29.843824+00:00",
+  "source": "TMDb"
+}

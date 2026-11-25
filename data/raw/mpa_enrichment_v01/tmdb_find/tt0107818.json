@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107818?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nWO4sGqH950N2fij8X0Pwumqe9k.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 9800,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Philadelphia",
+        "overview": "Two competing lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops, their courage overcomes the prejudice and corruption of their powerful adversaries.",
+        "popularity": 6.1853,
+        "poster_path": "/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
+        "release_date": "1993-12-22",
+        "softcore": false,
+        "title": "Philadelphia",
+        "video": false,
+        "vote_average": 7.702,
+        "vote_count": 4755
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:59.390363+00:00",
+  "source": "TMDb"
+}

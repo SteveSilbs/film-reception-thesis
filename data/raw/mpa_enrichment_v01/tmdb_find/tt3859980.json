@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3859980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yiFXlhZpUcRbs6io14UAF8i1SDU.jpg",
+        "genre_ids": [
+          12,
+          18,
+          36,
+          10749
+        ],
+        "id": 402672,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "मोहेंजो डरो",
+        "overview": "During the Indus valley civilization, an Indigo farmer strives for the justice and protection of the city of Mohenjo-Daro and its civilians from an evil politician.",
+        "popularity": 2.1021,
+        "poster_path": "/3k4ESzzPCQHwjPYJoI489Fk2jZc.jpg",
+        "release_date": "2016-08-11",
+        "softcore": false,
+        "title": "Mohenjo Daro",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 96
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:49.466372+00:00",
+  "source": "TMDb"
+}

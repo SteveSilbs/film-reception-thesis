@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117918?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/amO7B3fSXhnIP51NDXBXPVcZRe.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 10478,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tin Cup",
+        "overview": "A washed up golf pro working at a driving range tries to qualify for the US Open in order to win the heart of his succesful rival's girlfriend.",
+        "popularity": 3.4305,
+        "poster_path": "/rB7OvMmjcBFoogleORaUqrRgp8g.jpg",
+        "release_date": "1996-08-16",
+        "softcore": false,
+        "title": "Tin Cup",
+        "video": false,
+        "vote_average": 6.075,
+        "vote_count": 609
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:44.597620+00:00",
+  "source": "TMDb"
+}

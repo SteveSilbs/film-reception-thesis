@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071521?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3EzYSZMDJNp275F3A8VDdjbaPPX.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80,
+          18
+        ],
+        "id": 20802,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Freebie and the Bean",
+        "overview": "Two San Francisco detectives want to bring down a local hijacking boss. But they'll have to get to him before a hitman does.",
+        "popularity": 1.836,
+        "poster_path": "/sM9YZqppgCfVtFRX1eAgaaeaJQx.jpg",
+        "release_date": "1974-12-21",
+        "softcore": false,
+        "title": "Freebie and the Bean",
+        "video": false,
+        "vote_average": 6.083,
+        "vote_count": 72
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:24.915677+00:00",
+  "source": "TMDb"
+}

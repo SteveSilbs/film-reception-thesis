@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g2Y4A9qgkHhecPBnYMaAIzTlmcN.jpg",
+        "genre_ids": [
+          14,
+          18
+        ],
+        "id": 12516,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "夢",
+        "overview": "Eight visually rich vignettes drawn from Kurosawa’s own dreams—fox weddings and vanished orchards, a soldier’s ghosts, a walk through Van Gogh’s canvases, nuclear nightmares, and a water-mill utopia—meditate on childhood, art, mortality, and humanity’s uneasy bond with nature.",
+        "popularity": 5.3834,
+        "poster_path": "/ua17wrOrUjyqxuYmnUrmOVBMf4G.jpg",
+        "release_date": "1990-05-11",
+        "softcore": false,
+        "title": "Dreams",
+        "video": false,
+        "vote_average": 7.753,
+        "vote_count": 592
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:31.631571+00:00",
+  "source": "TMDb"
+}

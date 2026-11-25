@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0064106?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 2912,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Boucher",
+        "overview": "An unlikely friendship between a dour, working class butcher and a repressed schoolteacher coincides with a grisly series of Ripper-type murders in a provincial French town.",
+        "popularity": 4.0105,
+        "poster_path": "/An2gkXn5TATag9Adul2Zbq5Ndrv.jpg",
+        "release_date": "1970-02-27",
+        "softcore": false,
+        "title": "The Butcher",
+        "video": false,
+        "vote_average": 7.099,
+        "vote_count": 289
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:26.591329+00:00",
+  "source": "TMDb"
+}

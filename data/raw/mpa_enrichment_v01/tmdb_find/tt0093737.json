@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093737?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmcvkRzfT0AYaa4vGadLibss8oC.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          80
+        ],
+        "id": 17258,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Pick-up Artist",
+        "overview": "A womanizer meets his match when he falls for the daughter of a gambling addict who is in debt to the mob.",
+        "popularity": 2.5606,
+        "poster_path": "/qMhtuRY6iF5akKeKd0t6BeM0mJT.jpg",
+        "release_date": "1987-09-18",
+        "softcore": false,
+        "title": "The Pick-up Artist",
+        "video": false,
+        "vote_average": 5.655,
+        "vote_count": 207
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:28.736982+00:00",
+  "source": "TMDb"
+}

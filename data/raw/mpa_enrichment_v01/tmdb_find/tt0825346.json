@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0825346?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g28qU0vlAGjvLnn26sKH3DKLB9K.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 29731,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "And Then Came Love",
+        "overview": "Successful New York journalist and single mom Julie Davidson's six-year old son Jake is acting up, so she finds his sperm-donor father Paul Cooper, who's a struggling actor and law-school drop-out.",
+        "popularity": 1.7906,
+        "poster_path": "/bGQWkjifQDEKJf6CBU2gxErRzDw.jpg",
+        "release_date": "2007-01-01",
+        "softcore": false,
+        "title": "And Then Came Love",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:49.398327+00:00",
+  "source": "TMDb"
+}

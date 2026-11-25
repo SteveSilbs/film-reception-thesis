@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085701?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qw9p7gBroQt99fjG0cwtLHohQR9.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 11654,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hunger",
+        "overview": "Five-thousand-year-old vampire Miriam promises her lovers the gift of eternal life. When John, her cellist companion for centuries, discovers that he has suddenly begun growing old, he attempts to seek out the help of Dr. Sarah Roberts, a researcher on the mechanisms of aging.",
+        "popularity": 6.1997,
+        "poster_path": "/lFTDtRtK8J55A1LTpwigV7QGQg7.jpg",
+        "release_date": "1983-04-29",
+        "softcore": false,
+        "title": "The Hunger",
+        "video": false,
+        "vote_average": 6.65,
+        "vote_count": 675
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:12.288487+00:00",
+  "source": "TMDb"
+}

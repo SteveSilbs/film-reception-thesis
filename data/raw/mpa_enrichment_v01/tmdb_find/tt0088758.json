@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088758?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3RnsHenzhwPAfRXOVUknRPTB9Ki.jpg",
+        "genre_ids": [
+          18,
+          12,
+          10749
+        ],
+        "id": 73462,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Aviator",
+        "overview": "A 1920s mail pilot and a rich man's daughter crash-land on a mountain full of hungry wolves.",
+        "popularity": 1.8156,
+        "poster_path": "/gJXxGAmrOEpos4kSTm5OxoOYOC7.jpg",
+        "release_date": "1985-03-01",
+        "softcore": false,
+        "title": "The Aviator",
+        "video": false,
+        "vote_average": 5.744,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:10:08.227512+00:00",
+  "source": "TMDb"
+}

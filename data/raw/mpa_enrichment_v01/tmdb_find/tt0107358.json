@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107358?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8J2JCoSB0faP0QWOpAmDHGJ7YSG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 44162,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "蓝风筝",
+        "overview": "A young man recalls his childhood growing up in a poor alley in Beijing during the 1950s and 1960s.",
+        "popularity": 1.8764,
+        "poster_path": "/r3VkKXNPOyxyGc6fSENL1ewLT0d.jpg",
+        "release_date": "1994-02-02",
+        "softcore": false,
+        "title": "The Blue Kite",
+        "video": false,
+        "vote_average": 7.243,
+        "vote_count": 70
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:32.870359+00:00",
+  "source": "TMDb"
+}

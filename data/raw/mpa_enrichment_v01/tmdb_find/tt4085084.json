@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4085084?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rOarXbB3UAwKlSo7hbfNjV5AC3y.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 329815,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Maryland",
+        "overview": "An ex-soldier with PTSD is hired to protect the wife and child of a wealthy Lebanese businessman while he's out of town.",
+        "popularity": 3.0294,
+        "poster_path": "/rbyzFoeLnxAs3mdSrVnRllt7U9w.jpg",
+        "release_date": "2015-09-30",
+        "softcore": false,
+        "title": "Disorder",
+        "video": false,
+        "vote_average": 5.682,
+        "vote_count": 239
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:50.188823+00:00",
+  "source": "TMDb"
+}

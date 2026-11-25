@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107107?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2M9p0GcQ5AkWMrZkRLnr2GH2BDY.jpg",
+        "genre_ids": [
+          35,
+          53
+        ],
+        "id": 75686,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hexed",
+        "overview": "Lowly hotel clerk Matthew Welch stumbles unto a chance to go on a date with supermodel Hexina by pretending he is someone else. But something goes wrong on the date, she tries to kill him! Soon she kills a couple more people, and unfortunately all the evidence points to Matthew. Gloria, who has been wishing Matthew would ask her on a date, thinks he is innocent and is willing to help, but hardnosed Detective Ferguson is hot on the clues, and closing in on Matthew.",
+        "popularity": 1.5906,
+        "poster_path": "/ijKY2vhrdBoWqXfE0twYMamwkQG.jpg",
+        "release_date": "1993-01-22",
+        "softcore": false,
+        "title": "Hexed",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:20.376012+00:00",
+  "source": "TMDb"
+}

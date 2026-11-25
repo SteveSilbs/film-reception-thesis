@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0139239?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6kY0imilYIH7yuxFEQJA7mTlq1H.jpg",
+        "genre_ids": [
+          80,
+          35,
+          53
+        ],
+        "id": 9430,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Go",
+        "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events.",
+        "popularity": 4.2926,
+        "poster_path": "/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+        "release_date": "1999-04-09",
+        "softcore": false,
+        "title": "Go",
+        "video": false,
+        "vote_average": 6.974,
+        "vote_count": 857
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:20:52.831558+00:00",
+  "source": "TMDb"
+}

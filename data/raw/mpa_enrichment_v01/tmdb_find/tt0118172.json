@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118172?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rzjexcxnYvATkfeyRE7ujpiA7Al.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10751,
+          12
+        ],
+        "id": 47168,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wind in the Willows",
+        "overview": "Jailed for his reckless driving, rambunctious Mr. Toad has to escape from prison when his beloved Toad Hall comes under threat from the wily weasels, who plan to build a dog food factory on the very meadow sold to them by Toad himself.",
+        "popularity": 2.0395,
+        "poster_path": "/nsOM52BsDeHzc0yI27bah2OWems.jpg",
+        "release_date": "1996-10-16",
+        "softcore": false,
+        "title": "The Wind in the Willows",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 62
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:02.316570+00:00",
+  "source": "TMDb"
+}

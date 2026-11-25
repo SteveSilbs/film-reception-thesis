@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0279331?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dmpYhHScw2B0PD9XM0HG0NF0q7T.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18
+        ],
+        "id": 4911,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dark Blue",
+        "overview": "Set during the Rodney King riots, a robbery homicide investigation triggers a series of events that will cause a corrupt LAPD officer to question his tactics.",
+        "popularity": 3.3402,
+        "poster_path": "/ekW39lKhQ3L3rdOgzyF3d0CoPLV.jpg",
+        "release_date": "2002-12-14",
+        "softcore": false,
+        "title": "Dark Blue",
+        "video": false,
+        "vote_average": 6.242,
+        "vote_count": 396
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:29.893451+00:00",
+  "source": "TMDb"
+}

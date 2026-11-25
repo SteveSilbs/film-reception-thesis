@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4827922?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9b6gzDq3B0TrWxt0lwG5xrfjhyA.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 492613,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Parts You Lose",
+        "overview": "An unlikely friendship unfolds between a young deaf boy, Wesley, and a fugitive criminal who takes refuge in an abandoned barn on the family’s rural North Dakota farm.",
+        "popularity": 4.2594,
+        "poster_path": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "release_date": "2019-03-14",
+        "softcore": false,
+        "title": "The Parts You Lose",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:35.494018+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6722726?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s2ZyF0BbPb6KNyYrQUD74UXfz33.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 576568,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Come As You Are",
+        "overview": "Three young men with disabilities embark on a road trip to a brothel in Montreal catering to people with special needs to lose their virginity and embrace their independence.",
+        "popularity": 4.8428,
+        "poster_path": "/gDSPfrlVNRsrafcL1p594DmoXo.jpg",
+        "release_date": "2020-02-14",
+        "softcore": false,
+        "title": "Come As You Are",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 94
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:01.344463+00:00",
+  "source": "TMDb"
+}

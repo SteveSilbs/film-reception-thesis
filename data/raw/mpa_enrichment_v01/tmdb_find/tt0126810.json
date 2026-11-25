@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0126810?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5rr7ii7N6Ym2zy0Q1pn7XPT6ZZK.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 40694,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bedrooms and Hallways",
+        "overview": "At the suggestion of a straight friend, gay man Leo joins a men’s group, where he causes some upsets by declaring his attraction to one of its members.",
+        "popularity": 1.9467,
+        "poster_path": "/tH02iMSE2qSmkl6i0x4sbhfS58M.jpg",
+        "release_date": "1998-08-01",
+        "softcore": false,
+        "title": "Bedrooms and Hallways",
+        "video": false,
+        "vote_average": 6.038,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:50.820736+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093209?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7PktT8qvNEvGi7iTa5FEjG5DzJA.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          10751
+        ],
+        "id": 32054,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hope and Glory",
+        "overview": "A middle-aged man recalls his childhood growing up in and around London during World War II.",
+        "popularity": 2.4365,
+        "poster_path": "/4xE9oW222uiaJwMWqAdGQw4puOX.jpg",
+        "release_date": "1987-09-03",
+        "softcore": false,
+        "title": "Hope and Glory",
+        "video": false,
+        "vote_average": 6.886,
+        "vote_count": 224
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:53.097656+00:00",
+  "source": "TMDb"
+}

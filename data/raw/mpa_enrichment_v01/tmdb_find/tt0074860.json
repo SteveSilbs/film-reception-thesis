@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074860?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t3j3HwSgOcpKHDg5CaYE4WnPQDC.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 10518,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Marathon Man",
+        "overview": "A graduate student and obsessive runner in New York is drawn into a mysterious plot involving his brother, a member of the secretive Division.",
+        "popularity": 4.7558,
+        "poster_path": "/uPNgubSiri2yvBQRPtP77ViYjN.jpg",
+        "release_date": "1976-10-08",
+        "softcore": false,
+        "title": "Marathon Man",
+        "video": false,
+        "vote_average": 7.172,
+        "vote_count": 1269
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:10.899578+00:00",
+  "source": "TMDb"
+}

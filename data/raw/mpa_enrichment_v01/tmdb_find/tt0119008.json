@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119008?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gXWzBnxUfLCT0w0WzAmJ5wF37hC.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 9366,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Donnie Brasco",
+        "overview": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
+        "popularity": 9.0934,
+        "poster_path": "/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
+        "release_date": "1997-02-27",
+        "softcore": false,
+        "title": "Donnie Brasco",
+        "video": false,
+        "vote_average": 7.533,
+        "vote_count": 4979
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:57.405059+00:00",
+  "source": "TMDb"
+}

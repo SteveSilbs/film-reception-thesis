@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077289?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/blEloSAWpCRamzP0ezJaeSYCc2m.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 26686,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "California Suite",
+        "overview": "The misadventures of four groups of guests at the Beverly Hills Hotel.",
+        "popularity": 3.5822,
+        "poster_path": "/2IlgL7m1ByY3RIghbXNGGNvYfEE.jpg",
+        "release_date": "1978-03-19",
+        "softcore": false,
+        "title": "California Suite",
+        "video": false,
+        "vote_average": 5.858,
+        "vote_count": 127
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:29.338154+00:00",
+  "source": "TMDb"
+}

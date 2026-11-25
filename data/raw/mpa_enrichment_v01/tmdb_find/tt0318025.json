@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0318025?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uBuazTEgvWuRY5kYiJhe0gc9sED.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 80243,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "任逍遥",
+        "overview": "Two disaffected, unemployed Chinese youth drift through life on the streets of their industrial town, their paths crossing with that of a local young singer and dancer working for a liquor company as a spokesmodel.",
+        "popularity": 1.5358,
+        "poster_path": "/9koydgKSQLs8MjnGilFmjRlhzXA.jpg",
+        "release_date": "2002-06-06",
+        "softcore": false,
+        "title": "Unknown Pleasures",
+        "video": false,
+        "vote_average": 6.544,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:01.747235+00:00",
+  "source": "TMDb"
+}

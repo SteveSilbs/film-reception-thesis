@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082370?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/OUsYvkuqmGuE63IE5a2QQqW426.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 12579,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "La Femme d'à côté",
+        "overview": "Two ex-lovers wind up living next door to each other with their respective spouses. Forbidden passions ensue.",
+        "popularity": 2.0275,
+        "poster_path": "/nxBf3Y7Q9XVuKvUl0df8MW2IsQ7.jpg",
+        "release_date": "1981-09-30",
+        "softcore": false,
+        "title": "The Woman Next Door",
+        "video": false,
+        "vote_average": 7.066,
+        "vote_count": 347
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:03.967137+00:00",
+  "source": "TMDb"
+}

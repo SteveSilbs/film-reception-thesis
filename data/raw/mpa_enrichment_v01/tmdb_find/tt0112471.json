@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112471?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 76,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Before Sunrise",
+        "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+        "popularity": 13.7003,
+        "poster_path": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+        "release_date": "1995-01-27",
+        "softcore": false,
+        "title": "Before Sunrise",
+        "video": false,
+        "vote_average": 7.969,
+        "vote_count": 4859
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:05.452997+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105629?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/94lkfilyPNfvhqlELWV9CHdfvaH.jpg",
+        "genre_ids": [
+          35,
+          18,
+          878
+        ],
+        "id": 11597,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Toys",
+        "overview": "Leslie Zevo is a fun-loving inventor who must save his late father's toy factory from his evil uncle, Leland, a war-mongering general who rules the operation with an iron fist and builds weapons disguised as toys.",
+        "popularity": 4.2011,
+        "poster_path": "/l0YBVvOvOxoOkggTZ70tNGvGQo4.jpg",
+        "release_date": "1992-12-18",
+        "softcore": false,
+        "title": "Toys",
+        "video": false,
+        "vote_average": 5.331,
+        "vote_count": 611
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:26.289822+00:00",
+  "source": "TMDb"
+}

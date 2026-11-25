@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4587780?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/23p68n4rJP8O3gve2ecRBJNL9MT.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          878
+        ],
+        "id": 345937,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Unleashed",
+        "overview": "When a cosmic event turns Emma's dog and cat into two perfect guys, Emma reconsiders her outlook on dating, hilariously works out her trust issues, and ultimately learns to love herself.",
+        "popularity": 2.1153,
+        "poster_path": "/zpTg32caIadhYln2cLRKHWDkGHQ.jpg",
+        "release_date": "2017-08-25",
+        "softcore": false,
+        "title": "Unleashed",
+        "video": false,
+        "vote_average": 6.128,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:47.233902+00:00",
+  "source": "TMDb"
+}

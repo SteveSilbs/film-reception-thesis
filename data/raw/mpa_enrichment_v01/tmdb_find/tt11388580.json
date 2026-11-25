@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11388580?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A7AjlQTR1UlaNSYwwPRQ5gQTHyf.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 653567,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Miss Americana",
+        "overview": "A raw and emotionally revealing look at one of the most iconic artists of our time during a transformational period in her life as she learns to embrace her role not only as a songwriter and performer, but as a woman harnessing the full power of her voice.",
+        "popularity": 4.1183,
+        "poster_path": "/z1HiEB1UEfdA5fPkngekjQ2vlCC.jpg",
+        "release_date": "2020-01-31",
+        "softcore": false,
+        "title": "Miss Americana",
+        "video": false,
+        "vote_average": 7.815,
+        "vote_count": 654
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:54.027741+00:00",
+  "source": "TMDb"
+}

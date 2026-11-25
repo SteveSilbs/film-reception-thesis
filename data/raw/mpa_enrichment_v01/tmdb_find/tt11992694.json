@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11992694?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p9R163gjE6Z5g4eWY1qnvU4vbW2.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 888321,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Corsage",
+        "overview": "A fictional account of one year in the life of Empress Elisabeth of Austria. On Christmas Eve 1877, Elisabeth, once idolized for her beauty, turns 40 and is officially deemed an old woman; she starts trying to maintain her public image.",
+        "popularity": 7.6258,
+        "poster_path": "/bhS9oqoJdMSoejB8keZpg9G5uVC.jpg",
+        "release_date": "2022-07-07",
+        "softcore": false,
+        "title": "Corsage",
+        "video": false,
+        "vote_average": 6.075,
+        "vote_count": 255
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:31.205458+00:00",
+  "source": "TMDb"
+}

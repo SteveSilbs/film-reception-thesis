@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0238936?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iYawbkoQmHCdnyR5bVB9XBQS90j.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 15917,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "देवदास",
+        "overview": "In 1900s India, Calcuttan zamindar Devdas Mukherjee — unable to marry his lover — takes up alcohol and the company of a courtesan to alleviate the pain.",
+        "popularity": 2.3688,
+        "poster_path": "/dUBFi7bnLRfm4WaTh4ZoF2tbBJj.jpg",
+        "release_date": "2002-07-11",
+        "softcore": false,
+        "title": "Devdas",
+        "video": false,
+        "vote_average": 7.494,
+        "vote_count": 391
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:32.651430+00:00",
+  "source": "TMDb"
+}

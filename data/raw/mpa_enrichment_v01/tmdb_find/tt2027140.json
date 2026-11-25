@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2027140?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rqPehvtSbAbMQfYCy2spmPUGUNf.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 157820,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Écume des jours",
+        "overview": "A woman suffers from an unusual illness caused by a flower growing in her lungs.",
+        "popularity": 3.6345,
+        "poster_path": "/y41mndWYov3oPSZdHUtyjEdALvF.jpg",
+        "release_date": "2013-01-10",
+        "softcore": false,
+        "title": "Mood Indigo",
+        "video": false,
+        "vote_average": 6.132,
+        "vote_count": 659
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:00.971388+00:00",
+  "source": "TMDb"
+}

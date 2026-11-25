@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090056?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9RJGN6CaCFOzs9H1yie2aPxLUoX.jpg",
+        "genre_ids": [
+          35,
+          12
+        ],
+        "id": 9080,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spies Like Us",
+        "overview": "Two bumbling government employees think they are U.S. spies, only to discover that they are actually decoys for nuclear war.",
+        "popularity": 4.5209,
+        "poster_path": "/s0Sx8nd9Irq0aCPbsN78s0DYVlG.jpg",
+        "release_date": "1985-12-06",
+        "softcore": false,
+        "title": "Spies Like Us",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 735
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:14.788152+00:00",
+  "source": "TMDb"
+}

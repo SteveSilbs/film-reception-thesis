@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088184?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zhSELy6slpnyDTkCX8bIyBtwoK6.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 469,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stranger Than Paradise",
+        "overview": "New York layabout Willie forms an unexpected bond with his young Hungarian cousin Eva when she pays him a surprise visit. Later, Eva moves in with their aunt in Cleveland, and Willie takes his best friend Eddie to see her—a visit that culminates in a strange, eventful trip to Florida.",
+        "popularity": 2.3679,
+        "poster_path": "/Q9wdlNjBOti4JhAjAQXphzShw3.jpg",
+        "release_date": "1984-10-01",
+        "softcore": false,
+        "title": "Stranger Than Paradise",
+        "video": false,
+        "vote_average": 7.152,
+        "vote_count": 623
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:50.307848+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067927?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sYn05iS9AxV9rsjqBSHrI4azji1.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 11951,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vanishing Point",
+        "overview": "Kowalski works for a car delivery service, and takes delivery of a 1970 Dodge Challenger to drive from Colorado to San Francisco. Shortly after pickup, he takes a bet to get the car there in less than 15 hours.",
+        "popularity": 3.7574,
+        "poster_path": "/1ThnpFx2G2HPhecvODGFEQxfOpO.jpg",
+        "release_date": "1971-01-15",
+        "softcore": false,
+        "title": "Vanishing Point",
+        "video": false,
+        "vote_average": 7.085,
+        "vote_count": 542
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:13.843435+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106827?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pYgGGcA9HZfXLt6jSHQzFUdYOCT.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 34300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ernest Rides Again",
+        "overview": "Buffoonish Ernest and his dimwitted pal Abner unearth a huge cannon reputed to contain the crown jewels of England.",
+        "popularity": 1.351,
+        "poster_path": "/lv9xbTZSafdFAXLpcbfJ779nnOG.jpg",
+        "release_date": "1993-11-12",
+        "softcore": false,
+        "title": "Ernest Rides Again",
+        "video": false,
+        "vote_average": 4.352,
+        "vote_count": 64
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:01.026590+00:00",
+  "source": "TMDb"
+}

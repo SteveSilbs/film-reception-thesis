@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106223?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/19RoH2VH3IjgUFYc2oUZFJxLQ97.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751
+        ],
+        "id": 34723,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Adventures of Huck Finn",
+        "overview": "Mischievous Huck Finn is unnerved when his father, reemerging after years away, kidnaps him in an attempt to take away a $600 inheritance from his late mother. Fearing for his life, Huck fakes his own death and escapes. He soon runs into his friend, Jim, a slave fleeing his master. Together, the pair embarks on a raft journey down the Mississippi River, staying ahead of pursuers who blame the slave for Huck's alleged murder.",
+        "popularity": 2.2513,
+        "poster_path": "/8VpQZ43hdaTUmkMoe2CnED1Y2fS.jpg",
+        "release_date": "1993-04-02",
+        "softcore": false,
+        "title": "The Adventures of Huck Finn",
+        "video": false,
+        "vote_average": 6.178,
+        "vote_count": 211
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:36.866181+00:00",
+  "source": "TMDb"
+}

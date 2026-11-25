@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yXqdxVT3CqPMxT3SgjtWFYkv6Jw.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "id": 14373,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Death Wish II",
+        "overview": "Paul Kersey is again a vigilante trying to find five punks who murdered his housekeeper and daughter in Los Angeles.",
+        "popularity": 4.8563,
+        "poster_path": "/lt91fEbThol6K8JDW6jFgPgxCjN.jpg",
+        "release_date": "1982-02-20",
+        "softcore": false,
+        "title": "Death Wish II",
+        "video": false,
+        "vote_average": 6.232,
+        "vote_count": 551
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:57.005655+00:00",
+  "source": "TMDb"
+}

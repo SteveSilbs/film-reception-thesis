@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089945?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/21QnPWq9Fcih2JmEylPG6Opus5T.jpg",
+        "genre_ids": [
+          28,
+          35,
+          37
+        ],
+        "id": 19014,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rustlers' Rhapsody",
+        "overview": "A singing cowboy roams the Wild West with his sidekick, dancing horse and fancy wardrobe.",
+        "popularity": 1.6896,
+        "poster_path": "/gm0BhC6Q2uTggUpAWG6NLaPpHWj.jpg",
+        "release_date": "1985-05-10",
+        "softcore": false,
+        "title": "Rustlers' Rhapsody",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 48
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:09.636308+00:00",
+  "source": "TMDb"
+}

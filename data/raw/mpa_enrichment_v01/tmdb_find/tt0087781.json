@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087781?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sqZGYcHJWWNHsECBl57FOCfjpFX.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 11393,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Natural",
+        "overview": "An unknown middle-aged batter named Roy Hobbs with a mysterious past appears out of nowhere to take a losing 1930s baseball team to the top of the league.",
+        "popularity": 6.1273,
+        "poster_path": "/fwn1gYeOkS1XHKVFdNorKSIpix8.jpg",
+        "release_date": "1984-05-11",
+        "softcore": false,
+        "title": "The Natural",
+        "video": false,
+        "vote_average": 6.929,
+        "vote_count": 694
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:22.352575+00:00",
+  "source": "TMDb"
+}

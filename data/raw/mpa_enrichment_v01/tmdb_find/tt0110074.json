@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110074?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gXo423uIRgBOsfQrrqJfVVcySif.jpg",
+        "genre_ids": [
+          35,
+          18,
+          14
+        ],
+        "id": 11934,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hudsucker Proxy",
+        "overview": "A naive business graduate is installed as president of a manufacturing company as part of a stock scam.",
+        "popularity": 4.6471,
+        "poster_path": "/xBQBr6Q1OTivouBK66oFgy86n03.jpg",
+        "release_date": "1994-03-11",
+        "softcore": false,
+        "title": "The Hudsucker Proxy",
+        "video": false,
+        "vote_average": 7.064,
+        "vote_count": 1234
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:32.165246+00:00",
+  "source": "TMDb"
+}

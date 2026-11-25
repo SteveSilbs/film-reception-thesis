@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5gx3ZkoETzszwhEgdFW6M3roasH.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          878
+        ],
+        "id": 14370,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Real Genius",
+        "overview": "When teenage geniuses Mitch Taylor and Chris Knight, working on an advanced laser project, learn that the military wants to use it as a weapon, they decide to thwart the plan.",
+        "popularity": 4.7231,
+        "poster_path": "/8az0Tr8hEGDmrUH9WlFz1QIKsMy.jpg",
+        "release_date": "1985-08-07",
+        "softcore": false,
+        "title": "Real Genius",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 523
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:02.604029+00:00",
+  "source": "TMDb"
+}

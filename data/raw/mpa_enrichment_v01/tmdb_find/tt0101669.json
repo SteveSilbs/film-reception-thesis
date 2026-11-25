@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101669?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/guKFCL7DcAKP8IKWcZfm00CNBBB.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          10749
+        ],
+        "id": 11498,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dead Again",
+        "overview": "In 1949, composer Roman Strauss is executed for the murder of his wife. In 1990s Los Angeles, a detective comes across a mute amnesiac woman who is somehow linked to the Strauss murder.",
+        "popularity": 3.2883,
+        "poster_path": "/irEnDVtxox6gnRJuwtEZuxvl2vZ.jpg",
+        "release_date": "1991-08-23",
+        "softcore": false,
+        "title": "Dead Again",
+        "video": false,
+        "vote_average": 6.434,
+        "vote_count": 439
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:50.223915+00:00",
+  "source": "TMDb"
+}

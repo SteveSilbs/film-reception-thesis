@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117561?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6nYzuMifSK2vOYost6j3TB97YEf.jpg",
+        "genre_ids": [
+          35,
+          14,
+          9648
+        ],
+        "id": 16375,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Schizopolis",
+        "overview": "A man works for the unpleasant guru of a Scientology-like movement.",
+        "popularity": 1.91,
+        "poster_path": "/9ASmg9EvWkt90dwW9YKO3NXQk8d.jpg",
+        "release_date": "1997-04-02",
+        "softcore": false,
+        "title": "Schizopolis",
+        "video": false,
+        "vote_average": 6.255,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:27.535480+00:00",
+  "source": "TMDb"
+}

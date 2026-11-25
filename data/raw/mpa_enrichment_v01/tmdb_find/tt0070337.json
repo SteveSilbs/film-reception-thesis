@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070337?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fPgJeGSvKmrBSuFyGZMC9NHpGom.jpg",
+        "genre_ids": [
+          12,
+          18,
+          14,
+          10402,
+          10749
+        ],
+        "id": 97519,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lost Horizon",
+        "overview": "While escaping war-torn China, a group of Europeans crash in the Himalayas, where they are rescued and taken to the mysterious Valley of the Blue Moon, Shangri-La.",
+        "popularity": 2.3316,
+        "poster_path": "/gK7dswB1Epf4hg0UCepZRZGL6Ms.jpg",
+        "release_date": "1973-03-14",
+        "softcore": false,
+        "title": "Lost Horizon",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:42.239013+00:00",
+  "source": "TMDb"
+}

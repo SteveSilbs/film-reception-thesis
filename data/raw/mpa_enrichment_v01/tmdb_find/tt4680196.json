@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4680196?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9HRReetyFFz5OVGRoahQQhDO0yO.jpg",
+        "genre_ids": [
+          18,
+          14,
+          9648
+        ],
+        "id": 374464,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Planetarium",
+        "overview": "In 1930s France, two sisters who are thought to be able to communicate with ghosts meet a visionary producer while performing in Paris.",
+        "popularity": 3.4514,
+        "poster_path": "/znEuFcJJAiSEhBlt1gPeD28OdTA.jpg",
+        "release_date": "2016-11-16",
+        "softcore": false,
+        "title": "Planetarium",
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 215
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:11.400164+00:00",
+  "source": "TMDb"
+}

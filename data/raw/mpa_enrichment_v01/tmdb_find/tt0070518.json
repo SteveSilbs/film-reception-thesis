@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070518?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mEEJC1tHmxJZ49L0Gc7jsFlvQXJ.jpg",
+        "genre_ids": [
+          37,
+          18,
+          36
+        ],
+        "id": 11577,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pat Garrett & Billy the Kid",
+        "overview": "Pat Garrett is hired as a lawman on behalf of a group of wealthy New Mexico cattle barons to bring down his old friend Billy the Kid.",
+        "popularity": 4.2834,
+        "poster_path": "/vRDvPypWsjGs7spo7G5bz1cSacC.jpg",
+        "release_date": "1973-05-23",
+        "softcore": false,
+        "title": "Pat Garrett & Billy the Kid",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 478
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:49.076168+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091055?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s2479rHYhMekJWDHJxXQXgdFkl6.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35
+        ],
+        "id": 12715,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Firewalker",
+        "overview": "A pair of adventurers try to track down an ancient Aztec/Mayan/Egyptian/Apache horde of gold.",
+        "popularity": 3.6031,
+        "poster_path": "/qFUBCOH0HxI9qRcjoG9xChfwEsk.jpg",
+        "release_date": "1986-11-21",
+        "softcore": false,
+        "title": "Firewalker",
+        "video": false,
+        "vote_average": 5.335,
+        "vote_count": 221
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:00.425294+00:00",
+  "source": "TMDb"
+}

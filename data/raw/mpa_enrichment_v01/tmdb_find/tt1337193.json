@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1337193?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/icRf4BAaM33WbycD8IiOybm050.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 46504,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Guy and Madeline on a Park Bench",
+        "overview": "After connecting with the shy Madeline, a jazz trumpeter embarks on a quest for a more gregarious paramour, but through a series of twists and turns punctuated by an original score, the two lovers seem destined to be together.",
+        "popularity": 1.294,
+        "poster_path": "/7bu5XiVNVSlJkdihAv7Bnkdah3i.jpg",
+        "release_date": "2010-03-28",
+        "softcore": false,
+        "title": "Guy and Madeline on a Park Bench",
+        "video": false,
+        "vote_average": 5.433,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:54.772402+00:00",
+  "source": "TMDb"
+}

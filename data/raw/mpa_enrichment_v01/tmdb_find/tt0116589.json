@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116589?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5IFinAfDVnwugMgqTHu2IsWOB8D.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 30180,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hype!",
+        "overview": "This documentary examines the Seattle scene as it became the focus of a merging of punk rock, heavy metal, and innovation. Building from the grass roots, self-promoted and self-recorded until break-out success of bands like Nirvana brought the record industry to the Pacific Northwest, a phenomenon was born.",
+        "popularity": 1.0297,
+        "poster_path": "/vfR9veCwZMZXfpCF5QlnaLFoSr1.jpg",
+        "release_date": "1996-11-08",
+        "softcore": false,
+        "title": "Hype!",
+        "video": false,
+        "vote_average": 7.415,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:27.633122+00:00",
+  "source": "TMDb"
+}

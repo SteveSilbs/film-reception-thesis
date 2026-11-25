@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083641?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fkATjjwcSiHZCMwY9TdIHW37Dg8.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 45840,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Best Friends",
+        "overview": "When a professional couple, who have lived and worked together for many years, finally decide to marry, their sudden betrothal causes many unexpected difficulties. They soon find that being married is often quite different from being \"best friends.\"",
+        "popularity": 1.913,
+        "poster_path": "/kM78uHJJvUdqW3Aczb1ALNOAGW.jpg",
+        "release_date": "1982-12-17",
+        "softcore": false,
+        "title": "Best Friends",
+        "video": false,
+        "vote_average": 5.259,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:07.560492+00:00",
+  "source": "TMDb"
+}

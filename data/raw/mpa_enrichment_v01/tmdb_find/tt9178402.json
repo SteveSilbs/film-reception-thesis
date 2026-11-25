@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9178402?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ruXHUA3KiiLEjCwvSqKuxe9O6ZQ.jpg",
+        "genre_ids": [
+          27,
+          37
+        ],
+        "id": 610201,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Pale Door",
+        "overview": "The Dalton gang escape to a nearby town after a train robbery goes south, but they are met by a coven of witches with sinister plans for the unsuspecting outlaws.",
+        "popularity": 2.4503,
+        "poster_path": "/jkAZb9jteax1XRnEFlCU9Oer1YJ.jpg",
+        "release_date": "2020-08-21",
+        "softcore": false,
+        "title": "The Pale Door",
+        "video": false,
+        "vote_average": 5.185,
+        "vote_count": 100
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:15.159873+00:00",
+  "source": "TMDb"
+}

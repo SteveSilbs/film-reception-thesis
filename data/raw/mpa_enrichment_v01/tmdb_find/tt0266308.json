@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0266308?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gtYmm8HeM6CneomZ98flixAGsBe.jpg",
+        "genre_ids": [
+          18,
+          53,
+          28
+        ],
+        "id": 3176,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "バトル・ロワイアル",
+        "overview": "In the future, the Japanese government captures a class of ninth-grade students and forces them to kill each other under the revolutionary \"Battle Royale\" act.",
+        "popularity": 10.5913,
+        "poster_path": "/aLGKAQKgzWpJ6egyWzzC11jXBRJ.jpg",
+        "release_date": "2000-12-16",
+        "softcore": false,
+        "title": "Battle Royale",
+        "video": false,
+        "vote_average": 7.264,
+        "vote_count": 3944
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:16.068008+00:00",
+  "source": "TMDb"
+}

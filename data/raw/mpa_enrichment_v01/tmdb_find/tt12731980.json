@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12731980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1uCX0fpYOdvrTIYulFymWOP08HT.jpg",
+        "genre_ids": [
+          37,
+          28,
+          18
+        ],
+        "id": 785663,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Old Henry",
+        "overview": "A widowed farmer and his son warily take in a mysterious, injured man with a satchel of cash. When a posse of men claiming to be the law come for the money, the farmer must decide who to trust. Defending a siege of his homestead, the farmer reveals a talent for gun-slinging that surprises everyone calling his true identity into question.",
+        "popularity": 6.4796,
+        "poster_path": "/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
+        "release_date": "2021-10-01",
+        "softcore": false,
+        "title": "Old Henry",
+        "video": false,
+        "vote_average": 7.278,
+        "vote_count": 759
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:30.222187+00:00",
+  "source": "TMDb"
+}

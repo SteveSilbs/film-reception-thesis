@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081777?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tj0UzAnR1texxcYi0eeafY4fRGZ.jpg",
+        "genre_ids": [
+          14,
+          878,
+          10749
+        ],
+        "id": 15668,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Xanadu",
+        "overview": "Kira, a Greek muse incarnated on Earth to inspire people, helps Dan McGuire and an artist named Sonny Malone to meet. She inspires them to build a huge disco roller rink called Xanadu.",
+        "popularity": 3.1906,
+        "poster_path": "/4r1cHzhksHO3u1QS1Ct9mId7kQL.jpg",
+        "release_date": "1980-08-08",
+        "softcore": false,
+        "title": "Xanadu",
+        "video": false,
+        "vote_average": 5.679,
+        "vote_count": 293
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:39.597864+00:00",
+  "source": "TMDb"
+}

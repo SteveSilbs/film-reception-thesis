@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081150?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lnRJEtthNXF3ded8aI0ND5ETjf9.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 38772,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Melvin and Howard",
+        "overview": "The story of hard-luck Melvin Dummar, who claimed to have received a will naming him an heir to the fortune of Howard Hughes. Inspired by real events.",
+        "popularity": 2.1585,
+        "poster_path": "/23HqZIaW5Hg3yIOge4BMOdniLjo.jpg",
+        "release_date": "1980-09-19",
+        "softcore": false,
+        "title": "Melvin and Howard",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:07.648643+00:00",
+  "source": "TMDb"
+}

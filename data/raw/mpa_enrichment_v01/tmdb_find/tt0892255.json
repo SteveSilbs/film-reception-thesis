@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0892255?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wWschc3KS0Fe2Rk01KR2tbFWmmL.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 8881,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Che: Part One",
+        "overview": "Ernesto Guevara, known as 'Che', leads a group of Cuban exiles under Fidel Castro in a revolution to overthrow Fulgencio Batista, the dictator of Cuba.",
+        "popularity": 5.6093,
+        "poster_path": "/ndxoK8RZF1nfHvZzQ3f2sNlkkzg.jpg",
+        "release_date": "2008-09-05",
+        "softcore": false,
+        "title": "Che: Part One",
+        "video": false,
+        "vote_average": 6.794,
+        "vote_count": 853
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:24.616962+00:00",
+  "source": "TMDb"
+}

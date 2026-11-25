@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5802404?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9EmOIUNmuE6gj3uFGLmFireCiWl.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 426259,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thirst Street",
+        "overview": "Gina, an American flight attendant, falls in with a Parisian bartender on a layover only to find herself tangled in a web of deception, delusion and unrequited amour fou.",
+        "popularity": 1.2812,
+        "poster_path": "/18MEPHfYsRA6pP6uoZfhMn5tYz.jpg",
+        "release_date": "2017-09-20",
+        "softcore": false,
+        "title": "Thirst Street",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:30.603026+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4687848?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ygcbiJgTQMjnoSLyzKLmzR7u3gN.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10751,
+          10752
+        ],
+        "id": 377447,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "铁道飞虎",
+        "overview": "A railroad worker in China in 1941 leads a team of freedom fighters against the Japanese in order to get food for the poor.",
+        "popularity": 3.4993,
+        "poster_path": "/1aSkP9geZCbqIoxjF7Jy9dT8UfY.jpg",
+        "release_date": "2016-12-23",
+        "softcore": false,
+        "title": "Railroad Tigers",
+        "video": false,
+        "vote_average": 6.098,
+        "vote_count": 158
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:47:17.339352+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109831?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ejFaHWnDP29z7ePw2cJVOsWvOvH.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 712,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Four Weddings and a Funeral",
+        "overview": "Over the course of five social occasions, a committed bachelor must consider the notion that he may have discovered love.",
+        "popularity": 8.6988,
+        "poster_path": "/qa72G2VS0bpxms6yo0tI9vsHm2e.jpg",
+        "release_date": "1994-03-09",
+        "softcore": false,
+        "title": "Four Weddings and a Funeral",
+        "video": false,
+        "vote_average": 6.773,
+        "vote_count": 3076
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:21.028771+00:00",
+  "source": "TMDb"
+}

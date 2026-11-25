@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0078346?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5PfHGXosySGs0l1JfeREspy3v6G.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 1924,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Superman",
+        "overview": "Mild-mannered Clark Kent works as a reporter at the Daily Planet alongside his crush, Lois Lane. Clark must summon his superhero alter-ego when the nefarious Lex Luthor launches a plan to take over the world.",
+        "popularity": 14.524,
+        "poster_path": "/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+        "release_date": "1978-12-14",
+        "softcore": false,
+        "title": "Superman",
+        "video": false,
+        "vote_average": 7.165,
+        "vote_count": 4406
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:07.328563+00:00",
+  "source": "TMDb"
+}

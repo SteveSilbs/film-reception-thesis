@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085894?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p8HJznvwvFCkXJb2eKiJCfCIIM5.jpg",
+        "genre_ids": [
+          35,
+          878,
+          10749
+        ],
+        "id": 11591,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Man with Two Brains",
+        "overview": "A brain surgeon marries a femme fatale, causing his life to turn upside down. Things go more awry when he falls in love with a talking brain.",
+        "popularity": 3.32,
+        "poster_path": "/jSnGiPE17sgicRyTPrE6UB0pnEU.jpg",
+        "release_date": "1983-06-10",
+        "softcore": false,
+        "title": "The Man with Two Brains",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 500
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:21.302731+00:00",
+  "source": "TMDb"
+}

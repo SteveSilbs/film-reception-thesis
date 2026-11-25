@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071577?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/syIACSAOLd5iHFDtFelF8kmPM2l.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 11034,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Great Gatsby",
+        "overview": "Nick Carraway, a young Midwesterner now living on Long Island, finds himself fascinated by the mysterious past and lavish lifestyle of his neighbor, the nouveau riche Jay Gatsby. He is drawn into Gatsby's circle, becoming a witness to obsession and tragedy.",
+        "popularity": 4.472,
+        "poster_path": "/zCjwyhfDTFgunVVzBoEFzafpjbV.jpg",
+        "release_date": "1974-03-27",
+        "softcore": false,
+        "title": "The Great Gatsby",
+        "video": false,
+        "vote_average": 6.278,
+        "vote_count": 524
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:28.294507+00:00",
+  "source": "TMDb"
+}

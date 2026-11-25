@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103767?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/c0QYwNyeURswT7fxmR2mlfpdk0l.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 14002,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Baraka",
+        "overview": "A paralysingly beautiful documentary with a global vision—an odyssey through landscape and time—that attempts to capture the essence of life.",
+        "popularity": 3.481,
+        "poster_path": "/ldEuJQ4z7zEvL7iXraESWBUfQcz.jpg",
+        "release_date": "1992-09-15",
+        "softcore": false,
+        "title": "Baraka",
+        "video": false,
+        "vote_average": 8.231,
+        "vote_count": 717
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:16.278701+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112454?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 52472,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bandwagon",
+        "overview": "Tony gets fired from his job. He's not really sad about this because he prefers writing songs and playing the guitar. He meets the drummer Charlie and they decide to start a band, although Tony is afraid of playing in front of other people. He can't even play in front of Charlie. They find another guitarist, Wynn, who enjoys fishing if he's not playing the guitar. The final member of the band is Eric, the bass-player who is often unpredictable in his actions. They name the band Circus Monkey and want to get famous and rich. However, after some successful gigs, they begin to realize what all the big music and show business is about",
+        "popularity": 0.851,
+        "poster_path": "/fZnp9WxdEoBP4B3culcamhg7VT6.jpg",
+        "release_date": "1997-09-12",
+        "softcore": false,
+        "title": "Bandwagon",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:03.200254+00:00",
+  "source": "TMDb"
+}

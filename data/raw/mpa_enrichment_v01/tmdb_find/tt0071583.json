@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071583?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gO4iKzUWuLObU43pNznj19yNsV9.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 27977,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Groove Tube",
+        "overview": "Television programming takes it on the chin in this ribald spoof of the networks.",
+        "popularity": 1.1835,
+        "poster_path": "/gyfmgTW3a0gftxgVptvKBAf9GqY.jpg",
+        "release_date": "1974-06-23",
+        "softcore": false,
+        "title": "The Groove Tube",
+        "video": false,
+        "vote_average": 5.067,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:29.113604+00:00",
+  "source": "TMDb"
+}

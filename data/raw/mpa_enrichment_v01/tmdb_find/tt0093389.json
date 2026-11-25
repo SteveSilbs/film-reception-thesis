@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093389?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k29qVmwWwR0i5A1UMIws1Vmv6hV.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 746,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Emperor",
+        "overview": "A dramatic history of Pu Yi, the last of the Emperors of China, from his lofty birth and brief reign in the Forbidden City, the object of worship by half a billion people; through his abdication, his decline and dissolute lifestyle; his exploitation by the invading Japanese, and finally to his obscure existence as just another peasant worker in the People's Republic.",
+        "popularity": 9.5671,
+        "poster_path": "/7TILJhdeJAaEyDiwvJZMo9SQBoe.jpg",
+        "release_date": "1987-10-04",
+        "softcore": false,
+        "title": "The Last Emperor",
+        "video": false,
+        "vote_average": 7.593,
+        "vote_count": 1978
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:06.410273+00:00",
+  "source": "TMDb"
+}

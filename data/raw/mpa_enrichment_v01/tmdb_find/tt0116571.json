@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116571?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4wxCj0BIr7hGpqD7g4VkZbE5dFb.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 18862,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "House Arrest",
+        "overview": "High-schooler Grover Beindorf and his younger sister Stacy decide that their parents, Janet and Ned, are acting childishly when they decide to divorce after 18 years of marriage, so they lock them up in the basement until they'll sort out their problems.",
+        "popularity": 2.6267,
+        "poster_path": "/mpQg8IgbmrMY0skgpTXBA9EhiWy.jpg",
+        "release_date": "1996-08-14",
+        "softcore": false,
+        "title": "House Arrest",
+        "video": false,
+        "vote_average": 5.354,
+        "vote_count": 147
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:26.018128+00:00",
+  "source": "TMDb"
+}

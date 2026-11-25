@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112913?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lInQVVbPjKFGX7GDcxNMXALy2Y4.jpg",
+        "genre_ids": [
+          28,
+          10749,
+          80
+        ],
+        "id": 11220,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "墮落天使",
+        "overview": "An indifferent hitman, his infatuated business partner and an ex-convict search for love and meaning as their lives cross paths in Hong Kong.",
+        "popularity": 9.9087,
+        "poster_path": "/yyM9BPdwttK5LKZSLvHae7QPKo1.jpg",
+        "release_date": "1995-09-06",
+        "softcore": false,
+        "title": "Fallen Angels",
+        "video": false,
+        "vote_average": 7.7,
+        "vote_count": 1369
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:32.384657+00:00",
+  "source": "TMDb"
+}

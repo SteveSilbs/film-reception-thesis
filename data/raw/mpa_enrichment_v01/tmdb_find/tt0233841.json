@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0233841?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aUYNgSfDbDALyYHMmsyIBbtLsLU.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 43774,
+        "media_type": "movie",
+        "original_language": "fa",
+        "original_title": "باران",
+        "overview": "On a building site in present-day Tehran, Lateef, a 17-year-old Turkish worker is irresistibly drawn to Rahmat, a young Afghan worker. The revelation of Rahmat's secret changes both their lives.",
+        "popularity": 1.6328,
+        "poster_path": "/mcsAug8npYWQ21W0Adv5ghpJuSk.jpg",
+        "release_date": "2001-01-31",
+        "softcore": false,
+        "title": "Baran",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:25:22.106478+00:00",
+  "source": "TMDb"
+}

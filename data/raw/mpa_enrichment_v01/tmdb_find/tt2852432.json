@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2852432?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mkLPEV7raBVlpKZTlJjZ3LpsXSj.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 186975,
+        "media_type": "movie",
+        "original_language": "tl",
+        "original_title": "Norte, Hangganan ng Kasaysayan",
+        "overview": "An embittered law student commits a brutal double murder; a family man takes the fall and is forced to take a harsh sentence; and a mother and her two children wander the countryside in search of some kind of redemption.",
+        "popularity": 2.4769,
+        "poster_path": "/23FlJD2ykd4M7RTQ7A9HNayYOQy.jpg",
+        "release_date": "2014-03-11",
+        "softcore": false,
+        "title": "Norte, the End of History",
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:23.121557+00:00",
+  "source": "TMDb"
+}

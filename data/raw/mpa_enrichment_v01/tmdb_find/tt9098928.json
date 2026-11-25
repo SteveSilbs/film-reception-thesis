@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9098928?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/715DRti7Dfe6PCNkmDeZKvVIz5s.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 653758,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Reason I Jump",
+        "overview": "Based on the book by Naoki Higashida, filmmaker Jerry Rothwell examines the lives of five non-speaking, autistic youngsters.",
+        "popularity": 2.6076,
+        "poster_path": "/kWbwt0wnE00JH9R4RRmbDxUkIHC.jpg",
+        "release_date": "2020-01-23",
+        "softcore": false,
+        "title": "The Reason I Jump",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:08.745316+00:00",
+  "source": "TMDb"
+}

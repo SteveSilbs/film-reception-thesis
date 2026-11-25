@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111143?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j3CMtQbRS4bBAuRuoTBpnPAaHSj.jpg",
+        "genre_ids": [
+          14,
+          28,
+          80,
+          12
+        ],
+        "id": 8850,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Shadow",
+        "overview": "Based on the 1930s comic strip, The Shadow is put up against his archenemy Shiwan Khan, who plans to take over the world by holding a city to ransom using an atom bomb. Using his powers of invisibility and \"the power to cloud men's minds\", The Shadow comes blazing to the rescue with explosive results.",
+        "popularity": 4.582,
+        "poster_path": "/xAbFJH3vQYZvUyzzGAtG4OLy492.jpg",
+        "release_date": "1994-07-01",
+        "softcore": false,
+        "title": "The Shadow",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 590
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:26.540770+00:00",
+  "source": "TMDb"
+}

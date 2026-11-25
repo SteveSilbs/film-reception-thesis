@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071230?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/syUzOlwPqM8pGRhUxPOnmrcGcHb.jpg",
+        "genre_ids": [
+          37,
+          35
+        ],
+        "id": 11072,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blazing Saddles",
+        "overview": "Crafty railroad worker Bart becomes the first Black sheriff of Rock Ridge, a frontier town about to be destroyed in order to make way for a new railroad. Initially, the citizens of Rock Ridge harbor a racial bias toward their new protector. However, they warm to him after realizing that Bart and his perpetually drunk gunfighter friend Jim are their only defense against a wave of thugs sent to rid the town of its population.",
+        "popularity": 6.4312,
+        "poster_path": "/vNw1gOEDdYTDeNMuuq8OmiEHrfH.jpg",
+        "release_date": "1974-02-07",
+        "softcore": false,
+        "title": "Blazing Saddles",
+        "video": false,
+        "vote_average": 7.237,
+        "vote_count": 2149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:11.808849+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11552344?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AoHTT28aKNNVCRleEDqqnUJHwJS.jpg",
+        "genre_ids": [
+          37,
+          9648
+        ],
+        "id": 974961,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Murder at Yellowstone City",
+        "overview": "A former slave who arrives in Yellowstone City, Montana, a desolate former boomtown now on the decline, looking for a place to call home. On that same day, a local prospector discovers gold - and is murdered.",
+        "popularity": 3.5506,
+        "poster_path": "/58UKdNFfSSvx8TuecGAzqja3NTZ.jpg",
+        "release_date": "2022-06-24",
+        "softcore": false,
+        "title": "Murder at Yellowstone City",
+        "video": false,
+        "vote_average": 5.526,
+        "vote_count": 96
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:19.934653+00:00",
+  "source": "TMDb"
+}

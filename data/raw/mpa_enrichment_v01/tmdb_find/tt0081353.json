@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081353?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/Arb8ZOPXczej8DlMNSgELDFA2dP.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35,
+          10751
+        ],
+        "id": 11335,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Popeye",
+        "overview": "Popeye is a super-strong, spinach-scarfing sailor man who's searching for his father. During a storm that wrecks his ship, Popeye washes ashore and winds up rooming at the Oyl household, where he meets Olive. Before he can win her heart, he must first contend with Olive's fiancé, Bluto.",
+        "popularity": 6.7592,
+        "poster_path": "/hCCp4pESgYY6uTFARYf4UYV1BdU.jpg",
+        "release_date": "1980-12-12",
+        "softcore": false,
+        "title": "Popeye",
+        "video": false,
+        "vote_average": 5.581,
+        "vote_count": 734
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:16.865233+00:00",
+  "source": "TMDb"
+}

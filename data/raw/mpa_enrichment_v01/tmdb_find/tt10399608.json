@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10399608?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2iGUavwv86Hubv3V5Iq4qEQXDfE.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 848058,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Cerdita",
+        "overview": "A bullied overweight teenager sees a glimpse of hope when her tormentors are brutally abducted by a mesmerizing stranger.",
+        "popularity": 4.0163,
+        "poster_path": "/pIFeu5gF7ofAxI9NqrWbJAjjKn6.jpg",
+        "release_date": "2022-10-07",
+        "softcore": false,
+        "title": "Piggy",
+        "video": false,
+        "vote_average": 6.544,
+        "vote_count": 722
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:04.259733+00:00",
+  "source": "TMDb"
+}

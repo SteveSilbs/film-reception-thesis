@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102045?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tNzWjlDk7GjPulTLkPNOjHgoNVV.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 31544,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hitman",
+        "overview": "After surviving an attempt on his life by his former partner, officer Cliff Garrett (Norris) exacts revenge on those who wronged him by going undercover as a hit man. He works to gain the reputation and trust needed in order to be accepted by the burgeoning Seattle-area criminal underworld, but it is all done in order to take it down from within.",
+        "popularity": 2.739,
+        "poster_path": "/skiXX2axTlVlOX8Cr3qVzcVJHL.jpg",
+        "release_date": "1991-05-01",
+        "softcore": false,
+        "title": "The Hitman",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 107
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:09.382223+00:00",
+  "source": "TMDb"
+}

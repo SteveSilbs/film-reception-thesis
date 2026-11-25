@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082158?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nEeq7iQDbsj4qRt9E11PvQOWKvQ.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 9443,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chariots of Fire",
+        "overview": "In the class-obsessed and religiously divided UK of the early 1920s, two determined young runners train for the 1924 Paris Olympics. Eric Liddell, a devout Christian born to Scottish missionaries in China, sees running as part of his worship of God's glory and refuses to train or compete on the Sabbath. Harold Abrahams overcomes anti-Semitism and class bias, but neglects his beloved sweetheart in his single-minded quest.",
+        "popularity": 5.6303,
+        "poster_path": "/qnRaum8k0HqGRml2i7OawFqUtEb.jpg",
+        "release_date": "1981-05-15",
+        "softcore": false,
+        "title": "Chariots of Fire",
+        "video": false,
+        "vote_average": 6.786,
+        "vote_count": 1068
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:49.838087+00:00",
+  "source": "TMDb"
+}

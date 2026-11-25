@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11398388?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kxACsEK9EkgLradSfkJ6lKq1Ieq.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 794252,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Riotsville, USA",
+        "overview": "An archival documentary about the U.S. military’s response to the political and racial injustices of the late 1960s: take a military base, build a mock inner-city set, cast soldiers to play rioters, burn the place down, and film it all.",
+        "popularity": 1.782,
+        "poster_path": "/iksb0f8B0hlpqYWRSqBXK4pyZrv.jpg",
+        "release_date": "2022-09-16",
+        "softcore": false,
+        "title": "Riotsville, USA",
+        "video": false,
+        "vote_average": 5.643,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:03.243149+00:00",
+  "source": "TMDb"
+}

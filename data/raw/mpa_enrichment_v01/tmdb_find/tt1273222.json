@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1273222?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/puznYtHv2zsZfRKWZbdqb9GrbgT.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 80337,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "These Amazing Shadows",
+        "overview": "Tells the history and importance of The National Film Registry, a roll call of American cinema treasures that reflects the diversity of film, and indeed the American experience itself.",
+        "popularity": 2.5946,
+        "poster_path": "/jiby8Ilxlmbhv6elIf0qRMuaDdd.jpg",
+        "release_date": "2011-01-22",
+        "softcore": false,
+        "title": "These Amazing Shadows",
+        "video": false,
+        "vote_average": 7.385,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:31.212320+00:00",
+  "source": "TMDb"
+}

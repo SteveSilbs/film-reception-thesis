@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100211?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9ekWqOIkVbhwzheV0gqj5jCNd9d.jpg",
+        "genre_ids": [
+          18,
+          53,
+          9648
+        ],
+        "id": 2263,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Music Box",
+        "overview": "A lawyer defends her father accused of war crimes, but there is more to the case than she suspects.",
+        "popularity": 2.2751,
+        "poster_path": "/iHumUQOIJWWx6x77fOcB2PVBu53.jpg",
+        "release_date": "1989-12-22",
+        "softcore": false,
+        "title": "Music Box",
+        "video": false,
+        "vote_average": 7.142,
+        "vote_count": 187
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:01.274012+00:00",
+  "source": "TMDb"
+}

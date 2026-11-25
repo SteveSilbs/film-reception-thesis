@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097971?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/miD9sMBWE7NUjien5lqFNxsKtde.jpg",
+        "genre_ids": [
+          27,
+          18,
+          53,
+          80
+        ],
+        "id": 84071,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night Game",
+        "overview": "A police detective tracks a serial killer who is stalking young women on a beach front after each game that a baseball pitcher wins.",
+        "popularity": 1.2213,
+        "poster_path": "/kZg7ECrfCQfbsCPvnfrsyGrERxV.jpg",
+        "release_date": "1989-09-15",
+        "softcore": false,
+        "title": "Night Game",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 41
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:20.344163+00:00",
+  "source": "TMDb"
+}

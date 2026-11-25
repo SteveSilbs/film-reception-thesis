@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5457078?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h3M01Z1GSQ1odVx8RWKbZqQgRDt.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 426251,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Love After Love",
+        "overview": "A sixty-something mother and her two adult sons cope and move onward following the death of their larger-than-life father/husband.",
+        "popularity": 1.8676,
+        "poster_path": "/oiJkS8iRnKRfCmdz7aPMdtjsmHt.jpg",
+        "release_date": "2018-03-30",
+        "softcore": false,
+        "title": "Love After Love",
+        "video": false,
+        "vote_average": 5.463,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:30.047109+00:00",
+  "source": "TMDb"
+}

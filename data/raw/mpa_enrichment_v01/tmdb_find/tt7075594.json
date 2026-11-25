@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7075594?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oedhSGFxQsGRGAPrVB6hRPqPItA.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 452400,
+        "media_type": "movie",
+        "original_language": "cn",
+        "original_title": "明月幾時有",
+        "overview": "In Japanese-occupied Hong Kong, a school teacher and her would-be-fiancé link up with Chinese guerrilla fighters, forging their own path to freedom.",
+        "popularity": 1.9532,
+        "poster_path": "/9j8g5xpNHXUHVbevSHO0FpIfSrA.jpg",
+        "release_date": "2017-07-01",
+        "softcore": false,
+        "title": "Our Time Will Come",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:57.664805+00:00",
+  "source": "TMDb"
+}

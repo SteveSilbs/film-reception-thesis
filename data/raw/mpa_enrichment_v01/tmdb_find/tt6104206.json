@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6104206?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9wfeTn6qECTS9URGBzj7cIxlRm1.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 459947,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jackals",
+        "overview": "Set in the 1980s, an estranged family hires a cult deprogrammer to take back their teenage son from a murderous cult, but find themselves under siege when the cultists surround their cabin, demanding the boy back.",
+        "popularity": 2.5305,
+        "poster_path": "/roWDNPm5UAKo3LLi3BUXwmfDsHc.jpg",
+        "release_date": "2017-09-01",
+        "softcore": false,
+        "title": "Jackals",
+        "video": false,
+        "vote_average": 5.373,
+        "vote_count": 197
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:36.349062+00:00",
+  "source": "TMDb"
+}

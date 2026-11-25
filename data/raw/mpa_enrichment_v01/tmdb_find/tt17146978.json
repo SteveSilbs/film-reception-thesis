@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt17146978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pAxhLwCuA5HuuMtnHu9SebB26M2.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 928713,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "소설가의 영화",
+        "overview": "A novelist visits a bookstore run by a young colleague who's been out of touch, then takes a walk with a film director and his wife. She meets an actress and tries to convince her to make a film together.",
+        "popularity": 2.3287,
+        "poster_path": "/5o4LNNBvc0kquSMaahjT2RTGFBR.jpg",
+        "release_date": "2022-04-21",
+        "softcore": false,
+        "title": "The Novelist's Film",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 49
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:16.394141+00:00",
+  "source": "TMDb"
+}

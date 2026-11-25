@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8689270?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lyOqfHSDL4IPzqUHSzj3uthRPCC.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 749968,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Only One",
+        "overview": "On the brink of resigning herself to a life of independence and wanderlust, a young woman visits an old flame on his vineyard in France and takes one last shot at a committed relationship.",
+        "popularity": 1.8218,
+        "poster_path": "/xq3m6bUqEB67E6dHMo6oWZJJz1a.jpg",
+        "release_date": "2021-12-10",
+        "softcore": false,
+        "title": "The Only One",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:19.900074+00:00",
+  "source": "TMDb"
+}

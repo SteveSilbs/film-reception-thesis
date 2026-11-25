@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119303?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oHsiqHajO9v8YTuonvcMCkxtpSq.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 9714,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Home Alone 3",
+        "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+        "popularity": 9.7747,
+        "poster_path": "/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+        "release_date": "1997-12-12",
+        "softcore": false,
+        "title": "Home Alone 3",
+        "video": false,
+        "vote_average": 5.281,
+        "vote_count": 3364
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:29.662666+00:00",
+  "source": "TMDb"
+}

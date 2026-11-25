@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1311075?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/40YjCOYTRiNjK8Z7SgsgUfzmuoY.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 57400,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "שליחותו של הממונה על משאבי אנוש",
+        "overview": "A tragic comedy centered on the HR manager of Israel's largest industrial bakery, who sets out to save the reputation of his business and prevent the publication of a defamatory article.",
+        "popularity": 1.2228,
+        "poster_path": "/rOZ1K6pvG6bHBhzWp1zzpTLU4Qz.jpg",
+        "release_date": "2010-12-15",
+        "softcore": false,
+        "title": "The Human Resources Manager",
+        "video": false,
+        "vote_average": 7.15,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:15.245266+00:00",
+  "source": "TMDb"
+}

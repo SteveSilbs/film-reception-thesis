@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069293?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jZv1u7uzpOE5JOc2MmrvPUZWoyb.jpg",
+        "genre_ids": [
+          18,
+          878,
+          9648
+        ],
+        "id": 593,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Солярис",
+        "overview": "A psychologist is sent to a space station orbiting a planet called Solaris to investigate the death of a doctor and the mental problems of cosmonauts on the station. He soon discovers that the water on the planet is a type of brain which brings out repressed memories and obsessions.",
+        "popularity": 6.0758,
+        "poster_path": "/pgqj7QoBPWFLLKtLEpPmFYFRMgB.jpg",
+        "release_date": "1972-03-20",
+        "softcore": false,
+        "title": "Solaris",
+        "video": false,
+        "vote_average": 7.757,
+        "vote_count": 1893
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:06.374397+00:00",
+  "source": "TMDb"
+}

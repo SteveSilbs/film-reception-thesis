@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3854104?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hQxCZihE7XT0s7iQk6nEZoIzG1B.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 289190,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Felt",
+        "overview": "A woman creates an alter ego in hopes of overcoming the trauma inflicted by men in her life.",
+        "popularity": 1.1537,
+        "poster_path": "/uNwTMv1LMqLYqEMyzdK0CGPlmNO.jpg",
+        "release_date": "2014-09-18",
+        "softcore": false,
+        "title": "Felt",
+        "video": false,
+        "vote_average": 4.768,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [
+      {
+        "adult": true,
+        "backdrop_path": null,
+        "first_air_date": "2013-05-05",
+        "genre_ids": [
+          35,
+          10767,
+          18
+        ],
+        "id": 272194,
+        "media_type": "tv",
+        "name": "Felt",
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Felt",
+        "overview": "Logo takes you behind closed doors of real therapy sessions where all is revealed except the identities of the participants. When actual clients have their own voices and issues put into the mouths of puppets, the results are both hilarious and heartfelt.",
+        "popularity": 0.0,
+        "poster_path": "/Aa7bOL03S2WSEV4MvV0xQsjv1A8.jpg",
+        "softcore": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:47.417160+00:00",
+  "source": "TMDb"
+}

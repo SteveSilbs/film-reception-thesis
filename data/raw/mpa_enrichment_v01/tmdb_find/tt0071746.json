@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071746?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6zqFDzIKPKyGX1jwYAiJTGvYyXz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 27094,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lenny",
+        "overview": "The story of acerbic 1960s comic Lenny Bruce, whose groundbreaking, no-holds-barred style and social commentary was often deemed by the establishment as too obscene for the public.",
+        "popularity": 2.1025,
+        "poster_path": "/Avhk4pGdz3YQrzqLU65icjnE6vn.jpg",
+        "release_date": "1974-11-10",
+        "softcore": false,
+        "title": "Lenny",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 324
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:34.847929+00:00",
+  "source": "TMDb"
+}

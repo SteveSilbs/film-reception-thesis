@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074991?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kjIgQmRlgBI1u2YvjW7EcorzHbf.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          18
+        ],
+        "id": 4780,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Obsession",
+        "overview": "A wealthy New Orleans businessman becomes obsessed with a young woman who resembles his late wife.",
+        "popularity": 2.9705,
+        "poster_path": "/a0bOKTldOJVJivmPNGBHfMYJU9x.jpg",
+        "release_date": "1976-08-01",
+        "softcore": false,
+        "title": "Obsession",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 332
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:17.862767+00:00",
+  "source": "TMDb"
+}

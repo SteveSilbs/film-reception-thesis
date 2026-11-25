@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7326608?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4orlVzWbzqeIlV2zs6nsgWSkcVV.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 787791,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Almond and the Seahorse",
+        "overview": "For Gwen, it's always 1999. The face in the mirror is unfamiliar and her partner isn't recognizable to her despite waking up together every day. Joe's past is coming undone and his partner, Sarah, fears she will be forgotten. A doctor refuses to give up on them, determined not to let them unravel.",
+        "popularity": 2.311,
+        "poster_path": "/AcGFeGeBcYmDgK8MOLj12yZqt8B.jpg",
+        "release_date": "2022-12-16",
+        "softcore": false,
+        "title": "The Almond and the Seahorse",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:33.915559+00:00",
+  "source": "TMDb"
+}

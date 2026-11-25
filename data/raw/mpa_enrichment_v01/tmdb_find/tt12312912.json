@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12312912?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2UjhToVkzQdvziSlp9TcrZ5rSSH.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 776538,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Fire in the Mountains",
+        "overview": "A mother toils to save money to build a road in a Himalayan village to take her wheelchair-bound son for physiotherapy, but her husband, who believes that an expensive religious ritual is the remedy, steals her savings.",
+        "popularity": 0.854,
+        "poster_path": "/gyCjyKR6cCW9reeN3yCgNDoDpjJ.jpg",
+        "release_date": "2022-05-20",
+        "softcore": false,
+        "title": "Fire in the Mountains",
+        "video": false,
+        "vote_average": 8.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:55.884425+00:00",
+  "source": "TMDb"
+}

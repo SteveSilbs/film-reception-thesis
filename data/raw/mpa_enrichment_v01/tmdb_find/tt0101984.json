@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101984?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y0aXFiCRAKOLsRG5kmY7V0EP0Nz.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 22423,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Guilty by Suspicion",
+        "overview": "Owing to his alleged involvement with communist parties, film director David Merrill is forbidden from working in Hollywood. He decides to fight for his rights and faces numerous challenges.",
+        "popularity": 4.4404,
+        "poster_path": "/fUpxydE70PNWr7Tu5WpefNnTv2i.jpg",
+        "release_date": "1991-03-15",
+        "softcore": false,
+        "title": "Guilty by Suspicion",
+        "video": false,
+        "vote_average": 6.453,
+        "vote_count": 200
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:05.339564+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1871257?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cvtJAAVKJIoqO9QegJAQWVneCPb.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          28
+        ],
+        "id": 294800,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Default",
+        "overview": "A news crew is taken hostage on an airplane set to take off from the Seychelles.",
+        "popularity": 1.2551,
+        "poster_path": "/svYyAWAH3RThMmHcCaJZ97jnTtT.jpg",
+        "release_date": "2014-10-17",
+        "softcore": false,
+        "title": "Default",
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:51.030636+00:00",
+  "source": "TMDb"
+}

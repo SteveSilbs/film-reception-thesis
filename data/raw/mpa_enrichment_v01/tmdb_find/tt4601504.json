@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4601504?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 481703,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Haze",
+        "overview": "In the aftermath of a brutal hazing death, a college freshman's desire to join a fraternity is threatened when his older brother launches an anti-hazing crusade.",
+        "popularity": 1.6482,
+        "poster_path": "/iMr8ubh3aPgjYecdNX3lnCEFQT8.jpg",
+        "release_date": "2017-10-13",
+        "softcore": false,
+        "title": "Haze",
+        "video": false,
+        "vote_average": 4.667,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:49.281760+00:00",
+  "source": "TMDb"
+}

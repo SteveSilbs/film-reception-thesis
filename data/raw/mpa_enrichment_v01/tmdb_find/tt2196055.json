@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2196055?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 174309,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Teenage",
+        "overview": "Teenagers did not exist before the 20th century. Not until the early 1950s did the term gain widespread recognition, but \"Teenage\" offers compelling evidence that teenagers had a tumultuous effect on the previous half-decade.",
+        "popularity": 1.1539,
+        "poster_path": "/asdsho25knSTdpCHtjPGSHVLOs5.jpg",
+        "release_date": "2013-04-20",
+        "softcore": false,
+        "title": "Teenage",
+        "video": false,
+        "vote_average": 6.081,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:51.155172+00:00",
+  "source": "TMDb"
+}

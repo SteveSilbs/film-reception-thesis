@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4250438?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5nipjzuPsrS0XEAYsRBzpvGSSkd.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 394770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "11:55",
+        "overview": "Upon his return home, a U.S. Marine must face up to the consequences of a shameful tragedy that has defined his past before he runs out of time.",
+        "popularity": 1.9567,
+        "poster_path": "/cq8YSZwPXK0M4HwofurhNOfUaFt.jpg",
+        "release_date": "2017-06-09",
+        "softcore": false,
+        "title": "11:55",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:33.652771+00:00",
+  "source": "TMDb"
+}

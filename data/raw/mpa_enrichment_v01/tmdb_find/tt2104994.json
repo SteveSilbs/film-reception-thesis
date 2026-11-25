@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2104994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jDpy81cpiWh92PTS4NWHTyrjd2R.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 89638,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Steve Jobs: The Lost Interview",
+        "overview": "In a television interview filmed in 1995, Steve Jobs talks frankly about his early life, competition with Microsoft and his vision for the future, while he was running NeXT, the company he founded after leaving Apple.",
+        "popularity": 0.9271,
+        "poster_path": "/xISU0kU9uN9csV1PlcLYyduCKfA.jpg",
+        "release_date": "2012-05-11",
+        "softcore": false,
+        "title": "Steve Jobs: The Lost Interview",
+        "video": false,
+        "vote_average": 7.205,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:56.165780+00:00",
+  "source": "TMDb"
+}

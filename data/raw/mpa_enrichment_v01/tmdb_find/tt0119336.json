@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119336?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/f587vJ79gzfrpInN3uao8IzRzqQ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 24525,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hurlyburly",
+        "overview": "A group of actors and their casting agents try to find a direction in their lives whilst coming to terms with their personal problems and relationship conflicts.",
+        "popularity": 1.2584,
+        "poster_path": "/wg7GBXBALHQ0tjmyMiwu5gcDss9.jpg",
+        "release_date": "1998-12-25",
+        "softcore": false,
+        "title": "Hurlyburly",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 108
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:36.211925+00:00",
+  "source": "TMDb"
+}

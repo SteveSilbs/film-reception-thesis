@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100611?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cqi6BIqbAQQg1xR3g9lAMx1YSGO.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 108553,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sibling Rivalry",
+        "overview": "Marjorie Turner is suffocating in her marriage and day to day life. An extramarital affair with a stranger seems to be the answer until her paramour has a fatal heart attack, and turns out to be less of a stranger than she could have thought...",
+        "popularity": 2.3359,
+        "poster_path": "/nBrfiqeiB8L6VU04NSZy1e3qc2v.jpg",
+        "release_date": "1990-10-26",
+        "softcore": false,
+        "title": "Sibling Rivalry",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:18.127849+00:00",
+  "source": "TMDb"
+}

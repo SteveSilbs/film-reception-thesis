@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098368?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lXL5mZSCv6zZtwaOIvPiBppYGHb.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 85556,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Speaking Parts",
+        "overview": "Hotel employee Lisa develops an obsession with her co-worker Lance, a struggling actor who has appeared in several films as an extra.",
+        "popularity": 1.5106,
+        "poster_path": "/xRVyrjLeyvpEJfCkyRUXyXsKpUt.jpg",
+        "release_date": "1990-02-16",
+        "softcore": false,
+        "title": "Speaking Parts",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:41.814486+00:00",
+  "source": "TMDb"
+}

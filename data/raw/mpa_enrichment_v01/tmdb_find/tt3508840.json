@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3508840?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/18J7JnWOb9UqfQZHrTCLPz4CeyO.jpg",
+        "genre_ids": [
+          28,
+          12,
+          36
+        ],
+        "id": 253450,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "刺客聶隱娘",
+        "overview": "9th century China. Ten year old general’s daughter Nie Yinniang is abducted by a nun who initiates her into the martial arts, transforming her into an exceptional assassin charged with eliminating cruel and corrupt local governors. One day, having failed in a task, she is sent back by her mistress to the land of her birth, with orders to kill the man to whom she was promised – a cousin who now leads the largest military region in North China. After 13 years of exile, the young woman must confront her parents, her memories and her long-repressed feelings.",
+        "popularity": 4.3155,
+        "poster_path": "/10RcGMfzg2lIW1aLcR4ILfNbHK2.jpg",
+        "release_date": "2015-08-27",
+        "softcore": false,
+        "title": "The Assassin",
+        "video": false,
+        "vote_average": 6.384,
+        "vote_count": 576
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:17.653726+00:00",
+  "source": "TMDb"
+}

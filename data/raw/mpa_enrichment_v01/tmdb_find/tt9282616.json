@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9282616?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s9lJnFq30uvZm3noZFE05qmPMWp.jpg",
+        "genre_ids": [
+          35,
+          53,
+          80
+        ],
+        "id": 554205,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "无名之辈",
+        "overview": "Two criminals hide in the apartment of a quadriplegic woman after a failed robbery attempt. Her brother, a disgraced officer, exploits the situation to return to the police force.",
+        "popularity": 1.5323,
+        "poster_path": "/xhXIJFaCgnnNxmMc2wWz9J11sey.jpg",
+        "release_date": "2018-11-15",
+        "softcore": false,
+        "title": "A Cool Fish",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 99
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:23.490547+00:00",
+  "source": "TMDb"
+}

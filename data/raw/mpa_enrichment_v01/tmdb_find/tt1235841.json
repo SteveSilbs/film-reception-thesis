@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1235841?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yrRugvRSlou1IBxodPePd9T3vkg.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 76696,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Medianeras",
+        "overview": "Martin is a neurotic web designer taking baby steps out of the isolation of his one-room apartment and his virtual reality. Mariana is an artist fresh out of a long relationship. They are perfect for each other, live on the same street, in opposite buildings, but they never meet. Can the movement of a modern city of three million people bring them together?",
+        "popularity": 2.7223,
+        "poster_path": "/4LkufGzat0GMRDEr88w0oHQM2CD.jpg",
+        "release_date": "2011-06-01",
+        "softcore": false,
+        "title": "Sidewalls",
+        "video": false,
+        "vote_average": 7.483,
+        "vote_count": 321
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:00.902530+00:00",
+  "source": "TMDb"
+}

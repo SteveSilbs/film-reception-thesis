@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086525?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/stTmJizMu8LklEIIkSu7NqHchdH.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 19053,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Valley Girl",
+        "overview": "Julie, a girl from the valley, meets Randy, a punk from the city. They are from different worlds and find love. Somehow they need to stay together in spite of her trendy, shallow friends.",
+        "popularity": 3.0244,
+        "poster_path": "/mQSrU9jerYSIOWeLBqFA1gcUU59.jpg",
+        "release_date": "1983-04-08",
+        "softcore": false,
+        "title": "Valley Girl",
+        "video": false,
+        "vote_average": 6.005,
+        "vote_count": 279
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:48.973492+00:00",
+  "source": "TMDb"
+}

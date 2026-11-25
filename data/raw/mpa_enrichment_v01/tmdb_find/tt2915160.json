@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2915160?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lqwW5H5fxMWhZPOvEaEB9ytew7L.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 215935,
+        "media_type": "movie",
+        "original_language": "he",
+        "original_title": "בית לחם",
+        "overview": "Bethlehem tells the story of the unlikely bond between Razi, an Israeli secret service officer, and his Palestinian informant Sanfur, the younger brother of a senior Palestinian militant. Razi recruited Sanfur when he was just 15, and developed a very close, almost fatherly relationship to him. Now 17, Sanfur tries to navigate between Razi’s demands and his loyalty to his brother, living a double life and lying to both men.",
+        "popularity": 2.0755,
+        "poster_path": "/gVi8zai3sBrG66QUN33HlB1ONaR.jpg",
+        "release_date": "2013-09-26",
+        "softcore": false,
+        "title": "Bethlehem",
+        "video": false,
+        "vote_average": 6.311,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:31.722614+00:00",
+  "source": "TMDb"
+}

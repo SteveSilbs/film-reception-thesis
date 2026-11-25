@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107756?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 9300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Orlando",
+        "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request.",
+        "popularity": 2.794,
+        "poster_path": "/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
+        "release_date": "1992-12-11",
+        "softcore": false,
+        "title": "Orlando",
+        "video": false,
+        "vote_average": 6.942,
+        "vote_count": 405
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:56.318289+00:00",
+  "source": "TMDb"
+}

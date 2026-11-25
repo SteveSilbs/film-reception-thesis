@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zyrVRu0hK1nbJBcee0YIxY4SGhu.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 42267,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "White Line Fever",
+        "overview": "An independent trucker with a pregnant wife fights cargo crooks and the big shot they work for.",
+        "popularity": 1.3523,
+        "poster_path": "/cPXwaBrDGOUIkzGj6MeAElzUi3Z.jpg",
+        "release_date": "1975-07-16",
+        "softcore": false,
+        "title": "White Line Fever",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 52
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:43.824101+00:00",
+  "source": "TMDb"
+}

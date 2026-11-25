@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6410564?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kHejbCUiGHVVqIj2RmweEnVb6LJ.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          80
+        ],
+        "id": 434775,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "三度目の殺人",
+        "overview": "A lawyer tasked with defending a robbery-and-murder suspect begins developing doubts about what truly happened.",
+        "popularity": 3.8236,
+        "poster_path": "/xENc6UYviC3JfFqKA6kReHfT2Zt.jpg",
+        "release_date": "2017-09-09",
+        "softcore": false,
+        "title": "The Third Murder",
+        "video": false,
+        "vote_average": 6.632,
+        "vote_count": 306
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:53:00.674785+00:00",
+  "source": "TMDb"
+}

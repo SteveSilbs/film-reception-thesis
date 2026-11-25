@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117091?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aViC67Gyp0BzAQjBcGJsRv2HlB0.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 27265,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mother",
+        "overview": "A neurotic, twice-divorced sci-fi writer moves back in with his mother to solve his personal problems.",
+        "popularity": 1.6873,
+        "poster_path": "/mxJJ0IEOOdvMo5yO7rcJBqyZ11n.jpg",
+        "release_date": "1996-12-25",
+        "softcore": false,
+        "title": "Mother",
+        "video": false,
+        "vote_average": 6.863,
+        "vote_count": 95
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:04.661494+00:00",
+  "source": "TMDb"
+}

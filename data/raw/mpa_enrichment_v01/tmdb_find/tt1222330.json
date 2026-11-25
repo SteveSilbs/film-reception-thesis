@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1222330?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ikOeRTBsaijwnnenVCtEm72H6YG.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 25436,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Art of Being Straight",
+        "overview": "Twenty-three-year-old John has just moved to L.A. from New York, ostensibly \"taking a break\" from his longtime girlfriend. He moves in with college bro Andy, whose pals incessantly do that kind of \"That is so gay\" banter that's essentially harmless - unless you're the only gay guy in the room.",
+        "popularity": 0.8237,
+        "poster_path": "/9Y0hv13K9OQXm4NQTg430B4YLNv.jpg",
+        "release_date": "2009-06-05",
+        "softcore": false,
+        "title": "The Art of Being Straight",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:46.866900+00:00",
+  "source": "TMDb"
+}

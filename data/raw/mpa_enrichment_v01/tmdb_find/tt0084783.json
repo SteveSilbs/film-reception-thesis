@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084783?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/to2OiVxKjfihu7lcbSNAXtTnXsV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 27332,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tex",
+        "overview": "After their mother dies and their father leaves them, teenage brothers Tex and Mason McCormick struggle to make it on their own.",
+        "popularity": 1.0966,
+        "poster_path": "/j9p9IHzjRNoswTPqWpUiOisHuEs.jpg",
+        "release_date": "1982-07-30",
+        "softcore": false,
+        "title": "Tex",
+        "video": false,
+        "vote_average": 6.067,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:37.488768+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101410?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cW1XlxgvxZIFkakYc9yrLpDoYhK.jpg",
+        "genre_ids": [
+          35,
+          18,
+          53
+        ],
+        "id": 290,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Barton Fink",
+        "overview": "A renowned New York playwright is enticed to California to write for the movies and discovers the hellish truth of Hollywood.",
+        "popularity": 5.2679,
+        "poster_path": "/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg",
+        "release_date": "1991-08-01",
+        "softcore": false,
+        "title": "Barton Fink",
+        "video": false,
+        "vote_average": 7.462,
+        "vote_count": 1945
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:38.076441+00:00",
+  "source": "TMDb"
+}

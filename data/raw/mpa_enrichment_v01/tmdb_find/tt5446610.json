@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5446610?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e7QeZBq3FKQG6GVn3lgDqfLcgFs.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 390341,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El rey del Once",
+        "overview": "After many years away, Ariel is summoned by his distant father to his childhood home in the bustling Jewish quarter of Buenos Aires, known as El Once. Over the course of seven days, during the vibrant holiday of Purim, Ariel seeks to reconnect with his father, who runs a Jewish charity and is regarded as a big macher in the close-knit community, but was frequently absent due to his obligation to fulfill the Jewish quorum of having 10 men present at all funerals.",
+        "popularity": 2.0441,
+        "poster_path": "/sf1wxH0qcUvTTYgHdT6dbBAHWdd.jpg",
+        "release_date": "2016-02-11",
+        "softcore": false,
+        "title": "The Tenth Man",
+        "video": false,
+        "vote_average": 5.257,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:25.240746+00:00",
+  "source": "TMDb"
+}

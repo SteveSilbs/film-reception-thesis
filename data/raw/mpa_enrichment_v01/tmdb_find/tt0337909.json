@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0337909?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mB23ce4CxfUwSb9Y6YY8NPLyy2E.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 8696,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Calendar Girls",
+        "overview": "Members of a Yorkshire branch of the Women's Institute cause controversy when they pose nude for a charity calendar.",
+        "popularity": 4.839,
+        "poster_path": "/8vLMUEcXdNKALFU6WuBmkjVNYWv.jpg",
+        "release_date": "2003-09-02",
+        "softcore": false,
+        "title": "Calendar Girls",
+        "video": false,
+        "vote_average": 6.526,
+        "vote_count": 418
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:51.411736+00:00",
+  "source": "TMDb"
+}

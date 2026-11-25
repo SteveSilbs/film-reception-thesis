@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15438542?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ttkibtcAjoilW1PbTIFy9U9YOdB.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 916719,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Code Name Banshee",
+        "overview": "Caleb, a former government assassin in hiding, who resurfaces when his protégé, the equally deadly killer known as Banshee, discovers a bounty has been placed on Caleb's head.",
+        "popularity": 6.0725,
+        "poster_path": "/YLv9S84WyPZ5uxty989Duhzi5u.jpg",
+        "release_date": "2022-07-01",
+        "softcore": false,
+        "title": "Code Name Banshee",
+        "video": false,
+        "vote_average": 5.806,
+        "vote_count": 155
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:31.246978+00:00",
+  "source": "TMDb"
+}

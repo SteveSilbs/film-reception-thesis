@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2515456?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4aM6eP4kr8oSRdc2LVSlJfZNhAy.jpg",
+        "genre_ids": [
+          14,
+          18
+        ],
+        "id": 394711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Destined",
+        "overview": "A man navigates parallel realities: one as a hardened criminal who has spent years building his drug empire; the other as an ambitious architect who has been working his way up the corporate ladder.",
+        "popularity": 1.2223,
+        "poster_path": "/3TYZyXg1cOY5YMjaCi5SCQdaGLo.jpg",
+        "release_date": "2017-11-17",
+        "softcore": false,
+        "title": "Destined",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 5
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:57.002253+00:00",
+  "source": "TMDb"
+}

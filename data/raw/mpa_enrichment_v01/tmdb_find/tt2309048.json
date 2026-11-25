@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2309048?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/38dyo7Giw3ZRLes8XoIH4vWHHiK.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35
+        ],
+        "id": 114698,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "宝岛双雄",
+        "overview": "Two security guards — one from Beijing, one from Taipei — are forced to work together to track down a legendary Chinese painting that has been stolen by international art thieves",
+        "popularity": 1.2099,
+        "poster_path": "/aLXNo2EeKKD1XYjkISci0f7J3WY.jpg",
+        "release_date": "2012-06-08",
+        "softcore": false,
+        "title": "Double Trouble",
+        "video": false,
+        "vote_average": 4.0,
+        "vote_count": 3
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:49.011570+00:00",
+  "source": "TMDb"
+}

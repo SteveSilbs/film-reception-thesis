@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109382?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dsMqUvdYGeXSky9cQO26JJOhFZa.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 25403,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Caro diario",
+        "overview": "Nanni Moretti recounts in his diary three slice-of-life stories marked by a dry, ironic gaze: in the first, he rides his Vespa through a deserted, sun-drenched summertime Rome; in the second, he visits a reclusive friend on an island, who ropes him into an impromptu journey between islets in search of quiet; and in the last, he finds himself grappling with an unknown illness.",
+        "popularity": 2.0328,
+        "poster_path": "/fpuOq1YN7LHjctGFniOK8OPnwgs.jpg",
+        "release_date": "1993-11-12",
+        "softcore": false,
+        "title": "Caro diario",
+        "video": false,
+        "vote_average": 7.327,
+        "vote_count": 525
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:00.628372+00:00",
+  "source": "TMDb"
+}

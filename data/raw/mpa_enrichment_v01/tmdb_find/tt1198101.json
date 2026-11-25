@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1198101?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iBbMy4mxmdxDOLm8HTb412qMacg.jpg",
+        "genre_ids": [
+          18,
+          28,
+          10749
+        ],
+        "id": 37737,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Kites",
+        "overview": "A wounded man searches for his sweetheart in the Mexican desert while on the run from the police, bounty hunters, and others.",
+        "popularity": 2.3196,
+        "poster_path": "/lYJhUIsKtlke4gNNHkYZNppYlTZ.jpg",
+        "release_date": "2010-05-21",
+        "softcore": false,
+        "title": "Kites",
+        "video": false,
+        "vote_average": 7.197,
+        "vote_count": 228
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:30.181356+00:00",
+  "source": "TMDb"
+}

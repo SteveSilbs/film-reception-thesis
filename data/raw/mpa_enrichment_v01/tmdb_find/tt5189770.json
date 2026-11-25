@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5189770?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eC8Y6plhvkrIunRdDNNMXbs8E9Z.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 412762,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Happy Hunting",
+        "overview": "An alcoholic drifter must battle withdrawal and psychotic rednecks after he becomes the target of a deranged sporting event.",
+        "popularity": 2.2708,
+        "poster_path": "/cvFE9RlFHTobOEceRyf9iQLPHSk.jpg",
+        "release_date": "2017-09-22",
+        "softcore": false,
+        "title": "Happy Hunting",
+        "video": false,
+        "vote_average": 4.996,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:40.590760+00:00",
+  "source": "TMDb"
+}

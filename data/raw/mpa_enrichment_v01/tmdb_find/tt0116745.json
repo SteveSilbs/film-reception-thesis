@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116745?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/caeaH63bqRSwz2BvDbZLf2srdNP.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 22479,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kansas City",
+        "overview": "A pair of kidnappings expose the complex power dynamics within the corrupt and unpredictable workings of 1930s Kansas City.",
+        "popularity": 1.744,
+        "poster_path": "/deD8SAbQYGvzcpRr50HUb9uj8xJ.jpg",
+        "release_date": "1996-08-16",
+        "softcore": false,
+        "title": "Kansas City",
+        "video": false,
+        "vote_average": 6.089,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:40.801856+00:00",
+  "source": "TMDb"
+}

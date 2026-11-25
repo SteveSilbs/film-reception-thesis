@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094828?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aNuFvpgWjhsvkHyzg8p2UUMHq6.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10749
+        ],
+        "id": 11709,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Camille Claudel",
+        "overview": "The life of Camille Claudel, a French sculptor who becomes the apprentice of Auguste Rodin and later his lover. Her passion for her art and Rodin drive her further away from reason and rationality.",
+        "popularity": 2.0224,
+        "poster_path": "/bZWvwcum4mMjqJsWcIaLOhYE3gq.jpg",
+        "release_date": "1988-12-07",
+        "softcore": false,
+        "title": "Camille Claudel",
+        "video": false,
+        "vote_average": 6.774,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:24.703646+00:00",
+  "source": "TMDb"
+}

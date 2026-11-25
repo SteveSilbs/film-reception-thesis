@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0093507?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v2IoEKNJIvBneE6qBgntY0nlmhM.jpg",
+        "genre_ids": [
+          28,
+          10751,
+          14,
+          12
+        ],
+        "id": 11649,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Masters of the Universe",
+        "overview": "When He-Man is driven from Eternia after Skeletor seizes Castle Grayskull, a stolen portal device strands the fight on Earth, where a pair of teenagers become entangled in a war that spans worlds.",
+        "popularity": 7.7222,
+        "poster_path": "/gaUecXFd31V68yOTJPJYaB9YhAf.jpg",
+        "release_date": "1987-08-07",
+        "softcore": false,
+        "title": "Masters of the Universe",
+        "video": false,
+        "vote_average": 5.922,
+        "vote_count": 1169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:14:15.973115+00:00",
+  "source": "TMDb"
+}

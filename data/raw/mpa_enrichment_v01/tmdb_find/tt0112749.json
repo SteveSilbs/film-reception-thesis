@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112749?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i1b7potegowFC5g11Bs4kdqOVDE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 34615,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cry, the Beloved Country",
+        "overview": "A South-African preacher goes to search for his wayward son who has committed a crime in the big city.",
+        "popularity": 1.5361,
+        "poster_path": "/96TZr6o4kuiIEryC5jkzaQoP6m5.jpg",
+        "release_date": "1995-12-15",
+        "softcore": false,
+        "title": "Cry, the Beloved Country",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:23.490475+00:00",
+  "source": "TMDb"
+}

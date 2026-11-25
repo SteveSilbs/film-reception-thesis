@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073650?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wP1wgntZ6VIja8hprxV6UKdQugk.jpg",
+        "genre_ids": [
+          27,
+          18
+        ],
+        "id": 5336,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Salò o le 120 giornate di Sodoma",
+        "overview": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
+        "popularity": 5.7307,
+        "poster_path": "/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
+        "release_date": "1976-01-10",
+        "softcore": false,
+        "title": "Salò, or the 120 Days of Sodom",
+        "video": false,
+        "vote_average": 6.331,
+        "vote_count": 2362
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:34.238077+00:00",
+  "source": "TMDb"
+}

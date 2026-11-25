@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8836988?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/glNHP57gEZqm42ybpToCV9oZ1AP.jpg",
+        "genre_ids": [
+          80,
+          28,
+          53
+        ],
+        "id": 534490,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Avengement",
+        "overview": "While on a prison furlough, a lowly criminal evades his guards and returns to his old stomping ground to take revenge on the people who turned him into a cold blooded killer.",
+        "popularity": 8.4204,
+        "poster_path": "/rXPxSAYf3FdQktnOtQnvhUPMhFp.jpg",
+        "release_date": "2019-05-24",
+        "softcore": false,
+        "title": "Avengement",
+        "video": false,
+        "vote_average": 6.831,
+        "vote_count": 648
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:35.772199+00:00",
+  "source": "TMDb"
+}

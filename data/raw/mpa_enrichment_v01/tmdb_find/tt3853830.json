@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3853830?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7GHreZ1fFrd1g9LxZkTN3pP20BU.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 353570,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Tiger Hunter",
+        "overview": "A young Indian man relocates to 1970s Chicago to become an engineer, but when his job falls through, he resorts to an elaborate charade with misfit friends in order to woo his childhood sweetheart.",
+        "popularity": 1.8902,
+        "poster_path": "/dQLqYWskQCYPDMPx8PxXkEC1rAM.jpg",
+        "release_date": "2017-03-31",
+        "softcore": false,
+        "title": "The Tiger Hunter",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:46.393796+00:00",
+  "source": "TMDb"
+}

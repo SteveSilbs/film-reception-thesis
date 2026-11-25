@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0308508?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1ne50VwTD1FYVa9Nvj2Q9MsDgbs.jpg",
+        "genre_ids": [
+          99,
+          18
+        ],
+        "id": 15292,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Step Into Liquid",
+        "overview": "No special effects. No stuntmen. No stereotypes. No other feeling comes close. Surfers and secret spots from around the world are profiled in this documentary.",
+        "popularity": 1.3319,
+        "poster_path": "/gF352z3G8wnk5GDKzn7RcIDstwh.jpg",
+        "release_date": "2003-08-05",
+        "softcore": false,
+        "title": "Step Into Liquid",
+        "video": false,
+        "vote_average": 7.188,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:27:33.893835+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116493?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cTDoeA4zEJMP0it4VYe0ACFaJ4N.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 38223,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Harriet the Spy",
+        "overview": "Harriet may only be in the sixth grade, but she's already found her calling: to be a spy. In a private journal she takes everywhere, Harriet records suspicious activity and keeps a running list of observations on virtually everyone she knows. It seems harmless enough until, one day, someone finds the journal and exposes Harriet's critical thoughts about her classmates. Suddenly, even her best friends are against her, and Harriet resolves to take revenge.",
+        "popularity": 2.7327,
+        "poster_path": "/spTUUMgIVm4gOdWL35IoYWEuZQl.jpg",
+        "release_date": "1996-07-10",
+        "softcore": false,
+        "title": "Harriet the Spy",
+        "video": false,
+        "vote_average": 6.104,
+        "vote_count": 207
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:22.369466+00:00",
+  "source": "TMDb"
+}

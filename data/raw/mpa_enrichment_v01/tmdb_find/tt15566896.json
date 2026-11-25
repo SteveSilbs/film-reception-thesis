@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15566896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wrIIOiIkQ6Q8cKUeTq07Hg37xEM.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 934197,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pretty Problems",
+        "overview": "A disoriented couple gets invited to a Sonoma Chateau by affluent strangers and ends up having the most unhinged weekend of their lives.",
+        "popularity": 1.5107,
+        "poster_path": "/aiaKIv6acLN3DJ0IFu7naKsLpze.jpg",
+        "release_date": "2022-10-07",
+        "softcore": false,
+        "title": "Pretty Problems",
+        "video": false,
+        "vote_average": 5.553,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:41.051480+00:00",
+  "source": "TMDb"
+}

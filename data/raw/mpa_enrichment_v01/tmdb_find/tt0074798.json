@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074798?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/15hxdCGePVfk6edVXLV6WyiQqZ8.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 5002,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lifeguard",
+        "overview": "Rick is a Los Angeles County lifeguard who is in his thirties. At his 15-year high school reunion, he sees his old girlfriend who is now a divorced mother. After falling in love with her, Rick considers changing his career and lifestyle.",
+        "popularity": 1.8437,
+        "poster_path": "/u8vhmXoJhUfc7iVXO3VEskXDKgK.jpg",
+        "release_date": "1976-07-23",
+        "softcore": false,
+        "title": "Lifeguard",
+        "video": false,
+        "vote_average": 6.083,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:07.520407+00:00",
+  "source": "TMDb"
+}

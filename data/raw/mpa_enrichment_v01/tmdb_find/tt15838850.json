@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15838850?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p5L7UYtRtL6tMltPzb8DX0rynNv.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 619803,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "범죄도시 2",
+        "overview": "The 'Beast Cop' Ma Seok-do heads to a foreign country to extradite a suspect, but soon after his arrival, he discovers additional murder cases and hears about a vicious killer who has been committing crimes against tourists for several years.",
+        "popularity": 12.6954,
+        "poster_path": "/wg9oh3IRDOkdDRRygBNO1ylXskQ.jpg",
+        "release_date": "2022-05-18",
+        "softcore": false,
+        "title": "The Roundup",
+        "video": false,
+        "vote_average": 7.334,
+        "vote_count": 465
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:02.653110+00:00",
+  "source": "TMDb"
+}

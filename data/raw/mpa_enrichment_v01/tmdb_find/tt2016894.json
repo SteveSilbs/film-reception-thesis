@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2016894?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jM8C4mURyEkQorqyGF5wPFp4M5J.jpg",
+        "genre_ids": [
+          28,
+          53,
+          10749
+        ],
+        "id": 85985,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "एक था टाइगर",
+        "overview": "A top Indian agent is sent to observe the actions of a scientist but the mission complicates when he falls in love with the scientist's Pakistani caretaker.",
+        "popularity": 3.2744,
+        "poster_path": "/jGTyeAH5KZuCX6Qat1VcTBXnqth.jpg",
+        "release_date": "2012-08-15",
+        "softcore": false,
+        "title": "Ek Tha Tiger",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 227
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:55.851180+00:00",
+  "source": "TMDb"
+}

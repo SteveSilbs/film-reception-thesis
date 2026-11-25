@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt21056848?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eDILCVFLY76HuNCjBf5pP61Q3Wx.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1005993,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Youth Governor",
+        "overview": "4,000 teenagers of a YMCA run a mock government complete with elections, legislators, lobbyists, and political party bosses.",
+        "popularity": 1.0074,
+        "poster_path": "/6Of2RK6DN3BV4WNqWkDzKm7jVvx.jpg",
+        "release_date": "2022-08-26",
+        "softcore": false,
+        "title": "The Youth Governor",
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:57.189751+00:00",
+  "source": "TMDb"
+}

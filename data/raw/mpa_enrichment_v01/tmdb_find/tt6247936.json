@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6247936?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/10xi2WqeHKrb2eo6jD51a0LIw8D.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10402
+        ],
+        "id": 436334,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Django",
+        "overview": "The story of Django Reinhardt, famous guitarist and composer, and his flight from German-occupied Paris in 1943.",
+        "popularity": 2.3706,
+        "poster_path": "/snZ8Blip3oKY5V19tWded4eoYA0.jpg",
+        "release_date": "2017-04-26",
+        "softcore": false,
+        "title": "Django",
+        "video": false,
+        "vote_average": 6.345,
+        "vote_count": 148
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:14.975427+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11128440?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1IGi6NEwuJAHU29RQfF2WrpxWZL.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 635891,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Clerks III",
+        "overview": "After narrowly surviving a massive heart attack, Randal enlists his old friend Dante to help him make a movie immortalizing their youthful days at the little convenience store that started it all.",
+        "popularity": 7.6785,
+        "poster_path": "/apzIqZIQLc8fNx5nbbcSSfPFtax.jpg",
+        "release_date": "2022-09-04",
+        "softcore": false,
+        "title": "Clerks III",
+        "video": false,
+        "vote_average": 6.022,
+        "vote_count": 344
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:08.459613+00:00",
+  "source": "TMDb"
+}

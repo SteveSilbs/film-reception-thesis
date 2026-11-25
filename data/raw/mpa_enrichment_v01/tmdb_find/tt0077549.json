@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077549?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lm3DePEC4aVHW0ocOunlY3vhu7S.jpg",
+        "genre_ids": [
+          18,
+          28,
+          53,
+          80
+        ],
+        "id": 63435,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fingers",
+        "overview": "A wanna-be concert pianist spends his days making a living by collecting debts for his Mafioso father, a lifestyle that could eventually ruin his dreams of a musical career.",
+        "popularity": 2.5538,
+        "poster_path": "/rcI2LUrK4SNY4JGMyjsWuNlLxGn.jpg",
+        "release_date": "1978-03-02",
+        "softcore": false,
+        "title": "Fingers",
+        "video": false,
+        "vote_average": 6.232,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:40.706289+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088247?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 218,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Terminator",
+        "overview": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?",
+        "popularity": 74.6078,
+        "poster_path": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+        "release_date": "1984-10-26",
+        "softcore": false,
+        "title": "The Terminator",
+        "video": false,
+        "vote_average": 7.692,
+        "vote_count": 15105
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:56.566554+00:00",
+  "source": "TMDb"
+}

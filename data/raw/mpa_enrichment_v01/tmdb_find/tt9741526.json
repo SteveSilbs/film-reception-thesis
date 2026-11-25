@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9741526?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/du4sDfkvMymp2XBchwDBsJV2Ntv.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 719033,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Reunion",
+        "overview": "A pregnant woman returns to her recently-deceased grandparents’ old family home to spend time with her estranged mother. What begins as a tenuous reunion slowly turns terrifying.",
+        "popularity": 1.2374,
+        "poster_path": "/w7FrgeJcHssOar0GikrmEMMVbiG.jpg",
+        "release_date": "2020-11-05",
+        "softcore": false,
+        "title": "Reunion",
+        "video": false,
+        "vote_average": 6.017,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:56.464142+00:00",
+  "source": "TMDb"
+}

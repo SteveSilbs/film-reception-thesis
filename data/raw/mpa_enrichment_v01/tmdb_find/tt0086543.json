@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086543?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pDbusBxuQdGw8nmtTYBuxe8yGND.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 29140,
+        "media_type": "movie",
+        "original_language": "nl",
+        "original_title": "De vierde man",
+        "overview": "A writer whose lover is a woman widowed three times begins to suspect she may be responsible for her husbands' deaths.",
+        "popularity": 3.3562,
+        "poster_path": "/iO7pYvGHcxekOqmQKsY4qeSygAi.jpg",
+        "release_date": "1983-03-23",
+        "softcore": false,
+        "title": "The 4th Man",
+        "video": false,
+        "vote_average": 6.694,
+        "vote_count": 198
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:51.114976+00:00",
+  "source": "TMDb"
+}

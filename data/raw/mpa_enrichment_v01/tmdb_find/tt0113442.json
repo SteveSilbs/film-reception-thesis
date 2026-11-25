@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113442?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yS3E5LOcFsk3eWGh3oWGnsfV1M8.jpg",
+        "genre_ids": [
+          35,
+          10751,
+          10749
+        ],
+        "id": 33689,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "It Takes Two",
+        "overview": "Identical 9-year-olds from very different backgrounds: orphaned Amanda and wealthy Alyssa meet at summer camp and decide to switch places -- and play matchmaker between Alyssa's dad, Roger, and the kind social worker who cares for Amanda.",
+        "popularity": 6.1341,
+        "poster_path": "/4CptjFLiIJXtjc3dykS7vkEHMbw.jpg",
+        "release_date": "1995-11-17",
+        "softcore": false,
+        "title": "It Takes Two",
+        "video": false,
+        "vote_average": 6.501,
+        "vote_count": 1003
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:58.087369+00:00",
+  "source": "TMDb"
+}

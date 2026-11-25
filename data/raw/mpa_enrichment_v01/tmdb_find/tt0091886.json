@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091886?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6DSXD0cSOOQJd9YX7KUekv6bKLr.jpg",
+        "genre_ids": [
+          18,
+          53,
+          10752
+        ],
+        "id": 6106,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Salvador",
+        "overview": "In 1980, an American journalist covering the Salvadoran Civil War becomes entangled with both the leftist guerrilla groups and the right-wing military dictatorship while trying to rescue his girlfriend and her children.",
+        "popularity": 2.977,
+        "poster_path": "/c5JgUmzN7syTFy9suwoHF3vhNsN.jpg",
+        "release_date": "1986-04-23",
+        "softcore": false,
+        "title": "Salvador",
+        "video": false,
+        "vote_average": 7.034,
+        "vote_count": 425
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:47.357368+00:00",
+  "source": "TMDb"
+}

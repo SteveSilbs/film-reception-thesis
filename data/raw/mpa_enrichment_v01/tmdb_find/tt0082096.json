@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082096?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zzzhbZnSPMOON9uGt0LsdUJWYoC.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 387,
+        "media_type": "movie",
+        "original_language": "de",
+        "original_title": "Das Boot",
+        "overview": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits.",
+        "popularity": 10.6719,
+        "poster_path": "/u8FhQPncOAkwcei2OI9orPWhV6K.jpg",
+        "release_date": "1981-09-17",
+        "softcore": false,
+        "title": "Das Boot",
+        "video": false,
+        "vote_average": 8.083,
+        "vote_count": 2626
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:47.380065+00:00",
+  "source": "TMDb"
+}

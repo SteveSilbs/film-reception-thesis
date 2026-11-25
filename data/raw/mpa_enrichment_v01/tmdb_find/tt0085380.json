@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085380?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/emp0evYWsvSHBbbRTXpWzJ8mZAH.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 115332,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cross Creek",
+        "overview": "In the 1930s, Marjorie Kinnan Rawlings moves to Florida's backwaters to write in peace. She feels bothered by affectionate men, editors and confused neighbors, but soon she connects and writes The Yearling, a classic of American literature.",
+        "popularity": 2.0542,
+        "poster_path": "/klil5YyD3GunFzEIYBbwLRjsVUb.jpg",
+        "release_date": "1983-09-21",
+        "softcore": false,
+        "title": "Cross Creek",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:57.652883+00:00",
+  "source": "TMDb"
+}

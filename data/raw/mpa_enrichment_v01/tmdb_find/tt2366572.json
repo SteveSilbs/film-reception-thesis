@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2366572?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gimlHPgU1q2gbY6hpwwJNcS6iu8.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 217925,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Made in America",
+        "overview": "Hip-hop artist Jay-Z organizes the \"Budweiser Made In America\" music festival.",
+        "popularity": 1.6627,
+        "poster_path": "/kp9fHTRLpxAnAEd3ibJSnGNltDN.jpg",
+        "release_date": "2013-10-11",
+        "softcore": false,
+        "title": "Made in America",
+        "video": false,
+        "vote_average": 4.2,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:33.077815+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9358084?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/30MzWIV7zjFDAf5TaM5flDyyQSE.jpg",
+        "genre_ids": [
+          99,
+          35
+        ],
+        "id": 568693,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Amazing Johnathan Documentary",
+        "overview": "What begins as a documentary following the final tour of a dying magician - \"The Amazing Johnathan\" - becomes an unexpected and increasingly bizarre journey as the filmmaker struggles to separate truth from illusion.",
+        "popularity": 1.7614,
+        "poster_path": "/gduS1BqSJ2Jg6XiG9HvR1IAtu60.jpg",
+        "release_date": "2019-08-16",
+        "softcore": false,
+        "title": "The Amazing Johnathan Documentary",
+        "video": false,
+        "vote_average": 6.07,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:33.321905+00:00",
+  "source": "TMDb"
+}

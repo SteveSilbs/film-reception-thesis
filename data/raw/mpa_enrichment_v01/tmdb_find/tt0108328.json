@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0108328?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6srvLtwWhy4IvkNjxM3IfPDcRJL.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 20967,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thirty Two Short Films About Glenn Gould",
+        "overview": "A collection of vignettes highlighting different aspects of the life, work, and character of the acclaimed Canadian classical pianist.",
+        "popularity": 1.1999,
+        "poster_path": "/3GTmkUpCb1uL7psLYqAHyIyld51.jpg",
+        "release_date": "1993-11-26",
+        "softcore": false,
+        "title": "Thirty Two Short Films About Glenn Gould",
+        "video": false,
+        "vote_average": 7.04,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:26.015741+00:00",
+  "source": "TMDb"
+}

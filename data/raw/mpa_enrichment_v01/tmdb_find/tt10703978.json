@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10703978?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/trZxnOhW1DUwrlbwpUFLRu9LrYb.jpg",
+        "genre_ids": [
+          27,
+          9648
+        ],
+        "id": 860135,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Free Fall",
+        "overview": "Sara wakes from a coma to a life she doesn't remember; a fragile, slippery reality that spirals into a nightmare where nothing is as it seems.",
+        "popularity": 2.0503,
+        "poster_path": "/exjf5UDJTrOHALugoBAxFUfEPwe.jpg",
+        "release_date": "2022-01-14",
+        "softcore": false,
+        "title": "The Free Fall",
+        "video": false,
+        "vote_average": 5.246,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:37.437915+00:00",
+  "source": "TMDb"
+}

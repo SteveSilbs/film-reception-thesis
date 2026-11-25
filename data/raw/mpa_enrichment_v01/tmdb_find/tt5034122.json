@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5034122?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vgBF8AMRs0ygz19avidp2L7olwu.jpg",
+        "genre_ids": [
+          10749
+        ],
+        "id": 365240,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cruise",
+        "overview": "Set in the 1980s, a young Italian-American from the wrong side of the tracks falls for a Jewish girl from Long Island.",
+        "popularity": 1.9994,
+        "poster_path": "/cwE2QWiwiuHg1vKHG3EZn3WDIXo.jpg",
+        "release_date": "2018-09-28",
+        "softcore": false,
+        "title": "Cruise",
+        "video": false,
+        "vote_average": 5.761,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:12.328351+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5073620?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xNNF4l1OVscJNchJc5xvejHzTDO.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 370663,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Below Her Mouth",
+        "overview": "An unexpected affair quickly escalates into a heart-stopping reality for two women whose passionate connection changes their lives forever.",
+        "popularity": 11.9144,
+        "poster_path": "/tPhBftWySbanfEialbsUzOuccgN.jpg",
+        "release_date": "2017-02-10",
+        "softcore": false,
+        "title": "Below Her Mouth",
+        "video": false,
+        "vote_average": 6.813,
+        "vote_count": 1321
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:20.418259+00:00",
+  "source": "TMDb"
+}

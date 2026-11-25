@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5807330?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/do2FxGgBYKO1hsF8sA1NmIBvs3m.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 576560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tread",
+        "overview": "Pushed to his breaking point, a master welder in a small town at the foot of the Rocky Mountains quietly fortifies a bulldozer with 30 tons of concrete and steel and seeks to destroy those he believes have wronged him.",
+        "popularity": 1.4671,
+        "poster_path": "/sXh2U3Pj2iMjzzW993kUvHE10RK.jpg",
+        "release_date": "2020-02-21",
+        "softcore": false,
+        "title": "Tread",
+        "video": false,
+        "vote_average": 6.636,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:32.577122+00:00",
+  "source": "TMDb"
+}

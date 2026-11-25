@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11448490?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pFnEAK3eN8xX9AeggG9ISFYr1OO.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 835551,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Masquerade",
+        "overview": "A young girl struggles to survive after a group of home invaders break into her house to steal her family's priceless artwork.",
+        "popularity": 1.8023,
+        "poster_path": "/ylqaqBXsVsN3f7IeS9GOjJaPM0e.jpg",
+        "release_date": "2021-07-30",
+        "softcore": false,
+        "title": "Masquerade",
+        "video": false,
+        "vote_average": 5.579,
+        "vote_count": 107
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:10.815357+00:00",
+  "source": "TMDb"
+}

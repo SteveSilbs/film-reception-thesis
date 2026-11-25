@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120238?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m3lFal27s4wY96nrP3t2k0rbRzY.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 28059,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "SubUrbia",
+        "overview": "A group of suburban teenagers try to support each other through the difficult task of becoming adults.",
+        "popularity": 2.212,
+        "poster_path": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "release_date": "1997-02-07",
+        "softcore": false,
+        "title": "SubUrbia",
+        "video": false,
+        "vote_average": 6.208,
+        "vote_count": 142
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:49.722644+00:00",
+  "source": "TMDb"
+}

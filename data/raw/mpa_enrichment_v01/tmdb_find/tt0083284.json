@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083284?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cWOpRLx5Fzz92D3zdesIcsQQxX9.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 17360,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Escape to Victory",
+        "overview": "A group of POWs in a German prison camp during World War II play the German National Soccer Team in this powerful film depicting the role of prisoners during wartime.",
+        "popularity": 5.805,
+        "poster_path": "/3j6H0dnbvjNXLK1l9nKguXw5vvO.jpg",
+        "release_date": "1981-06-17",
+        "softcore": false,
+        "title": "Escape to Victory",
+        "video": false,
+        "vote_average": 6.882,
+        "vote_count": 1036
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:58.753536+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091557?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9tQZwA2yidynkdgYdlnNzf3FylD.jpg",
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 11120,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Mosquito Coast",
+        "overview": "An inventor spurns his city life and moves his family into the jungles of Central America to make a utopia.",
+        "popularity": 2.6797,
+        "poster_path": "/8A1iDYSp8H5WORWZVCV3E3SpkGD.jpg",
+        "release_date": "1986-11-26",
+        "softcore": false,
+        "title": "The Mosquito Coast",
+        "video": false,
+        "vote_average": 6.352,
+        "vote_count": 549
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:31.484834+00:00",
+  "source": "TMDb"
+}

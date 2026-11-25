@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3142366?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1SaFLVNTmwmw8cItI4dW4PDEgo1.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 309024,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Take Me to the River",
+        "overview": "A naive California teen plans to remain above the fray at his Nebraskan family reunion, but a strange encounter places him at the center of a long-buried family secret.",
+        "popularity": 3.5958,
+        "poster_path": "/iMJyIQouXatJB2mDX0IKhTzsNxM.jpg",
+        "release_date": "2015-01-26",
+        "softcore": false,
+        "title": "Take Me to the River",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 71
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:35.518598+00:00",
+  "source": "TMDb"
+}

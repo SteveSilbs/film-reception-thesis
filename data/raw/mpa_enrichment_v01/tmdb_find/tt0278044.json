@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0278044?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          9648,
+          36
+        ],
+        "id": 150444,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Southlander: Diary of a Desperate Musician",
+        "overview": "Chance, a hapless Los Angeles musician is searching for the coveted Moletron synthesizer through the classified ad paper the \"Southlander\", and meeting interesting characters along the way.",
+        "popularity": 1.1119,
+        "poster_path": "/knEBTnr9AJhKTcmZPMEykYwax1J.jpg",
+        "release_date": "2001-03-21",
+        "softcore": false,
+        "title": "Southlander: Diary of a Desperate Musician",
+        "video": false,
+        "vote_average": 4.75,
+        "vote_count": 4
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:28.869187+00:00",
+  "source": "TMDb"
+}

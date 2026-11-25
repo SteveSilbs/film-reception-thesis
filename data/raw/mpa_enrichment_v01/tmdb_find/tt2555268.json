@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2555268?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hezNIUVmRb1johZaouRqeIKWeMJ.jpg",
+        "genre_ids": [
+          12,
+          99
+        ],
+        "id": 169760,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Maidentrip",
+        "overview": "14-year-old Laura Dekker sets out on a two-year voyage in pursuit of her dream to become the youngest person ever to sail around the world alone.",
+        "popularity": 2.6972,
+        "poster_path": "/l8avFTtVCGcX9Akca7BdUAqyG60.jpg",
+        "release_date": "2014-01-17",
+        "softcore": false,
+        "title": "Maidentrip",
+        "video": false,
+        "vote_average": 7.087,
+        "vote_count": 69
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:17.994731+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0872190?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b8cTVoa4MbGTvkDbNFTDRk6BGBI.jpg",
+        "genre_ids": [
+          53,
+          28,
+          18
+        ],
+        "id": 20063,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cash",
+        "overview": "When two groups of thieves compete to pull off a successful heist of a priceless diamond, they get caught in a web of murder and lies.",
+        "popularity": 1.0385,
+        "poster_path": "/4xomHBsa2FrQqFkrpZyoOtt3HPr.jpg",
+        "release_date": "2007-08-03",
+        "softcore": false,
+        "title": "Cash",
+        "video": false,
+        "vote_average": 4.48,
+        "vote_count": 25
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:34:15.506947+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,74 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/48197/release_dates",
+  "response": {
+    "id": 48197,
+    "results": [
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "R 18+",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1977-07-01T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "R 18+",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1985-06-03T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "VOD/Streaming",
+            "release_date": "2015-06-15T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-06-02T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1976-12-24T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-05-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:33.325576+00:00",
+  "source": "TMDb"
+}

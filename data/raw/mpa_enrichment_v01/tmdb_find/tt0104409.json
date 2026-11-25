@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104409?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xjeoa7KjnUMQzJXGunHmgMjhHmP.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 11569,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hellraiser III: Hell on Earth",
+        "overview": "Pinhead is set loose on the sinful streets of New York City to create chaos with a fresh cadre of Cenobitic kin.",
+        "popularity": 4.8429,
+        "poster_path": "/qnXEJp6KP6aIGWhNrg1fOKza4kp.jpg",
+        "release_date": "1992-09-11",
+        "softcore": false,
+        "title": "Hellraiser III: Hell on Earth",
+        "video": false,
+        "vote_average": 5.64,
+        "vote_count": 874
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:42.387081+00:00",
+  "source": "TMDb"
+}

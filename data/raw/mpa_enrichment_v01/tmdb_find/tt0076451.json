@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076451?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9lOh8t4qPBfqIcKNW0HT0VdMgEi.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          10402
+        ],
+        "id": 12637,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "New York, New York",
+        "overview": "An egotistical saxophone player and a young singer meet on V-J Day and embark upon a strained and rocky romance, even as their careers begin a long uphill climb.",
+        "popularity": 4.2671,
+        "poster_path": "/1nD40aUcPAxYdE1WxERrTjZuFGe.jpg",
+        "release_date": "1977-06-21",
+        "softcore": false,
+        "title": "New York, New York",
+        "video": false,
+        "vote_average": 6.532,
+        "vote_count": 516
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:01.382791+00:00",
+  "source": "TMDb"
+}

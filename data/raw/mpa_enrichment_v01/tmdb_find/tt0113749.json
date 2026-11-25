@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113749?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/h8fMLx6zJ5qfp8uT2DXzbHCFoJC.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 2293,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mallrats",
+        "overview": "Both dumped by their girlfriends, two best friends seek refuge in the local mall. Eventually, they decide to try and win back their significant others and take care of their respective nemeses.",
+        "popularity": 4.2801,
+        "poster_path": "/2ip0sGIMPN0XEN6q3lQIoaNI6tP.jpg",
+        "release_date": "1995-10-20",
+        "softcore": false,
+        "title": "Mallrats",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 1439
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:19.488582+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068156?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vNR2HcqGrIK1BX570en1SpzOYF7.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 14902,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "1776",
+        "overview": "Colonial representatives gather in Philadelphia with the aim of establishing a set of governmental rules for the burgeoning United States. Benjamin Franklin and John Adams charge Thomas Jefferson with the task of writing a statement announcing the new country's emancipation from British rule.",
+        "popularity": 2.6512,
+        "poster_path": "/o50REDExdajGxTWczsmC3qcawGr.jpg",
+        "release_date": "1972-11-09",
+        "softcore": false,
+        "title": "1776",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 89
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:18.349717+00:00",
+  "source": "TMDb"
+}

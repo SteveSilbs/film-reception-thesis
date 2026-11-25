@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2759372?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 201419,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Code Black",
+        "overview": "Code Black follows a team of young, idealistic and energetic ER doctors during the transition from the old to the new L.A. County as they try to avoid burnout and improve patient care. Why do they persist, despite being under siege by rules, regulations and paperwork?",
+        "popularity": 0.646,
+        "poster_path": "/dPur8SSlkV8QBbDMlOHEdqKUG9R.jpg",
+        "release_date": "2014-06-20",
+        "softcore": false,
+        "title": "Code Black",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:01.617169+00:00",
+  "source": "TMDb"
+}

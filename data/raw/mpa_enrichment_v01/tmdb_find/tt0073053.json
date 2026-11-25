@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073053?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 174713,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Give 'em Hell, Harry!",
+        "overview": "One-man show about the presidency of Harry S. Truman.",
+        "popularity": 0.6286,
+        "poster_path": "/ea3u7HZwap6DNdfqyk6Ap2XFOFF.jpg",
+        "release_date": "1975-09-17",
+        "softcore": false,
+        "title": "Give 'em Hell, Harry!",
+        "video": false,
+        "vote_average": 6.688,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:14.477049+00:00",
+  "source": "TMDb"
+}

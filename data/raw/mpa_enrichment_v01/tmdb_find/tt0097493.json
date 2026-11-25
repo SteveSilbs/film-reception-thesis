@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097493?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5pLaYZGbweHYULiNiRehPxYuUnn.jpg",
+        "genre_ids": [
+          35,
+          80
+        ],
+        "id": 2640,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Heathers",
+        "overview": "A girl who halfheartedly tries to be part of the \"in crowd\" of her school meets a rebel who teaches her a more devious way to play social politics: by killing the popular kids.",
+        "popularity": 6.0042,
+        "poster_path": "/rtzcrwgsuESV2adSDhIuLyQoZmp.jpg",
+        "release_date": "1989-03-31",
+        "softcore": false,
+        "title": "Heathers",
+        "video": false,
+        "vote_average": 7.258,
+        "vote_count": 1939
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:17:51.588416+00:00",
+  "source": "TMDb"
+}

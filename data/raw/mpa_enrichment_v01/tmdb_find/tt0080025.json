@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080025?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1HDpR7nLqQcGSdbC41pSxCPjjyH.jpg",
+        "genre_ids": [
+          12,
+          18,
+          35,
+          878,
+          53
+        ],
+        "id": 24750,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Time After Time",
+        "overview": "Writer H. G. Wells pursues Jack the Ripper to modern day San Francisco after the infamous serial killer steals his time machine to escape the 19th century.",
+        "popularity": 3.5886,
+        "poster_path": "/A4SXZxQempzTUReRlQiFaYc6KaC.jpg",
+        "release_date": "1979-09-28",
+        "softcore": false,
+        "title": "Time After Time",
+        "video": false,
+        "vote_average": 6.789,
+        "vote_count": 398
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:15.731677+00:00",
+  "source": "TMDb"
+}

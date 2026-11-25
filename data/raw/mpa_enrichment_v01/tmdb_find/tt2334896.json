@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2334896?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i7qr46eFLeOYes1bttvV2anq553.jpg",
+        "genre_ids": [
+          35,
+          18,
+          80
+        ],
+        "id": 159770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Dirties",
+        "overview": "The line between reality and fiction starts to blur when two best friends start making a movie about getting revenge on bullies.",
+        "popularity": 2.6621,
+        "poster_path": "/1oPjkd0200Nt7sdLRqp5Ot1oPxK.jpg",
+        "release_date": "2013-10-04",
+        "softcore": false,
+        "title": "The Dirties",
+        "video": false,
+        "vote_average": 6.357,
+        "vote_count": 157
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:36:05.230208+00:00",
+  "source": "TMDb"
+}

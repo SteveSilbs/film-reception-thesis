@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5636668?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/urroAW1sqEaWNWlCNdmWNbN868A.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          53,
+          878
+        ],
+        "id": 449306,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "记忆大师",
+        "overview": "A man becomes involved in a memory manipulation operation to try and regain lost memories. He thinks the exercise may help repair his failed marriage, but accidentally ends up with the mind of a serial killer.",
+        "popularity": 1.229,
+        "poster_path": "/2bykI8po16H8a3zQMOsOFFARw3d.jpg",
+        "release_date": "2017-04-28",
+        "softcore": false,
+        "title": "Battle of Memories",
+        "video": false,
+        "vote_average": 6.695,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:00.970619+00:00",
+  "source": "TMDb"
+}

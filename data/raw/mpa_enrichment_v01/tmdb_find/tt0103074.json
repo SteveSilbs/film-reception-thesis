@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103074?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/u49EZzHvGCNrHdQxkc3hhLmQEPP.jpg",
+        "genre_ids": [
+          18,
+          80,
+          12
+        ],
+        "id": 1541,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thelma & Louise",
+        "overview": "Taking a break from their dreary lives, close friends Thelma and Louise embark on a short weekend trip that ends in unforeseen incriminating circumstances. As fugitives, both women rediscover the strength of their bond and their newfound resilience.",
+        "popularity": 9.0434,
+        "poster_path": "/7D2DqmIKpPlkCU0RLVdlKLKR7XZ.jpg",
+        "release_date": "1991-05-24",
+        "softcore": false,
+        "title": "Thelma & Louise",
+        "video": false,
+        "vote_average": 7.595,
+        "vote_count": 3996
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:02.980725+00:00",
+  "source": "TMDb"
+}

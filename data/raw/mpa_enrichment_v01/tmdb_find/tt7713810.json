@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7713810?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mkyW1cHIKmw3Qdj3Xfw40p3JTVo.jpg",
+        "genre_ids": [
+          10752,
+          53
+        ],
+        "id": 717042,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Recon",
+        "overview": "Four American soldiers in WW2, after witnessing the vicious murder of an innocent civilian at the hands of their platoon Sergeant, are sent on a reconnaissance/suicide mission led by a local partisan.",
+        "popularity": 3.061,
+        "poster_path": "/ft6sLJZYmr9Bh3Owr7zicHH1XhP.jpg",
+        "release_date": "2019-10-25",
+        "softcore": false,
+        "title": "Recon",
+        "video": false,
+        "vote_average": 4.903,
+        "vote_count": 62
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:09.550440+00:00",
+  "source": "TMDb"
+}

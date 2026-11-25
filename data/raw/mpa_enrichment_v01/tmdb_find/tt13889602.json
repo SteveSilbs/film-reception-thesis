@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13889602?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kXjAi3cboSCXSFZJpWLAgWYa2ec.jpg",
+        "genre_ids": [
+          53
+        ],
+        "id": 789171,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Last Survivors",
+        "overview": "The pic is set in the aftermath of an apocalyptic event that forces people into extreme isolation. A father and son, who have been living off grid for 20 years, encounter an outsider who threatens to destroy the utopia they’ve built.",
+        "popularity": 5.1902,
+        "poster_path": "/7LcUUUVsbCtNeTmf4dVG2kAcgcV.jpg",
+        "release_date": "2021-10-01",
+        "softcore": false,
+        "title": "Last Survivors",
+        "video": false,
+        "vote_average": 5.234,
+        "vote_count": 109
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:58.055361+00:00",
+  "source": "TMDb"
+}

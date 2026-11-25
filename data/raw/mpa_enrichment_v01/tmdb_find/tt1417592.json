@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1417592?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mr4wCG5QgLEk03buTHlZxkFFIhs.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 72744,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pearl Jam Twenty",
+        "overview": "Carved from over 1,200 hours of footage spanning the band’s career, Pearl Jam: Twenty is the definitive portrait of Pearl Jam. Part concert film, part intimate insider-hang, and part testimonial to the power of music.",
+        "popularity": 1.5281,
+        "poster_path": "/d38PBlEsj5W9Od581GuWLeTuy4F.jpg",
+        "release_date": "2011-09-20",
+        "softcore": false,
+        "title": "Pearl Jam Twenty",
+        "video": false,
+        "vote_average": 7.75,
+        "vote_count": 118
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:18.316898+00:00",
+  "source": "TMDb"
+}

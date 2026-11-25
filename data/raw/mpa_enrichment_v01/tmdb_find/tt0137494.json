@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0137494?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rsV4f4dzHyJIZ3WGNykh7K2WMHZ.jpg",
+        "genre_ids": [
+          10749,
+          18,
+          9648
+        ],
+        "id": 1844,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Entrapment",
+        "overview": "Two thieves, who travel in elegant circles, try to outsmart each other and, in the process, end up falling in love.",
+        "popularity": 8.5292,
+        "poster_path": "/psrm7DToacaxQvgViBAcrYiLKzH.jpg",
+        "release_date": "1999-04-29",
+        "softcore": false,
+        "title": "Entrapment",
+        "video": false,
+        "vote_average": 6.236,
+        "vote_count": 2303
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:20:42.499513+00:00",
+  "source": "TMDb"
+}

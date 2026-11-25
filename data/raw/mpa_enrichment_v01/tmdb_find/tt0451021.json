@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0451021?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          99
+        ],
+        "id": 16452,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Comedians of Comedy",
+        "overview": "The Comedians of Comedy is an occasional stand-up comedy tour featuring Patton Oswalt, Zach Galifianakis, Brian Posehn and Maria Bamford that was documented in a 2005 film and 2005 Comedy Central television series of the same name, both directed by Michael Blieden.",
+        "popularity": 1.2391,
+        "poster_path": "/z2iX8rxrFL3HAr8dWTbISJXZqM4.jpg",
+        "release_date": "2005-03-01",
+        "softcore": false,
+        "title": "The Comedians of Comedy",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 45
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:25.506563+00:00",
+  "source": "TMDb"
+}

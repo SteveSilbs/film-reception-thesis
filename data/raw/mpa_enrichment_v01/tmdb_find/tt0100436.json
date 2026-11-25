@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100436?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j1Q9PSiRxpUZPtzislzEsyDgRCy.jpg",
+        "genre_ids": [
+          10402,
+          18
+        ],
+        "id": 8428,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pump Up the Volume",
+        "overview": "Mark Hunter, a lonely high school student, uses his shortwave radio to moonlight as the popular pirate DJ \"Hard Harry.\" When his show gets blamed for a teen committing suicide, the students clash with high school faculty and the authorities.",
+        "popularity": 2.9307,
+        "poster_path": "/s1SyKrARJG2R7FyS4zkNdaekLAW.jpg",
+        "release_date": "1990-08-22",
+        "softcore": false,
+        "title": "Pump Up the Volume",
+        "video": false,
+        "vote_average": 7.073,
+        "vote_count": 422
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:09.226175+00:00",
+  "source": "TMDb"
+}

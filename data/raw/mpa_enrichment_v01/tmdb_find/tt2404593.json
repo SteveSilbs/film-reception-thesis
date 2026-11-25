@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2404593?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cn4gtw0icHizFEFlpE5PlU0BoIP.jpg",
+        "genre_ids": [
+          35,
+          10402
+        ],
+        "id": 302035,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Lucky Stiff",
+        "overview": "An English shoe salesman inherits 6 million dollars from a recently deceased uncle he has never met before, on the condition that he takes the uncle's corpse on a trip to Monte Carlo.",
+        "popularity": 1.8009,
+        "poster_path": "/ztOjUWi9jGxTi64SKOxfRH892N8.jpg",
+        "release_date": "2014-10-08",
+        "softcore": false,
+        "title": "Lucky Stiff",
+        "video": false,
+        "vote_average": 4.4,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:04.005736+00:00",
+  "source": "TMDb"
+}

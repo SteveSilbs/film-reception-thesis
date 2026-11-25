@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10247678?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2mnTP90bGvHlqPhbuOWbPgl2CkU.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          878
+        ],
+        "id": 800762,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Sensation",
+        "overview": "When a lowly postman is inducted into a top-secret superhuman DNA program at a research facility, it's revealed that he'll be able to receive, control and send information based on the senses of others.",
+        "popularity": 1.5255,
+        "poster_path": "/pRYvHo5VuBiUOueZT3nJOIlpWHB.jpg",
+        "release_date": "2021-12-31",
+        "softcore": false,
+        "title": "Sensation",
+        "video": false,
+        "vote_average": 5.55,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:34.051471+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0365960?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ahXtNFVHtFxvjphZN8QlHRVsu9W.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 27090,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Zero Day",
+        "overview": "Two troubled adolescents chronicle the events that ultimately lead up to a terrifying assault on their school.",
+        "popularity": 2.9693,
+        "poster_path": "/xFmFNW8Am3QwS4vCpctWkleWbzj.jpg",
+        "release_date": "2003-09-03",
+        "softcore": false,
+        "title": "Zero Day",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 110
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:04.935153+00:00",
+  "source": "TMDb"
+}

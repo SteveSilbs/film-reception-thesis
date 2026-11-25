@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12443946?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 712121,
+        "media_type": "movie",
+        "original_language": "pl",
+        "original_title": "Sweat",
+        "overview": "Three days in the life of fitness motivator Sylwia Zając, whose presence on social media has made her a celebrity. Although she has hundreds of thousands of followers, is surrounded by loyal employees and admired by acquaintances, she is looking for true intimacy.",
+        "popularity": 3.6078,
+        "poster_path": "/x2ig0aim7IbrsNWUKmpk9QTPlgq.jpg",
+        "release_date": "2020-09-14",
+        "softcore": false,
+        "title": "Sweat",
+        "video": false,
+        "vote_average": 6.207,
+        "vote_count": 123
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:10.015760+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0132213?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sXVgBQ6419SY4rtPkwgHbztVcT.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 125300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hi-Life",
+        "overview": "Jimmy needs $900 to clear a gambling debt but a series of lies leads to Ray trying to raise the cash from friends who owe him money.",
+        "popularity": 1.6181,
+        "poster_path": "/gyIa6F8MuNwYjH2E6nAYhnFCs1g.jpg",
+        "release_date": "1998-11-27",
+        "softcore": false,
+        "title": "Hi-Life",
+        "video": false,
+        "vote_average": 6.705,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:19.755169+00:00",
+  "source": "TMDb"
+}

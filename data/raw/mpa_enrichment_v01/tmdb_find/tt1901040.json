@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1901040?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8hxsb8Aicvisg5DmnGYyIBvTh8r.jpg",
+        "genre_ids": [
+          35,
+          9648
+        ],
+        "id": 83186,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wrong",
+        "overview": "Dolph Springer wakes up one morning to realize he has lost the love of his life, his dog, Paul. During his quest to get Paul (and his life) back, Dolph radically changes the lives of others -- risking his sanity all the while.",
+        "popularity": 1.8312,
+        "poster_path": "/k6IvmVvfsoIL8HNVusb4oAQr6Rk.jpg",
+        "release_date": "2012-09-05",
+        "softcore": false,
+        "title": "Wrong",
+        "video": false,
+        "vote_average": 6.246,
+        "vote_count": 394
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:03.503080+00:00",
+  "source": "TMDb"
+}

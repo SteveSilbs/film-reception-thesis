@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090209?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uHhvKpVXFjOUTdTdLBGsiHMrZL8.jpg",
+        "genre_ids": [
+          80,
+          18,
+          35
+        ],
+        "id": 31694,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Trouble in Mind",
+        "overview": "The lives of an ex-con, a coffee-shop owner, and a young couple looking to make it rich intersect in the hypnotic Rain City.",
+        "popularity": 1.503,
+        "poster_path": "/3qyepsmFJ8tYFwk1FImAtsJmmXk.jpg",
+        "release_date": "1985-12-11",
+        "softcore": false,
+        "title": "Trouble in Mind",
+        "video": false,
+        "vote_average": 5.79,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:25.949318+00:00",
+  "source": "TMDb"
+}

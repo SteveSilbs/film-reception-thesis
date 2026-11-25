@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9288776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jIAyjJMrEIDjojxQDdZemDwqr82.jpg",
+        "genre_ids": [
+          10749,
+          16,
+          14
+        ],
+        "id": 573699,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "白蛇：缘起",
+        "overview": "One day a young woman named Blanca is saved by Xuan, a snake catcher from a nearby village. As they set off an a journey to discover her real identity, the pair develop feelings for each other.",
+        "popularity": 4.1455,
+        "poster_path": "/30SLnoKmYNyRPkKCYowsrGLRnJA.jpg",
+        "release_date": "2019-01-11",
+        "softcore": false,
+        "title": "White Snake",
+        "video": false,
+        "vote_average": 7.688,
+        "vote_count": 572
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:25.334783+00:00",
+  "source": "TMDb"
+}

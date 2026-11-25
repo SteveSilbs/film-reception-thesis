@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102426?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o2alIK1pBH0xVQIswPXWJwLGy48.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          10752
+        ],
+        "id": 38251,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Mediterraneo",
+        "overview": "Greek Sea, World War II. An Italian ship leaves a handful of soldiers in a little island; their mission is to spot enemy ships and to hold the island in case of attack. The village of the island seems abandoned and there isn't a single enemy in sight, so the soldiers begin to relax a little. Things change when their ship is hit and destroyed by the enemy, and the soldiers find themselves abandoned there.",
+        "popularity": 1.8954,
+        "poster_path": "/omFU47TZSR7xAAZcDHKM48SmVwe.jpg",
+        "release_date": "1991-02-02",
+        "softcore": false,
+        "title": "Mediterraneo",
+        "video": false,
+        "vote_average": 7.608,
+        "vote_count": 1087
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:23.018586+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1274295?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fIPznqfHROKTU2lNx6V6gIrD6EY.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 20688,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "कमीने",
+        "overview": "Two brothers, as different as chalk and cheese, find their lives intertwined when one puts himself in danger via a `get rich quick' scheme and the other finds there is a price on his head.",
+        "popularity": 1.4059,
+        "poster_path": "/woeEkDNTyaJbNLEZXMkvk4XLNTx.jpg",
+        "release_date": "2009-08-14",
+        "softcore": false,
+        "title": "Kaminey",
+        "video": false,
+        "vote_average": 6.768,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:33.263996+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13507778?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cRAvKRY5S84T4cO08I05QeVGBBk.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53,
+          36
+        ],
+        "id": 716594,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "No Man of God",
+        "overview": "The complicated relationship that formed between the FBI analyst Bill Hagmaier and serial killer Ted Bundy during Bundy's final years on death row.",
+        "popularity": 8.6404,
+        "poster_path": "/jJzmSlNorOu6yvHSjXoF0bBcx17.jpg",
+        "release_date": "2021-08-19",
+        "softcore": false,
+        "title": "No Man of God",
+        "video": false,
+        "vote_average": 6.566,
+        "vote_count": 349
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:09.517894+00:00",
+  "source": "TMDb"
+}

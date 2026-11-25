@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0109035?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/puh0Yn0NP1U6WbBgxrfqT8DybL7.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 19092,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Above the Rim",
+        "overview": "Story of a promising high school basketball star and his relationships with two brothers, one a drug dealer and the other a former basketball star fallen on hard times and now employed as a security guard.",
+        "popularity": 2.7229,
+        "poster_path": "/u23m3ILOMFRj0J7fKbmkioZPSqt.jpg",
+        "release_date": "1994-03-23",
+        "softcore": false,
+        "title": "Above the Rim",
+        "video": false,
+        "vote_average": 7.071,
+        "vote_count": 246
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:29:46.133335+00:00",
+  "source": "TMDb"
+}

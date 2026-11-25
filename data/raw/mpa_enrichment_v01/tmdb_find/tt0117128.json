@@ -1,0 +1,52 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117128?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hXD4z5xykt9G7SLXstUB96RFflh.jpg",
+        "genre_ids": [
+          878,
+          35
+        ],
+        "id": 3065,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mystery Science Theater 3000: The Movie",
+        "overview": "In the not-too-distant future, the evil Dr. Forrester forces a temp named Mike into a series of experiments, where he's forced to watch cheesy movies so the mad scientist can monitor his mind. However, as Mike can't control where the movies begin or end, he'll try to keep his sanity with the help of his robot friends.",
+        "popularity": 1.4249,
+        "poster_path": "/tlakU3uwNiUgd7aOlb2RoAsGTnY.jpg",
+        "release_date": "1996-04-19",
+        "softcore": false,
+        "title": "Mystery Science Theater 3000: The Movie",
+        "video": false,
+        "vote_average": 6.557,
+        "vote_count": 236
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [
+      {
+        "air_date": "1996-04-19",
+        "episode_number": 23,
+        "episode_type": "standard",
+        "id": 132038,
+        "media_type": "tv_episode",
+        "name": "Mystery Science Theater 3000: The Movie",
+        "overview": "Mad scientist Dr. Clayton Forrester figures he can rule the world if he deadens his subjects' brains by making them endure terrible movies. Exploiting his access to nearby satellite-dwellers Mike Nelson and his robot pals, Crow T. Robot and Tom Servo, Forrester makes them watch a cheesy 1950s spaceship film. But when Mike and friends make funny comments throughout the movie and others that follow it, Forrester's plan looks increasingly flimsy.",
+        "production_code": "",
+        "runtime": 73,
+        "season_number": 0,
+        "show_id": 1952,
+        "still_path": "/ex7plqGDpBytXlCnDqd7HfhEAWF.jpg",
+        "vote_average": 9.0,
+        "vote_count": 2
+      }
+    ],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:09.883969+00:00",
+  "source": "TMDb"
+}

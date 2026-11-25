@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0423853?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9N4FGao2fiG9s3j4M43PSXyRmDr.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 37416,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Be Here to Love Me",
+        "overview": "Chronicles the fascinating and often turbulent life of Townes Van Zandt.",
+        "popularity": 0.9048,
+        "poster_path": "/gjep5rHAkBTrL8VXFSEjMM8yJko.jpg",
+        "release_date": "2004-09-13",
+        "softcore": false,
+        "title": "Be Here to Love Me",
+        "video": false,
+        "vote_average": 7.146,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:47.611206+00:00",
+  "source": "TMDb"
+}

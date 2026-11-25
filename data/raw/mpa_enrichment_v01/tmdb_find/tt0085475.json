@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085475?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jXND39wsOOjWoE7FrpAFJ60OaLM.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 21721,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Eddie and the Cruisers",
+        "overview": "A television newswoman picks up the story of a 1960s rock band whose long-lost leader — Eddie Wilson — may still be alive, while searching for the missing tapes of the band's never-released album.",
+        "popularity": 1.5018,
+        "poster_path": "/qohqTtk33FlEoeb3zYLEAUGSO0E.jpg",
+        "release_date": "1983-09-23",
+        "softcore": false,
+        "title": "Eddie and the Cruisers",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 98
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:04.925741+00:00",
+  "source": "TMDb"
+}

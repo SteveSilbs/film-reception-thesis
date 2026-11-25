@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2226630?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          12
+        ],
+        "id": 352327,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "After Words",
+        "overview": "Jane Taylor, a librarian, has lost her job. Depressed and suicidal, she decides to take a final wonderful trip to Costa Rica before swallowing a bottle of pills. Once there, she meets a younger man, Juan, a vibrant tour guide who takes her on an unexpected journey filled with adventure and romance.",
+        "popularity": 1.4277,
+        "poster_path": "/5dsg01mGPBnEh1X5cmdYAoDrC7A.jpg",
+        "release_date": "2015-08-21",
+        "softcore": false,
+        "title": "After Words",
+        "video": false,
+        "vote_average": 5.316,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:07.437483+00:00",
+  "source": "TMDb"
+}

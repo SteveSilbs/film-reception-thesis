@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11867884?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nMjwMAXPk8TuIc89CMPm4Zm3ctx.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 680319,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "We Broke Up",
+        "overview": "Lori and Doug break up right before Lori's sister's wedding and decide to pretend they're still together for the weekend as to not disrupt the fun.",
+        "popularity": 3.2326,
+        "poster_path": "/qPeSznx1YJkjKwd3B5yqRlxq0xD.jpg",
+        "release_date": "2021-04-23",
+        "softcore": false,
+        "title": "We Broke Up",
+        "video": false,
+        "vote_average": 5.92,
+        "vote_count": 44
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:12.159385+00:00",
+  "source": "TMDb"
+}

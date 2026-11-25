@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5565254?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9UtpfgnjalPj1bsUGnbCxPgFGto.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 474170,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Wetlands",
+        "overview": "A man attempts to make a new start in Atlantic City with the help of his daughter and a new business partner.",
+        "popularity": 1.6333,
+        "poster_path": "/nfD3BO5H4aXA6bntdTvIpNEVHQD.jpg",
+        "release_date": "2017-09-15",
+        "softcore": false,
+        "title": "Wetlands",
+        "video": false,
+        "vote_average": 3.947,
+        "vote_count": 19
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:44.177581+00:00",
+  "source": "TMDb"
+}

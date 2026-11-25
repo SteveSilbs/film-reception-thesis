@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6220752?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aqdjM6chmFlOtt1bzW0uLVIJWan.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 530157,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pledge",
+        "overview": "Three friends pledge a fraternity that's deadly serious about its secret rituals, turning their rush into a race for survival.",
+        "popularity": 2.1884,
+        "poster_path": "/3eol8FnndIY8drMknjUnRCjYaIe.jpg",
+        "release_date": "2019-01-11",
+        "softcore": false,
+        "title": "Pledge",
+        "video": false,
+        "vote_average": 5.145,
+        "vote_count": 145
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:10.919665+00:00",
+  "source": "TMDb"
+}

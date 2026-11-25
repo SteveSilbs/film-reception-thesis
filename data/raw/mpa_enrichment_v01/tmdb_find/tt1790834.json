@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1790834?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1MX8edKn2QP71bL2uv03JN3AIxV.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 84338,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Simon Killer",
+        "overview": "A recent college graduate flees to Paris after a break-up, where his involvement with a prostitute begins to reveal a potentially dark recent past.",
+        "popularity": 2.1169,
+        "poster_path": "/32SUAJ7JP9Jvb251J8tf9U2Si6m.jpg",
+        "release_date": "2012-04-12",
+        "softcore": false,
+        "title": "Simon Killer",
+        "video": false,
+        "vote_average": 5.852,
+        "vote_count": 91
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:07.225162+00:00",
+  "source": "TMDb"
+}

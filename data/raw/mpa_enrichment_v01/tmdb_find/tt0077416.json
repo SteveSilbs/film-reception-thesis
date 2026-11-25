@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077416?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/a5zBQfXmLk3qqRYF7AioWpiAxk2.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 11778,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Deer Hunter",
+        "overview": "Three steelworkers enlist in the army and are sent to Vietnam, one leaving behind a rushed marriage, the others a shared love. What they encounter during the war changes their lives forever.",
+        "popularity": 10.6451,
+        "poster_path": "/bbGtogDZOg09bm42KIpCXUXICkh.jpg",
+        "release_date": "1978-12-08",
+        "softcore": false,
+        "title": "The Deer Hunter",
+        "video": false,
+        "vote_average": 7.964,
+        "vote_count": 4375
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:36.196136+00:00",
+  "source": "TMDb"
+}

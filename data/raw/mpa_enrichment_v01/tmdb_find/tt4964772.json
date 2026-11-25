@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4964772?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8jn2hq7AsXi4XW064vmokPnIBCV.jpg",
+        "genre_ids": [
+          99,
+          80
+        ],
+        "id": 393561,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Risk",
+        "overview": "Capturing the story of WikiLeaks founder Julian Assange with unprecedented access, director Laura Poitras finds herself caught between the motives and contradictions of Assange and his inner circle in a documentary portrait of power, betrayal, truth and sacrifice.",
+        "popularity": 1.6945,
+        "poster_path": "/rxrkcyNNughClOL8j8qwNgY9xI5.jpg",
+        "release_date": "2017-05-05",
+        "softcore": false,
+        "title": "Risk",
+        "video": false,
+        "vote_average": 6.582,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:00.245447+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118691?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9OIONHl9OBmQLbUHaPcnNtEDvF0.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          10751
+        ],
+        "id": 17894,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beautician and the Beast",
+        "overview": "A New York City beautician is mistakenly hired as the school teacher for the children of the president of a small Eastern European country.",
+        "popularity": 2.7928,
+        "poster_path": "/s2RaTrqoPvD4eYEaZCyF0zFbbpV.jpg",
+        "release_date": "1997-02-07",
+        "softcore": false,
+        "title": "The Beautician and the Beast",
+        "video": false,
+        "vote_average": 6.71,
+        "vote_count": 379
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:23.612360+00:00",
+  "source": "TMDb"
+}

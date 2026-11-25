@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2120152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zKBY36XNmc9ehJwPVQWvQ4fi1B.jpg",
+        "genre_ids": [
+          99,
+          10752,
+          80
+        ],
+        "id": 84288,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Invisible War",
+        "overview": "An investigative and powerfully emotional documentary about the epidemic of rape of soldiers within the US military, the institutions that perpetuate and cover up its existence, and its profound personal and social consequences.",
+        "popularity": 1.5056,
+        "poster_path": "/ph9Lo3pMNmTXFQa9wZVdCKL2tRe.jpg",
+        "release_date": "2012-01-20",
+        "softcore": false,
+        "title": "The Invisible War",
+        "video": false,
+        "vote_average": 7.087,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:05.586064+00:00",
+  "source": "TMDb"
+}

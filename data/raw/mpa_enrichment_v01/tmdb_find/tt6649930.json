@@ -1,0 +1,39 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6649930?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yt7okMxbs2d2cu7q4rrG5HH9c5e.jpg",
+        "genre_ids": [
+          18,
+          27,
+          35,
+          9648,
+          53,
+          10749
+        ],
+        "id": 681457,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Carnivores",
+        "overview": "Alice and Bret's dog Harvie is dying, and he's ruining everything. What had been a bright little family is quickly getting consumed by clouds of self-doubt, suspicion and a disturbing amount of ground beef.",
+        "popularity": 0.9256,
+        "poster_path": "/6xzo9uqrywv90K0oeXv7QjnJSRR.jpg",
+        "release_date": "2020-03-14",
+        "softcore": false,
+        "title": "The Carnivores",
+        "video": false,
+        "vote_average": 3.85,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:52.538136+00:00",
+  "source": "TMDb"
+}

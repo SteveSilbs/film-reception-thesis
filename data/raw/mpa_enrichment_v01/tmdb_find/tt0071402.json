@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071402?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9blNOmgTobqZGpt9A3JbG0mpMi3.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 13939,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Death Wish",
+        "overview": "After his wife is murdered by street punks, a pacifistic New York City architect becomes a one-man vigilante squad, prowling the streets for would-be muggers after dark.",
+        "popularity": 6.6687,
+        "poster_path": "/rNksI6UiuTgLtBy69WvKT1PrG0R.jpg",
+        "release_date": "1974-07-24",
+        "softcore": false,
+        "title": "Death Wish",
+        "video": false,
+        "vote_average": 6.93,
+        "vote_count": 985
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:18.873929+00:00",
+  "source": "TMDb"
+}

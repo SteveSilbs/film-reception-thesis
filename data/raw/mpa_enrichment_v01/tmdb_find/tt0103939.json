@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103939?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qjKUUw2AhUZnbEzQIOjAN3chjeE.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 10435,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chaplin",
+        "overview": "An aged Charlie Chaplin narrates his life to his autobiography's editor, including his rise to wealth and comedic fame from poverty, his turbulent personal life and his run-ins with the FBI.",
+        "popularity": 6.5964,
+        "poster_path": "/yEbD5ibsuZOZF522bb3RXtOYg35.jpg",
+        "release_date": "1992-12-17",
+        "softcore": false,
+        "title": "Chaplin",
+        "video": false,
+        "vote_average": 7.41,
+        "vote_count": 1252
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:28.525983+00:00",
+  "source": "TMDb"
+}

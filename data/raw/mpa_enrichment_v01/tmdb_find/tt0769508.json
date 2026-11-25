@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0769508?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kRUbvt32umBwxAuYIUc6iRZqt4C.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 14654,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Dans Paris",
+        "overview": "After a love affair ends badly, a young Parisian named Paul sinks into the same kind of deep depression that led his sister to kill herself. He moves back home with his father and aimless brother Jonathan but refuses to get out of bed.",
+        "popularity": 1.1218,
+        "poster_path": "/92O2VOf6U3qqYTIUmCqaHMqjbW9.jpg",
+        "release_date": "2006-10-04",
+        "softcore": false,
+        "title": "In Paris",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 104
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:25.855269+00:00",
+  "source": "TMDb"
+}

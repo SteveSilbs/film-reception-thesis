@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086617?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jsv8eASSZmkKhYXMZqliYO9ntnd.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 11541,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Year of Living Dangerously",
+        "overview": "A young Australian reporter tries to navigate the political turmoil of Indonesia during the rule of President Sukarno with the help of a diminutive photographer.",
+        "popularity": 3.5974,
+        "poster_path": "/y9GIM95xWWU4urqqu0kziby0Ykg.jpg",
+        "release_date": "1982-12-17",
+        "softcore": false,
+        "title": "The Year of Living Dangerously",
+        "video": false,
+        "vote_average": 6.663,
+        "vote_count": 374
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:53.330487+00:00",
+  "source": "TMDb"
+}

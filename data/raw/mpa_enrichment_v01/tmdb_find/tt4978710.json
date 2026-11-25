@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4978710?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2sWXxCc7Y0itpyzqxUFzn0T4QEo.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          878
+        ],
+        "id": 426254,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Marjorie Prime",
+        "overview": "A service which creates holographic projections of late family members allows an elderly woman to spend time with a younger version of her deceased husband.",
+        "popularity": 1.9385,
+        "poster_path": "/rvTZFjcNvzPFYJnmdrvSrGvqx67.jpg",
+        "release_date": "2017-01-23",
+        "softcore": false,
+        "title": "Marjorie Prime",
+        "video": false,
+        "vote_average": 6.095,
+        "vote_count": 215
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:04.238322+00:00",
+  "source": "TMDb"
+}

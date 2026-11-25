@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092991?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dOvEJK2u0slAGTfhdZOjnNgCQet.jpg",
+        "genre_ids": [
+          27,
+          35,
+          14
+        ],
+        "id": 765,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Evil Dead II",
+        "overview": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\" As they play the recording an evil power is unleashed taking over Linda's body.",
+        "popularity": 8.7799,
+        "poster_path": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+        "release_date": "1987-03-13",
+        "softcore": false,
+        "title": "Evil Dead II",
+        "video": false,
+        "vote_average": 7.531,
+        "vote_count": 3651
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:37.533474+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2658538?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bCgWh5ZG9ZrFlxcCLty6w4JMQwX.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 291188,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Austin Found",
+        "overview": "A woman who is fed up with her mundane lifestyle hatches a scheme to make her family instant celebrities by having her ex-boyfriend kidnap her 11-year-old daughter for a month.",
+        "popularity": 2.0916,
+        "poster_path": "/mQrwpYJ7qsAb0rjIoD117aaJPfI.jpg",
+        "release_date": "2017-07-07",
+        "softcore": false,
+        "title": "Austin Found",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:40.637154+00:00",
+  "source": "TMDb"
+}

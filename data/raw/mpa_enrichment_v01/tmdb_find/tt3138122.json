@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3138122?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/12r1Oi9NRBgvguZYE1mpFXkdsh6.jpg",
+        "genre_ids": [
+          80,
+          53,
+          18,
+          9648
+        ],
+        "id": 609189,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Into the Ashes",
+        "overview": "With an honest job and a loving wife, Nick Brenner believed he had safely escaped his violent, criminal history. But his old crew hasn't forgotten about him or the money he stole, and when they take what Nick now values the most - his wife - he has nothing left to lose. Confronted by the town sheriff, who is also his father-in-law, Nick must decide if he will stay on his new path or indulge in his need for revenge and force his enemies to pay for what they have done.",
+        "popularity": 3.0139,
+        "poster_path": "/xSTsGP8EUVk26L1khj6uOv2n3f9.jpg",
+        "release_date": "2019-07-19",
+        "softcore": false,
+        "title": "Into the Ashes",
+        "video": false,
+        "vote_average": 5.051,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:33.602075+00:00",
+  "source": "TMDb"
+}

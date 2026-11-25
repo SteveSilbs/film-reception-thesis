@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075784?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1oRug23GWxgyQmqQGbX7ke974lp.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 5902,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Bridge Too Far",
+        "overview": "The story of Operation Market Garden—a failed attempt by the allies in the latter stages of WWII to end the war quickly by securing three bridges in Holland allowing access over the Rhine into Germany. A combination of poor allied intelligence and the presence of two crack German panzer divisions meant that the final part of this operation (the bridge in Arnhem over the Rhine) was doomed to failure.",
+        "popularity": 7.0913,
+        "poster_path": "/lszOk3Xmh7qpLaM9J4K9E6ADLk1.jpg",
+        "release_date": "1977-06-15",
+        "softcore": false,
+        "title": "A Bridge Too Far",
+        "video": false,
+        "vote_average": 7.196,
+        "vote_count": 970
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:41.722955+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120483?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/k0NVarTkjVJBDS4XDpkhNbrh8vS.jpg",
+        "genre_ids": [
+          35,
+          80,
+          28
+        ],
+        "id": 9414,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Man Who Knew Too Little",
+        "overview": "An American gets a ticket for an audience participation game in London, then gets involved in a case of mistaken identity. As an international plot unravels around him, he thinks it's all part of the act.",
+        "popularity": 3.3827,
+        "poster_path": "/yVlIZa0u6CTN5LudxGX77Fk46iz.jpg",
+        "release_date": "1997-11-14",
+        "softcore": false,
+        "title": "The Man Who Knew Too Little",
+        "video": false,
+        "vote_average": 6.35,
+        "vote_count": 602
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:10.506591+00:00",
+  "source": "TMDb"
+}

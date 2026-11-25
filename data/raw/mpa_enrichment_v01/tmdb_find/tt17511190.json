@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt17511190?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m8oWpcLY2rUGmiwOLA9we3Dw6Kq.jpg",
+        "genre_ids": [
+          99,
+          36
+        ],
+        "id": 934649,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Facing Nolan",
+        "overview": "In the world of Major League Baseball no one has created a mythology like Nolan Ryan. Told from the point of view of the hitters who faced him and the teammates who revered him, Facing Nolan is the definitive documentary of a Texas legend.",
+        "popularity": 1.5376,
+        "poster_path": "/9C4yW2qEktOQW6748X6zx6aNz4W.jpg",
+        "release_date": "2022-05-24",
+        "softcore": false,
+        "title": "Facing Nolan",
+        "video": false,
+        "vote_average": 7.417,
+        "vote_count": 24
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:37.609871+00:00",
+  "source": "TMDb"
+}

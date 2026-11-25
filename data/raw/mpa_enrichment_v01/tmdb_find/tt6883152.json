@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6883152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xW4zzuSXKfchPTWDAI4N5ptHmYz.jpg",
+        "genre_ids": [
+          99,
+          27
+        ],
+        "id": 457775,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Devil and Father Amorth",
+        "overview": "William Friedkin attends an exorcism with Father Gabriele Amorth, as he treats an Italian woman named Cristina for the ninth time. Prior to filming, Cristina had purportedly been experiencing behavioural changes and “fits” that could not be explained by psychiatry, and which became worse during Christian holidays.",
+        "popularity": 1.3859,
+        "poster_path": "/de5VAk2YiONqmoXzyOO80QyM0Xa.jpg",
+        "release_date": "2018-04-20",
+        "softcore": false,
+        "title": "The Devil and Father Amorth",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:35.737534+00:00",
+  "source": "TMDb"
+}

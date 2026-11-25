@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0456165?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/smdfHW8azRAqn1aQ2ZZUSC29JuH.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 15084,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Salaam Namaste",
+        "overview": "Two young Indian expatriates in Melbourne, Australia, Nick, a chef and radio host Ambar, who decide to live together without marriage, leading to conflict and unexpected parenthood when Ambar gets pregnant.",
+        "popularity": 1.7895,
+        "poster_path": "/wL1lm92Da9R7VEPXD0ZCSt1kuUd.jpg",
+        "release_date": "2005-09-09",
+        "softcore": false,
+        "title": "Salaam Namaste",
+        "video": false,
+        "vote_average": 6.212,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:32:32.915422+00:00",
+  "source": "TMDb"
+}

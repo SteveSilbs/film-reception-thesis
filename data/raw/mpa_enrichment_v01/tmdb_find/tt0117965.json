@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117965?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zcE3evYO61qp6xQMJbESzWaImWK.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 58770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Trigger Effect",
+        "overview": "A blackout leaves those affected to consider what is necessary, what is legal, and what is questionable, in order to survive in a predatory environment.",
+        "popularity": 2.2402,
+        "poster_path": "/9LZLXVwhhmkdye4JXoLP06fm5G2.jpg",
+        "release_date": "1996-08-30",
+        "softcore": false,
+        "title": "The Trigger Effect",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 125
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:46.645491+00:00",
+  "source": "TMDb"
+}

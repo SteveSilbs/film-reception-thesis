@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3014556?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2jQM91nr8qMWbGy4XKfpbuY9f0O.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 403130,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Intruder",
+        "overview": "During one of Oregon's most violent storms, a young cellist seeks solitude and comfort in the safety of her large apartment, but soon realizes she might not be home alone.",
+        "popularity": 1.0744,
+        "poster_path": "/gtIaRLKndifNAe9WLoMg19QSmhz.jpg",
+        "release_date": "2016-06-24",
+        "softcore": false,
+        "title": "Intruder",
+        "video": false,
+        "vote_average": 3.632,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:02.750713+00:00",
+  "source": "TMDb"
+}

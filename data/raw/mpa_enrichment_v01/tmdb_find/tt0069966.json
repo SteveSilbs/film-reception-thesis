@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069966?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7AXTnSV0ykHFNQuz1MP1KyBrlov.jpg",
+        "genre_ids": [
+          28,
+          80
+        ],
+        "id": 85837,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Detroit 9000",
+        "overview": "After a fundraiser for a Black politician is robbed, Detroit police put two detectives, one white and one Black, on the case, who try to work together under boiling political pressure.",
+        "popularity": 1.5123,
+        "poster_path": "/7eKuM4C7A8IX1bCiRMBI43HBgMs.jpg",
+        "release_date": "1973-08-01",
+        "softcore": false,
+        "title": "Detroit 9000",
+        "video": false,
+        "vote_average": 5.466,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:24.704380+00:00",
+  "source": "TMDb"
+}

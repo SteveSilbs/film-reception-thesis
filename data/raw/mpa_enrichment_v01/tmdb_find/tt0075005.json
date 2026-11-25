@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0075005?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5sfbPsenSrbH8pzVMjEd0LUu50Y.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 794,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Omen",
+        "overview": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
+        "popularity": 8.2569,
+        "poster_path": "/mDcjjEu1fMNmsXi4l4D8IftlTix.jpg",
+        "release_date": "1976-06-25",
+        "softcore": false,
+        "title": "The Omen",
+        "video": false,
+        "vote_average": 7.402,
+        "vote_count": 2494
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:18.785187+00:00",
+  "source": "TMDb"
+}

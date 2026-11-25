@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065981?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eeQlrIK92z91XYhdaMkIXZRhS5W.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 70422,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lickerish Quartet",
+        "overview": "A wealthy couple and their adult son invite a motorcycle stuntwoman from a local circus back to their castle, thinking she is an actress from a pornographic film they've just watched.",
+        "popularity": 1.095,
+        "poster_path": "/y9twmhhDl9X4QHBJl3x5C3FzaSv.jpg",
+        "release_date": "1970-10-13",
+        "softcore": false,
+        "title": "The Lickerish Quartet",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 57
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:57.208813+00:00",
+  "source": "TMDb"
+}

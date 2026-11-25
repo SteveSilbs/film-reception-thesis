@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tErSuaPqo3XU5CWPSmORKwxRtwY.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 98514,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "River of Grass",
+        "overview": "Cozy, a dissatisfied housewife, meets Lee at a bar. A drink turns into a home break-in, and a gunshot sends them on the run together, thinking they've committed murder.",
+        "popularity": 1.0858,
+        "poster_path": "/i2s1L8AavAfKIcKf3ONhF3no405.jpg",
+        "release_date": "1995-08-04",
+        "softcore": false,
+        "title": "River of Grass",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 82
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:19.270595+00:00",
+  "source": "TMDb"
+}

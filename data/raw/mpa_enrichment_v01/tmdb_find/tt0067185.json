@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067185?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jKgfnnCATAg4fxMfS0LZThmqOZB.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 343,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Harold and Maude",
+        "overview": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest.",
+        "popularity": 3.5076,
+        "poster_path": "/t7qEuGwDjcYu8ajaKZ68DeDnOxw.jpg",
+        "release_date": "1971-12-20",
+        "softcore": false,
+        "title": "Harold and Maude",
+        "video": false,
+        "vote_average": 7.587,
+        "vote_count": 1240
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:46.054185+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2173024?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/61O5T8LT32NMRomUusjFmABMVIn.jpg",
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 121491,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "연가시",
+        "overview": "People binge eat and suffer from extreme thirst, which leads them to go crazy for water. They cannot control themselves because they are brainwashed by a parasite.",
+        "popularity": 2.3212,
+        "poster_path": "/hStPBeJFt0nHH2UbZPdfI5TSRpw.jpg",
+        "release_date": "2012-07-05",
+        "softcore": false,
+        "title": "Deranged",
+        "video": false,
+        "vote_average": 6.559,
+        "vote_count": 119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:34:34.873132+00:00",
+  "source": "TMDb"
+}

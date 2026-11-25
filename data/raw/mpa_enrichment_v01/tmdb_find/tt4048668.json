@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4048668?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/o6mncf8M3UR4W4ppHYuzwVI9AWO.jpg",
+        "genre_ids": [
+          12,
+          35,
+          80,
+          53
+        ],
+        "id": 333675,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Band of Robbers",
+        "overview": "A comedic thriller that re-imagines Mark Twain's iconic literary characters of \"Huckleberry Finn\" and \"Tom Sawyer\" as grown men in current day.",
+        "popularity": 2.0577,
+        "poster_path": "/3gI49YGN95dfipPoofOdQlEkqqr.jpg",
+        "release_date": "2016-01-15",
+        "softcore": false,
+        "title": "Band of Robbers",
+        "video": false,
+        "vote_average": 5.871,
+        "vote_count": 132
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:33.805138+00:00",
+  "source": "TMDb"
+}

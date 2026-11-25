@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065528?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7Oju2DdZTL7RUnoKctRvH4u1n8N.jpg",
+        "genre_ids": [
+          10752,
+          35
+        ],
+        "id": 10364,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Catch-22",
+        "overview": "A WWII military pilot makes a valiant effort to be certified insane in order to be excused from flying missions. But there's a catch.",
+        "popularity": 4.0709,
+        "poster_path": "/eSB3i3vvFiRTszmZVawWqROzM6p.jpg",
+        "release_date": "1970-06-24",
+        "softcore": false,
+        "title": "Catch-22",
+        "video": false,
+        "vote_average": 6.672,
+        "vote_count": 367
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:38.573299+00:00",
+  "source": "TMDb"
+}

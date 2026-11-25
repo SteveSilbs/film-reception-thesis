@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090213?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ziWL35cQqm8BbFfIcMwQBgaPS5v.jpg",
+        "genre_ids": [
+          18,
+          28,
+          10749
+        ],
+        "id": 28410,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tuff Turf",
+        "overview": "The new guy in a Los Angeles high school, Morgan, does some singing and fights hotshot Nick over disco dancer Frankie.",
+        "popularity": 3.2753,
+        "poster_path": "/9FueZsXEXNqFlmB2o2WuGQPdkv5.jpg",
+        "release_date": "1985-01-11",
+        "softcore": false,
+        "title": "Tuff Turf",
+        "video": false,
+        "vote_average": 5.967,
+        "vote_count": 136
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:26.974911+00:00",
+  "source": "TMDb"
+}

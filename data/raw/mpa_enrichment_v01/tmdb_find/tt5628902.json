@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5628902?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yi6lKRgQT7FDHE706PE7MxN5CDA.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 384756,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rabid",
+        "overview": "The quiet Rose works in women's fashion clothing, hoping to be a designer. A traffic accident damages her face. She gets experimental stem cell treatment, leaving her stronger and prettier than ever - but there's a side effect.",
+        "popularity": 3.8627,
+        "poster_path": "/4Tg5ELMmCJFhZCn7jZtHIcpOprz.jpg",
+        "release_date": "2019-12-13",
+        "softcore": false,
+        "title": "Rabid",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 269
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:55.851025+00:00",
+  "source": "TMDb"
+}

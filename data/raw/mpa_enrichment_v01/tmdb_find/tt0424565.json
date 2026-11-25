@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0424565?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sr9YJyOLcpsUzJDKmPpUMN5C9AP.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 17592,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wild Parrots of Telegraph Hill",
+        "overview": "A homeless musician finds meaning in his life when he starts a friendship with dozens of parrots.",
+        "popularity": 0.9888,
+        "poster_path": "/kBLgd1Ep3oUItLHj23s6vGHAO80.jpg",
+        "release_date": "2003-10-09",
+        "softcore": false,
+        "title": "The Wild Parrots of Telegraph Hill",
+        "video": false,
+        "vote_average": 7.167,
+        "vote_count": 27
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:50.877378+00:00",
+  "source": "TMDb"
+}

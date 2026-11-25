@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103186?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/p8BnLSfq9GCnGeSuAdIFdAj6Rz.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10749,
+          10752
+        ],
+        "id": 2441,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Vacas",
+        "overview": "An act of cowardice influences the lives of two Basque families over three generations.",
+        "popularity": 0.8522,
+        "poster_path": "/j9c3HPCwuPGfFNHzjt0taANaC78.jpg",
+        "release_date": "1992-02-26",
+        "softcore": false,
+        "title": "Cows",
+        "video": false,
+        "vote_average": 6.459,
+        "vote_count": 73
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:07.854230+00:00",
+  "source": "TMDb"
+}

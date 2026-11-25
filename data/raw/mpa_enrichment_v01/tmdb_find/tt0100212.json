@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100212?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hTeelpOsNYPMRNxwABSZmJQ5No0.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 16384,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Blue Heaven",
+        "overview": "FBI agent Barney Coopersmith is assigned to protect former Mafia figure turned informant Vincent Antonelli. In the witness protection program one is supposed to keep a low profile, but that is something that Antonelli has trouble doing. Coopersmith certainly has his hands full keeping Antonelli away from the Mafia hitmen who want to stop him testifying, not to mention the nightclubs...",
+        "popularity": 3.158,
+        "poster_path": "/ggk34Nr1e8LOeAdVncuYz6pyYDe.jpg",
+        "release_date": "1990-08-17",
+        "softcore": false,
+        "title": "My Blue Heaven",
+        "video": false,
+        "vote_average": 6.08,
+        "vote_count": 277
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:02.066764+00:00",
+  "source": "TMDb"
+}

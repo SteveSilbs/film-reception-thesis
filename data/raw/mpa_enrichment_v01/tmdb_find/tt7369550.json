@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7369550?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3kDL6wsIAk8IdyNg0QoQtwSjeI3.jpg",
+        "genre_ids": [
+          28,
+          12,
+          35
+        ],
+        "id": 663255,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Spy Intervention",
+        "overview": "When the world's greatest spy meets the woman of his dreams, he abandons his adventurous existence and settles into the security of suburbia.",
+        "popularity": 1.4142,
+        "poster_path": "/srS8rvH1SwKcpeYuzUqSNBU1llH.jpg",
+        "release_date": "2020-02-14",
+        "softcore": false,
+        "title": "Spy Intervention",
+        "video": false,
+        "vote_average": 4.7,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:41.800615+00:00",
+  "source": "TMDb"
+}

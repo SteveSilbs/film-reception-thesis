@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0365285?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7XwuXA2vX3Hyp6FRxqRiIQ9mYaM.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 105646,
+        "media_type": "movie",
+        "original_language": "mk",
+        "original_title": "Големата вода",
+        "overview": "An ailing communist reflects on a young boy childhood in Stalinist Yugoslavia.",
+        "popularity": 0.8007,
+        "poster_path": "/kTcXmQHZ5n5vYqbwlztycKkoHMB.jpg",
+        "release_date": "2004-11-11",
+        "softcore": false,
+        "title": "The Great Water",
+        "video": false,
+        "vote_average": 5.529,
+        "vote_count": 17
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:01.351129+00:00",
+  "source": "TMDb"
+}

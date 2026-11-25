@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091983?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cAx07D2s8uCwy1YtJTTMJAlaFDo.jpg",
+        "genre_ids": [
+          80,
+          35,
+          10749
+        ],
+        "id": 11300,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Something Wild",
+        "overview": "A free-spirited woman \"kidnaps\" a yuppie for a weekend of adventure. But the fun quickly takes a dangerous turn when her ex-con husband shows up.",
+        "popularity": 3.6452,
+        "poster_path": "/344lhBozqFWKxBb4fp6azYQMLEy.jpg",
+        "release_date": "1986-11-07",
+        "softcore": false,
+        "title": "Something Wild",
+        "video": false,
+        "vote_average": 6.604,
+        "vote_count": 422
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:51.658305+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13049760?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AjubB3hV3VroFVuPNFPywft1BP5.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 739291,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "Al morir la matinée",
+        "overview": "In 1993, spectators at the last screening of a horror film at a downtown cinema fall one by one into the hands of a sadistic and ruthless killer.",
+        "popularity": 1.8763,
+        "poster_path": "/6KCBYIII8SlUcTuvD6JSHwQSfQL.jpg",
+        "release_date": "2020-09-03",
+        "softcore": false,
+        "title": "The Last Matinee",
+        "video": false,
+        "vote_average": 6.022,
+        "vote_count": 115
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:07.052768+00:00",
+  "source": "TMDb"
+}

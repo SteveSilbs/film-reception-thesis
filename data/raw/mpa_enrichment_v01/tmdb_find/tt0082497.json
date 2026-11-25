@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082497?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/25ambHMixc35CVBZlibnfbMABsF.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 42149,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hand",
+        "overview": "Jon Lansdale is a comic book artist who loses his right hand in a car accident. The hand was not found at the scene of the accident, but it soon returns by itself to follow Jon around, and murder those who anger him.",
+        "popularity": 3.4433,
+        "poster_path": "/zUSAV9rObBlJfYIK9y4o88hmmdd.jpg",
+        "release_date": "1981-04-24",
+        "softcore": false,
+        "title": "The Hand",
+        "video": false,
+        "vote_average": 5.843,
+        "vote_count": 175
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:16.666710+00:00",
+  "source": "TMDb"
+}

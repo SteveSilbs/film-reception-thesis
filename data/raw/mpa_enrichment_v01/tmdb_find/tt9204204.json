@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9204204?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jnq1lg6Fd8b6pn5ud5hVFS2hSyf.jpg",
+        "genre_ids": [
+          18,
+          878
+        ],
+        "id": 504585,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Joe",
+        "overview": "Alice, a single mother who is more dedicated to her work as a genetic engineer than to her teenage son Joe, develops a new variety of flower that is supposed to have the ability to make its owner happy thanks to its special chemical properties.",
+        "popularity": 5.394,
+        "poster_path": "/q4VMyavCoXxN9U8AONE2YryQDVz.jpg",
+        "release_date": "2019-11-01",
+        "softcore": false,
+        "title": "Little Joe",
+        "video": false,
+        "vote_average": 5.743,
+        "vote_count": 334
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:19.803957+00:00",
+  "source": "TMDb"
+}

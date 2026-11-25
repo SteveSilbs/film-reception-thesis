@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5642124?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6ZYtbyhjfZiZf2vmxx1Wk2KWYxT.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 434131,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "L'Amant d'un jour",
+        "overview": "After a bad breakup, a college-aged Parisian moves into her father's flat only to discover that he is living with his new girlfriend - a young woman her age.",
+        "popularity": 2.0583,
+        "poster_path": "/rv3IfHRi6yquYjAMBbvCLhG0qBk.jpg",
+        "release_date": "2017-05-31",
+        "softcore": false,
+        "title": "Lover for a Day",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:50:03.018416+00:00",
+  "source": "TMDb"
+}

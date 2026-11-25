@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11242718?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hpze04ypaOpiErQaCOLqSzbaarv.jpg",
+        "genre_ids": [
+          80,
+          53,
+          37,
+          9648,
+          28
+        ],
+        "id": 866254,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Victim",
+        "overview": "Set in the American Southwest, Sheriff Hickey tries to solve the worst case he has seen in his small town, likely caused by a violent local gang led by a fearsome criminal.",
+        "popularity": 2.2024,
+        "poster_path": "/lkMotc2mM4VuJmMPWUkZ8niEFbP.jpg",
+        "release_date": "2022-05-13",
+        "softcore": false,
+        "title": "The Last Victim",
+        "video": false,
+        "vote_average": 5.092,
+        "vote_count": 38
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:20:28.739790+00:00",
+  "source": "TMDb"
+}

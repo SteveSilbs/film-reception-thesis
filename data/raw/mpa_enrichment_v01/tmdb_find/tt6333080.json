@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6333080?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8SeEu9mEIRdEsw0e26IE90ydbYy.jpg",
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 433091,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rumble: The Indians Who Rocked the World",
+        "overview": "Documentary about the role of Native Americans in popular music history, a little-known story built around the incredible lives and careers of the some of the greatest music legends.",
+        "popularity": 2.1514,
+        "poster_path": "/2MxFkNdVzTQPI7GyFtu5vrlzffT.jpg",
+        "release_date": "2017-07-26",
+        "softcore": false,
+        "title": "Rumble: The Indians Who Rocked the World",
+        "video": false,
+        "vote_average": 7.6,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:52:42.346091+00:00",
+  "source": "TMDb"
+}

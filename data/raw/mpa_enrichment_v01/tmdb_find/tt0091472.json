@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091472?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kfGRT4o60d3pWlRsMamz5kC4Vl.jpg",
+        "genre_ids": [
+          878,
+          53
+        ],
+        "id": 30194,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Manhattan Project",
+        "overview": "A gifted high school student steals plutonium from the secret nuclear weapons facility in his home town in order to construct his own nuclear bomb, win a national science fair, and expose the government's secrets.",
+        "popularity": 2.6461,
+        "poster_path": "/65RDHC5fLwuvQG1LmKRoQugBqLl.jpg",
+        "release_date": "1986-06-13",
+        "softcore": false,
+        "title": "The Manhattan Project",
+        "video": false,
+        "vote_average": 6.213,
+        "vote_count": 120
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:24.112825+00:00",
+  "source": "TMDb"
+}

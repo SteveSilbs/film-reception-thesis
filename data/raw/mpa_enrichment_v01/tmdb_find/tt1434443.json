@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1434443?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gd4JXEnL3SAff3qth6Qx3ZNh3NO.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 49207,
+        "media_type": "movie",
+        "original_language": "da",
+        "original_title": "R",
+        "overview": "Imprisoned for violent assault, Rune is placed in the hardcore ward, where his survival depends on quickly learning the prison's parallel world of rules, honor, and obligations.",
+        "popularity": 1.6722,
+        "poster_path": "/jxMgFBcEkBPhoikocUBqXS3i6TP.jpg",
+        "release_date": "2010-04-22",
+        "softcore": false,
+        "title": "R",
+        "video": false,
+        "vote_average": 6.835,
+        "vote_count": 239
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:38.152627+00:00",
+  "source": "TMDb"
+}

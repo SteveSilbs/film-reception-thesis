@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110364?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gl58xoX8NK95vIgtIMCsKsd2its.jpg",
+        "genre_ids": [
+          35,
+          10751
+        ],
+        "id": 20726,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Giants",
+        "overview": "When Danny O'Shea's daughter is cut from the Peewee football team just for being a girl, he decides to form his own team, composed of other ragtag players who were also cut. Can his team really learn enough to beat the elite team, coached by his brother, a former pro player?",
+        "popularity": 2.6059,
+        "poster_path": "/AkfXNOeKgJSOD08StGd0599auiZ.jpg",
+        "release_date": "1994-10-14",
+        "softcore": false,
+        "title": "Little Giants",
+        "video": false,
+        "vote_average": 6.542,
+        "vote_count": 489
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:30:46.343638+00:00",
+  "source": "TMDb"
+}

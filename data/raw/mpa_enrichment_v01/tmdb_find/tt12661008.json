@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12661008?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wPNI1fd18z5TKBOK9Mv9Rfjb0j0.jpg",
+        "genre_ids": [
+          53,
+          18,
+          28,
+          80
+        ],
+        "id": 729165,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Out of Exile",
+        "overview": "Recently paroled thief Gabriel Russell tries to balance his life and mend a troubled family as an FBI agent hunts him down, along with his crew after a botched armored car robbery.",
+        "popularity": 2.3787,
+        "poster_path": "/jgF5XaXnJmOgMxulhy2k1f9LNNc.jpg",
+        "release_date": "2023-01-20",
+        "softcore": false,
+        "title": "Out of Exile",
+        "video": false,
+        "vote_average": 6.49,
+        "vote_count": 51
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:26.194485+00:00",
+  "source": "TMDb"
+}

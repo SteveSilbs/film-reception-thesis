@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8983202?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yFwn006ETsYVykpI8OKocgY0Bi3.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 577328,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "कबीर सिंह",
+        "overview": "Kabir, a highly intelligent but short-tempered medical surgeon spirals into addiction after his intense relationship with his girlfriend turbulently ends.",
+        "popularity": 1.4101,
+        "poster_path": "/iHPF4rt8HTuDZzNH1L2FCiPzN48.jpg",
+        "release_date": "2019-06-20",
+        "softcore": false,
+        "title": "Kabir Singh",
+        "video": false,
+        "vote_average": 6.332,
+        "vote_count": 191
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:52.976157+00:00",
+  "source": "TMDb"
+}

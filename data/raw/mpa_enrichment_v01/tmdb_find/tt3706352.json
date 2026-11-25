@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3706352?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xicKILMzPn6XZYCOpWwaxlUzg6S.jpg",
+        "genre_ids": [
+          53,
+          9648
+        ],
+        "id": 294793,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "All the Old Knives",
+        "overview": "When the CIA discovers one of its agents leaked information that cost more than 100 people their lives, veteran operative Henry Pelham is assigned to root out the mole with his former lover and colleague Celia Harrison.",
+        "popularity": 8.0983,
+        "poster_path": "/g4tMniKxol1TBJrHlAtiDjjlx4Q.jpg",
+        "release_date": "2022-04-08",
+        "softcore": false,
+        "title": "All the Old Knives",
+        "video": false,
+        "vote_average": 5.998,
+        "vote_count": 663
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:12.089339+00:00",
+  "source": "TMDb"
+}

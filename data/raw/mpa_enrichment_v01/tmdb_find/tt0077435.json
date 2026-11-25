@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077435?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iAzw4YkxBQ14OiZzvVmxSo0IJdB.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 243636,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Different Story",
+        "overview": "A gay man and a lesbian enter into a marriage of convenience in order to prevent his deportation, and then gradually fall in love with one another.",
+        "popularity": 1.2383,
+        "poster_path": "/SfuZHhd95EYTWh2plaPzYfK0Xz.jpg",
+        "release_date": "1978-05-10",
+        "softcore": false,
+        "title": "A Different Story",
+        "video": false,
+        "vote_average": 5.538,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:37.120811+00:00",
+  "source": "TMDb"
+}

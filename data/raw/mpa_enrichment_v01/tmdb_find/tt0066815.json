@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066815?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t7aE9LZ1FcobRrLrzLHVTGnvENw.jpg",
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 49800,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Beast in the Cellar",
+        "overview": "Soldiers in a rural English town are being brutally murdered by an unknown creature. Two nearby sisters realise they might understand what's happening.",
+        "popularity": 0.9788,
+        "poster_path": "/lXWJc1ccNiZPbv0XSHAJCxgBrNa.jpg",
+        "release_date": "1971-04-14",
+        "softcore": false,
+        "title": "The Beast in the Cellar",
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 39
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:26.802451+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100530?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vPdb3zCAS4nxdRkc5S2hp1zh4pQ.jpg",
+        "genre_ids": [
+          18,
+          53,
+          10749
+        ],
+        "id": 10170,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Russia House",
+        "overview": "Barley Scott Blair, a Lisbon-based editor of Russian literature who unexpectedly begins working for British intelligence, is commissioned to investigate the purposes of Dante, a dissident scientist trapped in the decaying Soviet Union that is crumbling under the new open-minded policies.",
+        "popularity": 3.802,
+        "poster_path": "/fFvwQGcpEdXkuPJaS15Xtl6h6P4.jpg",
+        "release_date": "1990-12-21",
+        "softcore": false,
+        "title": "The Russia House",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 339
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:15.702823+00:00",
+  "source": "TMDb"
+}

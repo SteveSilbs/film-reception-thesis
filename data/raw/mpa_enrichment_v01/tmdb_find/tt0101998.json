@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101998?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pK8B94K33XNn1Ix4ajF7f3naN7j.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 74395,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hangin' with the Homeboys",
+        "overview": "Two African-Americans and two Puerto-Ricans (though one pretends to be Italian) go out on the town on a Friday night. They will be forced to get to know each other — and even worse, learn to like each other as friends.",
+        "popularity": 1.4937,
+        "poster_path": "/toGCmWnd4t3vmwOcdV60RH0RUF9.jpg",
+        "release_date": "1991-04-05",
+        "softcore": false,
+        "title": "Hangin' with the Homeboys",
+        "video": false,
+        "vote_average": 5.803,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:06.112439+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101701?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9xC3iKX8URURYMWZrDQKmYKTzO4.jpg",
+        "genre_ids": [
+          14,
+          35,
+          10749
+        ],
+        "id": 28117,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Delirious",
+        "overview": "A soap opera writer gets hit on the head and wakes up as a character in his own show.",
+        "popularity": 2.091,
+        "poster_path": "/Irafvzuw1lkJfBrsPv7ahYOPq9.jpg",
+        "release_date": "1991-08-09",
+        "softcore": false,
+        "title": "Delirious",
+        "video": false,
+        "vote_average": 5.69,
+        "vote_count": 174
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:53.356011+00:00",
+  "source": "TMDb"
+}

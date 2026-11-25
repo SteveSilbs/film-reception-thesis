@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9907782?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hPurpFeAkvkvWYRVSDYGDaDSgva.jpg",
+        "genre_ids": [
+          27,
+          18,
+          53
+        ],
+        "id": 630392,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Cursed",
+        "overview": "In the late 19th century, a brutal land baron slaughters a Roma clan, unleashing a curse on his family and village. In the days that follow, the townspeople are plagued by nightmares, the baron's son goes missing, and a boy is found murdered. The locals suspect a wild animal, but a visiting pathologist warns of a more sinister presence lurking in the woods.",
+        "popularity": 5.5919,
+        "poster_path": "/bewmBcjJxHeipS1PNu9Lfyvt3zY.jpg",
+        "release_date": "2021-07-28",
+        "softcore": false,
+        "title": "The Cursed",
+        "video": false,
+        "vote_average": 6.55,
+        "vote_count": 449
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:34:08.549762+00:00",
+  "source": "TMDb"
+}

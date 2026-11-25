@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112435?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lO7kLQ9EVcpSTlEFDBElDVl5fJL.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 48287,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Baby-Sitters Club",
+        "overview": "Seven junior-high-school girls organize a daycare camp for children while at the same time experiencing classic adolescent growing pains.",
+        "popularity": 2.3807,
+        "poster_path": "/cdICP1AzQPgBWsEHwKTZH9ziNyE.jpg",
+        "release_date": "1995-08-18",
+        "softcore": false,
+        "title": "The Baby-Sitters Club",
+        "video": false,
+        "vote_average": 5.451,
+        "vote_count": 102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:00.230994+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0424359?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mIRrXqGHdjd6cqTk7wMJ0s95UFF.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 126423,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Poem Is a Naked Person",
+        "overview": "Les Blank's first feature-length documentary captures music and other events at Leon Russell's Oklahoma recording studio during a three-year period (1972-1974).",
+        "popularity": 1.0447,
+        "poster_path": "/1IOclW0WUDAQobUg7rPZ22saHtQ.jpg",
+        "release_date": "1974-05-09",
+        "softcore": false,
+        "title": "A Poem Is a Naked Person",
+        "video": false,
+        "vote_average": 7.778,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:49.241760+00:00",
+  "source": "TMDb"
+}

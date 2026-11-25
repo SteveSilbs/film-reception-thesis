@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2507238?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5l2vWwVLAGaSa8tQ2SPq9BlaPZ.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 254952,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Me Him Her",
+        "overview": "Three very different people in their twenties try to figure out love, sex, identity and friendship in Los Angeles.",
+        "popularity": 2.2885,
+        "poster_path": "/yOy74rhDxiikZkqWnrnhCmEqeDb.jpg",
+        "release_date": "2016-03-11",
+        "softcore": false,
+        "title": "Me Him Her",
+        "video": false,
+        "vote_average": 4.821,
+        "vote_count": 42
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:53.930642+00:00",
+  "source": "TMDb"
+}

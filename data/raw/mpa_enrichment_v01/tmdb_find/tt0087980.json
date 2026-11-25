@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4GkQjSoyN7eLGUpHycyF5ey7gwB.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 24453,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Razor's Edge",
+        "overview": "An American WWI veteran undertakes a spiritual quest that takes him from Paris to Nepal to the Himalayas and back to his hometown. Upon his return, he discovers he is not the only one who has changed.",
+        "popularity": 1.7977,
+        "poster_path": "/tBiw9KXH9agSgi4WhgVkFuEhYjO.jpg",
+        "release_date": "1984-10-19",
+        "softcore": false,
+        "title": "The Razor's Edge",
+        "video": false,
+        "vote_average": 6.433,
+        "vote_count": 89
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:36.688971+00:00",
+  "source": "TMDb"
+}

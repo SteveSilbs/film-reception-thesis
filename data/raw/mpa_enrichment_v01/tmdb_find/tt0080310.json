@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080310?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bU5zz7pHFmI2Za0PQiecWq1Cpj0.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10752
+        ],
+        "id": 13783,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Breaker Morant",
+        "overview": "During the Boer War, three Australian lieutenants are on trial for shooting Boer prisoners. Though they acted under orders, they are being used as scapegoats by the General Staff, who hopes to distance themselves from the irregular practices of the war. The trial does not progress as smoothly as expected by the General Staff, as the defence puts up a strong fight in the courtroom.",
+        "popularity": 2.4525,
+        "poster_path": "/Nr46BDNjBtz3s0wRvm84eK3PXl.jpg",
+        "release_date": "1980-06-11",
+        "softcore": false,
+        "title": "Breaker Morant",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 161
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:21.568705+00:00",
+  "source": "TMDb"
+}

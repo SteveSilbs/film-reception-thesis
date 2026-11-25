@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0090798?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6srA1KSWjnysZivKIFZmROTzZuI.jpg",
+        "genre_ids": [
+          18,
+          36,
+          10749
+        ],
+        "id": 20537,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Caravaggio",
+        "overview": "A retelling of the life of the celebrated 17th-century Baroque painter Michelangelo Merisi da Caravaggio through his brilliant, nearly blasphemous paintings and his flirtations with the underworld.",
+        "popularity": 2.3253,
+        "poster_path": "/4TsayIEhoId7iahurgpKSNdSdEo.jpg",
+        "release_date": "1986-08-29",
+        "softcore": false,
+        "title": "Caravaggio",
+        "video": false,
+        "vote_average": 6.131,
+        "vote_count": 164
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:48.055615+00:00",
+  "source": "TMDb"
+}

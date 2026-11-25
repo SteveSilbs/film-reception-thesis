@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0079239?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5ngHbTzsdIIp9vQG7jfUKnMDjho.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 21887,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Great Santini",
+        "overview": "As he approaches manhood, Ben Meechum struggles to win the approval of his demanding alpha male father, an aggressively competitive, but frustrated marine pilot.",
+        "popularity": 1.7625,
+        "poster_path": "/xvoHFQlSAq0696rvONsEAWj1fcm.jpg",
+        "release_date": "1979-10-26",
+        "softcore": false,
+        "title": "The Great Santini",
+        "video": false,
+        "vote_average": 6.78,
+        "vote_count": 75
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:19:41.735533+00:00",
+  "source": "TMDb"
+}

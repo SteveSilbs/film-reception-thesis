@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7846056?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2mWvrYAbV0yNzXZJdusVKIbVPDz.jpg",
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 635885,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Feast of the Seven Fishes",
+        "overview": "A slice of life story that follows a large Italian family on Christmas Eve as they prepare for the traditional Feast of the Seven Fishes, reminisce about the past and seek love in the future.",
+        "popularity": 2.2994,
+        "poster_path": "/fMHw1PC2nHMicGURcb6ORtc7Zqa.jpg",
+        "release_date": "2019-11-15",
+        "softcore": false,
+        "title": "Feast of the Seven Fishes",
+        "video": false,
+        "vote_average": 6.644,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:14.568381+00:00",
+  "source": "TMDb"
+}

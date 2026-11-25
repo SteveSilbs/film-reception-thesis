@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091080?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/93tvkTtV6tQQiYhxhij9tuODNOq.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 10225,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Jason Lives - Friday the 13th Part VI",
+        "overview": "Tommy Jarvis, tormented by the fear that maybe Jason isn't really dead, unwittingly resurrects the mass murderer for another bloody rampage.",
+        "popularity": 7.0089,
+        "poster_path": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg",
+        "release_date": "1986-08-01",
+        "softcore": false,
+        "title": "Jason Lives - Friday the 13th Part VI",
+        "video": false,
+        "vote_average": 6.288,
+        "vote_count": 1401
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:02.913725+00:00",
+  "source": "TMDb"
+}

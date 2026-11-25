@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102181?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sMIxDDigJfUhNsaiEBv96JILrU5.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          878
+        ],
+        "id": 2297,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Kafka",
+        "overview": "After a colleague is murdered, insurance worker Kafka gets embroiled in an underground group who are attempting to thwart a secret organization that controls the major events in society.",
+        "popularity": 1.848,
+        "poster_path": "/eQh6IlLbQzqqgedwGcj3l9Ex3xJ.jpg",
+        "release_date": "1991-11-15",
+        "softcore": false,
+        "title": "Kafka",
+        "video": false,
+        "vote_average": 6.422,
+        "vote_count": 161
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:15.750152+00:00",
+  "source": "TMDb"
+}

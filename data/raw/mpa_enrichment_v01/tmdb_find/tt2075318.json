@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2075318?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lh58E8HDePofGMYzHHT2MHJ5OUU.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 295050,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "#Stuck",
+        "overview": "A hot one-night stand turns into an awkward morning after when Guy and Holly get stuck in a dead-stopped traffic jam.",
+        "popularity": 1.5256,
+        "poster_path": "/4xeoHNWVgjD05gZE8ZtwbKCw4zy.jpg",
+        "release_date": "2014-07-01",
+        "softcore": false,
+        "title": "#Stuck",
+        "video": false,
+        "vote_average": 5.792,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:24.318750+00:00",
+  "source": "TMDb"
+}

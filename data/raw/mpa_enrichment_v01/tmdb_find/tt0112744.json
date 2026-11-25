@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0112744?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oi9RFxqb5Tncm7VvDnVT6sZUWyH.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 27526,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Crossing Guard",
+        "overview": "Unable to move on from the loss of his daughter, Freddy, now a shell of the person he was before, swears to kill the man responsible for her death.",
+        "popularity": 2.9818,
+        "poster_path": "/kogaCIIylHmWQo2gJrrdq8Br8b8.jpg",
+        "release_date": "1995-01-26",
+        "softcore": false,
+        "title": "The Crossing Guard",
+        "video": false,
+        "vote_average": 6.031,
+        "vote_count": 294
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:32:22.553585+00:00",
+  "source": "TMDb"
+}

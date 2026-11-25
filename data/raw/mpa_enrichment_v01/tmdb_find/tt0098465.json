@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098465?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nlXcPIrPkeiDN3fRXJFj7SRr2N8.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 41973,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Thelonious Monk: Straight, No Chaser",
+        "overview": "A documentary film about the life of pianist and jazz great Thelonious Monk. Features live performances by Monk and his band, and interviews with friends and family about the offbeat genius.",
+        "popularity": 1.5604,
+        "poster_path": "/8My1tlPk7Bz5Q6hzIpNZShDj37T.jpg",
+        "release_date": "1988-10-25",
+        "softcore": false,
+        "title": "Thelonious Monk: Straight, No Chaser",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:46.575861+00:00",
+  "source": "TMDb"
+}

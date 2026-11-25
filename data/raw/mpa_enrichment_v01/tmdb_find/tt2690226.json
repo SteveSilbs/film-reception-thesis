@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2690226?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/y8MeWjHGDrYYSg97gH0r6WP3ody.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 476344,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Chaperone",
+        "overview": "In the early 1920s, a Kansas woman finds her life forever changed when she accompanies a young dancer on her fame-seeking journey to New York City.",
+        "popularity": 2.6856,
+        "poster_path": "/tu8VIrkJ8LTyrrT9wT9Nhix2VG7.jpg",
+        "release_date": "2019-03-29",
+        "softcore": false,
+        "title": "The Chaperone",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 33
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:38:47.770953+00:00",
+  "source": "TMDb"
+}

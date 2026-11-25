@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094715?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sO2pl7lp81dgEY1oUbIWk6w3d1j.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10402
+        ],
+        "id": 15592,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beaches",
+        "overview": "A privileged rich debutante and a cynical struggling entertainer share a turbulent, but strong childhood friendship over the years.",
+        "popularity": 3.9103,
+        "poster_path": "/vol5TCGHDbi8r0yo0TrIGFiGxJ7.jpg",
+        "release_date": "1988-12-21",
+        "softcore": false,
+        "title": "Beaches",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 287
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:12.766886+00:00",
+  "source": "TMDb"
+}

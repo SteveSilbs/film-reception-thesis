@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104237?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jITuPW8zL9JmDnc7R24jpTtn2Qu.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 11012,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Damage",
+        "overview": "The life of a respected British politician at the height of his career crumbles when he becomes obsessed with his son's lover.",
+        "popularity": 7.0357,
+        "poster_path": "/alf3JOPP7EYP0iO24gwe5YfRnqo.jpg",
+        "release_date": "1992-12-02",
+        "softcore": false,
+        "title": "Damage",
+        "video": false,
+        "vote_average": 6.605,
+        "vote_count": 722
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:38.443853+00:00",
+  "source": "TMDb"
+}

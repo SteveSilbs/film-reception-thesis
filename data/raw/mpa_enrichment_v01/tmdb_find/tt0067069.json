@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067069?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7thDtxEWnxMBHFxBEjhKZh8hdCA.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 139324,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Evel Knievel",
+        "overview": "Biography of the famed motorcycle daredevil, much of which was filmed in his home town of Butte, Montana. The film depicts Knievel reflecting on major events in his life just before a big jump.",
+        "popularity": 1.0374,
+        "poster_path": "/40LZZPLECxBkIrHBOeZnxkxeMpl.jpg",
+        "release_date": "1971-09-10",
+        "softcore": false,
+        "title": "Evel Knievel",
+        "video": false,
+        "vote_average": 4.913,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:41.128872+00:00",
+  "source": "TMDb"
+}

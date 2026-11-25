@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4038806?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/krsTB8W745tVNHvptJ6uapb8EJi.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 351217,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Stray Bullets",
+        "overview": "In upstate New York, two teenage boys are tasked with cleaning out their father's old mobile home on an abandoned property, but the boys are in for a surprise when they discover three crooks on the run have taken refuge in the trailer.",
+        "popularity": 1.6858,
+        "poster_path": "/2IWGcNZaPNHItuQIRofrmerNqF9.jpg",
+        "release_date": "2017-02-10",
+        "softcore": false,
+        "title": "Stray Bullets",
+        "video": false,
+        "vote_average": 6.208,
+        "vote_count": 13
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:32.781019+00:00",
+  "source": "TMDb"
+}

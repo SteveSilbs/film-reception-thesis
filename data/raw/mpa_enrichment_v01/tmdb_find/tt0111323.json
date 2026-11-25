@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0111323?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fZIOrSUxZ6f1tODktqdICN3Ky1o.jpg",
+        "genre_ids": [
+          28,
+          53,
+          12,
+          80,
+          18
+        ],
+        "id": 17585,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Surviving the Game",
+        "overview": "A homeless man is hired as a survival guide for a group of wealthy businessmen on a hunting trip in the mountains, unaware that they are killers who hunt humans for sport, and that he is their new prey.",
+        "popularity": 2.8356,
+        "poster_path": "/wRtpJFGney5gqHmMb3JjT5WN3FH.jpg",
+        "release_date": "1994-04-15",
+        "softcore": false,
+        "title": "Surviving the Game",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 226
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:33.503915+00:00",
+  "source": "TMDb"
+}

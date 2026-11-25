@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0115710?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6ofPPtaNiNaZ34LhofdMNyvwM6P.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 31640,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Blood and Wine",
+        "overview": "A man who has failed as a father and husband commits a heist to make money for his fledging business, but things become complicated when his wife interferes.",
+        "popularity": 3.2335,
+        "poster_path": "/diFSUAvHZE6rkKqfP3J3qf19Z2X.jpg",
+        "release_date": "1996-10-03",
+        "softcore": false,
+        "title": "Blood and Wine",
+        "video": false,
+        "vote_average": 5.704,
+        "vote_count": 194
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:28.745796+00:00",
+  "source": "TMDb"
+}

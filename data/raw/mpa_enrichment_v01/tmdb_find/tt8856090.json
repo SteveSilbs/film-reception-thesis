@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8856090?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ozGJGYoJjWQ1y7zjZOiKHaPjAMh.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 565326,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Before You Know It",
+        "overview": "A pair of sisters find out that the mother they thought was dead is alive and starring on a soap opera.",
+        "popularity": 2.1396,
+        "poster_path": "/jAM1OSLm1AoVoXyLdbnkBlRSCdi.jpg",
+        "release_date": "2019-08-30",
+        "softcore": false,
+        "title": "Before You Know It",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 20
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:39.765153+00:00",
+  "source": "TMDb"
+}

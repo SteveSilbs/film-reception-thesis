@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0420238?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zsroSDR1aERgORUtbHBczq7F0Ke.jpg",
+        "genre_ids": [
+          12,
+          16,
+          10751
+        ],
+        "id": 10199,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Tale of Despereaux",
+        "overview": "Once upon a time... in the far away kingdom of Dor... lived a brave and virtuous mouse with comically oversized ears who dreamt of becoming a knight. Banished from his home for having such lofty ambitions, Despereaux sets off on an amazing adventure with his good-hearted rat friend Roscuro, who leads him, at long last, on a very noble quest to rescue an endangered princess and save an entire kingdom from darkness.",
+        "popularity": 5.5078,
+        "poster_path": "/6bBzgQ1uJabDHeGR9QvKrHvHYzG.jpg",
+        "release_date": "2008-12-18",
+        "softcore": false,
+        "title": "The Tale of Despereaux",
+        "video": false,
+        "vote_average": 6.15,
+        "vote_count": 1045
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:40.227216+00:00",
+  "source": "TMDb"
+}

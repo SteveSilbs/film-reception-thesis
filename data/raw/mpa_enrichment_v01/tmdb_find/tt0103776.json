@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103776?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7x4SNxO5HWArighxxFeet5sn3il.jpg",
+        "genre_ids": [
+          28,
+          14
+        ],
+        "id": 364,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Batman Returns",
+        "overview": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all. But when Shreck's timid assistant Selina Kyle finds out, and Shreck tries to kill her, she's transformed into the sexy Catwoman. She teams up with the Penguin and Shreck to destroy Batman, but sparks fly unexpectedly when she confronts the caped crusader.",
+        "popularity": 16.9179,
+        "poster_path": "/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+        "release_date": "1992-06-19",
+        "softcore": false,
+        "title": "Batman Returns",
+        "video": false,
+        "vote_average": 6.952,
+        "vote_count": 7270
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:18.042477+00:00",
+  "source": "TMDb"
+}

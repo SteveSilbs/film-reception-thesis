@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071517?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qf6Y1lDrlkJhJ04NCw0SEJ6NCNN.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53
+        ],
+        "id": 22048,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Foxy Brown",
+        "overview": "A voluptuous black woman takes a job as a high-class prostitute in order to get revenge on the mobsters who murdered her boyfriend.",
+        "popularity": 3.3121,
+        "poster_path": "/d0K6SWsZi1VrZm6nALMY4Y1PxZq.jpg",
+        "release_date": "1974-04-05",
+        "softcore": false,
+        "title": "Foxy Brown",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 270
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:24.097444+00:00",
+  "source": "TMDb"
+}

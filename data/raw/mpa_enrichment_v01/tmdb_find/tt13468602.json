@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13468602?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cBNLVp6sDn9xoK8gZYBw1ycAjaD.jpg",
+        "genre_ids": [
+          27,
+          28
+        ],
+        "id": 760204,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lair",
+        "overview": "Royal Air Force pilot Lt. Kate Sinclair is on her final flight mission when her jet is shot down over one of the most dangerous rebel strongholds in Afghanistan. She finds refuge in an abandoned underground bunker where deadly man-made creatures known as Ravagers — half-human, half-alien, and hungry for human flesh — are awakened.",
+        "popularity": 4.6215,
+        "poster_path": "/ifRFLx83Xk1DcwAS3OScgI6HmWO.jpg",
+        "release_date": "2022-10-28",
+        "softcore": false,
+        "title": "The Lair",
+        "video": false,
+        "vote_average": 5.64,
+        "vote_count": 324
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:06.203197+00:00",
+  "source": "TMDb"
+}

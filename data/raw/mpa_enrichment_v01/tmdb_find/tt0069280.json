@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tIlhG6ZmJFF1NKEA3aMWJhXhW78.jpg",
+        "genre_ids": [
+          18,
+          878,
+          10752
+        ],
+        "id": 24559,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Slaughterhouse-Five",
+        "overview": "Billy Pilgrim, a veteran of the Second World War, finds himself mysteriously detached from time, so that he is able to travel, without being able to help it, from the days of his childhood to those of his peculiar life on a distant planet called Tralfamadore, passing through his bitter experience as a prisoner of war in the German city of Dresden, over which looms the inevitable shadow of an unspeakable tragedy.",
+        "popularity": 2.884,
+        "poster_path": "/gM2q9pGW9x2zdEMPRsXLBgTDDFH.jpg",
+        "release_date": "1972-03-15",
+        "softcore": false,
+        "title": "Slaughterhouse-Five",
+        "video": false,
+        "vote_average": 6.515,
+        "vote_count": 262
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:02.894138+00:00",
+  "source": "TMDb"
+}

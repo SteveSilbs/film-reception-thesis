@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095652?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6yjyTfX3bupv91OAh9LGXWb718w.jpg",
+        "genre_ids": [
+          27,
+          878,
+          18,
+          53
+        ],
+        "id": 29787,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Monkey Shines",
+        "overview": "A quadriplegic man is given a trained monkey help him with every day activities, until the little monkey begins to develop feelings, and rage, against its new master and those who get too close to him.",
+        "popularity": 3.224,
+        "poster_path": "/zbxrAWN2Ss5RXK1uDvMW82xFh0n.jpg",
+        "release_date": "1988-07-29",
+        "softcore": false,
+        "title": "Monkey Shines",
+        "video": false,
+        "vote_average": 6.307,
+        "vote_count": 375
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:12.512600+00:00",
+  "source": "TMDb"
+}

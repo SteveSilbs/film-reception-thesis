@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12789110?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lbmAcK9e3qec2wJXOZZG70kbjem.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 606865,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Le sorelle Macaluso",
+        "overview": "Maria, Pinuccia, Lia, Katia and Antonella are five sisters who live in an apartment in Palermo. They make a living by renting doves for ceremonies. On a normal day at the beach, tragedy strucks.",
+        "popularity": 2.0746,
+        "poster_path": "/bBpfslKNy6VCTMu48o0sslJZgKy.jpg",
+        "release_date": "2020-09-10",
+        "softcore": false,
+        "title": "The Macaluso Sisters",
+        "video": false,
+        "vote_average": 7.077,
+        "vote_count": 162
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:40.173650+00:00",
+  "source": "TMDb"
+}

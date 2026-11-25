@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073335?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kVzP2Hju0sjNCROGHk11bGpKhfc.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 3554,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mahogany",
+        "overview": "An aspiring designer from the slums of Chicago puts herself through fashion school in the hopes of becoming one of the world's top designers. Her ambition leads her to Rome spurring a choice between the man she loves or her newfound success.",
+        "popularity": 1.3201,
+        "poster_path": "/rHnquMeqgzXOkk2qckWPY1cyvuL.jpg",
+        "release_date": "1975-10-08",
+        "softcore": false,
+        "title": "Mahogany",
+        "video": false,
+        "vote_average": 5.893,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:23.180859+00:00",
+  "source": "TMDb"
+}

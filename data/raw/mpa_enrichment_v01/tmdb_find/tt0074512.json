@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074512?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gc3eJlBJQfYHRkCko3BBZEtcbPd.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 5854,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Family Plot",
+        "overview": "Spiritualist Blanche Tyler and her cab-driving boyfriend encounter a pair of serial kidnappers while trailing a missing heir in California.",
+        "popularity": 3.4469,
+        "poster_path": "/oQ9QbyBuIM2uYaheSKjs2x1xIQV.jpg",
+        "release_date": "1976-04-09",
+        "softcore": false,
+        "title": "Family Plot",
+        "video": false,
+        "vote_average": 6.764,
+        "vote_count": 519
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:58.918837+00:00",
+  "source": "TMDb"
+}

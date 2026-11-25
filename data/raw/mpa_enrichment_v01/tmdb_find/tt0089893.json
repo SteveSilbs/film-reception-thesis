@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0089893?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iWFnany1vDQ4EoBgvm7E3Pb0RyS.jpg",
+        "genre_ids": [
+          12,
+          14,
+          28
+        ],
+        "id": 9626,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Red Sonja",
+        "overview": "The tyrant Gedren seeks the total power in a world of barbarism. She raids the city Hablac and kills the keeper of a talisman that gives her great power. Red Sonja, sister of the keeper, sets out with her magic sword to overthrow Gedren.",
+        "popularity": 5.8924,
+        "poster_path": "/83v0W5cCSFsWpI0cAj8DRlihySN.jpg",
+        "release_date": "1985-04-09",
+        "softcore": false,
+        "title": "Red Sonja",
+        "video": false,
+        "vote_average": 5.371,
+        "vote_count": 984
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:11:03.626051+00:00",
+  "source": "TMDb"
+}

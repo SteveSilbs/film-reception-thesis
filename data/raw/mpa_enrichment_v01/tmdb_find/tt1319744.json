@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1319744?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4HU9GkpeA7ghltK3oYATQnNOA8y.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 72711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Interrupters",
+        "overview": "The Interrupters tells the moving and surprising stories of three Violence Interrupters — former gang members who try to protect their Chicago communities from the violence they once caused.",
+        "popularity": 1.8107,
+        "poster_path": "/p9CKFs1NhIUUcqUziBhcvkkUjwO.jpg",
+        "release_date": "2011-07-29",
+        "softcore": false,
+        "title": "The Interrupters",
+        "video": false,
+        "vote_average": 6.815,
+        "vote_count": 54
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:28.452314+00:00",
+  "source": "TMDb"
+}

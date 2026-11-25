@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068424?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fWsYSt83EK8YB3o1OSBS9t8A6tF.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 42469,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Creeping Flesh",
+        "overview": "A Victorian scientist returns to London with his paleontological bag-of-bones discovery from Papua New Guinea. Unfortunately, when exposed to water, flesh returns to the bones, unleashing a malevolent entity on the scientist's family and friends.",
+        "popularity": 1.5865,
+        "poster_path": "/tC6nxcNqXOcp10JbFI2cGZkXhjL.jpg",
+        "release_date": "1973-02-12",
+        "softcore": false,
+        "title": "The Creeping Flesh",
+        "video": false,
+        "vote_average": 5.88,
+        "vote_count": 115
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:34.836430+00:00",
+  "source": "TMDb"
+}

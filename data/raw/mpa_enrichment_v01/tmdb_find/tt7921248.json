@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7921248?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s3X7UVfnmycegqfkWSp4oEplJbn.jpg",
+        "genre_ids": [
+          53,
+          80
+        ],
+        "id": 504582,
+        "media_type": "movie",
+        "original_language": "ro",
+        "original_title": "La Gomera",
+        "overview": "A Romanian police officer, determined to free from prison a crooked businessman who knows where a mobster's money is hidden, must learn the difficult ancestral whistling language (Silbo Gomero) used on the island of Gomera.",
+        "popularity": 3.9496,
+        "poster_path": "/osVaEZasM0LH6l5OPflFIT4G1H8.jpg",
+        "release_date": "2019-09-13",
+        "softcore": false,
+        "title": "The Whistlers",
+        "video": false,
+        "vote_average": 5.968,
+        "vote_count": 185
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:19.585984+00:00",
+  "source": "TMDb"
+}

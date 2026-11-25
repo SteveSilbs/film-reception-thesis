@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0103893?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qMf1MuY9u6BfBYTscEjWbIlWMrg.jpg",
+        "genre_ids": [
+          28,
+          35,
+          27
+        ],
+        "id": 10206,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buffy the Vampire Slayer",
+        "overview": "Blonde, bouncy Buffy is your typical high school cheerleader. But all that changes when a strange man informs her she's been chosen by fate to kill vampires.",
+        "popularity": 4.0471,
+        "poster_path": "/tcF3S4UdFpuoZEWovMDq5AXazNF.jpg",
+        "release_date": "1992-07-24",
+        "softcore": false,
+        "title": "Buffy the Vampire Slayer",
+        "video": false,
+        "vote_average": 5.617,
+        "vote_count": 943
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:24.435770+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091474?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zOO8GRa02x9o1iGOIIAJD50YcMW.jpg",
+        "genre_ids": [
+          80,
+          27,
+          53
+        ],
+        "id": 11454,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Manhunter",
+        "overview": "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
+        "popularity": 0.3511,
+        "poster_path": "/6rb24x39vV8n5301IelC8rCPJTH.jpg",
+        "release_date": "1986-08-15",
+        "softcore": false,
+        "title": "Manhunter",
+        "video": false,
+        "vote_average": 7.01,
+        "vote_count": 1593
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:25.006519+00:00",
+  "source": "TMDb"
+}

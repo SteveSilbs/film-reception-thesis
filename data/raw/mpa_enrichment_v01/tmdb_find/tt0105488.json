@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105488?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5gPUA8ABoBK4D1GUkL1NXTSS8Wq.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 10409,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Strictly Ballroom",
+        "overview": "Brave new steps put Scott's career in jeopardy. With a new partner and determination, can he still succeed?",
+        "popularity": 2.434,
+        "poster_path": "/f6vs4DQGuNpLuA5Z7k69uuKpbVG.jpg",
+        "release_date": "1992-08-20",
+        "softcore": false,
+        "title": "Strictly Ballroom",
+        "video": false,
+        "vote_average": 6.606,
+        "vote_count": 397
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:21.665322+00:00",
+  "source": "TMDb"
+}

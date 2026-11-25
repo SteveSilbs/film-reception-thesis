@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6823148?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b2L7jOgo5cHiRIvljD2GCqZiYO2.jpg",
+        "genre_ids": [
+          36,
+          18,
+          10749
+        ],
+        "id": 454527,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Benedetta",
+        "overview": "A 17th-century nun becomes entangled in a forbidden lesbian affair with a novice. But it is Benedetta's shocking religious visions that threaten to shake the Church to its core.",
+        "popularity": 6.2581,
+        "poster_path": "/yofVXmLYQbr8pdOeyDRrf9N8rF4.jpg",
+        "release_date": "2021-07-09",
+        "softcore": false,
+        "title": "Benedetta",
+        "video": false,
+        "vote_average": 6.603,
+        "vote_count": 1210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:29:22.848725+00:00",
+  "source": "TMDb"
+}

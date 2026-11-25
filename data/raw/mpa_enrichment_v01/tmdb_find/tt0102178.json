@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102178?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/izGizT2wzaHrnkVb6iDG6WaMKxO.jpg",
+        "genre_ids": [
+          53,
+          28,
+          12,
+          18
+        ],
+        "id": 24734,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "K2",
+        "overview": "They call it the savage mountain. 27 people have perished trying to reach the summit on K2, the world's second highest peak. A U.S. climbing team, funded by millionaire Clairborne is determined to conquer K2.",
+        "popularity": 3.5795,
+        "poster_path": "/neAOSoPFnSAiyMH3SDYxhWBn9FY.jpg",
+        "release_date": "1991-10-10",
+        "softcore": false,
+        "title": "K2",
+        "video": false,
+        "vote_average": 5.735,
+        "vote_count": 149
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:14.941467+00:00",
+  "source": "TMDb"
+}

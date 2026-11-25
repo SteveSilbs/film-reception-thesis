@@ -1,0 +1,24 @@
+{
+  "http_status": 200,
+  "request": "GET /3/movie/36702/release_dates",
+  "response": {
+    "id": 36702,
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Source: https://www.imdb.com/title/tt0118898/releaseinfo?ref_=tt_dt_rdat",
+            "release_date": "1997-10-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:50.543688+00:00",
+  "source": "TMDb"
+}

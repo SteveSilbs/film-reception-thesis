@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117438?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/AtHEEiHtD31xazyEvYdmk4Pj6o2.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 3595,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ransom",
+        "overview": "When a rich man's son is kidnapped, he cooperates with the police at first but then tries a unique tactic against the criminals.",
+        "popularity": 5.86,
+        "poster_path": "/4nmOA5ZOY2VlHzwSlKY03sF2JUz.jpg",
+        "release_date": "1996-11-08",
+        "softcore": false,
+        "title": "Ransom",
+        "video": false,
+        "vote_average": 6.696,
+        "vote_count": 2194
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:23.787371+00:00",
+  "source": "TMDb"
+}

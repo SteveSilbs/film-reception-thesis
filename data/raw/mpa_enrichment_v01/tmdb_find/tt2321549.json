@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2321549?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/t18ocAG0cpgC1AP288SseqmXqB5.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 242224,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Babadook",
+        "overview": "A grieving single mother and her child fall into a deep well of paranoia when an eerie children's book manifests in their home.",
+        "popularity": 10.0796,
+        "poster_path": "/qt3fqapeo94TfvMyld8P7gkpXLz.jpg",
+        "release_date": "2014-05-22",
+        "softcore": false,
+        "title": "The Babadook",
+        "video": false,
+        "vote_average": 6.54,
+        "vote_count": 6559
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:35:55.155165+00:00",
+  "source": "TMDb"
+}

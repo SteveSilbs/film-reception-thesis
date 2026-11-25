@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082894?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ESZCvqWnHRDJ4xorwQZ37RbXPb.jpg",
+        "genre_ids": [
+          18,
+          10402,
+          10749
+        ],
+        "id": 17450,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Pennies from Heaven",
+        "overview": "During the Great Depression, a sheet music salesman seeks to escape his dreary life through popular music and a love affair with an innocent schoolteacher.",
+        "popularity": 1.8269,
+        "poster_path": "/7dlangnB2vOcviHEwWy1IRGHLtk.jpg",
+        "release_date": "1981-12-11",
+        "softcore": false,
+        "title": "Pennies from Heaven",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 110
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:37.454135+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2034098?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/i7WiGRs3Tgw3VqvoPspx8qdi1oX.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 161187,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Saving Lincoln",
+        "overview": "The almost entirely true story of Abraham Lincoln and his self-appointed bodyguard, U.S. Marshal Ward Hill Lamon - a banjo-playing Southerner who foiled repeated attempts on the President's life, and kept him functioning during the darkest hours of the Civil War.",
+        "popularity": 1.5573,
+        "poster_path": "/cTIhaH0hkazEsnoy22QFKLbGrGc.jpg",
+        "release_date": "2013-02-15",
+        "softcore": false,
+        "title": "Saving Lincoln",
+        "video": false,
+        "vote_average": 4.778,
+        "vote_count": 9
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:33:03.019288+00:00",
+  "source": "TMDb"
+}

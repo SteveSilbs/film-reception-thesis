@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120317?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4nPn6EY2ZhwmwTQWkA8DoLSODMm.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 20735,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "That Darn Cat",
+        "overview": "While making his nightly rounds in the neighborhood, Patti's pet cat D.C. finds himself the carrier of a call for help from a kidnap victim. Patti enlists skeptical law enforcement help to find the victim before it's too late.",
+        "popularity": 2.4753,
+        "poster_path": "/bH2EWFR9FOKp9fAjNgYf9eanivk.jpg",
+        "release_date": "1997-02-14",
+        "softcore": false,
+        "title": "That Darn Cat",
+        "video": false,
+        "vote_average": 4.995,
+        "vote_count": 104
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:53.036266+00:00",
+  "source": "TMDb"
+}

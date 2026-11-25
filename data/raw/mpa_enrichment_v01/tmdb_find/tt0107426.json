@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107426?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/roWqJp8dXekp1DShC1RNpG9Yr3y.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 1689,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Little Buddha",
+        "overview": "After the death of Lama Dorje, Tibetan Buddhist monks find three children — one American and two Nepalese — who may be the rebirth of their great teacher.",
+        "popularity": 4.2028,
+        "poster_path": "/xy70xtdoKZ3PxlKkakwdhL3UFDQ.jpg",
+        "release_date": "1993-12-01",
+        "softcore": false,
+        "title": "Little Buddha",
+        "video": false,
+        "vote_average": 6.275,
+        "vote_count": 459
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:36.862430+00:00",
+  "source": "TMDb"
+}

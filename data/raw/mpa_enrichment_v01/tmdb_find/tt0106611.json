@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0106611?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ucFDgf7Nw6cEwPh5o4cacp3k1aW.jpg",
+        "genre_ids": [
+          35,
+          12,
+          18
+        ],
+        "id": 864,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cool Runnings",
+        "overview": "When a Jamaican sprinter is disqualified from the Olympic Games, he enlists the help of a dishonored coach to start the first Jamaican bobsled team.",
+        "popularity": 5.5894,
+        "poster_path": "/6fXuGEb7EqGmAeUodxm7l5ELPZ.jpg",
+        "release_date": "1993-10-01",
+        "softcore": false,
+        "title": "Cool Runnings",
+        "video": false,
+        "vote_average": 7.029,
+        "vote_count": 2357
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:53.853622+00:00",
+  "source": "TMDb"
+}

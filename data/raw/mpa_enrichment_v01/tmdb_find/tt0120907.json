@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120907?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vgPBS3To8IuQ1sY1l9G97dqcsq2.jpg",
+        "genre_ids": [
+          28,
+          53,
+          878
+        ],
+        "id": 1946,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "eXistenZ",
+        "overview": "A game designer on the run from assassins must play her latest virtual reality creation with a marketing trainee to determine if the game has been damaged.",
+        "popularity": 6.0725,
+        "poster_path": "/kETKF0JhdTPn1knci8CAdYL0d79.jpg",
+        "release_date": "1999-04-14",
+        "softcore": false,
+        "title": "eXistenZ",
+        "video": false,
+        "vote_average": 6.79,
+        "vote_count": 2276
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:19.853713+00:00",
+  "source": "TMDb"
+}

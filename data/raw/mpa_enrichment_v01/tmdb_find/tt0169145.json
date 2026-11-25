@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0169145?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7eeaXQXUvLAMNkfbd2py6UZwbHw.jpg",
+        "genre_ids": [
+          18,
+          53,
+          35
+        ],
+        "id": 47144,
+        "media_type": "movie",
+        "original_language": "sr",
+        "original_title": "Буре барута",
+        "overview": "20 peoples paths crisscross one night in violent mid-'90s Belgrade.",
+        "popularity": 1.2306,
+        "poster_path": "/9YZY9mEje6dsdoGgBybdI8ftlmX.jpg",
+        "release_date": "1998-08-01",
+        "softcore": false,
+        "title": "Cabaret Balkan",
+        "video": false,
+        "vote_average": 7.483,
+        "vote_count": 30
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:23:17.379624+00:00",
+  "source": "TMDb"
+}

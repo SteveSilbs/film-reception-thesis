@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092580?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dkEcmpGqx9P3Qh7MFGBBM6kJe7S.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          18
+        ],
+        "id": 25832,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Aria",
+        "overview": "Ten short pieces directed by ten different directors, including Ken Russell, Jean-Luc Godard, Robert Altman, Bruce Beresford, and Nicolas Roeg. Each short uses an aria as soundtrack/sound, and is an interpretation of the particular aria.",
+        "popularity": 1.7671,
+        "poster_path": "/bt7zLQo5ca8UmQAmkdw29TwVPNi.jpg",
+        "release_date": "1987-05-27",
+        "softcore": false,
+        "title": "Aria",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:15.312622+00:00",
+  "source": "TMDb"
+}

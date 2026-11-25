@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073906?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4rw8hb8Idl48PXLss01sXbYnwDf.jpg",
+        "genre_ids": [
+          28,
+          12,
+          18,
+          36
+        ],
+        "id": 14815,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Wind and the Lion",
+        "overview": "At the beginning of the 20th century an American woman is abducted in Morocco by Berbers, and the attempts to free her range from diplomatic pressure to military intervention.",
+        "popularity": 2.2024,
+        "poster_path": "/3QLqEZL1kBBfKjVz3nAm5vJruRZ.jpg",
+        "release_date": "1975-05-22",
+        "softcore": false,
+        "title": "The Wind and the Lion",
+        "video": false,
+        "vote_average": 6.481,
+        "vote_count": 214
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:45.505195+00:00",
+  "source": "TMDb"
+}

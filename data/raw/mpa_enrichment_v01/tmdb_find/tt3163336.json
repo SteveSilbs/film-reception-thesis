@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3163336?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/BrVFbzSTx9s8GWDmmBgkWmaYcL.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 367732,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncle Nick",
+        "overview": "A drunk uncle attempts to score with his flirtatious step-niece on Christmas Eve.",
+        "popularity": 2.4172,
+        "poster_path": "/7cCOVw563woaCw0fUmC7mRGchmx.jpg",
+        "release_date": "2015-12-04",
+        "softcore": false,
+        "title": "Uncle Nick",
+        "video": false,
+        "vote_average": 5.814,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:40:42.687206+00:00",
+  "source": "TMDb"
+}

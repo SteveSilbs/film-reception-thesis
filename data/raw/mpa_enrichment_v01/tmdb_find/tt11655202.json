@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11655202?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7XZsVVnqTsMJXg3J4CHzeV2Lro9.jpg",
+        "genre_ids": [
+          28,
+          35,
+          18,
+          53
+        ],
+        "id": 663870,
+        "media_type": "movie",
+        "original_language": "da",
+        "original_title": "Retfærdighedens ryttere",
+        "overview": "Markus returns home to care for his daughter when his wife dies in a tragic train accident. However, when a survivor of the wreck surfaces and claims foul play, Markus suspects his wife was murdered and embarks on a mission to find those responsible.",
+        "popularity": 6.3002,
+        "poster_path": "/sshNnwmQLk720iBQ0dZg3GVGKfK.jpg",
+        "release_date": "2020-11-19",
+        "softcore": false,
+        "title": "Riders of Justice",
+        "video": false,
+        "vote_average": 7.281,
+        "vote_count": 1133
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:37.138486+00:00",
+  "source": "TMDb"
+}

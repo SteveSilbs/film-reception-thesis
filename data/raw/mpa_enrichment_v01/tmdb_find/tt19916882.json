@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt19916882?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3cuHnYc2ZusMSiJ4dxCSO4UQR43.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 983668,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Back to the Drive-in",
+        "overview": "A feature-length documentary that goes behind the scenes to get to know the families who own and operate drive-in theaters.",
+        "popularity": 1.0239,
+        "poster_path": "/moSklYHh131Nx6t2GHvLi1Kzxnl.jpg",
+        "release_date": "2022-08-12",
+        "softcore": false,
+        "title": "Back to the Drive-in",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:41.822666+00:00",
+  "source": "TMDb"
+}

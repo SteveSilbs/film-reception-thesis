@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1790869?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r80Lt5e8goXNCW36MV63IazYWxw.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 117978,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "In Their Skin",
+        "overview": "A couple and their young son retreat to their woodland vacation home, only to face sinister neighbors who intend to kill them and steal their identities.",
+        "popularity": 2.1814,
+        "poster_path": "/e9Hi3zFRr5RibddE1L7TLJQgbGK.jpg",
+        "release_date": "2012-11-09",
+        "softcore": false,
+        "title": "In Their Skin",
+        "video": false,
+        "vote_average": 5.301,
+        "vote_count": 153
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:07.999850+00:00",
+  "source": "TMDb"
+}

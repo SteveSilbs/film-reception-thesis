@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2389182?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1jpP5hIgpEX1mZK4uGZEVkwscJo.jpg",
+        "genre_ids": [
+          35,
+          80,
+          53
+        ],
+        "id": 175291,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cheap Thrills",
+        "overview": "Recently fired and facing eviction, a new dad has his life turned upside down when he meets a wealthy couple who offer a path to financial security... but at a price.",
+        "popularity": 3.3783,
+        "poster_path": "/cnGzB8L2Y4oEyAZ4VvLxAwTRA3N.jpg",
+        "release_date": "2013-03-08",
+        "softcore": false,
+        "title": "Cheap Thrills",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 465
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:45.321340+00:00",
+  "source": "TMDb"
+}

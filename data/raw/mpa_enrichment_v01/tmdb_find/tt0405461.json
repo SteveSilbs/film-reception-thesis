@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0405461?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xtp1ZUTMz1bne4ZS7SNhENHCJoj.jpg",
+        "genre_ids": [
+          36,
+          99
+        ],
+        "id": 81538,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Watermarks",
+        "overview": "The story of the Hakoah Vienna Jewish womens swim team of the 1930s, their forced separation, and their reunion decades later.",
+        "popularity": 0.922,
+        "poster_path": "/djfDGT2aHQbFMe0MDgAF97Edh3C.jpg",
+        "release_date": "2004-12-10",
+        "softcore": false,
+        "title": "Watermarks",
+        "video": false,
+        "vote_average": 7.375,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:17.166758+00:00",
+  "source": "TMDb"
+}

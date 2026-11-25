@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0088170?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/hFXXFpqrD0tvZPhILN4uqtNZDpY.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12,
+          53
+        ],
+        "id": 157,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Star Trek III: The Search for Spock",
+        "overview": "A surprise visit from Spock's father provides a startling revelation: McCoy is harboring Spock's living essence.",
+        "popularity": 5.6837,
+        "poster_path": "/yqEj0oPfKBMCz7YcCARHDgH7VFm.jpg",
+        "release_date": "1984-06-01",
+        "softcore": false,
+        "title": "Star Trek III: The Search for Spock",
+        "video": false,
+        "vote_average": 6.585,
+        "vote_count": 1582
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:48.260349+00:00",
+  "source": "TMDb"
+}

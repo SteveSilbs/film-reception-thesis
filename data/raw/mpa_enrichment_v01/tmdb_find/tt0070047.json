@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070047?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xcjJ5khg2yzOa282mza39Lbrm7j.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 9552,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Exorcist",
+        "overview": "When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+        "popularity": 19.0366,
+        "poster_path": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+        "release_date": "1973-12-26",
+        "softcore": false,
+        "title": "The Exorcist",
+        "video": false,
+        "vote_average": 7.745,
+        "vote_count": 8856
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:29.005232+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8KgVSZglXRO9Z71rUnhVAvYEmu5.jpg",
+        "genre_ids": [
+          35,
+          18,
+          27,
+          10402
+        ],
+        "id": 27327,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Phantom of the Paradise",
+        "overview": "Singer-songwriter Winslow Leach seeks revenge on the nefarious music producer Swan, who steals both Winslow's music and his favorite singer for the grand opening of Swan's new rock palace, the Paradise.",
+        "popularity": 4.3923,
+        "poster_path": "/qDOtGWeSQNwB3dG7Amt1K0JW0az.jpg",
+        "release_date": "1974-10-31",
+        "softcore": false,
+        "title": "Phantom of the Paradise",
+        "video": false,
+        "vote_average": 7.471,
+        "vote_count": 774
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:43.963142+00:00",
+  "source": "TMDb"
+}

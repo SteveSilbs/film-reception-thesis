@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0097884?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q5j9eGUnA9LZkasdv0To2DzqEs.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 1785,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Milou en Mai",
+        "overview": "During the events of May 1968 in France, different worldviews of conflicting relatives collide in their family estate.",
+        "popularity": 1.9182,
+        "poster_path": "/8AnNzNDKuteS7BthVJGwqv31B6i.jpg",
+        "release_date": "1990-01-24",
+        "softcore": false,
+        "title": "May Fools",
+        "video": false,
+        "vote_average": 6.899,
+        "vote_count": 99
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:13.109380+00:00",
+  "source": "TMDb"
+}

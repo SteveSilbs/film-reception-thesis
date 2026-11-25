@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0071222?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          80
+        ],
+        "id": 16938,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Black Christmas",
+        "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+        "popularity": 3.7115,
+        "poster_path": "/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+        "release_date": "1974-10-11",
+        "softcore": false,
+        "title": "Black Christmas",
+        "video": false,
+        "vote_average": 7.0,
+        "vote_count": 972
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:10.986633+00:00",
+  "source": "TMDb"
+}

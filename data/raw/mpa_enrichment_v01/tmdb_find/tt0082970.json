@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082970?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/affAxDjzMZnQvXmq2zBrsjTxkRI.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 25566,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ragtime",
+        "overview": "A young black pianist becomes embroiled in the lives of an upper-class white family set among the racial tensions, infidelity, violence, and other nostalgic events in early 1900s New York City.",
+        "popularity": 2.0414,
+        "poster_path": "/vRjyakxRrMfj6sgyUJte9mVI1D9.jpg",
+        "release_date": "1981-11-20",
+        "softcore": false,
+        "title": "Ragtime",
+        "video": false,
+        "vote_average": 7.018,
+        "vote_count": 196
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:42.558810+00:00",
+  "source": "TMDb"
+}

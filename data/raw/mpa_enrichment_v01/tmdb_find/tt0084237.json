@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084237?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fwxOQkzYtRVKs3kzcyukdbsyIuh.jpg",
+        "genre_ids": [
+          14,
+          16,
+          10751,
+          12
+        ],
+        "id": 10150,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Unicorn",
+        "overview": "A unicorn learns from a riddle-speaking butterfly that she is supposedly the last of her kind, all the others having been herded away by the monstrous Red Bull. The unicorn sets out to discover the truth behind the butterfly's words. She is eventually joined on her quest by Schmendrick, a second-rate magician, and Molly Grue, a middle-aged woman who dreamed all her life of seeing a unicorn. Their journey leads them far from home, all the way to the castle of King Haggard.",
+        "popularity": 4.2014,
+        "poster_path": "/MRHFtXTjxC74MGCzHACcuqvHiw.jpg",
+        "release_date": "1982-11-19",
+        "softcore": false,
+        "title": "The Last Unicorn",
+        "video": false,
+        "vote_average": 7.276,
+        "vote_count": 617
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:27.934271+00:00",
+  "source": "TMDb"
+}

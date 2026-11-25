@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1740047?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3ZKyx25IN4D91SjPkvoHoGZxEWG.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 63578,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Trip",
+        "overview": "When Steve Coogan is asked by The Observer to tour the country's finest restaurants, he envisions it as the perfect getaway with his beautiful girlfriend. But, when she backs out on him, he has no one to accompany him but his best friend and source of eternal aggravation, Rob Brydon.",
+        "popularity": 2.0416,
+        "poster_path": "/tjGrjHNjsR0klih0bkGBHbukMdX.jpg",
+        "release_date": "2011-04-24",
+        "softcore": false,
+        "title": "The Trip",
+        "video": false,
+        "vote_average": 6.661,
+        "vote_count": 330
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:28.481271+00:00",
+  "source": "TMDb"
+}

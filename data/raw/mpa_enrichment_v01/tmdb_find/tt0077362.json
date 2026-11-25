@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077362?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qhv8bDsB2U1C6R4DAntuAfelOiE.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10752
+        ],
+        "id": 31657,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Coming Home",
+        "overview": "In 1968 California, a Marine officer's wife falls in love with a former high school classmate who suffered a paralyzing combat injury in the war.",
+        "popularity": 2.9106,
+        "poster_path": "/jBsYWNBYNEi5EhT1hC8iexcTsWT.jpg",
+        "release_date": "1978-02-15",
+        "softcore": false,
+        "title": "Coming Home",
+        "video": false,
+        "vote_average": 7.012,
+        "vote_count": 206
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:33.639106+00:00",
+  "source": "TMDb"
+}

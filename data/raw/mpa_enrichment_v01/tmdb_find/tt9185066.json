@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9185066?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lu4Jm34oKuknQsvg4H6LyJLYXzj.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 569711,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Human Capital",
+        "overview": "Ian begins a relationship with Drew's daughter, who works in the financial sector. The couple gets involved in a tragic accident that will change their lives forever. At the same time, the accident has a major impact on both their families who, despite the class difference, cross paths.",
+        "popularity": 4.4298,
+        "poster_path": "/fgpui5bN3zbpmgIIPPiZ3i1u8pv.jpg",
+        "release_date": "2020-07-17",
+        "softcore": false,
+        "title": "Human Capital",
+        "video": false,
+        "vote_average": 5.647,
+        "vote_count": 119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:16.973462+00:00",
+  "source": "TMDb"
+}

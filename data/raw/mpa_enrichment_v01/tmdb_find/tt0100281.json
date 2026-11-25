@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100281?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/reaRowxl6ahfMxcmEdUhnOaneCt.jpg",
+        "genre_ids": [
+          16,
+          10751
+        ],
+        "id": 13759,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Nutcracker Prince",
+        "overview": "After young Clara receives a wooden nutcracker as a Christmas gift, she dreams about a fantastical battle between her Nutcracker Prince and the evil Mouse King. At stake is the Nutcracker's freedom - and Clara's future happiness.",
+        "popularity": 2.1177,
+        "poster_path": "/9VVL7lYutdQV4KxP6OANF0gwiXV.jpg",
+        "release_date": "1990-11-21",
+        "softcore": false,
+        "title": "The Nutcracker Prince",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 84
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:05.260261+00:00",
+  "source": "TMDb"
+}

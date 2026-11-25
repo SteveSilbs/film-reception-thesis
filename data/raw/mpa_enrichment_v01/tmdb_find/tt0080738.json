@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080738?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6MzGiJSXSrxggAE2qNoXnYVefJI.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648,
+          53
+        ],
+        "id": 28614,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The First Deadly Sin",
+        "overview": "A serial killer is stalking New York City. Inspector Edward Delaney is an NYPD detective, nearing retirement, who is trying to put together the pieces of the case. Are the victims somehow linked? What does the brutal method of death signify?",
+        "popularity": 1.6263,
+        "poster_path": "/cnsEK0xxGmR5s84b0gC4zPPnOFW.jpg",
+        "release_date": "1980-10-03",
+        "softcore": false,
+        "title": "The First Deadly Sin",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:49.514454+00:00",
+  "source": "TMDb"
+}

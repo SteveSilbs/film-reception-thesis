@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0156757?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rdnaChiHzsConxjsGssYBrQGbZb.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 43079,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mad About Mambo",
+        "overview": "High school student tries to improve soccer skills by practicing dance and falls for his dance partner.",
+        "popularity": 1.3576,
+        "poster_path": "/aU57igWyBGP4wUvch4GuckoDvAl.jpg",
+        "release_date": "2000-04-04",
+        "softcore": false,
+        "title": "Mad About Mambo",
+        "video": false,
+        "vote_average": 5.264,
+        "vote_count": 36
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:05.571833+00:00",
+  "source": "TMDb"
+}

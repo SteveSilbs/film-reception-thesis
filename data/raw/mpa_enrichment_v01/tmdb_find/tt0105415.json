@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105415?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/n6z8b0qN9Sk3lNElgeJY6qfDU2L.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 11068,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Singles",
+        "overview": "A group of young adults in their twenties, who share an apartment in the city of Seattle, ponder on love and face all the challenges of adulthood.",
+        "popularity": 5.8849,
+        "poster_path": "/4T7OKBdkNBorRKWw7VSeuA225z1.jpg",
+        "release_date": "1992-09-18",
+        "softcore": false,
+        "title": "Singles",
+        "video": false,
+        "vote_average": 6.399,
+        "vote_count": 447
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:15.723557+00:00",
+  "source": "TMDb"
+}

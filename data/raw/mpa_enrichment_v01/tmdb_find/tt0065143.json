@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065143?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uj4vPPQBsD4HXoltTgPysfhm4Qn.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 20345,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "L'uccello dalle piume di cristallo",
+        "overview": "An American writer living in Rome witnesses an attempted murder that is connected to an ongoing killing spree in the city and conducts his own investigation, despite him and his girlfriend being targeted by the killer.",
+        "popularity": 2.4414,
+        "poster_path": "/dpALRkwodEIT7TGX9SqTgwVNn0i.jpg",
+        "release_date": "1970-02-27",
+        "softcore": false,
+        "title": "The Bird with the Crystal Plumage",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 856
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:31.611445+00:00",
+  "source": "TMDb"
+}

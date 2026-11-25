@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082352?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/38VIYJXjGTtN2z5nG1fpToz801d.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 79649,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Eyes of a Stranger",
+        "overview": "A TV newswoman catches a pervert watching her sister who cannot see, hear or speak.",
+        "popularity": 1.6044,
+        "poster_path": "/6uAQkwCIgK1LHacoHPHqWelzn8G.jpg",
+        "release_date": "1981-02-11",
+        "softcore": false,
+        "title": "Eyes of a Stranger",
+        "video": false,
+        "vote_average": 5.919,
+        "vote_count": 80
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:02.159950+00:00",
+  "source": "TMDb"
+}

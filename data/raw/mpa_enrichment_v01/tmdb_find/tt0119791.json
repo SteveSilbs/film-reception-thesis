@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119791?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zn5hHgu7J3YzB6Wjab2o0veuAZI.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 2212,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nightwatch",
+        "overview": "A law student takes a job as a night watchman at a morgue and begins to discover clues that implicate him as the suspect in a series of murders.",
+        "popularity": 4.1367,
+        "poster_path": "/va6AEeuzB98q9jmzoOpEcBPAYq0.jpg",
+        "release_date": "1997-01-31",
+        "softcore": false,
+        "title": "Nightwatch",
+        "video": false,
+        "vote_average": 6.088,
+        "vote_count": 449
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:15.269997+00:00",
+  "source": "TMDb"
+}

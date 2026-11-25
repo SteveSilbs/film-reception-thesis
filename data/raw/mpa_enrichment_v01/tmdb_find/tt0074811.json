@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074811?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/foS1hXCMagcl3GnK0hJHslNw9Ne.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          18
+        ],
+        "id": 11482,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Le locataire",
+        "overview": "A quiet and inconspicuous man rents an apartment in Paris where he finds himself drawn into a rabbit hole of dangerous paranoia.",
+        "popularity": 3.8439,
+        "poster_path": "/4Qhzb1ICFMqE3isWoln497qSH7n.jpg",
+        "release_date": "1976-05-26",
+        "softcore": false,
+        "title": "The Tenant",
+        "video": false,
+        "vote_average": 7.59,
+        "vote_count": 1260
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:09.261203+00:00",
+  "source": "TMDb"
+}

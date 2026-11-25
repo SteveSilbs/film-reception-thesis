@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094332?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5xgtdWDqBhc2nD5e6zlgyjeQ6XD.jpg",
+        "genre_ids": [
+          35,
+          14,
+          27
+        ],
+        "id": 6069,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Witches of Eastwick",
+        "overview": "Three single women in a picturesque village have their wishes granted, at a cost, when a mysterious and flamboyant man arrives in their lives.",
+        "popularity": 6.2464,
+        "poster_path": "/p5OivnZuXfy5E3BKKFIeSidmwys.jpg",
+        "release_date": "1987-06-12",
+        "softcore": false,
+        "title": "The Witches of Eastwick",
+        "video": false,
+        "vote_average": 6.545,
+        "vote_count": 1615
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:02.425532+00:00",
+  "source": "TMDb"
+}

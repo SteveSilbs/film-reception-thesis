@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0114287?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/yOwrZDFWdK2hjb4iOg8UEfNvNpJ.jpg",
+        "genre_ids": [
+          12,
+          36,
+          18,
+          28,
+          10752
+        ],
+        "id": 11780,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rob Roy",
+        "overview": "In the highlands of Scotland in the 1700s, Rob Roy tries to lead his small town to a better future, by borrowing money from the local nobility to buy cattle to herd to market. When the money is stolen, Rob is forced into a Robin Hood lifestyle to defend his family and honour.",
+        "popularity": 4.254,
+        "poster_path": "/kWI2rF6RAnRtEjfBlZgsXumgOm5.jpg",
+        "release_date": "1995-04-13",
+        "softcore": false,
+        "title": "Rob Roy",
+        "video": false,
+        "vote_average": 6.721,
+        "vote_count": 732
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:44.066627+00:00",
+  "source": "TMDb"
+}

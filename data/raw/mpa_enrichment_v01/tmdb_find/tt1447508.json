@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1447508?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mrF9kujimogn0ltPCX6wxVCpotq.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 44549,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "PEEPLI [Live]",
+        "overview": "Natha decides to commit suicide to get the farmers' compensation. However, the media and politicians learn about his intentions and descend on their village to capture the rare event.",
+        "popularity": 2.3057,
+        "poster_path": "/zJ1e7pmyJ8an6ZxhhjwVNvqHe7t.jpg",
+        "release_date": "2010-08-13",
+        "softcore": false,
+        "title": "Peepli Live",
+        "video": false,
+        "vote_average": 7.278,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:47.105998+00:00",
+  "source": "TMDb"
+}

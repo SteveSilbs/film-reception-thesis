@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120800?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m58yUAi6CuHJ61eYGtSOaV996qn.jpg",
+        "genre_ids": [
+          14,
+          16,
+          18,
+          10749,
+          10751
+        ],
+        "id": 18937,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Quest for Camelot",
+        "overview": "During the times of King Arthur, Kayley is a brave girl who dreams of following her late father as a Knight of the Round Table. The evil Ruber wants to invade Camelot and take the throne of King Arthur, and Kayley has to stop him.",
+        "popularity": 5.2765,
+        "poster_path": "/pLfFEQ9HTw0HRvBkW3nI9RUze03.jpg",
+        "release_date": "1998-05-15",
+        "softcore": false,
+        "title": "Quest for Camelot",
+        "video": false,
+        "vote_average": 6.845,
+        "vote_count": 872
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:03.987853+00:00",
+  "source": "TMDb"
+}

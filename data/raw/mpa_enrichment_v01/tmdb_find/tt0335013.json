@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0335013?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7crZgHFGctVmCmNiTtgxenEWQsI.jpg",
+        "genre_ids": [
+          10749,
+          10402,
+          18
+        ],
+        "id": 52036,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Company",
+        "overview": "Ensemble drama centered around a group of ballet dancers, with a focus on one young dancer who's poised to become a principal performer.",
+        "popularity": 3.8071,
+        "poster_path": "/kZpURQjJuGvl2a0xI01J8uocCWW.jpg",
+        "release_date": "2003-12-25",
+        "softcore": false,
+        "title": "The Company",
+        "video": false,
+        "vote_average": 5.258,
+        "vote_count": 124
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:28:43.116884+00:00",
+  "source": "TMDb"
+}

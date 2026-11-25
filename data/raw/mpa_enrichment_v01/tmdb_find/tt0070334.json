@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eXCKkX8LVo1vRK4GhVoo0bA8jHM.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          80
+        ],
+        "id": 1847,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Long Goodbye",
+        "overview": "In 1970s Hollywood, Detective Philip Marlowe tries to help a friend who is accused of murdering his wife.",
+        "popularity": 4.7014,
+        "poster_path": "/16Gu0Vg7tBdoRxg1NJDwlTKx1hG.jpg",
+        "release_date": "1973-03-08",
+        "softcore": false,
+        "title": "The Long Goodbye",
+        "video": false,
+        "vote_average": 7.405,
+        "vote_count": 804
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:41.395244+00:00",
+  "source": "TMDb"
+}

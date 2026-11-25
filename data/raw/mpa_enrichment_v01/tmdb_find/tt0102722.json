@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102722?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cRC3YsfboAmLnVwlYNaHIQquJUJ.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 5048,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Prospero's Books",
+        "overview": "An exiled magician finds an opportunity for revenge against his enemies muted when his daughter and the son of his chief enemy fall in love in this uniquely structured retelling of the 'The Tempest'.",
+        "popularity": 2.2651,
+        "poster_path": "/lF9uNTBDtpQOGHrKGWc6rqDDwbM.jpg",
+        "release_date": "1991-08-30",
+        "softcore": false,
+        "title": "Prospero's Books",
+        "video": false,
+        "vote_average": 6.755,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:39.017314+00:00",
+  "source": "TMDb"
+}

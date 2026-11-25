@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120014?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xz8wyEWD1BHgtSCStKlLKYkVOR5.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 90928,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rhyme & Reason",
+        "overview": "A study in the world of hip-hop, done mostly with interviews, in order to see why it is as popular as it is today and what the future holds.",
+        "popularity": 1.1661,
+        "poster_path": "/a7WsScJGSIV1sArdQdpGCYHXN54.jpg",
+        "release_date": "1997-03-04",
+        "softcore": false,
+        "title": "Rhyme & Reason",
+        "video": false,
+        "vote_average": 7.239,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:31.661969+00:00",
+  "source": "TMDb"
+}

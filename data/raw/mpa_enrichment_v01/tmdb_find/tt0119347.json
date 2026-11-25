@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119347?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/idelRXDUl8XM2lQnQHfloYWUg9l.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18,
+          10402,
+          10749
+        ],
+        "id": 35113,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "I Want You",
+        "overview": "A young boy and his sister are drawn into one man's obsessive pursuit of his former lover.",
+        "popularity": 2.085,
+        "poster_path": "/iMnAh6K4jLnwDrtxjaCshX9k425.jpg",
+        "release_date": "1998-02-15",
+        "softcore": false,
+        "title": "I Want You",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 50
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:38.262778+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4419364?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/j0WqwIfrrzDgvnEBXbzM41ulpWY.jpg",
+        "genre_ids": [
+          35,
+          27,
+          14,
+          9648
+        ],
+        "id": 323262,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Holidays",
+        "overview": "An anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+        "popularity": 3.529,
+        "poster_path": "/5FXtPtetZaB0giJEqC6mOLBr15A.jpg",
+        "release_date": "2016-04-22",
+        "softcore": false,
+        "title": "Holidays",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 527
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:17.946721+00:00",
+  "source": "TMDb"
+}

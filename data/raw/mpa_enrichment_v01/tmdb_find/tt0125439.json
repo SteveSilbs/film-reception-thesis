@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0125439?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/enTZhfxAdgOCdFdbj52MR3F10yC.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 509,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Notting Hill",
+        "overview": "London bookstore owner William Thacker's quiet life turns upside down when a chance encounter with famous actress Anna Scott sparks an unlikely romance challenged by their vastly different worlds.",
+        "popularity": 10.8604,
+        "poster_path": "/hHRIf2XHeQMbyRb3HUx19SF5Ujw.jpg",
+        "release_date": "1999-05-21",
+        "softcore": false,
+        "title": "Notting Hill",
+        "video": false,
+        "vote_average": 7.263,
+        "vote_count": 6885
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:45.052114+00:00",
+  "source": "TMDb"
+}

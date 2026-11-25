@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086200?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xGEBZAFcRQ8fqGVXMtQCnkoUNTG.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 9346,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Risky Business",
+        "overview": "Meet Joel Goodson, an industrious, college-bound 17-year-old and a responsible, trustworthy son. However, when his parents go away and leave him home alone in the wealthy Chicago suburbs with the Porsche at his disposal he quickly decides he has been good for too long and it is time to enjoy himself. After an unfortunate incident with the Porsche Joel must raise some cash, in a risky way.",
+        "popularity": 7.7089,
+        "poster_path": "/82KOHShH9raGhkcAN3TztVjqjj3.jpg",
+        "release_date": "1983-08-05",
+        "softcore": false,
+        "title": "Risky Business",
+        "video": false,
+        "vote_average": 6.584,
+        "vote_count": 1519
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:31.146627+00:00",
+  "source": "TMDb"
+}

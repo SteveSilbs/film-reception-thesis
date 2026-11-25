@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1562871?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/lXI2fhjeoah5d5pxoR9GMogb6Q3.jpg",
+        "genre_ids": [
+          12,
+          28,
+          878
+        ],
+        "id": 41517,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "Ra.One",
+        "overview": "When the titular antagonist of an action game takes on physical form, it's up to the game's less powerful protagonist to save the world.",
+        "popularity": 4.5352,
+        "poster_path": "/qwC3rbgCI0frJpRxVm74Ak3ktpU.jpg",
+        "release_date": "2011-10-24",
+        "softcore": false,
+        "title": "Ra.One",
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 403
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:48.988857+00:00",
+  "source": "TMDb"
+}

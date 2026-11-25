@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066735?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oAcOzQxU3jOXSKfuGFfMeO0IjmN.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 30689,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "4 mosche di velluto grigio",
+        "overview": "Roberto, a drummer in a rock band, keeps receiving weird phone calls and being followed by a mysterious man. One night he manages to catch up with his persecutor and tries to get him to talk but in the ensuing struggle he accidentally stabs him. He runs away, but he understands his troubles have just begun when the following day he receives an envelope with photos of him killing the man. Someone is killing all his friends and trying to frame him for the murders.",
+        "popularity": 2.5372,
+        "poster_path": "/dLwvOsuZ2pklMZQOGMWe6O2i7Gw.jpg",
+        "release_date": "1971-12-17",
+        "softcore": false,
+        "title": "Four Flies on Grey Velvet",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 438
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:23.526362+00:00",
+  "source": "TMDb"
+}

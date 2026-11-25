@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077696?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7R2GVQ1dhkshjZGOR2FJ7Q6ex1W.jpg",
+        "genre_ids": [
+          28,
+          35
+        ],
+        "id": 16214,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hooper",
+        "overview": "Legendary stunt man Sonny Hooper remains one of the top men in his field, but due to too many stressful impacts to the spine and the need to pop painkillers several times a day, he knows he should get out of the industry before he ends up permanently disabled.",
+        "popularity": 3.8481,
+        "poster_path": "/3qYgqCIrcKyq7eis9cOjIlGWRDE.jpg",
+        "release_date": "1978-07-28",
+        "softcore": false,
+        "title": "Hooper",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 145
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:48.385937+00:00",
+  "source": "TMDb"
+}

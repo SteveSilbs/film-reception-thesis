@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120657?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sjZIN2oDzOLGYuz21QwWw1tJ8ly.jpg",
+        "genre_ids": [
+          12,
+          36,
+          28
+        ],
+        "id": 1911,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The 13th Warrior",
+        "overview": "A Muslim ambassador exiled from his homeland joins a group of Vikings, initially offended by their behavior but growing to respect them. As they travel together, they learn of a legendary evil closing in and must unite to confront this formidable force.",
+        "popularity": 9.2291,
+        "poster_path": "/pj1IQQ7ajwaOrjjTCxyM1L4mSnX.jpg",
+        "release_date": "1999-08-13",
+        "softcore": false,
+        "title": "The 13th Warrior",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 2132
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:34.336582+00:00",
+  "source": "TMDb"
+}

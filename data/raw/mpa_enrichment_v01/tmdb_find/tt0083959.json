@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0083959?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/cEobU3Z74T6zRppJRyqI3tx6igB.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 42251,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Forbidden World",
+        "overview": "In the distant future, a federation marshal arrives at a research lab on a remote planet where a genetic experiment has gotten loose and begins feeding on the dwindling scientific group.",
+        "popularity": 3.4,
+        "poster_path": "/5iDgpYgCbaEs0IpUY33X4BTDwJk.jpg",
+        "release_date": "1982-05-07",
+        "softcore": false,
+        "title": "Forbidden World",
+        "video": false,
+        "vote_average": 5.267,
+        "vote_count": 204
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:23:21.076061+00:00",
+  "source": "TMDb"
+}

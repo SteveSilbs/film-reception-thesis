@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7890550?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uD6q7YNLoLFLKKKizl1Pwj9u8Gd.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 605801,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Astronaut",
+        "overview": "A lonely widower battles his family, ill health and time to win a competition for a golden ticket to space.",
+        "popularity": 2.5693,
+        "poster_path": "/40qqHwwOprysEPummwUVnOqbMAO.jpg",
+        "release_date": "2019-07-26",
+        "softcore": false,
+        "title": "Astronaut",
+        "video": false,
+        "vote_average": 6.071,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:16.625121+00:00",
+  "source": "TMDb"
+}

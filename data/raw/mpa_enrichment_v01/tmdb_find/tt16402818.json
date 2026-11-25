@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt16402818?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pPeMytbewtLEOCPxvW5Cscg4KyS.jpg",
+        "genre_ids": [
+          35,
+          14,
+          18
+        ],
+        "id": 913417,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Civil Dead",
+        "overview": "A misanthropic, struggling photographer just wants to watch TV and eat candy while his wife is out of town, but when a desperate old pal resurfaces, his plans are thwarted, with spooky consequences.",
+        "popularity": 2.0518,
+        "poster_path": "/udjFvhjFhg8ifPJtMVUAQvouziR.jpg",
+        "release_date": "2023-02-01",
+        "softcore": false,
+        "title": "The Civil Dead",
+        "video": false,
+        "vote_average": 5.469,
+        "vote_count": 16
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:36.281069+00:00",
+  "source": "TMDb"
+}

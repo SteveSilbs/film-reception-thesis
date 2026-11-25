@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0419766?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/upkbWBq5V5FY3Xr5vnsIJv2eetf.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 12453,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Garçon stupide",
+        "overview": "This coming-of-age drama deals with a young man, realizing who he really is and which things he will never do...",
+        "popularity": 3.1434,
+        "poster_path": "/hcWAaBdY87d98s1ulqS9AR4245m.jpg",
+        "release_date": "2004-03-10",
+        "softcore": false,
+        "title": "Stupid Boy",
+        "video": false,
+        "vote_average": 5.714,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:39.414119+00:00",
+  "source": "TMDb"
+}

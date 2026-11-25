@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073471?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8iAiIqaUa3uwOQYxslgIib4pz0x.jpg",
+        "genre_ids": [
+          18,
+          99
+        ],
+        "id": 112823,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Numéro deux",
+        "overview": "Jean-Luc Godard mixes video and film in his Grenoble studio, discussing how he secured funding for the film. The action unfolds on two monitors, as a young working-class couple lives in a claustrophobic, high-rise apartment complex and marital discord is set off by the wife’s infidelity.",
+        "popularity": 1.4173,
+        "poster_path": "/mlcOoKproGk1zvwIb8Qx3eOJhMx.jpg",
+        "release_date": "1975-09-24",
+        "softcore": false,
+        "title": "Number Two",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:26.765030+00:00",
+  "source": "TMDb"
+}

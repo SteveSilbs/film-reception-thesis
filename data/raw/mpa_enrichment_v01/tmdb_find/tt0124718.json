@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0124718?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eW9vrzXW0r8glKx6p27i1iQblsr.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 9469,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "He Got Game",
+        "overview": "A basketball player's father must try to convince him to go to a college so he can get a shorter prison sentence.",
+        "popularity": 4.6955,
+        "poster_path": "/kd8hRaysUQOz7AvSorZDJHuihcJ.jpg",
+        "release_date": "1998-05-01",
+        "softcore": false,
+        "title": "He Got Game",
+        "video": false,
+        "vote_average": 6.76,
+        "vote_count": 823
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:41.794138+00:00",
+  "source": "TMDb"
+}

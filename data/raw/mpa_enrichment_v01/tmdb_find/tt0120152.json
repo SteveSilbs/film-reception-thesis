@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120152?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4TQgxCYdaizZr9bfjQYVsZPZVGE.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 9311,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Smilla's Sense of Snow",
+        "overview": "Smilla Jaspersen attempts to understand the death of a small boy who falls from the roof of her apartment building. Suspecting wrongdoing, Smilla uncovers a trail of clues leading towards a secretive corporation that has made several mysterious expeditions to Greenland.",
+        "popularity": 3.8279,
+        "poster_path": "/2BwL0fKCaNRXfqMsu2uvFFS7dZX.jpg",
+        "release_date": "1997-02-28",
+        "softcore": false,
+        "title": "Smilla's Sense of Snow",
+        "video": false,
+        "vote_average": 6.354,
+        "vote_count": 274
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:43.152419+00:00",
+  "source": "TMDb"
+}

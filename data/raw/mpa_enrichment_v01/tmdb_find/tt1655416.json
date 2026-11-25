@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1655416?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4YoqXFTmiLC8sJr3wh8kdIVI96L.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 126797,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mental",
+        "overview": "A charismatic, crazy hothead transforms a family's life when she becomes the nanny of five girls.",
+        "popularity": 2.3261,
+        "poster_path": "/dIPAKUCtvLPrVauQwA0tdsPJo2w.jpg",
+        "release_date": "2012-10-04",
+        "softcore": false,
+        "title": "Mental",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 86
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:29:46.561622+00:00",
+  "source": "TMDb"
+}

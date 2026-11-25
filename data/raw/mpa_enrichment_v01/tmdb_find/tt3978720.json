@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3978720?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/m38tszFoVDUXGQ5THIF83hCB6fK.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 342672,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "4th Man Out",
+        "overview": "After a night of drinking, Adam Hutcherson stumbles out of the closet to his three straight buddies.  A disruption to their dynamic which they now must try and overcome through alcohol, Tinder dates and forgiveness.",
+        "popularity": 2.4893,
+        "poster_path": "/yeDDUCQ7VUjvwsjDBFtoYDrXyvS.jpg",
+        "release_date": "2015-05-26",
+        "softcore": false,
+        "title": "4th Man Out",
+        "video": false,
+        "vote_average": 6.84,
+        "vote_count": 357
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:44:18.504401+00:00",
+  "source": "TMDb"
+}

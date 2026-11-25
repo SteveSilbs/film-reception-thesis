@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070608?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3WeFPoPVIGgMumjgLn0EPIfq53A.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12
+        ],
+        "id": 11886,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Robin Hood",
+        "overview": "With King Richard off to the Crusades, Prince John and his slithering minion, Sir Hiss, set about taxing Nottingham's citizens with support from the corrupt sheriff - and staunch opposition by the wily Robin Hood and his band of merry men.",
+        "popularity": 7.5158,
+        "poster_path": "/x9AvkYek0bGdxQSZ8W3lAjGrREm.jpg",
+        "release_date": "1973-11-08",
+        "softcore": false,
+        "title": "Robin Hood",
+        "video": false,
+        "vote_average": 7.311,
+        "vote_count": 4737
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:50.816074+00:00",
+  "source": "TMDb"
+}

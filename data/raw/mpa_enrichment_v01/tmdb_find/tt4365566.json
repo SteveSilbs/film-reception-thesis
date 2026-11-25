@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4365566?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7cjjwapZGnzVnvFCYg5AE2jHh7J.jpg",
+        "genre_ids": [
+          27,
+          53,
+          9648
+        ],
+        "id": 359228,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Ghost House",
+        "overview": "A young couple go on an adventurous vacation to Thailand only to find themselves haunted by a malevolent spirit after naively disrespecting a Ghost House.",
+        "popularity": 3.9748,
+        "poster_path": "/qhb9xJQCWCXICXV8Liy7zZFaIpe.jpg",
+        "release_date": "2017-07-21",
+        "softcore": false,
+        "title": "Ghost House",
+        "video": false,
+        "vote_average": 5.585,
+        "vote_count": 217
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:02.996473+00:00",
+  "source": "TMDb"
+}

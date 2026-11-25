@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080569?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6Dm3hMRAFJqMS9wGkCY14XbZFrm.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          53
+        ],
+        "id": 27958,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Cruising",
+        "overview": "When New York is caught in the grip of a sadistic serial killer who preys on patrons of the city's underground bars, rookie cop Steve Burns infiltrates the S&M subculture to try and lure him out of the shadows.",
+        "popularity": 5.3896,
+        "poster_path": "/bb9CND0WyfwdHOZY5XmP4Qn8taz.jpg",
+        "release_date": "1980-02-15",
+        "softcore": false,
+        "title": "Cruising",
+        "video": false,
+        "vote_average": 6.585,
+        "vote_count": 647
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:40.922799+00:00",
+  "source": "TMDb"
+}

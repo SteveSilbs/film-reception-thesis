@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087231?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qmy3lk8YY9tBFfwMoPavUEM59u5.jpg",
+        "genre_ids": [
+          53,
+          18,
+          80
+        ],
+        "id": 26578,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Falcon and the Snowman",
+        "overview": "The true story of a disillusioned military contractor employee and his drug pusher childhood friend who became walk-in spies for the Soviet Union.",
+        "popularity": 2.7157,
+        "poster_path": "/oDeaorrKpjzYgH1c9ePoJ3x9qvw.jpg",
+        "release_date": "1985-01-25",
+        "softcore": false,
+        "title": "The Falcon and the Snowman",
+        "video": false,
+        "vote_average": 6.432,
+        "vote_count": 184
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:00.336704+00:00",
+  "source": "TMDb"
+}

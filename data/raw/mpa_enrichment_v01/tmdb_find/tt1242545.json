@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1242545?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zVr1ftXM5SsDex3S7LJSH7zVQBC.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 18898,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Looking for Eric",
+        "overview": "Middle-aged postman and football fan Eric Bishop struggles with his increasingly chaotic existence, but receives some life coaching from the famously philosophical Éric Cantona.",
+        "popularity": 3.5816,
+        "poster_path": "/fTHUY0E1FYMFKiQ8UDKx793LtW0.jpg",
+        "release_date": "2009-05-27",
+        "softcore": false,
+        "title": "Looking for Eric",
+        "video": false,
+        "vote_average": 6.512,
+        "vote_count": 379
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:08.070565+00:00",
+  "source": "TMDb"
+}

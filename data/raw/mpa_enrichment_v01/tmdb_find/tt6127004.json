@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6127004?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1m8kFUHZA04CrtwPLMJoe7sW9mP.jpg",
+        "genre_ids": [
+          14,
+          878,
+          53
+        ],
+        "id": 487083,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Paradise Hills",
+        "overview": "A young woman is sent to Paradise Hills to be reformed, only to learn that the high-class facility's beautiful facade hides a sinister secret.",
+        "popularity": 4.9506,
+        "poster_path": "/7V1N8vMPNDw6be3MDiA4DC0s4Bv.jpg",
+        "release_date": "2019-08-29",
+        "softcore": false,
+        "title": "Paradise Hills",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 609
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:39.475917+00:00",
+  "source": "TMDb"
+}

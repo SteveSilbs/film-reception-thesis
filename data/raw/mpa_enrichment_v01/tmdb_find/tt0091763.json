@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0091763?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vr0gwTvit5pTZs2wXOkvpsxCfli.jpg",
+        "genre_ids": [
+          18,
+          10752,
+          28
+        ],
+        "id": 792,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Platoon",
+        "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+        "popularity": 10.5499,
+        "poster_path": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+        "release_date": "1986-12-19",
+        "softcore": false,
+        "title": "Platoon",
+        "video": false,
+        "vote_average": 7.747,
+        "vote_count": 5271
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:12:39.431299+00:00",
+  "source": "TMDb"
+}

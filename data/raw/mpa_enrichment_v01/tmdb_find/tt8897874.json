@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8897874?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bYybsJRROYE0ImuPAbEZrDbEsjd.jpg",
+        "genre_ids": [
+          35,
+          80,
+          9648
+        ],
+        "id": 776583,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "First Date",
+        "overview": "After being conned into buying a shady '65 Chrysler, Mike's first date plans with girl-next-door Kelsey implode as he finds himself targeted by criminals, cops, and a crazy cat lady.",
+        "popularity": 1.8868,
+        "poster_path": "/nHSYrkFxuBAJh3bq9UuRYuTu7r.jpg",
+        "release_date": "2021-07-02",
+        "softcore": false,
+        "title": "First Date",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 18
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:42.837579+00:00",
+  "source": "TMDb"
+}

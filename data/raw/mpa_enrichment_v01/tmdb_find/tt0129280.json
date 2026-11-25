@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0129280?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/umY2wpVWJLY77ydBFlwlGVR3hFg.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          12
+        ],
+        "id": 8970,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Out-of-Towners",
+        "overview": "The adventures of married couple Henry and Nancy Clark, vexed by misfortune while in New York City for Henry's job interview.",
+        "popularity": 3.6373,
+        "poster_path": "/wOmLJYh7oOfATE236XpoDfcXhOh.jpg",
+        "release_date": "1999-04-02",
+        "softcore": false,
+        "title": "The Out-of-Towners",
+        "video": false,
+        "vote_average": 5.797,
+        "vote_count": 266
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:42:06.238554+00:00",
+  "source": "TMDb"
+}

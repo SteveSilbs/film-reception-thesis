@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0105631?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/oZWJAHTYzM5sRNptmZXyIffzK6h.jpg",
+        "genre_ids": [
+          18,
+          28,
+          53,
+          80,
+          9648
+        ],
+        "id": 103299,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Traces of Red",
+        "overview": "Jack, a Palm Beach detective, becomes involved in a case of multiple murders. All the women can be linked to Jack in some way. Jack and his partner have no leads, but numerous suspects. The murders continue, along with anonymous letters from the killer.",
+        "popularity": 1.6601,
+        "poster_path": "/eVXINR2g71f6qvWKwsdbe9bBkMr.jpg",
+        "release_date": "1992-11-13",
+        "softcore": false,
+        "title": "Traces of Red",
+        "video": false,
+        "vote_average": 5.486,
+        "vote_count": 37
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:27:27.344411+00:00",
+  "source": "TMDb"
+}

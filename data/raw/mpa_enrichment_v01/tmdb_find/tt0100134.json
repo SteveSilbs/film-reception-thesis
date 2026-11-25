@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100134?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rtvK9piiHSdwevyfBoGHYkTBeMy.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 91217,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Men Don't Leave",
+        "overview": "A widowed mother and her two sons move to Baltimore and struggle to adjust to urban life, encountering numerous eccentric characters along the way.",
+        "popularity": 1.7707,
+        "poster_path": "/8sgKZiKaOh8QJxSbrW2Ds2wvWr9.jpg",
+        "release_date": "1990-02-02",
+        "softcore": false,
+        "title": "Men Don't Leave",
+        "video": false,
+        "vote_average": 6.3,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:53.056955+00:00",
+  "source": "TMDb"
+}

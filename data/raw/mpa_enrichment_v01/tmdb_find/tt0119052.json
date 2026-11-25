@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119052?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7Gq7TBdrVVzzySdD6DOQ8lN9X4u.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 62394,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Education of Little Tree",
+        "overview": "Little Tree is an 8-year-old Cherokee boy, who, during the time of the depression, loses his parents and starts to live with his Indian grandma and grandpa and learn the wisdom of the Cherokee way of life.",
+        "popularity": 1.6359,
+        "poster_path": "/cBJCiV56y5i5kEWZw1vXf2QYuFM.jpg",
+        "release_date": "1997-12-25",
+        "softcore": false,
+        "title": "The Education of Little Tree",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 31
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:01.471157+00:00",
+  "source": "TMDb"
+}

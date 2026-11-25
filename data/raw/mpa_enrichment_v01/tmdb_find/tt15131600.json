@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt15131600?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1NBNqKdqm6Ext9QSqh9oL7LB3ms.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 855166,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Tu me ressembles",
+        "overview": "Two sisters are abruptly separated, the eldest, Hasna, struggles to find her identity and place in the world.",
+        "popularity": 2.2492,
+        "poster_path": "/bijSzi4FkrMc2q8i6HE6R5E1cEU.jpg",
+        "release_date": "2022-11-04",
+        "softcore": false,
+        "title": "You Resemble Me",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 7
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:27:51.515876+00:00",
+  "source": "TMDb"
+}

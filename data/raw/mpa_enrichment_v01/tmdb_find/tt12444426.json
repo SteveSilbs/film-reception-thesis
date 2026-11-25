@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12444426?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gXDbv3iP3TkAXXxKJobQK8U5oBX.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 712134,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Seize printemps",
+        "overview": "A 16-year-old girl, bored with her own age group, becomes involved with an older man at a theater she passes.",
+        "popularity": 2.4598,
+        "poster_path": "/HLoCMVvU36t3uvm1KSPhSZQyG4.jpg",
+        "release_date": "2021-05-17",
+        "softcore": false,
+        "title": "Spring Blossom",
+        "video": false,
+        "vote_average": 4.255,
+        "vote_count": 55
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:11.039661+00:00",
+  "source": "TMDb"
+}

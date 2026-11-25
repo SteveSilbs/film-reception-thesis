@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118113?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qyUcA9yqly33P0shcexLmVwhBPS.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 49963,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Walking and Talking",
+        "overview": "Just as Amelia thinks she's over her anxiety and insecurity, her best friend announces her engagement, bringing her anxiety and insecurity right back.",
+        "popularity": 1.4056,
+        "poster_path": "/m8JMJQUfGwGt7gse8aoduAcTYE.jpg",
+        "release_date": "1996-07-17",
+        "softcore": false,
+        "title": "Walking and Talking",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 59
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:36:55.349824+00:00",
+  "source": "TMDb"
+}

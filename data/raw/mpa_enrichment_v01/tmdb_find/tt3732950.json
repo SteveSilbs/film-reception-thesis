@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3732950?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/gEqbpjkVcbsFpTPWsKeJqBkNLl6.jpg",
+        "genre_ids": [
+          18,
+          53,
+          80,
+          27
+        ],
+        "id": 314420,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Body",
+        "overview": "A night out turns deadly when three girls break into a seemingly empty mansion.",
+        "popularity": 1.5382,
+        "poster_path": "/dw0xE56whflv0OgfEw3lwdWxLRD.jpg",
+        "release_date": "2015-12-11",
+        "softcore": false,
+        "title": "Body",
+        "video": false,
+        "vote_average": 5.224,
+        "vote_count": 85
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:20.178971+00:00",
+  "source": "TMDb"
+}

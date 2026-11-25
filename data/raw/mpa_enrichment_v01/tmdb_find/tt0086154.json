@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086154?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6w4WKcZc0Qqi1fm9LfaIER7Hr0L.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          53
+        ],
+        "id": 10576,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Psycho II",
+        "overview": "Norman Bates is declared sane and released from the facility in which he was being held, despite the complaints of Lila Loomis, sister of his most famous victim. Is he really cured, or will he kill again?",
+        "popularity": 5.1959,
+        "poster_path": "/sJAPRj3vHmjV4z97YK84iDovYlm.jpg",
+        "release_date": "1983-06-03",
+        "softcore": false,
+        "title": "Psycho II",
+        "video": false,
+        "vote_average": 6.505,
+        "vote_count": 763
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:29.713009+00:00",
+  "source": "TMDb"
+}

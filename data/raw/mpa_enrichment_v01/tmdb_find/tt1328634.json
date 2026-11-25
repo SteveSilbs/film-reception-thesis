@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1328634?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/66AfZA6GaRrGjgjL9lmZN2aqgxl.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 19616,
+        "media_type": "movie",
+        "original_language": "hi",
+        "original_title": "New York",
+        "overview": "The plot follows three friends in New York City whose lives are upended by the 9/11 attacks leading to suspicion, FBI involvement, and a story about friendship, identity, and the aftermath of terrorism.",
+        "popularity": 1.7494,
+        "poster_path": "/rjG0zZN6cRq4SJZRonI3HhvZtrg.jpg",
+        "release_date": "2009-06-26",
+        "softcore": false,
+        "title": "New York",
+        "video": false,
+        "vote_average": 6.27,
+        "vote_count": 87
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:44.655837+00:00",
+  "source": "TMDb"
+}

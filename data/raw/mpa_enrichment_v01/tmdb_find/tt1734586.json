@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1734586?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          18
+        ],
+        "id": 119458,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Supercapitalist",
+        "overview": "A maverick New York hedge fund trader with uncanny analytic abilities moves to Hong Kong and orchestrates a mega-deal that swiftly escalates beyond his control.",
+        "popularity": 1.6384,
+        "poster_path": "/qQrVjSPIarrSnpY9O1eZH01VbUh.jpg",
+        "release_date": "2012-08-10",
+        "softcore": false,
+        "title": "Supercapitalist",
+        "video": false,
+        "vote_average": 3.8,
+        "vote_count": 10
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:27.473370+00:00",
+  "source": "TMDb"
+}

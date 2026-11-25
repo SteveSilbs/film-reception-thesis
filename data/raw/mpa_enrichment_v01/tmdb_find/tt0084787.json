@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0084787?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+        "genre_ids": [
+          27,
+          9648,
+          878
+        ],
+        "id": 1091,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Thing",
+        "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+        "popularity": 20.867,
+        "poster_path": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+        "release_date": "1982-06-25",
+        "softcore": false,
+        "title": "The Thing",
+        "video": false,
+        "vote_average": 8.072,
+        "vote_count": 8232
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:27:38.296009+00:00",
+  "source": "TMDb"
+}

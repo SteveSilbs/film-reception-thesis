@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12752246?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9zC8xfzdsvsyujtG2SxUQ5lAlZ7.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 849365,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Double Walker",
+        "overview": "A young woman's ghost investigates the mysterious events that led to her own murder.",
+        "popularity": 1.098,
+        "poster_path": "/hA8XJuMIHf9AVbfKhh3KA1hmJZ7.jpg",
+        "release_date": "2021-11-12",
+        "softcore": false,
+        "title": "Double Walker",
+        "video": false,
+        "vote_average": 5.925,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:34.284907+00:00",
+  "source": "TMDb"
+}

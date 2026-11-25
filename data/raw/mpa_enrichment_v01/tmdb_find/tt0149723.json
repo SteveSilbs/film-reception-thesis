@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0149723?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r9843pYwbf2NtyeJfqnlra19cTt.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 44297,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "L'assedio",
+        "overview": "While in exile in Italy, an African woman finds herself trying to get back home and free her imprisoned husband. But the only man that can help her do so is in love with her.",
+        "popularity": 1.289,
+        "poster_path": "/ZV18CMRVkUT119mmkGCz6mj6AD.jpg",
+        "release_date": "1998-02-05",
+        "softcore": false,
+        "title": "Besieged",
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 67
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:21:43.068751+00:00",
+  "source": "TMDb"
+}

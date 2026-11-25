@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101026?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ovxdPoXYb3raXOAqokCqkCR83Jx.jpg",
+        "genre_ids": [
+          35,
+          10749,
+          18
+        ],
+        "id": 2469,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "¡Átame!",
+        "overview": "After being released from a mental hospital, a troubled young man tracks down an actress he once had sex with and forces her into captivity, determined to make her part of his life.",
+        "popularity": 3.3851,
+        "poster_path": "/4eNyqA543ixNCME8pcADgP9wb1i.jpg",
+        "release_date": "1990-01-22",
+        "softcore": false,
+        "title": "Tie Me Up! Tie Me Down!",
+        "video": false,
+        "vote_average": 6.826,
+        "vote_count": 725
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:32.410733+00:00",
+  "source": "TMDb"
+}

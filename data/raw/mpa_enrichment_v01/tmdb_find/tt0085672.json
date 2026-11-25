@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0085672?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xY8vAc6M39vappej93vlKa3ZiFc.jpg",
+        "genre_ids": [
+          28,
+          12,
+          14
+        ],
+        "id": 26452,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hercules",
+        "overview": "Hercules, a semi-divine being, squares off against King Minos, who is attempting to use science to gain power and take over the world. With the help of a benevolent sorceress, Circe, Hercules tries to save his beloved Cassiopeia from being sacrificed by Minos, and struggles against laser-breathing creatures and an evil sorceress.",
+        "popularity": 2.1437,
+        "poster_path": "/x02VMg4z7frtezt7bGSAw37mHqg.jpg",
+        "release_date": "1983-08-12",
+        "softcore": false,
+        "title": "Hercules",
+        "video": false,
+        "vote_average": 4.9,
+        "vote_count": 125
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:10.865294+00:00",
+  "source": "TMDb"
+}

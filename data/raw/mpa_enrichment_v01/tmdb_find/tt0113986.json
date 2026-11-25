@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0113986?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4snl08qYXCUti8JBD2qeCV5kktX.jpg",
+        "genre_ids": [
+          10749,
+          35
+        ],
+        "id": 11472,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nine Months",
+        "overview": "When he finds out his longtime girlfriend is pregnant, a commitment-phobe realizes he might have to change his lifestyle for better or much, much worse.",
+        "popularity": 5.3858,
+        "poster_path": "/y3VwPenHpiuIGb0fhgyt7PXZKLB.jpg",
+        "release_date": "1995-07-12",
+        "softcore": false,
+        "title": "Nine Months",
+        "video": false,
+        "vote_average": 5.721,
+        "vote_count": 725
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:33:28.704775+00:00",
+  "source": "TMDb"
+}

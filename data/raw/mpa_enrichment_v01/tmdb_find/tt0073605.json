@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073605?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9HZA7WVJTd2qYPFfkugxOR0Cu7p.jpg",
+        "genre_ids": [
+          35,
+          37
+        ],
+        "id": 42261,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Rancho Deluxe",
+        "overview": "Two drifters, of widely varying backgrounds, rustle cattle and try to avoid being caught in contemporary Montana.",
+        "popularity": 1.4403,
+        "poster_path": "/4YiawzqRAQZ6BdPLJfvzFFxm18k.jpg",
+        "release_date": "1975-03-14",
+        "softcore": false,
+        "title": "Rancho Deluxe",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 34
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:30.142299+00:00",
+  "source": "TMDb"
+}

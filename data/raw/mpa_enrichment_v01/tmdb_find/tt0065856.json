@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0065856?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vehhfFGWUsthy2frL0AJxmJzEyy.jpg",
+        "genre_ids": [
+          18,
+          27,
+          53
+        ],
+        "id": 71943,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "House of Dark Shadows",
+        "overview": "Barnabas Collins searches for a cure for vampirism in order to marry a woman resembling his long-lost fiancée Josette.",
+        "popularity": 1.5217,
+        "poster_path": "/uI2bfcqbuF4gowoqYx9422PzoS4.jpg",
+        "release_date": "1970-09-09",
+        "softcore": false,
+        "title": "House of Dark Shadows",
+        "video": false,
+        "vote_average": 6.619,
+        "vote_count": 88
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:05:52.191212+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0100442?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qQWlRTI59a9wtj43pE9WToKdBoT.jpg",
+        "genre_ids": [
+          28,
+          53,
+          80
+        ],
+        "id": 31598,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Q & A",
+        "overview": "A young district attorney seeking to prove a case against a corrupt police detective encounters a former lover and her new protector, a crime boss who refuses to help him.",
+        "popularity": 2.9156,
+        "poster_path": "/q45dAIysDhTNiLrqAyhEhWwxxCj.jpg",
+        "release_date": "1990-04-27",
+        "softcore": false,
+        "title": "Q & A",
+        "video": false,
+        "vote_average": 5.904,
+        "vote_count": 204
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:10.055791+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073075?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xQdWCmtuwOBmjPD1XV5s3bHixGu.jpg",
+        "genre_ids": [
+          12,
+          18
+        ],
+        "id": 19740,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Great Waldo Pepper",
+        "overview": "A biplane pilot and WWI veteran takes up barnstorming and later a movie career in his quest for the glory days he misses.",
+        "popularity": 1.9417,
+        "poster_path": "/oe8ew2TXKbAoMTXHjHNIWWZKDBr.jpg",
+        "release_date": "1975-03-13",
+        "softcore": false,
+        "title": "The Great Waldo Pepper",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:15.292854+00:00",
+  "source": "TMDb"
+}

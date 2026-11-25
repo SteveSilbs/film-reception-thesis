@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1846472?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tDbWiJNqQHBqyaAs4vaAlEYwujQ.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 122089,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Après Mai",
+        "overview": "During the 1970s a student named Gilles gets entangled in contemporary political turmoils although he would rather just be a creative artist. While torn between his solidarity to his friends and his personal ambitions he falls in love with Christine.",
+        "popularity": 3.0023,
+        "poster_path": "/lNK5WkNlTyi6FbHMaCYYBCoKL88.jpg",
+        "release_date": "2012-11-14",
+        "softcore": false,
+        "title": "Something in the Air",
+        "video": false,
+        "vote_average": 5.9,
+        "vote_count": 101
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:38.845938+00:00",
+  "source": "TMDb"
+}

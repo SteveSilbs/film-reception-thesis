@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107798?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dMFVSGbgtVTedpewA4PHykQuEEK.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 9944,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Pelican Brief",
+        "overview": "A law student's theory about the recent deaths of two Supreme Court justices embroils her in a far-reaching web of murder, corruption, and greed.",
+        "popularity": 7.983,
+        "poster_path": "/7B1HS0SqfJR1jbeHS6V0ZWdzLXP.jpg",
+        "release_date": "1993-09-17",
+        "softcore": false,
+        "title": "The Pelican Brief",
+        "video": false,
+        "vote_average": 6.597,
+        "vote_count": 1828
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:57.342834+00:00",
+  "source": "TMDb"
+}

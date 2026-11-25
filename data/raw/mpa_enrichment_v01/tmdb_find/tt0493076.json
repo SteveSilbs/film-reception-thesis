@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0493076?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/twio8SQ4gHB0j74nM7lHanCVyar.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 360389,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Nina",
+        "overview": "The story of the late jazz musician and classical pianist Nina Simone including her rise to fame and relationship with her manager Clifton Henderson.",
+        "popularity": 2.5558,
+        "poster_path": "/bgu5NoLBb8Pf84qKiVqK54BsRrr.jpg",
+        "release_date": "2016-04-22",
+        "softcore": false,
+        "title": "Nina",
+        "video": false,
+        "vote_average": 5.2,
+        "vote_count": 92
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:08.451663+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4351548?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9tIGBB0VUWLLsiG4JqinSPKVYBE.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 396774,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bomb City",
+        "overview": "An ongoing feud between punk rockers and a more affluent clique in a small Texas town leads to a hate crime.",
+        "popularity": 2.0981,
+        "poster_path": "/kho48mWJ5xuiLn5bpuIvO6ZP7ep.jpg",
+        "release_date": "2017-03-31",
+        "softcore": false,
+        "title": "Bomb City",
+        "video": false,
+        "vote_average": 7.086,
+        "vote_count": 290
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:46:00.019900+00:00",
+  "source": "TMDb"
+}

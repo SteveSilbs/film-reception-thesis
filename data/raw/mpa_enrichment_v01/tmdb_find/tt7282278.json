@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7282278?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nUui6tHwlrYtgWTc77QydfvRJ1R.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          18
+        ],
+        "id": 552709,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Long Lost",
+        "overview": "When Seth receives a mysterious letter inviting him to spend the weekend at a secluded mansion in the country, he soon realizes the people inside the house may know him better than he knows himself.",
+        "popularity": 1.4229,
+        "poster_path": "/6rnoE1eWLUviAxeD5eo8Cr4KfP.jpg",
+        "release_date": "2019-03-29",
+        "softcore": false,
+        "title": "Long Lost",
+        "video": false,
+        "vote_average": 5.128,
+        "vote_count": 47
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:21.626262+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120687?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3EHrfyZ8GZqJLviBlSCvmXryh4z.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 96196,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Governess",
+        "overview": "When the father of privileged Rosina da Silva violently dies, she decides to pass herself off as a gentile and finds employment with a family in faraway Scotland. Soon she and the family father, Charles, start a passionate secret affair.",
+        "popularity": 1.6734,
+        "poster_path": "/xi1nfYolXIJI6bV8YGq1Zv7XwTz.jpg",
+        "release_date": "1998-07-31",
+        "softcore": false,
+        "title": "The Governess",
+        "video": false,
+        "vote_average": 5.804,
+        "vote_count": 28
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:40:37.704845+00:00",
+  "source": "TMDb"
+}

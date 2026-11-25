@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1449283?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/e0SlSnLQzIhdcr86akVJinA1Jau.jpg",
+        "genre_ids": [
+          16,
+          10751,
+          12,
+          35
+        ],
+        "id": 51162,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Winnie the Pooh",
+        "overview": "During an ordinary day in Hundred Acre Wood, Winnie the Pooh sets out to find some honey. Misinterpreting a note from Christopher Robin, Owl convinces Pooh, Tigger, Rabbit, Piglet, Kanga, Roo, and Eeyore that their young friend has been captured by a creature named \"Backson\" and they set out to rescue him.",
+        "popularity": 10.3414,
+        "poster_path": "/xlFs85nq62jeR4a9iHNGB113m6x.jpg",
+        "release_date": "2011-04-06",
+        "softcore": false,
+        "title": "Winnie the Pooh",
+        "video": false,
+        "vote_average": 6.905,
+        "vote_count": 985
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:49.052062+00:00",
+  "source": "TMDb"
+}

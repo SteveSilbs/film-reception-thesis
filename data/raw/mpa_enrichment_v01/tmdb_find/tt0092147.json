@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092147?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/d3zD3SZbi6mPSOt8BnLvo0OD3MF.jpg",
+        "genre_ids": [
+          35,
+          27
+        ],
+        "id": 34223,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vamp",
+        "overview": "Two fraternity pledges go to a sleazy bar in search of a stripper for their college friends, unaware it is occupied by vampires.",
+        "popularity": 2.4874,
+        "poster_path": "/fWXjESqmqU8QCrfWowVcdeC8Uij.jpg",
+        "release_date": "1986-07-18",
+        "softcore": false,
+        "title": "Vamp",
+        "video": false,
+        "vote_average": 5.811,
+        "vote_count": 190
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:08.017406+00:00",
+  "source": "TMDb"
+}

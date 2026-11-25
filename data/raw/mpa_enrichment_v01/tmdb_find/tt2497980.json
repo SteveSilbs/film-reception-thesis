@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2497980?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9e8YUGZOKHoLo66n5DQy8ImqEzt.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 281418,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Lookalike",
+        "overview": "Two crooks looking out for a drug lord's love interest scramble to find a look-alike after she dies unexpectedly.",
+        "popularity": 2.0135,
+        "poster_path": "/nbh8jiX08b6QMAz2OUh7MGv6ErA.jpg",
+        "release_date": "2014-07-11",
+        "softcore": false,
+        "title": "The Lookalike",
+        "video": false,
+        "vote_average": 4.985,
+        "vote_count": 65
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:37:50.243986+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118571?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8IFCWQ0fQEukqNY7LAljl7DuFZf.jpg",
+        "genre_ids": [
+          28,
+          53
+        ],
+        "id": 9772,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Air Force One",
+        "overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+        "popularity": 9.3813,
+        "poster_path": "/evO1iENjLpUnbwjnt5XK85jRYob.jpg",
+        "release_date": "1997-07-25",
+        "softcore": false,
+        "title": "Air Force One",
+        "video": false,
+        "vote_average": 6.466,
+        "vote_count": 3425
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:09.378723+00:00",
+  "source": "TMDb"
+}

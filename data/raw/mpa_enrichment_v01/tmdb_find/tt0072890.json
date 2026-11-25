@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072890?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ahqTRP5mPOm3fMO8WjXbHlaF4Mo.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 968,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Dog Day Afternoon",
+        "overview": "Based on the true story of would-be Brooklyn bank robbers John Wojtowicz and Salvatore Naturile. Sonny and Sal attempt a bank heist which quickly turns sour and escalates into a hostage situation and stand-off with the police. As Sonny's motives for the robbery are slowly revealed and things become more complicated, the heist turns into a media circus.",
+        "popularity": 7.6658,
+        "poster_path": "/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
+        "release_date": "1975-09-21",
+        "softcore": false,
+        "title": "Dog Day Afternoon",
+        "video": false,
+        "vote_average": 7.854,
+        "vote_count": 3497
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:08.537846+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0086425?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rZXTcmx7mKysaseyWZHs6wzPAcZ.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 11050,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Terms of Endearment",
+        "overview": "Aurora, a finicky woman, is in search of true love while her daughter faces marital issues. Together, they help each other deal with problems and find reasons to live a joyful life.",
+        "popularity": 4.0405,
+        "poster_path": "/l77DRjJuykqKMtD9GTK4YT7qKHW.jpg",
+        "release_date": "1983-11-20",
+        "softcore": false,
+        "title": "Terms of Endearment",
+        "video": false,
+        "vote_average": 7.109,
+        "vote_count": 856
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:28:45.175944+00:00",
+  "source": "TMDb"
+}

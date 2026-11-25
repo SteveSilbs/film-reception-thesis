@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13141250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
+        "genre_ids": [
+          9648,
+          53,
+          28,
+          18
+        ],
+        "id": 862552,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ritual Killer",
+        "overview": "Unable to process the death of his daughter, Detective Boyd embarks on a hunt for a serial killer who murders according to a brutal tribal ritual: Muti. The only person who can help Boyd is Professor Mackles, an anthropologist who hides an unspeakable secret. The line between sanity and madness thins as Boyd goes deeper into the killer’s world.",
+        "popularity": 6.5207,
+        "poster_path": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "release_date": "2023-03-09",
+        "softcore": false,
+        "title": "The Ritual Killer",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 379
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:24:18.317263+00:00",
+  "source": "TMDb"
+}

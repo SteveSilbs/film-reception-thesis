@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0162677?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pXXhErx4sn30BuOnhNeGJX8mQ7r.jpg",
+        "genre_ids": [
+          80,
+          18,
+          53
+        ],
+        "id": 10279,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Summer of Sam",
+        "overview": "Spike Lee's take on the \"Son of Sam\" murders in New York City during the summer of 1977 centering on the residents of an Italian-American Northeast Bronx neighborhood who live in fear and distrust of one another.",
+        "popularity": 3.1403,
+        "poster_path": "/yvGGA2CbT6xyFVTZUA9f2ok0q5V.jpg",
+        "release_date": "1999-06-28",
+        "softcore": false,
+        "title": "Summer of Sam",
+        "video": false,
+        "vote_average": 6.505,
+        "vote_count": 549
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:22:40.720195+00:00",
+  "source": "TMDb"
+}

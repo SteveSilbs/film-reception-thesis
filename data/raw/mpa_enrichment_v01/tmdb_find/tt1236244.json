@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1236244?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10402,
+          99
+        ],
+        "id": 124267,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Neil Young Trunk Show",
+        "overview": "The second of Jonathan Demme's three Neil Young performance docs.",
+        "popularity": 1.3599,
+        "poster_path": "/gDXwULyr9TIpgjY26LCrycIEuOw.jpg",
+        "release_date": "2009-03-21",
+        "softcore": false,
+        "title": "Neil Young Trunk Show",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:01.926220+00:00",
+  "source": "TMDb"
+}

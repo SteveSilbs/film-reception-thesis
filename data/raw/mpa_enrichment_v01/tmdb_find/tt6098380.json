@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6098380?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/px8rtxeHaFs065bk26etiF7yEmn.jpg",
+        "genre_ids": [
+          27
+        ],
+        "id": 540291,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Isabelle",
+        "overview": "A young couple's dream of starting a family shatters as they descend into the depths of paranoia and must struggle to survive an evil presence that wants nothing more than their very own lives.",
+        "popularity": 2.0541,
+        "poster_path": "/7AKS0KlPv9WdgzbGj5kdP6WKb9q.jpg",
+        "release_date": "2019-05-24",
+        "softcore": false,
+        "title": "Isabelle",
+        "video": false,
+        "vote_average": 5.096,
+        "vote_count": 146
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:51:34.405813+00:00",
+  "source": "TMDb"
+}

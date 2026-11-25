@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1185405?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 37203,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Throw Down Your Heart",
+        "overview": "A film crew follows the well-known banjo player Bela Fleck on his travels to Africa, where he learns about the instrument's origins.",
+        "popularity": 1.0452,
+        "poster_path": "/d2kRKnnmZYahWcD18YHkxST8K2V.jpg",
+        "release_date": "2008-12-10",
+        "softcore": false,
+        "title": "Throw Down Your Heart",
+        "video": false,
+        "vote_average": 5.3,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:22:10.111268+00:00",
+  "source": "TMDb"
+}

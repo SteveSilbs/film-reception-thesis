@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068575?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fHKyWtxGIDQ21JcL7Le6rmX36Q1.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 16993,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fat City",
+        "overview": "The story of two men, a veteran boxer who is down and out, and a young man who is just starting his life and boxing career. Their fighting careers cross paths as their lives and fortunes head in opposite directions.",
+        "popularity": 2.5739,
+        "poster_path": "/7ag7BOMnAuDKwNyI0wc8jTeimRb.jpg",
+        "release_date": "1972-07-26",
+        "softcore": false,
+        "title": "Fat City",
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 190
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:39.956109+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0285879?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          10749
+        ],
+        "id": 54390,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Passionada",
+        "overview": "The film is a romantic comedy about the Portuguese widow of a fisherman who died at sea. The widow's teenage daughter, who wants to be a professional gambler, convinces her mother to date a British man who's new in town. The widow falls for the Brit, who pretends to be in the fishing business but is actually a professional gambler. The naïve daughter gets into some trouble.",
+        "popularity": 1.7234,
+        "poster_path": "/9cK4hlEu7Tw3Xm4Pf97bkrWnNwH.jpg",
+        "release_date": "2003-08-17",
+        "softcore": false,
+        "title": "Passionada",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:26:47.098954+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10260692?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/31WLnNHLGqm0nVwDUx3kfjyCD1z.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 616982,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Faith Based",
+        "overview": "When two idiot friends realize all \"faith based\" films make buckets of cash, they set out on a mission to make one of their own.",
+        "popularity": 1.7573,
+        "poster_path": "/2EobXh41lnhIo9RPoH3Sf2exxu2.jpg",
+        "release_date": "2020-10-09",
+        "softcore": false,
+        "title": "Faith Based",
+        "video": false,
+        "vote_average": 4.367,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:35.998262+00:00",
+  "source": "TMDb"
+}

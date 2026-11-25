@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0116250?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/aZtinn0RhlDMYQU0jlotEzJ3tJc.jpg",
+        "genre_ids": [
+          36,
+          18
+        ],
+        "id": 8818,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Evita",
+        "overview": "The hit musical based on the life of Evita Duarte, an Argentinian actress who eventually became the wife of Argentinian president Juan Perón, and the most beloved and hated woman in Argentina.",
+        "popularity": 3.729,
+        "poster_path": "/mVdQatilUGMtB6sV4FXA7O473UD.jpg",
+        "release_date": "1996-12-14",
+        "softcore": false,
+        "title": "Evita",
+        "video": false,
+        "vote_average": 6.057,
+        "vote_count": 533
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:34:56.155122+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094596?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uqcYcBve5TDElL5buSzOMHWIqPA.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 465,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "36 Fillette",
+        "overview": "A 14-year-old pursues romance with a man while vacationing with her family in Switzerland.",
+        "popularity": 3.2119,
+        "poster_path": "/fjqm3VnyDh6X6Yx5o9wANj7glaA.jpg",
+        "release_date": "1988-03-23",
+        "softcore": false,
+        "title": "36 Fillette",
+        "video": false,
+        "vote_average": 5.023,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:04.578426+00:00",
+  "source": "TMDb"
+}

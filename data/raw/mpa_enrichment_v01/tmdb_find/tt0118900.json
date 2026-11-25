@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118900?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xCvbe2cTLc27EB1AtQhVrzqoZoY.jpg",
+        "genre_ids": [
+          28,
+          80,
+          53,
+          18
+        ],
+        "id": 14398,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Gang Related",
+        "overview": "After murdering an undercover DEA agent, two corrupt cops scramble to cover up what they've done.",
+        "popularity": 3.839,
+        "poster_path": "/zvl4RYK5OHo2d9V1aUkHkxhh9Zv.jpg",
+        "release_date": "1997-10-08",
+        "softcore": false,
+        "title": "Gang Related",
+        "video": false,
+        "vote_average": 6.366,
+        "vote_count": 183
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:51.260647+00:00",
+  "source": "TMDb"
+}

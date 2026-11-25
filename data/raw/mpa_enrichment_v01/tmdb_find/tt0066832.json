@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066832?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/68XwXH3TG1kMIMYVTOACiLAE3l1.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 21142,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Billy Jack",
+        "overview": "A Euro-Indigenous American Ex-Green Beret hapkido expert saves wild horses from being slaughtered for dog food and helps protect a desert \"freedom school\" for runaways.",
+        "popularity": 1.6145,
+        "poster_path": "/rVE2YKxiHMHTxA5yPZPzsChc37H.jpg",
+        "release_date": "1971-05-01",
+        "softcore": false,
+        "title": "Billy Jack",
+        "video": false,
+        "vote_average": 6.0,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:29.976952+00:00",
+  "source": "TMDb"
+}

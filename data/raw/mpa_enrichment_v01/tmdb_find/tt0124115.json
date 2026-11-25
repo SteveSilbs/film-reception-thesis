@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0124115?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7kpAmSnN4AzAlqQe3gdyxF1m5cT.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 98505,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Le Septième Ciel",
+        "overview": "A bored, sexually frustrated woman's life improves when she begins hypnotherapy and tries feng shui, but her husband's life unravels.",
+        "popularity": 1.3002,
+        "poster_path": "/81BJZBQzgxrS3l0yot8yNTzDH8d.jpg",
+        "release_date": "1997-12-17",
+        "softcore": false,
+        "title": "Seventh Heaven",
+        "video": false,
+        "vote_average": 5.0,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:35.724064+00:00",
+  "source": "TMDb"
+}

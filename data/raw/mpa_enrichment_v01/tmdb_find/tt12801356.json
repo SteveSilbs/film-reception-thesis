@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt12801356?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5fhTStFUZzR2dCiVYTQgSwzzmkI.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 728868,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "MLK/FBI",
+        "overview": "Based on newly declassified files, the film explores the US government’s surveillance and harassment of Martin Luther King, Jr.",
+        "popularity": 1.1365,
+        "poster_path": "/qYG0J3tKCTj8otQQ7buVs3YATBI.jpg",
+        "release_date": "2020-09-15",
+        "softcore": false,
+        "title": "MLK/FBI",
+        "video": false,
+        "vote_average": 6.857,
+        "vote_count": 21
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:23:43.833358+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074777?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ecM0WDKsryZ6FIDRARPwNSppCJp.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 37774,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Tycoon",
+        "overview": "Monroe Stahr, a successful movie producer, pursues a beautiful and elusive young woman — all the while working himself to death.",
+        "popularity": 2.5257,
+        "poster_path": "/sETEj1ieRCH4suyaW7D3q4XfFWJ.jpg",
+        "release_date": "1976-11-18",
+        "softcore": false,
+        "title": "The Last Tycoon",
+        "video": false,
+        "vote_average": 6.316,
+        "vote_count": 167
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:17:06.598822+00:00",
+  "source": "TMDb"
+}

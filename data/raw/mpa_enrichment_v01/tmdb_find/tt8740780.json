@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8740780?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6TY4qyOxHazZJP32fmUf5tMdTPc.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 578847,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Skyman",
+        "overview": "The story of Carl Merryweather who believes he experienced an alien encounter at 10-years-old and is now trying to reconnect with the UFO as the same location.",
+        "popularity": 1.7093,
+        "poster_path": "/jII3orHzFYbNCF4fNqem2yW2STG.jpg",
+        "release_date": "2020-06-30",
+        "softcore": false,
+        "title": "Skyman",
+        "video": false,
+        "vote_average": 4.917,
+        "vote_count": 12
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:26.863531+00:00",
+  "source": "TMDb"
+}

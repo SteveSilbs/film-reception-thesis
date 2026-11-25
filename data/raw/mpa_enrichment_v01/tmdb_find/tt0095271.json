@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095271?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zE4I9YvrrMUfwDZ3zLiN10eRZxG.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 11357,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Halloween 4: The Return of Michael Myers",
+        "overview": "Ten years after his original massacre, the invalid Michael Myers awakens on Halloween Eve and returns to Haddonfield to kill his seven-year-old niece.",
+        "popularity": 5.8424,
+        "poster_path": "/eFSOkXF9n9hsfGv45MDsPixiOyx.jpg",
+        "release_date": "1988-10-21",
+        "softcore": false,
+        "title": "Halloween 4: The Return of Michael Myers",
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 2102
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:52.700731+00:00",
+  "source": "TMDb"
+}

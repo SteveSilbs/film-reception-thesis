@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt13528840?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jUtoe0zqRVFBtuptIhipQaLiUcP.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 806694,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "God's Time",
+        "overview": "Two best friends and recovering addicts embark on a frantic chase through New York City to stop the woman they are both in love with from killing her ex-boyfriend.",
+        "popularity": 0.9938,
+        "poster_path": "/uEBpFcsvqwuEQJbk6B6ML6OAcLU.jpg",
+        "release_date": "2023-02-24",
+        "softcore": false,
+        "title": "God's Time",
+        "video": false,
+        "vote_average": 4.833,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:25:13.614118+00:00",
+  "source": "TMDb"
+}

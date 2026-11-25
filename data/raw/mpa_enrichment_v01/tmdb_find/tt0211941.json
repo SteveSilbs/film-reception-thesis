@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0211941?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uDl31WSjYoRRLyajhLuo6nelaT8.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 3178,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Beat",
+        "overview": "The true story of two murders that shaped the lives of several college students who went on to become some of the most influential writers of the \"Beat Generation.\"",
+        "popularity": 2.6335,
+        "poster_path": "/dXR7W5Vf7HV1qGiwtIDJPgFxBSM.jpg",
+        "release_date": "2000-01-29",
+        "softcore": false,
+        "title": "Beat",
+        "video": false,
+        "vote_average": 5.156,
+        "vote_count": 32
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:24:52.817788+00:00",
+  "source": "TMDb"
+}

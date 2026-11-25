@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107612?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nddtdxD1HSYD1LabTsiV8aHVr6p.jpg",
+        "genre_ids": [
+          10751,
+          35
+        ],
+        "id": 19371,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Nanny",
+        "overview": "A former pro-wrestler is hired to be the bodyguard/nanny for a couple of bratty kids whose inventor father is being stalked by a rival.",
+        "popularity": 2.7944,
+        "poster_path": "/gSRSvh9kSEgCOsPR7yrH0ueh4lC.jpg",
+        "release_date": "1993-04-02",
+        "softcore": false,
+        "title": "Mr. Nanny",
+        "video": false,
+        "vote_average": 5.1,
+        "vote_count": 207
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:45.976061+00:00",
+  "source": "TMDb"
+}

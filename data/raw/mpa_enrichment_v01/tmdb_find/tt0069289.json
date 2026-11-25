@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0069289?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mSGie9GCD6nRv8Wmc8LT7maNVCh.jpg",
+        "genre_ids": [
+          10751,
+          16,
+          12,
+          18,
+          35
+        ],
+        "id": 15242,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Snoopy, Come Home",
+        "overview": "When Snoopy receives a letter from his original owner Lila, he goes to visit her in the hospital while Charlie Brown and the gang are on the lookout for him. Suddenly, Snoopy feels that he must go live with Lila, but must say goodbye to all his friends. In his adventure to the hospital, he encounters numerous \"No Dogs Allowed\" signs, an annoying little girl who desires to keep him, and more!",
+        "popularity": 1.948,
+        "poster_path": "/vGYhYtoXkpjXTZ7KLQMJehwfLG0.jpg",
+        "release_date": "1972-08-09",
+        "softcore": false,
+        "title": "Snoopy, Come Home",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 166
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:05.555017+00:00",
+  "source": "TMDb"
+}

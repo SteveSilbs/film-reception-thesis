@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11648994?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pBGvbsjqqm75vxlOmgP0iPWEwAw.jpg",
+        "genre_ids": [
+          18,
+          53,
+          35
+        ],
+        "id": 934047,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "A Lot of Nothing",
+        "overview": "An upper middle class married couple find their lives spiraling out of control when they decide to take justice into their own hands and seek retribution against their neighbor.",
+        "popularity": 2.1071,
+        "poster_path": "/hqHyPpqSh0UnBbEhioqDlPlHqYW.jpg",
+        "release_date": "2023-02-03",
+        "softcore": false,
+        "title": "A Lot of Nothing",
+        "video": false,
+        "vote_average": 5.273,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:34.065812+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0792986?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7MXBayedYNqrikpsZfVlyZrQXmD.jpg",
+        "genre_ids": [
+          16,
+          27,
+          9648
+        ],
+        "id": 16137,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Peur(s) du noir",
+        "overview": "Several scary black-and-white animated segments in different styles appeal to our fear(s) of the dark.",
+        "popularity": 1.3891,
+        "poster_path": "/9i48eXAo1fviuN6PBhkjl6HT7WS.jpg",
+        "release_date": "2007-10-21",
+        "softcore": false,
+        "title": "Fear(s) of the Dark",
+        "video": false,
+        "vote_average": 6.25,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:33:34.945277+00:00",
+  "source": "TMDb"
+}

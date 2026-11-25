@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10380900?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pYrJw5JfNPdl19JKKMS7IS3ZhA.jpg",
+        "genre_ids": [
+          18,
+          878,
+          35
+        ],
+        "id": 609490,
+        "media_type": "movie",
+        "original_language": "ru",
+        "original_title": "Петровы в гриппе",
+        "overview": "With the city in the throes of a flu epidemic, the Petrov family struggles through yet another day in a country where the past is never past, the present is a booze-fueled, icy fever dream of violence and tenderness, and where – beneath layers of the ordinary – things turn out to be extraordinary.",
+        "popularity": 1.2813,
+        "poster_path": "/21tEnMDu4eZ2kYPcdcwibxEqiYr.jpg",
+        "release_date": "2021-09-09",
+        "softcore": false,
+        "title": "Petrov's Flu",
+        "video": false,
+        "vote_average": 6.359,
+        "vote_count": 99
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:59.651680+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt10540510?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b0wvlhQdnBMKjkxDDs3OqHVYgCW.jpg",
+        "genre_ids": [
+          16,
+          18,
+          10402,
+          14,
+          36
+        ],
+        "id": 642538,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "犬王",
+        "overview": "A cursed dancer and a blind musician — both ostracized by society — become business partners and inseparable friends as their larger-than-life concerts propel them to stardom in 14th century Japan.",
+        "popularity": 3.2991,
+        "poster_path": "/67WmijqW7fjmLcc0eKZtW59Hf4d.jpg",
+        "release_date": "2022-05-28",
+        "softcore": false,
+        "title": "Inu-Oh",
+        "video": false,
+        "vote_average": 7.431,
+        "vote_count": 173
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:36:25.870435+00:00",
+  "source": "TMDb"
+}

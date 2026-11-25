@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118787?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2wOvyxAUiP76qqLIsayMPMhUi8g.jpg",
+        "genre_ids": [
+          10751,
+          12,
+          35,
+          18
+        ],
+        "id": 15170,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buddy",
+        "overview": "An eccentric socialite raises a gorilla as her son.",
+        "popularity": 2.0669,
+        "poster_path": "/88l3mMtQcHE5JW8gJmQJm9fmpAH.jpg",
+        "release_date": "1997-06-06",
+        "softcore": false,
+        "title": "Buddy",
+        "video": false,
+        "vote_average": 4.968,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:34.056897+00:00",
+  "source": "TMDb"
+}

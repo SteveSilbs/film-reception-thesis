@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0099581?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fu8pdH9bV7ILcgoRqPiMOQB41Bx.jpg",
+        "genre_ids": [
+          28,
+          35,
+          80
+        ],
+        "id": 12719,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Flashback",
+        "overview": "A hippie radical, Huey Walker has been a fugitive for decades, accused of a crime that he may not have committed. Finally apprehended, Walker is escorted to trial by uptight 20-something FBI agent John Buckner. While the two seem to be polar opposites, it turns out that Buckner may have more in common with Walker than is initially apparent, a point that is driven home when the pair faces off against a sinister small-town sheriff.",
+        "popularity": 2.2586,
+        "poster_path": "/zHJbL26SdgeWbKFJVKNfEI4LJwS.jpg",
+        "release_date": "1990-02-02",
+        "softcore": false,
+        "title": "Flashback",
+        "video": false,
+        "vote_average": 6.368,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:19:29.672768+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1174042?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g3ssu6APqfJ2z64VEzzZIzK5AY8.jpg",
+        "genre_ids": [
+          10749,
+          35,
+          18
+        ],
+        "id": 70588,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Myth of the American Sleepover",
+        "overview": "Four young people navigate the suburban wonderland of metro-Detroit looking for love and adventure on the last weekend of summer.",
+        "popularity": 2.0152,
+        "poster_path": "/q77L4LZgcjOBvsOtKZ5zuk9GVZy.jpg",
+        "release_date": "2011-04-07",
+        "softcore": false,
+        "title": "The Myth of the American Sleepover",
+        "video": false,
+        "vote_average": 6.004,
+        "vote_count": 131
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:52.088189+00:00",
+  "source": "TMDb"
+}

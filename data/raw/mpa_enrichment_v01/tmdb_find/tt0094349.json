@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094349?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qNYWkqaVzgJm2dkGW5TlPMW18eO.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 71329,
+        "media_type": "movie",
+        "original_language": "bm",
+        "original_title": "Yeelen",
+        "overview": "A young man with magical powers journeys to his uncle to request help in fighting his sorcerer father.",
+        "popularity": 2.2001,
+        "poster_path": "/xjckmcnKK6Ex6wHrVydu4F21h3t.jpg",
+        "release_date": "1987-07-01",
+        "softcore": false,
+        "title": "Yeelen",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 76
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:03.548707+00:00",
+  "source": "TMDb"
+}

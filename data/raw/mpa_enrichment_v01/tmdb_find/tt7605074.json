@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7605074?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wIrqeoJHYtZmneqIufPtcOHMjOg.jpg",
+        "genre_ids": [
+          878,
+          28,
+          18
+        ],
+        "id": 535167,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "流浪地球",
+        "overview": "When the Sun begins to expand in such a way that it will inevitably engulf and destroy the Earth in a hundred years, united mankind finds a way to avoid extinction by propelling the planet out of the Solar System using gigantic engines, moving it to a new home located four light years away, an epic journey that will last thousands of years.",
+        "popularity": 6.5673,
+        "poster_path": "/z3MXFdFjrYmoxOEFgE1wuphwo2a.jpg",
+        "release_date": "2019-02-05",
+        "softcore": false,
+        "title": "The Wandering Earth",
+        "video": false,
+        "vote_average": 6.636,
+        "vote_count": 1210
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:31:02.644071+00:00",
+  "source": "TMDb"
+}

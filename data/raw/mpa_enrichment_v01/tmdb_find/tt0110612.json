@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0110612?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sHfxJXELZHyFIt6H8sfCnJkdFMu.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          10749
+        ],
+        "id": 10486,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Father the Hero",
+        "overview": "A teenage girl on vacation in the Bahamas with her divorced father tries to impress a potential boyfriend by saying that her father is actually her lover. Remake of the 1991 French film Mon père, ce héros.",
+        "popularity": 2.8133,
+        "poster_path": "/qOP80oUZRTT7EsV7EZA9aBa95dQ.jpg",
+        "release_date": "1994-02-04",
+        "softcore": false,
+        "title": "My Father the Hero",
+        "video": false,
+        "vote_average": 5.352,
+        "vote_count": 223
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:31:00.209782+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3513522?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/eU8NO4vTjLXuVFtB9dXCSkrtY3q.jpg",
+        "genre_ids": [
+          35,
+          18,
+          14
+        ],
+        "id": 795531,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Potato Dreams of America",
+        "overview": "A true story about a gay boy growing up in the collapsing USSR, his courageous mail-order bride mother, and their adventurous escape to Seattle in the 90s.",
+        "popularity": 2.7937,
+        "poster_path": "/ci0jqn7LJKMzkzYhCl1b9bJ3C4P.jpg",
+        "release_date": "2021-11-11",
+        "softcore": false,
+        "title": "Potato Dreams of America",
+        "video": false,
+        "vote_average": 6.423,
+        "vote_count": 26
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:19.328112+00:00",
+  "source": "TMDb"
+}

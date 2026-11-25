@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1767354?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zoz4vZPe95m0RiUZtMyGeto5L02.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 179826,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Odd Thomas",
+        "overview": "In a California desert town, a short-order cook with clairvoyant abilities encounters a mysterious man with a link to dark, threatening forces.",
+        "popularity": 5.8614,
+        "poster_path": "/skBMhQjHLTU1rp4gutxHp0JuY1C.jpg",
+        "release_date": "2013-01-29",
+        "softcore": false,
+        "title": "Odd Thomas",
+        "video": false,
+        "vote_average": 6.947,
+        "vote_count": 1516
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:47.748558+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0120861?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/r7Ym4rSWfm7HHom9kE3MIODyfhh.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10749
+        ],
+        "id": 76857,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Theory of Flight",
+        "overview": "Richard is assigned public service after crashing his homemade aircraft, leading him to meet Jane, a young woman dying of motor neuron disease. After they strike up a friendship, Jane asks Richard to help fulfill her deepest wish: to lose her virginity before her death.",
+        "popularity": 1.6522,
+        "poster_path": "/wnvKxQ2PwqLf1QOtblr8ICrxXTi.jpg",
+        "release_date": "1999-01-22",
+        "softcore": false,
+        "title": "The Theory of Flight",
+        "video": false,
+        "vote_average": 6.293,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:13.975533+00:00",
+  "source": "TMDb"
+}

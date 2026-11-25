@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0076489?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wq1N2j3cjscFmpxu01W30S0CIZT.jpg",
+        "genre_ids": [
+          14,
+          35
+        ],
+        "id": 24032,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Oh, God!",
+        "overview": "When God appears to an assistant grocery manager as a good natured old man, the Almighty selects him as his messenger for the modern world.",
+        "popularity": 1.7883,
+        "poster_path": "/9QrIWpKS24thkL0g4HrRYAznFDV.jpg",
+        "release_date": "1977-10-07",
+        "softcore": false,
+        "title": "Oh, God!",
+        "video": false,
+        "vote_average": 6.426,
+        "vote_count": 142
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:02.201972+00:00",
+  "source": "TMDb"
+}

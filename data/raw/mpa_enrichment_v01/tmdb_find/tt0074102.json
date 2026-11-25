@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0074102?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/g3L6tOvJIRWSkxnhmoEW1SKEvW3.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 5879,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "愛のコリーダ",
+        "overview": "A passionate telling of the story of Sada Abe, a woman whose affair with her master led to an obsessive and ultimately destructive sexual relationship.",
+        "popularity": 16.3382,
+        "poster_path": "/AiFQbgjgSXWPfbi9iIYT39iXWMW.jpg",
+        "release_date": "1976-09-15",
+        "softcore": false,
+        "title": "In the Realm of the Senses",
+        "video": false,
+        "vote_average": 6.616,
+        "vote_count": 756
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:46.333158+00:00",
+  "source": "TMDb"
+}

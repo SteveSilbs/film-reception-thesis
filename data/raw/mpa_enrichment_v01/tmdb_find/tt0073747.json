@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0073747?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pgVTwsJXv1i2GGZ2yB7KfiYqGAc.jpg",
+        "genre_ids": [
+          53,
+          878,
+          27
+        ],
+        "id": 12223,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Stepford Wives",
+        "overview": "Joanna Eberhart comes to the town of Stepford, Connecticut with her family, but soon discovers there lies a sinister truth in the all too perfect behavior of the female residents.",
+        "popularity": 2.5654,
+        "poster_path": "/5z1ogJJmQkCoU62VJmut4nnc2qs.jpg",
+        "release_date": "1975-02-12",
+        "softcore": false,
+        "title": "The Stepford Wives",
+        "video": false,
+        "vote_average": 6.691,
+        "vote_count": 381
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:16:37.927060+00:00",
+  "source": "TMDb"
+}

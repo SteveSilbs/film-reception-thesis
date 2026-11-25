@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0118736?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bMPIc12GOP0PlOKNVwLmigEi3Dz.jpg",
+        "genre_ids": [
+          12,
+          878,
+          35,
+          28,
+          18
+        ],
+        "id": 24746,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Six-String Samurai",
+        "overview": "In a post-apocalyptic world where the Russians have taken over a nuked USA and Elvis is king of Lost Vegas, Buddy is a '50s rocker and wandering warrior rolled into one, too-cool package. Armed with his six-string in one hand and his sword in the other, Buddy is on his way to Vegas to succeed Elvis as King. Along the way, he saves an orphan who decides to tag along.",
+        "popularity": 1.5797,
+        "poster_path": "/4Lo0pT1gnDAL4hTVMYLwpVWcqR1.jpg",
+        "release_date": "1998-09-18",
+        "softcore": false,
+        "title": "Six-String Samurai",
+        "video": false,
+        "vote_average": 6.252,
+        "vote_count": 156
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:37:25.660577+00:00",
+  "source": "TMDb"
+}

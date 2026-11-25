@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3344922?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/iYS4N87jQcYXnC2WKDlrUvE61Tf.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 283698,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Hungry Hearts",
+        "overview": "The relationship of a couple who meet by chance in New York City is put to the test when they encounter a life or death circumstance.",
+        "popularity": 4.7818,
+        "poster_path": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "release_date": "2015-01-15",
+        "softcore": false,
+        "title": "Hungry Hearts",
+        "video": false,
+        "vote_average": 6.489,
+        "vote_count": 225
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:41:39.416806+00:00",
+  "source": "TMDb"
+}

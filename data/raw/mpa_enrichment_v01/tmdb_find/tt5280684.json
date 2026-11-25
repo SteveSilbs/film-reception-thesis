@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5280684?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/3UpW7HAB7eZrVFmahtN1wZWlSVw.jpg",
+        "genre_ids": [
+          35,
+          27,
+          53,
+          9648
+        ],
+        "id": 434389,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Ice Cream Truck",
+        "overview": "Mary moves back to her suburban hometown to find that the suburbs are scarier in more ways than she ever remembered.",
+        "popularity": 2.0393,
+        "poster_path": "/wOQwPf4OyhM5l5RRQ8GLxNNmS14.jpg",
+        "release_date": "2017-08-18",
+        "softcore": false,
+        "title": "The Ice Cream Truck",
+        "video": false,
+        "vote_average": 4.633,
+        "vote_count": 60
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:49:10.404823+00:00",
+  "source": "TMDb"
+}

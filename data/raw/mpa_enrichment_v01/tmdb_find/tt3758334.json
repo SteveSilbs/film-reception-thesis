@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3758334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53,
+          27
+        ],
+        "id": 376560,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Final Project",
+        "overview": "Six eager students strike out to explore and record live footage of supernatural activity at an abandoned plantation, but one unsettled spirit gives them more than they asked for.",
+        "popularity": 0.8615,
+        "poster_path": "/nd1E6gYAAnQDEu7EaqnLVWvtEs8.jpg",
+        "release_date": "2016-02-12",
+        "softcore": false,
+        "title": "The Final Project",
+        "video": false,
+        "vote_average": 3.2,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:43:26.323083+00:00",
+  "source": "TMDb"
+}

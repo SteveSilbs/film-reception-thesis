@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt7139246?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6lXIPcZfqjemwQ0Mf2TZrq4Jjnr.jpg",
+        "genre_ids": [
+          16,
+          12,
+          10751
+        ],
+        "id": 486072,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Leo Da Vinci: Mission Mona Lisa",
+        "overview": "Life flows peacefully in Vinci: Leonardo is struggling with his incredible inventions, Lorenzo helps him and Gioconda observes them mockingly. When A mysterious storyteller comes to town and speaks of a hidden treasure, an adventure begins.",
+        "popularity": 3.9692,
+        "poster_path": "/4jQAmqOZrpWcIPyAiOLurDXLB88.jpg",
+        "release_date": "2018-01-11",
+        "softcore": false,
+        "title": "Leo Da Vinci: Mission Mona Lisa",
+        "video": false,
+        "vote_average": 5.8,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:30:04.525945+00:00",
+  "source": "TMDb"
+}

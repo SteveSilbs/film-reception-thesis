@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1423636?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8ambFmjspRcp2bfbq5Lgqu46ozV.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 224282,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Torn",
+        "overview": "Two families bond when their teenage sons are killed in an explosion at a suburban mall only to discover one of their children is the prime suspect.",
+        "popularity": 1.1603,
+        "poster_path": "/lPUOxfwSdX9DYwcnMGvrvEOxrJS.jpg",
+        "release_date": "2013-10-18",
+        "softcore": false,
+        "title": "Torn",
+        "video": false,
+        "vote_average": 6.167,
+        "vote_count": 6
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:25.498905+00:00",
+  "source": "TMDb"
+}

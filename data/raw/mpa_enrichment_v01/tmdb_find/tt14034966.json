@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt14034966?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mTOUk5M0LXIATbJDZkeH4xzA2hV.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 795811,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "偶然と想像",
+        "overview": "An unexpected love triangle, a seduction trap, and a random encounter are the three episodes, told in three movements to depict three female characters and trace the trajectories between their choices and regrets.",
+        "popularity": 5.9739,
+        "poster_path": "/z3xqVWOsetW6pSEgx1uiqXfzRet.jpg",
+        "release_date": "2021-04-11",
+        "softcore": false,
+        "title": "Wheel of Fortune and Fantasy",
+        "video": false,
+        "vote_average": 7.222,
+        "vote_count": 371
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:26:10.138432+00:00",
+  "source": "TMDb"
+}

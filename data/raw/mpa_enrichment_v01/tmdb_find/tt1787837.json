@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1787837?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/5g38B5dvD5ys4UWSwwun45NxQx4.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 81716,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "We Were Here",
+        "overview": "A reflective look at the arrival and impact of AIDS in San Francisco and how individuals rose to the occasion during the first years of the crisis.",
+        "popularity": 1.1663,
+        "poster_path": "/64HVJ79MxUlaqr6THC9DGbwf9dR.jpg",
+        "release_date": "2011-09-09",
+        "softcore": false,
+        "title": "We Were Here",
+        "video": false,
+        "vote_average": 6.87,
+        "vote_count": 46
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:03.926704+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1856109?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          10752
+        ],
+        "id": 86723,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Where Soldiers Come From",
+        "overview": "From a small town in northern Michigan to the mountains of Afghanistan, \"Where Soldiers Come From\" follows the journey of childhood friends who join the National Guard after graduating from high school. It chronicles the young men's transformation from teenagers to soldiers to 23-year-old combat veterans. The film offers an intimate look at the young men who fight our wars.",
+        "popularity": 1.2085,
+        "poster_path": "/lFKJ03fvPdvBdSGLGkc50EiaCZj.jpg",
+        "release_date": "2011-09-09",
+        "softcore": false,
+        "title": "Where Soldiers Come From",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 8
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:31:44.989660+00:00",
+  "source": "TMDb"
+}

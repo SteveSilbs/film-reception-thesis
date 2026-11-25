@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1740799?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 75933,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "My Reincarnation",
+        "overview": "Filmed over twenty years, Tibetan Buddhist Master Choogyal Namkhai Norbu watches as his western-born son, Yeshi, who was recognized at birth as the reincarnation of a famous spiritual master, considers departing from tradition to embrace the modern world.",
+        "popularity": 1.3488,
+        "poster_path": "/5J05xmggenRBRQQOYOirDcUDpD3.jpg",
+        "release_date": "2011-10-28",
+        "softcore": false,
+        "title": "My Reincarnation",
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 2
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:30:29.523995+00:00",
+  "source": "TMDb"
+}

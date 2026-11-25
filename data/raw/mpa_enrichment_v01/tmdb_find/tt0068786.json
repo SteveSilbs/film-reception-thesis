@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068786?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/32srArTWOkrRIAwEXm3vlVRK46G.jpg",
+        "genre_ids": [
+          37,
+          18
+        ],
+        "id": 5927,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Junior Bonner",
+        "overview": "With his bronco-busting career on its last legs, Junior Bonner heads to his hometown to try his luck in the annual rodeo. But his fond childhood memories are shattered when he finds his family torn apart by his greedy brother and hard-drinking father.",
+        "popularity": 2.3956,
+        "poster_path": "/qA85YYjQob3gPAFiafuIXFhSZSG.jpg",
+        "release_date": "1972-07-21",
+        "softcore": false,
+        "title": "Junior Bonner",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 119
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:52.652960+00:00",
+  "source": "TMDb"
+}

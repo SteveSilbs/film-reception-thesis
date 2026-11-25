@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0072081?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/13MrwYAGc74LmhS5zhBeXYxs6hz.jpg",
+        "genre_ids": [
+          35,
+          80,
+          9648
+        ],
+        "id": 11843,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Return of the Pink Panther",
+        "overview": "The famous Pink Panther jewel has once again been stolen and Inspector Clouseau is called in to catch the thief. The Inspector is convinced that 'The Phantom' has returned and utilises all of his resources – himself and his Asian manservant – to reveal the identity of 'The Phantom'.",
+        "popularity": 3.9171,
+        "poster_path": "/cDi6lHXmY12SxtjcP6IdK7mB3W1.jpg",
+        "release_date": "1975-05-21",
+        "softcore": false,
+        "title": "The Return of the Pink Panther",
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 705
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:15:45.600482+00:00",
+  "source": "TMDb"
+}

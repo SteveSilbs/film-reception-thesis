@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt20225374?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/uczbEzBD4jJ7EYxySarXeh2liF5.jpg",
+        "genre_ids": [
+          878,
+          18,
+          12,
+          14
+        ],
+        "id": 976720,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Vesper",
+        "overview": "After the collapse of Earth's ecosystem, Vesper, a 13-year-old girl struggling to survive with her paralyzed Father, meets a mysterious Woman with a secret that forces Vesper to use her wits, strength and bio-hacking abilities to fight for the possibility of a future.",
+        "popularity": 4.6168,
+        "poster_path": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "release_date": "2022-08-17",
+        "softcore": false,
+        "title": "Vesper",
+        "video": false,
+        "vote_average": 6.261,
+        "vote_count": 741
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:32:57.898981+00:00",
+  "source": "TMDb"
+}

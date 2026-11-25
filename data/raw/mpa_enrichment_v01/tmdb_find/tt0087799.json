@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0087799?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wE1x0OinNZ7RxFOLfXRSHZ91gx8.jpg",
+        "genre_ids": [
+          35,
+          27,
+          878
+        ],
+        "id": 18462,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Night of the Comet",
+        "overview": "After a comet wipes out most of life on Earth, two Valley Girls find themselves fighting against cannibal zombies and a sinister group of scientists.",
+        "popularity": 5.7084,
+        "poster_path": "/xNXnLXu73LotJ9APaJZZXflBelQ.jpg",
+        "release_date": "1984-11-16",
+        "softcore": false,
+        "title": "Night of the Comet",
+        "video": false,
+        "vote_average": 6.206,
+        "vote_count": 462
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:09:24.520108+00:00",
+  "source": "TMDb"
+}

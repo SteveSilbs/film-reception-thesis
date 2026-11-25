@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0101595?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/smpifJr0V8SsSa9FblO4TkC4lJD.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 53896,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Close My Eyes",
+        "overview": "After some years of tension, Richard begins a sexual relationship with his sister Natalie. Now married, the relationship proves dangerously obsessional.",
+        "popularity": 2.2131,
+        "poster_path": "/HVMvJ3TzjbNOqlOILZWPkfZXt0.jpg",
+        "release_date": "1991-11-22",
+        "softcore": false,
+        "title": "Close My Eyes",
+        "video": false,
+        "vote_average": 5.799,
+        "vote_count": 77
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:20:46.184017+00:00",
+  "source": "TMDb"
+}

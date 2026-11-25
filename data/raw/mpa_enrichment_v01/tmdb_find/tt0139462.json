@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0139462?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/bHTAGzPTQ0aBm7gmfkSnqaHiajM.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 10207,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Message in a Bottle",
+        "overview": "A woman finds a romantic letter in a bottle washed ashore and tracks down the author, a widowed shipbuilder whose wife died tragically early. As a deep and mutual attraction blossoms, the man struggles to make peace with his past so that he can move on and find happiness.",
+        "popularity": 4.4012,
+        "poster_path": "/ulUjszY6YJFsDUd0E3WolJg6sOp.jpg",
+        "release_date": "1999-02-22",
+        "softcore": false,
+        "title": "Message in a Bottle",
+        "video": false,
+        "vote_average": 6.251,
+        "vote_count": 855
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:20:54.878776+00:00",
+  "source": "TMDb"
+}

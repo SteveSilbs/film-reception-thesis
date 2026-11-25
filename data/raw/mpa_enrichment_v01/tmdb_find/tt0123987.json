@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0123987?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jQzmXfjv9p2YVz5NqTTEQdDIwnl.jpg",
+        "genre_ids": [
+          10751,
+          35,
+          18
+        ],
+        "id": 35680,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Madeline",
+        "overview": "Horrified at the prospect of her beloved school being sold, a young French girl named Madeline uses her wit and craftiness to attempt to save it, making an unlikely new friend in the process.",
+        "popularity": 1.5392,
+        "poster_path": "/nAGRLwJC0jv7QlfJR6y32xRZqcF.jpg",
+        "release_date": "1998-07-10",
+        "softcore": false,
+        "title": "Madeline",
+        "video": false,
+        "vote_average": 6.22,
+        "vote_count": 243
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:41:33.963493+00:00",
+  "source": "TMDb"
+}

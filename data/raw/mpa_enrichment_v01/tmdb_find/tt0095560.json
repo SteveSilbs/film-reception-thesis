@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0095560?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2shhKQsnL4DxZvY3m5PkAHnPOLf.jpg",
+        "genre_ids": [
+          10751,
+          14,
+          878,
+          12
+        ],
+        "id": 20196,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mac and Me",
+        "overview": "A Mysterious Alien Creature (MAC) escaping from nefarious NASA agents, is befriended by a young boy in a wheelchair. Together, they try to find MAC's family from whom he has been separated.",
+        "popularity": 2.4619,
+        "poster_path": "/gZsIgK2W9K6e1ebNro3WT7u5yGX.jpg",
+        "release_date": "1988-08-12",
+        "softcore": false,
+        "title": "Mac and Me",
+        "video": false,
+        "vote_average": 4.524,
+        "vote_count": 288
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:16:04.170176+00:00",
+  "source": "TMDb"
+}

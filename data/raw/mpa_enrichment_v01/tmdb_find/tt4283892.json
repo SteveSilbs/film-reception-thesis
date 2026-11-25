@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4283892?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kgUgjHh4LZaICxc8cwfEBSBcheA.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 411012,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Chasing Trane",
+        "overview": "An account of the life of the brilliant jazz musician John Coltrane (1926-67), a gifted saxophonist, an extraordinarily talented thinker whose original, avant-garde work has impacted and influenced people all over the world. A story about music's ability to entertain, inspire and transform.",
+        "popularity": 2.3745,
+        "poster_path": "/pb09v5koCU7GrxCJNfRnliPRIKD.jpg",
+        "release_date": "2017-04-14",
+        "softcore": false,
+        "title": "Chasing Trane",
+        "video": false,
+        "vote_average": 7.3,
+        "vote_count": 66
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:42.824500+00:00",
+  "source": "TMDb"
+}

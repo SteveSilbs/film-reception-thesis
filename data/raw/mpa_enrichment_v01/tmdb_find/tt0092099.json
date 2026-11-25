@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0092099?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg",
+        "genre_ids": [
+          28,
+          18,
+          10749
+        ],
+        "id": 744,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Top Gun",
+        "overview": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true. But a tragedy, as well as personal demons, will threaten Pete's dreams of becoming an ace pilot.",
+        "popularity": 18.4018,
+        "poster_path": "/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
+        "release_date": "1986-05-16",
+        "softcore": false,
+        "title": "Top Gun",
+        "video": false,
+        "vote_average": 7.072,
+        "vote_count": 9896
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:13:04.560156+00:00",
+  "source": "TMDb"
+}

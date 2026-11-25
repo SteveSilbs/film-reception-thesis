@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104928?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/9X7rxTdzk8NYeqDRZLRTB35ffDo.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 54087,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Mr. Saturday Night",
+        "overview": "Buddy Young was the comic's comic, beloved by everyone. Now, playing to miniscule crowds in nursing homes, it seems like everybody but Buddy realizes that he should retire. As Buddy looks for work in show business, he realizes that the rest of the world has forgotten the golden days of Buddy Young, and that there just may not be room in the business for an old comic like himself.",
+        "popularity": 2.1243,
+        "poster_path": "/tDAJzffAZyhpEsRiRCH3J9abTbZ.jpg",
+        "release_date": "1992-09-23",
+        "softcore": false,
+        "title": "Mr. Saturday Night",
+        "video": false,
+        "vote_average": 5.86,
+        "vote_count": 63
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:26:53.813202+00:00",
+  "source": "TMDb"
+}

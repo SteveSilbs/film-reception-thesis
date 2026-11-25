@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0117039?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/A4Ikk4bR7R16rMFrDUsbUrurEHM.jpg",
+        "genre_ids": [
+          10752,
+          18,
+          53,
+          36
+        ],
+        "id": 1770,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Michael Collins",
+        "overview": "Michael Collins plays a crucial role in the establishment of the Irish Free State in the 1920s, but becomes vilified by those hoping to create a completely independent Irish republic.",
+        "popularity": 2.8662,
+        "poster_path": "/brIBbU6t9glEGAKRTJ4PMj9OiDC.jpg",
+        "release_date": "1996-10-25",
+        "softcore": false,
+        "title": "Michael Collins",
+        "video": false,
+        "vote_average": 6.867,
+        "vote_count": 534
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:35:59.438476+00:00",
+  "source": "TMDb"
+}

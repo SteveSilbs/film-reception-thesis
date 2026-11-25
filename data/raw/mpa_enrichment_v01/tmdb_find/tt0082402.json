@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0082402?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/b8xkS4nTK1sAUNR3RUeQguNbcVN.jpg",
+        "genre_ids": [
+          80,
+          18,
+          28
+        ],
+        "id": 23668,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Fort Apache, the Bronx",
+        "overview": "From the sight of a police officer this movie depicts the life in New York's infamous South Bronx. In the center is \"Fort Apache\", as the officers call their police station, which really seems like an outpost in enemy's country. The story follows officer Murphy, who seems to be a tough cynic, but in truth he's a moralist with a sense for justice.",
+        "popularity": 3.2445,
+        "poster_path": "/8p57OvRAG5qswa5UW9O5Y6xZjAV.jpg",
+        "release_date": "1981-02-06",
+        "softcore": false,
+        "title": "Fort Apache, the Bronx",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 130
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:22:07.272747+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0094747?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/1lnrkpvnw6cRxJS9VyMMei9Ed6g.jpg",
+        "genre_ids": [
+          18,
+          10402
+        ],
+        "id": 24679,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Bird",
+        "overview": "Saxophone player Charlie ‘Bird’ Parker comes to New York in 1940 and is quickly noticed for his remarkable way of playing. He becomes a drug addict but his loving wife Chan tries to help him.",
+        "popularity": 2.1433,
+        "poster_path": "/rTCp6M98RQAxRl0x0guU9GlH7HS.jpg",
+        "release_date": "1988-06-01",
+        "softcore": false,
+        "title": "Bird",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 360
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:15:18.499829+00:00",
+  "source": "TMDb"
+}

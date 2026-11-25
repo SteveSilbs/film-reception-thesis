@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8368394?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/pfmRPdhgfTgxiEvK76kK3WZYTDY.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10749
+        ],
+        "id": 565275,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Sunlit Night",
+        "overview": "An aspiring painter meets eccentric locals and a fellow New Yorker while working on a barn in Norway.",
+        "popularity": 2.8304,
+        "poster_path": "/crMgeJWwAPhcE5kE8QLiVdhuyJe.jpg",
+        "release_date": "2020-06-06",
+        "softcore": false,
+        "title": "The Sunlit Night",
+        "video": false,
+        "vote_average": 5.4,
+        "vote_count": 43
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:06.085651+00:00",
+  "source": "TMDb"
+}

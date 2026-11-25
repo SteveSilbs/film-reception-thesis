@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt11753696?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/wurw1SCnmGdzMPF3gKNIG16jIQz.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 656274,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "Petite fille",
+        "overview": "7-year-old Sasha has always known that she is a girl. Sasha’s family has recently accepted her gender identity, embracing their daughter for who she truly is while working to confront outdated norms and find affirmation in a small community of rural France.",
+        "popularity": 2.9622,
+        "poster_path": "/kciAX2iBP09RfZ9d2ldLjgHiL2u.jpg",
+        "release_date": "2020-09-25",
+        "softcore": false,
+        "title": "Little Girl",
+        "video": false,
+        "vote_average": 7.764,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:56.082482+00:00",
+  "source": "TMDb"
+}

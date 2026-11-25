@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1156173?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rUVkyw6hhLpDClAqX9SCbMi11X5.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 30239,
+        "media_type": "movie",
+        "original_language": "it",
+        "original_title": "Vincere",
+        "overview": "The story of the descent into madness of Mussolini's secret first wife, Ida Dasler, who was seduced by his passion and vigor but blind to the fascist dictator's many flaws.",
+        "popularity": 2.0069,
+        "poster_path": "/zt9yAFfkOia3NltkhjMT5WaPlcV.jpg",
+        "release_date": "2009-05-20",
+        "softcore": false,
+        "title": "Vincere",
+        "video": false,
+        "vote_average": 6.728,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:21:21.982890+00:00",
+  "source": "TMDb"
+}

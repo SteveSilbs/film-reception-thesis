@@ -1,0 +1,37 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2837336?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/98OAz4zmtYAy022xdArKRgogqi8.jpg",
+        "genre_ids": [
+          53,
+          9648,
+          18,
+          27
+        ],
+        "id": 351043,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Amnesiac",
+        "overview": "The story of a man who wakes up in bed suffering from memory loss after being in an accident, only to begin to suspect that his wife may not be his real wife and that a web of lies and deceit deepen inside the house where he soon finds himself a prisoner.",
+        "popularity": 2.2091,
+        "poster_path": "/dazYq2JoKpKjtVySA9vmLCv16J.jpg",
+        "release_date": "2015-08-14",
+        "softcore": false,
+        "title": "Amnesiac",
+        "video": false,
+        "vote_average": 4.595,
+        "vote_count": 169
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:39:19.435105+00:00",
+  "source": "TMDb"
+}

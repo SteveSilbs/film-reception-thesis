@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0377744?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xxugKaediIbQeoukADMVpqdfyZ2.jpg",
+        "genre_ids": [
+          35,
+          9648
+        ],
+        "id": 16427,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Un día sin mexicanos",
+        "overview": "When a mysterious fog surrounds the boundaries of California, there is a communication breakdown and all the Mexicans disappear, affecting the economy and the state stops working missing the Mexican workers and dwellers.",
+        "popularity": 1.4427,
+        "poster_path": "/3vyKh5kdYw1attsNOX21Ru433Ro.jpg",
+        "release_date": "2004-05-14",
+        "softcore": false,
+        "title": "A Day Without a Mexican",
+        "video": false,
+        "vote_average": 5.939,
+        "vote_count": 74
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:40.261134+00:00",
+  "source": "TMDb"
+}

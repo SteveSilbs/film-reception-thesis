@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098115?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nJWyiTiZJLJ0XpH0b7nuyc880Xx.jpg",
+        "genre_ids": [
+          10751,
+          18,
+          14
+        ],
+        "id": 24951,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Prancer",
+        "overview": "Jessica, the daughter of an impoverished apple farmer, still believes in Santa Claus. So when she comes across a reindeer with an injured leg, it makes perfect sense to her to assume that it is Prancer, who had fallen from a Christmas display in town. She hides the reindeer in her barn and feeds it cookies, until she can return it to Santa. Her father finds the reindeer and decides to sell it to the butcher, not for venison chops, but as an advertising display.",
+        "popularity": 2.4086,
+        "poster_path": "/g3JfCGX9fgHwmmKFhRzu7BYc29d.jpg",
+        "release_date": "1989-11-17",
+        "softcore": false,
+        "title": "Prancer",
+        "video": false,
+        "vote_average": 6.089,
+        "vote_count": 112
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:27.837790+00:00",
+  "source": "TMDb"
+}

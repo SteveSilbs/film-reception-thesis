@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066579?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/v8THzvdUncS8sO7rP3eVrVfwkGi.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 66027,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Women in Love",
+        "overview": "Growing up in the sheltered confines of a 1920s English coal-mining community, free-spirited sisters Gudrun and Ursula explore erotic love with a wealthy playboy and a philosophical educator, with cataclysmic results for all four.",
+        "popularity": 2.6285,
+        "poster_path": "/uHfThxdQC99LLoe2jKZ1u3vIge2.jpg",
+        "release_date": "1969-09-13",
+        "softcore": false,
+        "title": "Women in Love",
+        "video": false,
+        "vote_average": 6.575,
+        "vote_count": 140
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:21.170806+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0077838?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
+        "genre_ids": [
+          99,
+          10402
+        ],
+        "id": 13963,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Waltz",
+        "overview": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Eric Clapton, Bob Dylan, Joni Mitchell, Van Morrison, and other rock legends.",
+        "popularity": 2.9203,
+        "poster_path": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
+        "release_date": "1978-04-26",
+        "softcore": false,
+        "title": "The Last Waltz",
+        "video": false,
+        "vote_average": 7.659,
+        "vote_count": 320
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:18:56.061686+00:00",
+  "source": "TMDb"
+}

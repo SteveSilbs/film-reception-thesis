@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt9340916?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/8MZOEnXcB2YJDcHRLWWn6TW2fWH.jpg",
+        "genre_ids": [
+          18,
+          27
+        ],
+        "id": 852485,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "She Will",
+        "overview": "Veronica, an aging film star, retreats to the Scottish countryside with her nurse Desi to recover from  a double mastectomy. While there, mysterious forces give Veronica the power to enact revenge within her dreams.",
+        "popularity": 2.3879,
+        "poster_path": "/cbN1YWgBmwqGzqF6ZTsM96dub4r.jpg",
+        "release_date": "2022-07-15",
+        "softcore": false,
+        "title": "She Will",
+        "video": false,
+        "vote_average": 4.774,
+        "vote_count": 113
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:33:27.378616+00:00",
+  "source": "TMDb"
+}

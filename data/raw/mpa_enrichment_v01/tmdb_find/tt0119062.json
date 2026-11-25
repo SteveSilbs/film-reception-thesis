@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119062?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/nOrvnTf7MmwVe25YqYmwBIg08P5.jpg",
+        "genre_ids": [
+          18,
+          53
+        ],
+        "id": 46625,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The End of Violence",
+        "overview": "In Hollywood, the lives of a successful film producer, his wife, a police detective and a surveillance agent intersect after a botched abduction.",
+        "popularity": 2.1144,
+        "poster_path": "/2ejIzekqpeC2XnSdOrpCw9KYXxF.jpg",
+        "release_date": "1997-09-12",
+        "softcore": false,
+        "title": "The End of Violence",
+        "video": false,
+        "vote_average": 5.418,
+        "vote_count": 79
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:38:02.421948+00:00",
+  "source": "TMDb"
+}

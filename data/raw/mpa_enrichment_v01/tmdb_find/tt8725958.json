@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt8725958?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vsJhllg03dDAB4LkXelRI1xozDT.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 535550,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "강변호텔",
+        "overview": "An aging poet summons his estranged sons to the hotel he is staying at because he feels his death is near; meanwhile, he encounters two women staying at the hotel.",
+        "popularity": 1.6226,
+        "poster_path": "/aJTWDnOjD7BDQmWnhFb7LPHlk0I.jpg",
+        "release_date": "2019-02-15",
+        "softcore": false,
+        "title": "Hotel by the River",
+        "video": false,
+        "vote_average": 6.431,
+        "vote_count": 72
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:32:23.892725+00:00",
+  "source": "TMDb"
+}

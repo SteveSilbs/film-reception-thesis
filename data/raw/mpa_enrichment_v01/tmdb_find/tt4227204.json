@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt4227204?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4ZNa0YiFiEvcuhAFsVR4FydnUwM.jpg",
+        "genre_ids": [
+          35,
+          18,
+          9648
+        ],
+        "id": 324326,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncle Kent 2",
+        "overview": "In a desperate search to create a follow-up to Joe Swanberg's 2011 film Uncle Kent, Kent Osborne travels to a comic book convention in San Diego where he loses his mind and confronts the end of the world.",
+        "popularity": 1.6056,
+        "poster_path": "/hu7I3UZfRqidHL6yzAmNJCrWRdo.jpg",
+        "release_date": "2016-08-26",
+        "softcore": false,
+        "title": "Uncle Kent 2",
+        "video": false,
+        "vote_average": 5.364,
+        "vote_count": 11
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:45:24.493197+00:00",
+  "source": "TMDb"
+}

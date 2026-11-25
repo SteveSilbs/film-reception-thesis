@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0107554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/s5PP0ryxAo12jzvPntSEybahpCw.jpg",
+        "genre_ids": [
+          18,
+          80,
+          53
+        ],
+        "id": 9516,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Menace II Society",
+        "overview": "A young street hustler attempts to escape the rigors and temptations of the ghetto in a quest for a better life.",
+        "popularity": 4.9072,
+        "poster_path": "/guvPiEOeXwROpfCb2LkHkVEvOck.jpg",
+        "release_date": "1993-05-26",
+        "softcore": false,
+        "title": "Menace II Society",
+        "video": false,
+        "vote_average": 7.519,
+        "vote_count": 950
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:28:43.928127+00:00",
+  "source": "TMDb"
+}

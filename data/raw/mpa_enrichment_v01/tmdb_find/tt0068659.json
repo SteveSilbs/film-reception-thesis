@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0068659?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/7MEmmOQP3n2FdbCuurzjwmRiQ3B.jpg",
+        "genre_ids": [
+          37,
+          35
+        ],
+        "id": 90715,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Greaser's Palace",
+        "overview": "A parable based on the life of Christ. This ain't your father's Bible story, full of references about the destruction of the world through massive constipation and a New Mexican setting.",
+        "popularity": 0.9972,
+        "poster_path": "/ojPhdxrC00j0zN2hUrgn0kDdZT0.jpg",
+        "release_date": "1972-07-31",
+        "softcore": false,
+        "title": "Greaser's Palace",
+        "video": false,
+        "vote_average": 4.483,
+        "vote_count": 29
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:13:45.076024+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080421?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/qD3yYekQketJread9YEByPL3HpU.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 14460,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Battle Beyond the Stars",
+        "overview": "A young farmer assembles a band of diverse mercenaries to defend his peaceful planet from an evil tyrant.",
+        "popularity": 2.6955,
+        "poster_path": "/2PKjoWF8Y46lYjPDS2ARgNAnzC0.jpg",
+        "release_date": "1980-09-08",
+        "softcore": false,
+        "title": "Battle Beyond the Stars",
+        "video": false,
+        "vote_average": 5.373,
+        "vote_count": 233
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:20:30.477693+00:00",
+  "source": "TMDb"
+}

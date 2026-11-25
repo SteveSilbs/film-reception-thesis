@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0363226?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/kP6WiYHQUUXo6ZaXI06enkMsxkF.jpg",
+        "genre_ids": [
+          12,
+          18,
+          28
+        ],
+        "id": 246,
+        "media_type": "movie",
+        "original_language": "ja",
+        "original_title": "座頭市",
+        "overview": "Blind traveler Zatoichi is a master swordsman and a masseur with a fondness for gambling on dice games. When he arrives in a village torn apart by warring gangs, he sets out to protect the townspeople.",
+        "popularity": 7.6261,
+        "poster_path": "/iCIycswWbX1EDS6PYYBcR9ohrC.jpg",
+        "release_date": "2003-09-06",
+        "softcore": false,
+        "title": "Zatoichi",
+        "video": false,
+        "vote_average": 7.239,
+        "vote_count": 991
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:29:52.135123+00:00",
+  "source": "TMDb"
+}

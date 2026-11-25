@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1020972?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/phI5uHzKbNwiADYVJebqVqUeZWI.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 51520,
+        "media_type": "movie",
+        "original_language": "zh",
+        "original_title": "盲山",
+        "overview": "Young student Bai Xuemei is cheated and sold as a wife by human traffickers to a remote village. Raped and beaten, she leads the life of a sex slave and child-bearer with no hope of escape because of the villagers apathy and selfishness.",
+        "popularity": 2.0392,
+        "poster_path": "/gabbyvJQ8i48qgJYesABMR7S5bc.jpg",
+        "release_date": "2007-05-19",
+        "softcore": false,
+        "title": "Blind Mountain",
+        "video": false,
+        "vote_average": 7.615,
+        "vote_count": 78
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:35:21.660981+00:00",
+  "source": "TMDb"
+}

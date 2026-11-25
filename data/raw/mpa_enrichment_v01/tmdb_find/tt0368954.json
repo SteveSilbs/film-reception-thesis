@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0368954?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/sTN649ZUR6AfMvxnTWRCpqMDHyn.jpg",
+        "genre_ids": [
+          99,
+          36,
+          10752
+        ],
+        "id": 43936,
+        "media_type": "movie",
+        "original_language": "fr",
+        "original_title": "S-21, la machine de mort Khmère rouge",
+        "overview": "Documentary of the S-21 genocide prison in Phnom Penh with interviews of prisoners and guards. On the search for reasons why this could have happened.",
+        "popularity": 1.1257,
+        "poster_path": "/7lkXz41WJjIvoHCnsLtXMqvCeiW.jpg",
+        "release_date": "2003-05-17",
+        "softcore": false,
+        "title": "S21: The Khmer Rouge Killing Machine",
+        "video": false,
+        "vote_average": 7.5,
+        "vote_count": 35
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:30:19.164267+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,38 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0104522?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/jRJnq8dyWs0zlCyJmihOilQSRir.jpg",
+        "genre_ids": [
+          12,
+          18,
+          10751,
+          14,
+          37
+        ],
+        "id": 33221,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Into the West",
+        "overview": "Accused of a crime they didn't commit, two city kids and a magical horse are about to become the coolest outlaws ever to ride Into The West.",
+        "popularity": 2.448,
+        "poster_path": "/k9e63dUNxu5MtXCCB3trUXtXX58.jpg",
+        "release_date": "1992-10-23",
+        "softcore": false,
+        "title": "Into the West",
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 56
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:22:50.419787+00:00",
+  "source": "TMDb"
+}

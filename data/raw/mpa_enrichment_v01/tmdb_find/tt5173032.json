@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt5173032?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/xGbcYt0nBWW7Jp8ujKV841sh96t.jpg",
+        "genre_ids": [
+          9648,
+          18
+        ],
+        "id": 367147,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Buster's Mal Heart",
+        "overview": "An eccentric mountain man on the run from the local sheriff recalls the mysterious events that brought him to his present fugitive state.",
+        "popularity": 2.889,
+        "poster_path": "/eoZO92Q1zvtxaHMFBuA9znXsw8n.jpg",
+        "release_date": "2017-05-28",
+        "softcore": false,
+        "title": "Buster's Mal Heart",
+        "video": false,
+        "vote_average": 6.141,
+        "vote_count": 327
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:48:38.958689+00:00",
+  "source": "TMDb"
+}

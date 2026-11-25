@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0070040?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+        "genre_ids": [
+          18,
+          14
+        ],
+        "id": 4495,
+        "media_type": "movie",
+        "original_language": "es",
+        "original_title": "El espíritu de la colmena",
+        "overview": "In 1940, in the immediate aftermath of the Spanish Civil War, a young girl living on the Castilian plain is haunted after attending a screening of James Whale's 1931 film Frankenstein and hearing from her sister that the monster is not dead, instead existing as a spirit inhabiting a nearby barn.",
+        "popularity": 1.8019,
+        "poster_path": "/o6pUTkoCh4r6EA2dHNFKA40OmH2.jpg",
+        "release_date": "1973-10-08",
+        "softcore": false,
+        "title": "The Spirit of the Beehive",
+        "video": false,
+        "vote_average": 7.7,
+        "vote_count": 408
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:14:28.185767+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0098554?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/mpEc2EPp6aJt3omHxw5IMZTDjt3.jpg",
+        "genre_ids": [
+          35,
+          18,
+          10751
+        ],
+        "id": 2616,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Uncle Buck",
+        "overview": "Buck Russell, a lovable but slovenly bachelor, suddenly becomes the temporary caretaker of his nephew and nieces after a family emergency. His freewheeling attitude soon causes tension with his older niece Tia, loyal girlfriend Chanice, and just about everyone else who crosses his path.",
+        "popularity": 6.6867,
+        "poster_path": "/euWPWqpujKQg2KnfBUVkBSZ6kf4.jpg",
+        "release_date": "1989-08-16",
+        "softcore": false,
+        "title": "Uncle Buck",
+        "video": false,
+        "vote_average": 6.817,
+        "vote_count": 1406
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:18:52.954838+00:00",
+  "source": "TMDb"
+}

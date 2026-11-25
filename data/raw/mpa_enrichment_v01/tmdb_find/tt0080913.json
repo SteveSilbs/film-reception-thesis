@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0080913?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/awYcdQIdFs6kt9WpoYIrxZ5slTq.jpg",
+        "genre_ids": [
+          18,
+          10749,
+          10402
+        ],
+        "id": 42159,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Idolmaker",
+        "overview": "Based on the life of rock promoter/producer Bob Marucci, who discovered, among others, Frankie Avalon and Fabian.",
+        "popularity": 1.5838,
+        "poster_path": "/sQoGkwIMsfIhfC0ukouBvWOTIpK.jpg",
+        "release_date": "1980-11-14",
+        "softcore": false,
+        "title": "The Idolmaker",
+        "video": false,
+        "vote_average": 5.587,
+        "vote_count": 23
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:04.161892+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0102803?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2fQ6d8B0wgKTr2c7aHcDW8DqwIB.jpg",
+        "genre_ids": [
+          12,
+          878
+        ],
+        "id": 10249,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Rocketeer",
+        "overview": "A stunt pilot comes across a prototype jetpack that gives him the ability to fly. However, evil forces of the world also want this jetpack at any cost.",
+        "popularity": 5.9668,
+        "poster_path": "/2tDFRESFwKww1LHRE8W1Exj9edH.jpg",
+        "release_date": "1991-06-21",
+        "softcore": false,
+        "title": "The Rocketeer",
+        "video": false,
+        "vote_average": 6.489,
+        "vote_count": 1084
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-15T14:21:47.108220+00:00",
+  "source": "TMDb"
+}

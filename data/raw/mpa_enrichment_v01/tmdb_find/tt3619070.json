@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt3619070?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/6tpvIOtArFdyd5oo3FbcWAVj0NN.jpg",
+        "genre_ids": [
+          53,
+          27,
+          18
+        ],
+        "id": 409056,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Along Came the Devil",
+        "overview": "After a troubled childhood, Ashley searches for a connection, and unknowingly invites in a demonic force, which leaves her loved ones fighting for her soul.",
+        "popularity": 2.7101,
+        "poster_path": "/tEiu83QxMMWWD8gWUtXR4piF1Iw.jpg",
+        "release_date": "2018-08-10",
+        "softcore": false,
+        "title": "Along Came the Devil",
+        "video": false,
+        "vote_average": 5.542,
+        "vote_count": 106
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:42:46.742039+00:00",
+  "source": "TMDb"
+}

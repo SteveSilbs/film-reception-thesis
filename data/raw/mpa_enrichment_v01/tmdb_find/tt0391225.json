@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0391225?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/zLrAeTpQd7gYHCmcvRBcMKnnm7i.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 26254,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Hunting of the President",
+        "overview": "Previously unreleased material outlines the campaign against Bill Clinton's presidency, from his days in Arkansas up to his impeachment trial.",
+        "popularity": 1.2797,
+        "poster_path": "/pxC1teQQSRLM03EQcHy4SEhc0BC.jpg",
+        "release_date": "2004-04-27",
+        "softcore": false,
+        "title": "The Hunting of the President",
+        "video": false,
+        "vote_average": 5.667,
+        "vote_count": 15
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-17T13:31:05.967868+00:00",
+  "source": "TMDb"
+}

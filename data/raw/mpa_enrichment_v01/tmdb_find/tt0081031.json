@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0081031?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/q9AjUl2DRCyC7TOxheLElRTCtuH.jpg",
+        "genre_ids": [
+          12,
+          10751
+        ],
+        "id": 35101,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "The Last Flight of Noah's Ark",
+        "overview": "The only chance to escape a desert island is to convert the plane carrying many different animals into a boat.",
+        "popularity": 1.6184,
+        "poster_path": "/1mXYd5YrlCN40V55NRzmSv9ekTw.jpg",
+        "release_date": "1980-06-24",
+        "softcore": false,
+        "title": "The Last Flight of Noah's Ark",
+        "video": false,
+        "vote_average": 5.639,
+        "vote_count": 61
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:21:06.010340+00:00",
+  "source": "TMDb"
+}

@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0119842?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/fRtRDCtJZ7bbYBjo1e3IX9L8iwO.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 57745,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Orphans",
+        "overview": "A group of four siblings reunite in Glasgow on the eve of their mother's funeral, and the children mourn their mother's passing in a variety of ways—sometimes heartfelt, sometimes bizarre. As a potential thunderstorm threatens to damage the city, the situation compounds itself.",
+        "popularity": 1.0219,
+        "poster_path": "/xJqQmrCktJVoCoNU8HSMcTBUbdT.jpg",
+        "release_date": "1998-09-03",
+        "softcore": false,
+        "title": "Orphans",
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 40
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-16T14:39:20.951908+00:00",
+  "source": "TMDb"
+}

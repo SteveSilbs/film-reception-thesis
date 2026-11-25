@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0066494?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vvg9TI5UrG6pfhbDcQ7kxG9uPgh.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 120817,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Tropic of Cancer",
+        "overview": "Expat American writer Henry Miller hustles his way through Paris in a series of amorous encounters while trying to find his literary voice.",
+        "popularity": 1.309,
+        "poster_path": "/vuy1COHMV2Sh0wyzIdw4rIyxQ4m.jpg",
+        "release_date": "1970-02-27",
+        "softcore": false,
+        "title": "Tropic of Cancer",
+        "video": false,
+        "vote_average": 4.909,
+        "vote_count": 22
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:06:15.845978+00:00",
+  "source": "TMDb"
+}

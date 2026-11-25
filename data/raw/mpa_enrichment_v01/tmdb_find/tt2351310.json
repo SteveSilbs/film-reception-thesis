@@ -1,0 +1,36 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt2351310?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/tLxj077KKhBMjnwJkW322VAIbbk.jpg",
+        "genre_ids": [
+          28,
+          878,
+          53
+        ],
+        "id": 200085,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "감기",
+        "overview": "A case of the flu quickly morphs into a pandemic. As the death toll mounts and the living panic, the government plans extreme measures to contain it.",
+        "popularity": 5.7857,
+        "poster_path": "/729vIACE8bNm4Z0PUCUp7oQ2wnE.jpg",
+        "release_date": "2013-08-14",
+        "softcore": false,
+        "title": "The Flu",
+        "video": false,
+        "vote_average": 7.518,
+        "vote_count": 1299
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-22T18:36:26.966733+00:00",
+  "source": "TMDb"
+}

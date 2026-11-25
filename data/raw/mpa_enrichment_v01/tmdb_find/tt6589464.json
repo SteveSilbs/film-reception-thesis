@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt6589464?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/vGNO9WZQnT3GV9zYOIfp3ggQHhw.jpg",
+        "genre_ids": [
+          80,
+          28
+        ],
+        "id": 438798,
+        "media_type": "movie",
+        "original_language": "ko",
+        "original_title": "프리즌",
+        "overview": "An imprisoned ex-police inspector discovers that the entire penitentiary is controlled by an inmate running a crime syndicate and becomes part of the crime empire.",
+        "popularity": 2.4414,
+        "poster_path": "/wlyaPaVqwbj2QNYZRxUV8AzguBD.jpg",
+        "release_date": "2017-03-23",
+        "softcore": false,
+        "title": "The Prison",
+        "video": false,
+        "vote_average": 7.104,
+        "vote_count": 111
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-23T16:28:45.696798+00:00",
+  "source": "TMDb"
+}

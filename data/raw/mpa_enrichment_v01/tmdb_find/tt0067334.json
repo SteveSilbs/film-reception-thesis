@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt0067334?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/ruIjq7TYVsy83Wo9Arb7rWjR1EU.jpg",
+        "genre_ids": [
+          28,
+          18
+        ],
+        "id": 5920,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Le Mans",
+        "overview": "Filmed during the annual 24-hour endurance race at Le Mans, Michael Delaney is a Porsche driver haunted by the memory of an accident at the previous year's race in which a competing driver was killed. Delaney also finds himself increasingly infatuated with the man's widow.",
+        "popularity": 2.6939,
+        "poster_path": "/45lMKp75PCDuTS4Or8B48FehY1z.jpg",
+        "release_date": "1971-06-23",
+        "softcore": false,
+        "title": "Le Mans",
+        "video": false,
+        "vote_average": 6.765,
+        "vote_count": 283
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-10T23:12:44.249762+00:00",
+  "source": "TMDb"
+}

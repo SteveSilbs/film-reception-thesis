@@ -1,0 +1,34 @@
+{
+  "http_status": 200,
+  "request": "GET /3/find/tt1541149?external_source=imdb_id",
+  "response": {
+    "movie_results": [
+      {
+        "adult": false,
+        "backdrop_path": "/atPa3FCFIyJtJNeQUU12xGyP9Sz.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 72842,
+        "media_type": "movie",
+        "original_language": "en",
+        "original_title": "Albatross",
+        "overview": "Beth, a bookish teenager, befriends Emilia, an aspiring novelist who has just arrived in town. Emilia soon begins an affair with Beth's father that threatens to have devastating consequences.",
+        "popularity": 1.4085,
+        "poster_path": "/5t8UtFxxdf0QtwUZZ5vF3ei91mO.jpg",
+        "release_date": "2011-10-14",
+        "softcore": false,
+        "title": "Albatross",
+        "video": false,
+        "vote_average": 6.029,
+        "vote_count": 121
+      }
+    ],
+    "person_results": [],
+    "tv_episode_results": [],
+    "tv_results": [],
+    "tv_season_results": []
+  },
+  "retrieved_at_utc": "2026-09-21T17:28:22.031735+00:00",
+  "source": "TMDb"
+}
