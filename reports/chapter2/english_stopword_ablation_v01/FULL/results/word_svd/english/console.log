@@ -1,0 +1,14 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\word_svd\english\run_word_tfidf_pca.py --repo-root C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --source plot --reducer svd --n-components 200 --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\word_svd\english
+Master       : C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet
+Corpus (plot): C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\chapter2_2_plot_corpus_v02.parquet
+Output       : C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\word_svd\english
+Official split: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\phase1c_temporal_split_assignments_v01.parquet
+Paired documents: train=8,995, validation=2,293, heldout-test=1,881 (NOT evaluated)
+Sparse word dictionary: 15,626 unigrams/bigrams; train TF-IDF matrix (8995, 15626); 227,281 nonzero entries
+Reduction: TruncatedSVD/LSA; 15,626 terms -> 200 components; cumulative variance=0.152
+VALIDATION train_mean_only: MAE=25.407, RMSE=28.967, R2=-0.013
+VALIDATION word_tfidf_ridge_no_reduction: MAE=24.132, RMSE=27.687, R2=0.074
+VALIDATION word_tfidf_svd_ridge: MAE=23.987, RMSE=27.880, R2=0.061
+DONE: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\word_svd\english
+TEST LEFT UNTOUCHED. Retrospective plot summaries: plot description availability at theatrical release has NOT been established; do not describe this experiment as prerelease prediction.
+EXIT_CODE: 0

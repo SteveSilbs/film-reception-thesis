@@ -1,0 +1,30 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\matched_plot_review\english\matched_tfidf.py --repo-root C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\matched_plot_review\english
+  Review archive rows processed: 100,000; development reviews kept: 51,253
+  Review archive rows processed: 200,000; development reviews kept: 106,099
+  Review archive rows processed: 300,000; development reviews kept: 159,871
+  Review archive rows processed: 400,000; development reviews kept: 212,465
+  Review archive rows processed: 500,000; development reviews kept: 265,660
+  Review archive rows processed: 600,000; development reviews kept: 319,428
+  Review archive rows processed: 700,000; development reviews kept: 375,663
+  Review archive rows processed: 800,000; development reviews kept: 430,003
+  Review archive rows processed: 900,000; development reviews kept: 484,604
+  Review archive rows processed: 1,000,000; development reviews kept: 537,155
+  Review archive rows processed: 1,100,000; development reviews kept: 594,025
+  Review archive rows processed: 1,200,000; development reviews kept: 647,899
+  Review archive rows processed: 1,300,000; development reviews kept: 702,750
+  Review archive rows processed: 1,400,000; development reviews kept: 751,982
+  Review archive rows processed: 1,444,963; development reviews kept: 774,258
+Matched films: train=8,920; validation=2,278; final test evaluated=0
+DMC Matched-film TF-IDF comparison — PASS_COMPLETE
+Train 8,920; validation 2,278; final test used: NO
+Same training film IDs, same validation film IDs, same vectorizer specification and Ridge alpha.
+Metrics (same validation films):
+  training_mean: MAE=25.387, RMSE=28.959, R2=-0.013
+  plot_description_tfidf_ridge: MAE=24.127, RMSE=27.695, R2=0.074
+  review_excerpt_tfidf_ridge: MAE=12.607, RMSE=16.142, R2=0.685
+Paired MAE advantage (plot minus reviews): +11.520 points
+Bootstrap 2.5–97.5%: +11.067 to +11.980
+Paired sign-flip randomization p (exploratory): 0.000100
+RETROSPECTIVE RECONSTRUCTION ONLY: review text overlaps RT scoring evidence.
+No input files were overwritten.
+EXIT_CODE: 0

@@ -1,0 +1,60 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\full_data_stack\none\all_data_review_metadata_fusion_v01.py --repo C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\full_data_stack\none --jobs 2
+  Review archive rows processed: 100,000; development reviews kept: 66,274
+  Review archive rows processed: 200,000; development reviews kept: 132,370
+  Review archive rows processed: 300,000; development reviews kept: 197,629
+  Review archive rows processed: 400,000; development reviews kept: 263,468
+  Review archive rows processed: 500,000; development reviews kept: 329,894
+  Review archive rows processed: 600,000; development reviews kept: 395,525
+  Review archive rows processed: 700,000; development reviews kept: 462,759
+  Review archive rows processed: 800,000; development reviews kept: 529,953
+  Review archive rows processed: 900,000; development reviews kept: 595,611
+  Review archive rows processed: 1,000,000; development reviews kept: 660,361
+  Review archive rows processed: 1,100,000; development reviews kept: 727,162
+  Review archive rows processed: 1,200,000; development reviews kept: 791,789
+  Review archive rows processed: 1,300,000; development reviews kept: 858,539
+  Review archive rows processed: 1,400,000; development reviews kept: 920,185
+  Review archive rows processed: 1,444,963; development reviews kept: 949,675
+Outer RANDOM1: train 10,544 / eval 2,636; eligible train 10,463
+    1: inner 1/5 completed
+    1: inner 2/5 completed
+    1: inner 3/5 completed
+    1: inner 4/5 completed
+    1: inner 5/5 completed
+Outer RANDOM2: train 10,544 / eval 2,636; eligible train 10,466
+    2: inner 1/5 completed
+    2: inner 2/5 completed
+    2: inner 3/5 completed
+    2: inner 4/5 completed
+    2: inner 5/5 completed
+Outer RANDOM3: train 10,544 / eval 2,636; eligible train 10,460
+    3: inner 1/5 completed
+    3: inner 2/5 completed
+    3: inner 3/5 completed
+    3: inner 4/5 completed
+    3: inner 5/5 completed
+Outer RANDOM4: train 10,544 / eval 2,636; eligible train 10,466
+    4: inner 1/5 completed
+    4: inner 2/5 completed
+    4: inner 3/5 completed
+    4: inner 4/5 completed
+    4: inner 5/5 completed
+Outer RANDOM5: train 10,544 / eval 2,636; eligible train 10,461
+    5: inner 1/5 completed
+    5: inner 2/5 completed
+    5: inner 3/5 completed
+    5: inner 4/5 completed
+    5: inner 5/5 completed
+DMC CHAPTER 2 — ALL-DATA NONCHRONOLOGICAL METADATA+CRITIC REVIEW FUSION v0.1
+==============================================================================
+Status: PASS_ALL_CANONICAL_NONCHRONOLOGICAL_OOF
+RETROSPECTIVE NONCHRONOLOGICAL CROSS-VALIDATION; NOT PRERELEASE PREDICTION
+Original Phase1C final-test films explicitly INCLUDED (now exposed in this separate study)
+Canonical full films: 13,180; CV-scored films: 13,180
+Review-eligible: 13,079; below threshold: 101
+Outer folds: 5; inner folds: 5; min reviews: 1
+All available deduplicated review excerpts per film; no length or count cap
+
+LOWER MAE = BETTER; scores based on out-of-fold predictions, never training fit itself.
+
+all_canonical_films
+EXIT_CODE: 0

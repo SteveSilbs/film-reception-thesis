@@ -1,0 +1,46 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\chronological_stack\none\metadata_review_stacking_v01.py --repo C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\chronological_stack\none --jobs 2
+  Review archive rows processed: 100,000; development reviews kept: 51,253
+  Review archive rows processed: 200,000; development reviews kept: 106,099
+  Review archive rows processed: 300,000; development reviews kept: 159,897
+  Review archive rows processed: 400,000; development reviews kept: 212,542
+  Review archive rows processed: 500,000; development reviews kept: 265,743
+  Review archive rows processed: 600,000; development reviews kept: 319,578
+  Review archive rows processed: 700,000; development reviews kept: 375,854
+  Review archive rows processed: 800,000; development reviews kept: 430,250
+  Review archive rows processed: 900,000; development reviews kept: 484,856
+  Review archive rows processed: 1,000,000; development reviews kept: 537,407
+  Review archive rows processed: 1,100,000; development reviews kept: 594,277
+  Review archive rows processed: 1,200,000; development reviews kept: 648,151
+  Review archive rows processed: 1,300,000; development reviews kept: 703,002
+  Review archive rows processed: 1,400,000; development reviews kept: 752,234
+  Review archive rows processed: 1,444,963; development reviews kept: 774,510
+  BT2/critic_score: 2,961 train, 1,530 eval
+  BT2/audience_score: 2,961 train, 1,530 eval
+  BT2/signed_gap: 2,961 train, 1,530 eval
+  BT2/absolute_gap: 2,961 train, 1,530 eval
+  BT3/critic_score: 4,491 train, 1,346 eval
+  BT3/audience_score: 4,491 train, 1,346 eval
+  BT3/signed_gap: 4,491 train, 1,346 eval
+  BT3/absolute_gap: 4,491 train, 1,346 eval
+  BT4/critic_score: 5,837 train, 1,187 eval
+  BT4/audience_score: 5,837 train, 1,187 eval
+  BT4/signed_gap: 5,837 train, 1,187 eval
+  BT4/absolute_gap: 5,837 train, 1,187 eval
+  BT5/critic_score: 7,024 train, 1,471 eval
+  BT5/audience_score: 7,024 train, 1,471 eval
+  BT5/signed_gap: 7,024 train, 1,471 eval
+  BT5/absolute_gap: 7,024 train, 1,471 eval
+  PHASE1C_VALIDATION_EXPOSED/critic_score: 8,495 train, 2,282 eval
+  PHASE1C_VALIDATION_EXPOSED/audience_score: 8,495 train, 2,282 eval
+  PHASE1C_VALIDATION_EXPOSED/signed_gap: 8,495 train, 2,282 eval
+  PHASE1C_VALIDATION_EXPOSED/absolute_gap: 8,495 train, 2,282 eval
+DMC CHAPTER 2 — METADATA + CRITIC-REVIEW TF-IDF STACKING v0.1
+===========================================================================
+Status: PASS_EXPLORATORY_FOUR_TARGETS
+RETROSPECTIVE RECONSTRUCTION ONLY — NOT PRERELEASE PREDICTION
+Matched train films: 8495; exposed validation: 2282
+Final test scored: 0
+
+Performance: paired models on identical evaluation film IDs (lower MAE better).
+
+EXIT_CODE: 0

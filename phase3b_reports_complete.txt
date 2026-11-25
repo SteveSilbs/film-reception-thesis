@@ -1,0 +1,831 @@
+================================================================================
+FILE: phase3b_v01_design_compliance.json
+================================================================================
+{
+  "analysis_status": "post_primary_interpretation_and_sensitivity_only",
+  "audience_rating_count_available_for_symmetric_reliability_analysis": false,
+  "class_weight_changes_performed": false,
+  "classification_threshold_tuning_performed": false,
+  "critic_review_support_used_as_model_predictor": false,
+  "feature_selection_performed": false,
+  "final_test_reused_only_after_primary_consumption_for_labeled_post_primary_analysis": true,
+  "future_model_changes_must_remain_labeled_sensitivity_or_exploratory": true,
+  "gap_threshold_sensitivity_hyperparameters_retuned": false,
+  "hyperparameter_search_performed": false,
+  "input_hashes": {
+    "phase0_output_hash_manifest_sha256": "f72a088e3d6e37001a0672a17016538982d8d98512636c66da573bbb8f6e6328",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79",
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531"
+  },
+  "locked_primary_phase2c_results_remain_authoritative": true,
+  "model_family_selection_performed": false,
+  "permutation_importance_interpretive_not_causal": true,
+  "permutation_importance_repeats": 20,
+  "phase": "interpretive_figures_tables_post_primary_sensitivity_v0.1",
+  "post_primary_interpretive_exact_refits": 6,
+  "post_primary_model_fits_total": 10,
+  "post_primary_sensitivity_model_fits": 4,
+  "primary_model_specifications_changed": false,
+  "probability_calibration_fitted": false,
+  "publication_figures_generated": 13,
+  "sensitivity_target_thresholds_predeclared_in_phase1c": true
+}
+
+================================================================================
+FILE: phase3b_v01_figure_registry.csv
+================================================================================
+figure_number,figure_stem,png_path,svg_path,status,primary_result_redefinition_allowed
+1,phase3b_fig01_primary_performance_timeline,reports/figures/phase3b/phase3b_fig01_primary_performance_timeline.png,reports/figures/phase3b/phase3b_fig01_primary_performance_timeline.svg,publication_oriented_post_primary,False
+2,phase3b_fig02_primary_confusion_matrix,reports/figures/phase3b/phase3b_fig02_primary_confusion_matrix.png,reports/figures/phase3b/phase3b_fig02_primary_confusion_matrix.svg,publication_oriented_post_primary,False
+3,phase3b_fig03_primary_per_class,reports/figures/phase3b/phase3b_fig03_primary_per_class.png,reports/figures/phase3b/phase3b_fig03_primary_per_class.svg,publication_oriented_post_primary,False
+4,phase3b_fig04_outcome_class_shift,reports/figures/phase3b/phase3b_fig04_outcome_class_shift.png,reports/figures/phase3b/phase3b_fig04_outcome_class_shift.svg,publication_oriented_post_primary,False
+5,phase3b_fig05_release_pattern_shift,reports/figures/phase3b/phase3b_fig05_release_pattern_shift.png,reports/figures/phase3b/phase3b_fig05_release_pattern_shift.svg,publication_oriented_post_primary,False
+6,phase3b_fig06_regression_mae_by_year,reports/figures/phase3b/phase3b_fig06_regression_mae_by_year.png,reports/figures/phase3b/phase3b_fig06_regression_mae_by_year.svg,publication_oriented_post_primary,False
+7,phase3b_fig07_regression_bias_by_year,reports/figures/phase3b/phase3b_fig07_regression_bias_by_year.png,reports/figures/phase3b/phase3b_fig07_regression_bias_by_year.svg,publication_oriented_post_primary,False
+8,phase3b_fig08_primary_confidence_accuracy,reports/figures/phase3b/phase3b_fig08_primary_confidence_accuracy.png,reports/figures/phase3b/phase3b_fig08_primary_confidence_accuracy.svg,publication_oriented_post_primary,False
+9,phase3b_fig09_polarization_probability_diagnostic,reports/figures/phase3b/phase3b_fig09_polarization_probability_diagnostic.png,reports/figures/phase3b/phase3b_fig09_polarization_probability_diagnostic.svg,publication_oriented_post_primary,False
+10,phase3b_fig10_gap_threshold_sensitivity,reports/figures/phase3b/phase3b_fig10_gap_threshold_sensitivity.png,reports/figures/phase3b/phase3b_fig10_gap_threshold_sensitivity.svg,publication_oriented_post_primary,False
+11,phase3b_fig11_primary_gap_direction_t10_permutation_importance,reports/figures/phase3b/phase3b_fig11_primary_gap_direction_t10_permutation_importance.png,reports/figures/phase3b/phase3b_fig11_primary_gap_direction_t10_permutation_importance.svg,publication_oriented_post_primary,False
+12,phase3b_fig12_secondary_score_gap_regression_permutation_importance,reports/figures/phase3b/phase3b_fig12_secondary_score_gap_regression_permutation_importance.png,reports/figures/phase3b/phase3b_fig12_secondary_score_gap_regression_permutation_importance.svg,publication_oriented_post_primary,False
+13,phase3b_fig13_secondary_polarization_binary_permutation_importance,reports/figures/phase3b/phase3b_fig13_secondary_polarization_binary_permutation_importance.png,reports/figures/phase3b/phase3b_fig13_secondary_polarization_binary_permutation_importance.svg,publication_oriented_post_primary,False
+
+================================================================================
+FILE: phase3b_v01_gap_threshold_sensitivity_per_class.csv
+================================================================================
+threshold_points,period,class_label,precision,recall,f1,support,post_primary_sensitivity
+5,final_test_2019_2023,audience_higher,0.62,0.378048780488,0.469696969697,738,True
+5,final_test_2019_2023,critic_higher,0.481694185212,0.862467866324,0.618148318747,778,True
+5,final_test_2019_2023,similar_reception,0.236842105263,0.024657534247,0.044665012407,365,True
+15,final_test_2019_2023,audience_higher,0.552941176471,0.095918367347,0.16347826087,490,True
+15,final_test_2019_2023,critic_higher,0.3921875,0.504016064257,0.441124780316,498,True
+15,final_test_2019_2023,similar_reception,0.506920415225,0.656215005599,0.571986334797,893,True
+5,validation_2015_2018,audience_higher,0.50234741784,0.450210378682,0.474852071006,713,True
+5,validation_2015_2018,critic_higher,0.616233766234,0.800843881857,0.696513761468,1185,True
+5,validation_2015_2018,similar_reception,0.296610169492,0.087719298246,0.135396518375,399,True
+15,validation_2015_2018,audience_higher,0.443113772455,0.170900692841,0.246666666667,433,True
+15,validation_2015_2018,critic_higher,0.473887814313,0.332880434783,0.391061452514,736,True
+15,validation_2015_2018,similar_reception,0.526348419095,0.752659574468,0.619481940897,1128,True
+
+================================================================================
+FILE: phase3b_v01_gap_threshold_sensitivity_scores.csv
+================================================================================
+threshold_points,period,model_id,config_id,fit_rows,evaluation_rows,macro_f1,balanced_accuracy,accuracy,source,post_primary_sensitivity,critic_higher_count,critic_higher_rate,similar_reception_count,similar_reception_rate,audience_higher_count,audience_higher_rate
+5,final_test_2019_2023,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1_target_t5,11299,1881,0.377503433617,0.421724727019,0.509835194046,post_primary_fixed_specification_target_definition_sensitivity,True,778,0.413609782031,365,0.194045720362,738,0.392344497608
+10,final_test_2019_2023,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,11299,1881,0.420170654119,0.44379223529,0.446570972887,locked_primary_T10_reference_no_phase3b_refit,False,639,0.33971291866,643,0.341839447103,599,0.318447634237
+15,final_test_2019_2023,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1_target_t15,11299,1881,0.392196458661,0.418716479068,0.469962785752,post_primary_fixed_specification_target_definition_sensitivity,True,498,0.264752791069,893,0.474747474747,490,0.260499734184
+5,validation_2015_2018,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1_target_t5,9002,2297,0.435587450283,0.446257852928,0.568132346539,post_primary_fixed_specification_target_definition_sensitivity,True,1185,0.515890291685,399,0.17370483239,713,0.310404875925
+10,validation_2015_2018,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,9002,2297,0.468561149845,0.467277588911,0.487592511972,locked_primary_T10_reference_no_phase3b_refit,False,934,0.406617326948,804,0.350021767523,559,0.243360905529
+15,validation_2015_2018,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1_target_t15,9002,2297,0.419070020026,0.418813567364,0.508489333914,post_primary_fixed_specification_target_definition_sensitivity,True,736,0.320417936439,1128,0.491075315629,433,0.188506747932
+
+================================================================================
+FILE: phase3b_v01_gap_threshold_sensitivity_warnings.csv
+================================================================================
+analysis,threshold_points,period,warning_category,warning_message,is_convergence_warning
+
+================================================================================
+FILE: phase3b_v01_interpretive_refit_reproduction.csv
+================================================================================
+period,task_id,model_id,config_id,fit_rows,evaluation_rows,primary_metric_name,reproduced_primary_metric,expected_locked_primary_metric,absolute_difference,purpose
+final_test_2019_2023,primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,11299,1881,macro_f1,0.420170654119,0.420170654119,0,post_primary_interpretability_exact_refit_only
+validation_2015_2018,primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,9002,2297,macro_f1,0.468561149845,0.468561149845,0,post_primary_interpretability_exact_refit_only
+final_test_2019_2023,secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,11299,1881,balanced_accuracy,0.520039205416,0.520039205416,0,post_primary_interpretability_exact_refit_only
+validation_2015_2018,secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,9002,2297,balanced_accuracy,0.509296955183,0.509296955183,0,post_primary_interpretability_exact_refit_only
+final_test_2019_2023,secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,11299,1881,mae,19.2671729345,19.2671729345,1.2e-11,post_primary_interpretability_exact_refit_only
+validation_2015_2018,secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,9002,2297,mae,16.485353084,16.485353084,3.3e-11,post_primary_interpretability_exact_refit_only
+
+================================================================================
+FILE: phase3b_v01_key_drift_table.csv
+================================================================================
+diagnostic_family,feature_or_measure,level,validation_value,final_test_value,test_minus_validation,standardized_or_tv_distance,interpretation_status
+outcome_shift,audience_score_mean,all,58.0082716587,67.74056353,9.73229187135,,post_primary_descriptive
+outcome_shift,critic_score_mean,all,60.9738789726,66.6937799043,5.71990093173,,post_primary_descriptive
+outcome_shift,gap_direction_class_rate,audience_higher,0.243360905529,0.318447634237,0.075086728708,,post_primary_descriptive
+outcome_shift,gap_direction_class_rate,critic_higher,0.406617326948,0.33971291866,-0.066904408288,,post_primary_descriptive
+outcome_shift,gap_direction_class_rate,similar_reception,0.350021767523,0.341839447103,-0.00818232042,,post_primary_descriptive
+outcome_shift,polarization_rate,true,0.275141488898,0.309409888357,0.034268399459,,post_primary_descriptive
+outcome_shift,score_gap_mean,all,-2.96560731389,1.04678362573,4.01239093962,,post_primary_descriptive
+predictor_shift,genre_history,,0.069656073139,0.035087719298,-0.034568353841,-0.155171008735,post_primary_descriptive
+predictor_shift,runtime_minutes,,101.973008272,104.300903775,2.32789550293,0.128803871902,post_primary_descriptive
+predictor_shift,release_month_cos,,-0.035502821722,0.043488181919,0.078991003641,0.114569746016,post_primary_descriptive
+predictor_shift,genre_anime,,0.003918154114,0.014885699096,0.010967544982,0.113645503342,post_primary_descriptive
+predictor_shift,genre_mystery_thriller,,0.268611232042,0.308878256247,0.040267024205,0.088854565509,post_primary_descriptive
+predictor_shift,genre_horror,,0.107096212451,0.135566188198,0.028469975747,0.0871943305,post_primary_descriptive
+predictor_shift,genre_biography,,0.064431867653,0.044657097289,-0.019774770365,-0.087079411612,post_primary_descriptive
+predictor_shift,genre_documentary,,0.135829342621,0.112706007443,-0.023123335178,-0.070094783321,post_primary_descriptive
+categorical_distribution_shift,tmdb_release_pattern,all_levels,,,,0.244870166736,post_primary_descriptive
+categorical_distribution_shift,mpa_rating_group,all_levels,,,,0.055881547644,post_primary_descriptive
+categorical_distribution_shift,release_day_of_week_us,all_levels,,,,0.007082950579,post_primary_descriptive
+categorical_level_shift,tmdb_release_pattern,limited_only,0.299521114497,0.544391281233,0.244870166736,,post_primary_descriptive
+categorical_level_shift,tmdb_release_pattern,theatrical_only,0.639529821506,0.401913875598,-0.237615945908,,post_primary_descriptive
+categorical_level_shift,mpa_rating_group,unrated_or_missing,0.375272094036,0.429558745348,0.054286651313,,post_primary_descriptive
+categorical_level_shift,mpa_rating_group,PG-13,0.188506747932,0.155236576289,-0.033270171643,,post_primary_descriptive
+categorical_level_shift,mpa_rating_group,R,0.363082281236,0.347687400319,-0.015394880917,,post_primary_descriptive
+categorical_level_shift,tmdb_release_pattern,limited_and_theatrical,0.060949063997,0.053694843169,-0.007254220828,,post_primary_descriptive
+categorical_level_shift,mpa_rating_group,PG,0.073138876796,0.065922381712,-0.007216495084,,post_primary_descriptive
+categorical_level_shift,release_day_of_week_us,Friday,0.915106660862,0.911217437533,-0.003889223329,,post_primary_descriptive
+
+================================================================================
+FILE: phase3b_v01_output_hashes.json
+================================================================================
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 128433,
+      "path": "reports/figures/phase3b/phase3b_fig01_primary_performance_timeline.png",
+      "sha256": "b2c8cad930558f37c0794e5a6a7589172bf77b9779075b53af97582cdf4c5b8e"
+    },
+    {
+      "bytes": 31807,
+      "path": "reports/figures/phase3b/phase3b_fig01_primary_performance_timeline.svg",
+      "sha256": "0315ef5dbcefc2dc9d79144648669235056b893ec9610f797853828d42a17fc7"
+    },
+    {
+      "bytes": 137408,
+      "path": "reports/figures/phase3b/phase3b_fig02_primary_confusion_matrix.png",
+      "sha256": "ca538372b9e3a3df55014c9fbaea4353db6a8ffcd0d508c322d1b3917231f7d5"
+    },
+    {
+      "bytes": 44793,
+      "path": "reports/figures/phase3b/phase3b_fig02_primary_confusion_matrix.svg",
+      "sha256": "572c7dd40cb0499f02ef3eb09b0bba4aaf228b7988b1705dc6be63da7e7a3731"
+    },
+    {
+      "bytes": 93903,
+      "path": "reports/figures/phase3b/phase3b_fig03_primary_per_class.png",
+      "sha256": "695d84d77e869ae75308b2eb8b061f036c134cc170d530b7be0b003893c387da"
+    },
+    {
+      "bytes": 30881,
+      "path": "reports/figures/phase3b/phase3b_fig03_primary_per_class.svg",
+      "sha256": "50dd3e7353c9b6cdbf2632302c2f366b8337937c44e363b247d106550fc00a6e"
+    },
+    {
+      "bytes": 113108,
+      "path": "reports/figures/phase3b/phase3b_fig04_outcome_class_shift.png",
+      "sha256": "b6039efa6d8c68488b5570d7220ca120a3573619a155beef2a61d28da52e2d97"
+    },
+    {
+      "bytes": 34399,
+      "path": "reports/figures/phase3b/phase3b_fig04_outcome_class_shift.svg",
+      "sha256": "9ee03f587ce018cdbbfa56cf14a7815180b58a87c06aafe50391d0bedfa87303"
+    },
+    {
+      "bytes": 105858,
+      "path": "reports/figures/phase3b/phase3b_fig05_release_pattern_shift.png",
+      "sha256": "bc6f1b1e2be394eb5e6562525217fe24c0728da2e23d2771509e2ffad800babb"
+    },
+    {
+      "bytes": 32934,
+      "path": "reports/figures/phase3b/phase3b_fig05_release_pattern_shift.svg",
+      "sha256": "d3404239c5249e37d91e721eecdbb8b54624ebd0e8a031114b00c6d03a314a4c"
+    },
+    {
+      "bytes": 102114,
+      "path": "reports/figures/phase3b/phase3b_fig06_regression_mae_by_year.png",
+      "sha256": "427e751677a6900fa8b5d4478ce29534f0c638a96fbb74b54f33853efe25f674"
+    },
+    {
+      "bytes": 31808,
+      "path": "reports/figures/phase3b/phase3b_fig06_regression_mae_by_year.svg",
+      "sha256": "a6cba9b5d416ae98422e8fe4e9874d77382cbcd42915e5b8a4bf8668990346ad"
+    },
+    {
+      "bytes": 123734,
+      "path": "reports/figures/phase3b/phase3b_fig07_regression_bias_by_year.png",
+      "sha256": "e49f18402b9023cf3ad074ec07ab08935c8658bd80b106699c32f55ba9102bbd"
+    },
+    {
+      "bytes": 35338,
+      "path": "reports/figures/phase3b/phase3b_fig07_regression_bias_by_year.svg",
+      "sha256": "11a37de9cefb81a9cd557ee3d13a45cc91e9f8ca46a73bb562dd28dd5e83af49"
+    },
+    {
+      "bytes": 154684,
+      "path": "reports/figures/phase3b/phase3b_fig08_primary_confidence_accuracy.png",
+      "sha256": "6a128cc8e8c19a5466c243f44cb6e670efed5f429d3d6cf3df33740c4ae5bd7b"
+    },
+    {
+      "bytes": 39291,
+      "path": "reports/figures/phase3b/phase3b_fig08_primary_confidence_accuracy.svg",
+      "sha256": "ecbbcefdd199973bef35f0c1af9115f6e1835f99081f64f3af9a055650680aa5"
+    },
+    {
+      "bytes": 139230,
+      "path": "reports/figures/phase3b/phase3b_fig09_polarization_probability_diagnostic.png",
+      "sha256": "47c229ef6e4ccd11b26cf8d746a13edb584ad4746bcfa1c5a35415f87c1ae256"
+    },
+    {
+      "bytes": 31025,
+      "path": "reports/figures/phase3b/phase3b_fig09_polarization_probability_diagnostic.svg",
+      "sha256": "cde0ddc4a2c39f98ee34eaf6ffa57ea5abf90b6e6f5ba5593836a3914c56d8af"
+    },
+    {
+      "bytes": 147641,
+      "path": "reports/figures/phase3b/phase3b_fig10_gap_threshold_sensitivity.png",
+      "sha256": "3deb4e489fe63e9033146bd75d3bddec2cedb163baf7a247849f20fa3c1d1afe"
+    },
+    {
+      "bytes": 34552,
+      "path": "reports/figures/phase3b/phase3b_fig10_gap_threshold_sensitivity.svg",
+      "sha256": "11be85735c3e3e04149a9efd40a26ee70aaf80092a827ec2aad86a289a71a060"
+    },
+    {
+      "bytes": 153953,
+      "path": "reports/figures/phase3b/phase3b_fig11_primary_gap_direction_t10_permutation_importance.png",
+      "sha256": "5059d7598797017c5dbff9382258c9f62e64794f0813269d017e1ec5c5cab599"
+    },
+    {
+      "bytes": 55492,
+      "path": "reports/figures/phase3b/phase3b_fig11_primary_gap_direction_t10_permutation_importance.svg",
+      "sha256": "3de1d8c2948f5b6bf152a40a255dd463f70bd73465bf681f24dcc366d98ffad3"
+    },
+    {
+      "bytes": 153461,
+      "path": "reports/figures/phase3b/phase3b_fig12_secondary_score_gap_regression_permutation_importance.png",
+      "sha256": "da8d116980a8698faf04b2429620befd47f993467f08c762829850f5e002ee3a"
+    },
+    {
+      "bytes": 56479,
+      "path": "reports/figures/phase3b/phase3b_fig12_secondary_score_gap_regression_permutation_importance.svg",
+      "sha256": "536cefdd0488d9925093e613f038e033718307a13ea1e805223f978ec86d0b11"
+    },
+    {
+      "bytes": 147001,
+      "path": "reports/figures/phase3b/phase3b_fig13_secondary_polarization_binary_permutation_importance.png",
+      "sha256": "27fc2dd817bb5d9a22aff46e9a0e10188263a72530b5086cf984be8cc458cb2c"
+    },
+    {
+      "bytes": 54875,
+      "path": "reports/figures/phase3b/phase3b_fig13_secondary_polarization_binary_permutation_importance.svg",
+      "sha256": "16a6862d76b288dd23eb6c8b9cac09e8548a3f888caa5586555ef063c778a10b"
+    },
+    {
+      "bytes": 2264,
+      "path": "reports/phase3b/phase3b_v01_design_compliance.json",
+      "sha256": "5916d649160440c54e5953db0a4a0bf48b1f2abbbeda4aa60e8025b5d79a9c38"
+    },
+    {
+      "bytes": 3132,
+      "path": "reports/phase3b/phase3b_v01_figure_registry.csv",
+      "sha256": "663fcc72a6ea44a47272b39448a90ae89e08f2a7bc844e76da14c4a9f2c57d3a"
+    },
+    {
+      "bytes": 1196,
+      "path": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_per_class.csv",
+      "sha256": "a06fda5e9480c7e2f8c7b3a3eaba6637d0b0ea016255b82caa13325bbbe2458c"
+    },
+    {
+      "bytes": 1799,
+      "path": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv",
+      "sha256": "f9413bc6a6127aa93f36ea9b79c61e2c4cdbbbabdb46318e8552c77a4c7ff648"
+    },
+    {
+      "bytes": 89,
+      "path": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_warnings.csv",
+      "sha256": "6dc6fd64253de69bb7f18be265cfa7a9b7c7f9b845947d99cbe53fbd9e4c0031"
+    },
+    {
+      "bytes": 1367,
+      "path": "reports/phase3b/phase3b_v01_interpretive_refit_reproduction.csv",
+      "sha256": "526b4272969218aaf9503e0ae32df8087f4dbca95ca3ace249bef72f1deb1905"
+    },
+    {
+      "bytes": 3218,
+      "path": "reports/phase3b/phase3b_v01_key_drift_table.csv",
+      "sha256": "bb5a227c192569434c2d0b51047e13e0474ba39c18ba563437249245062c8814"
+    },
+    {
+      "bytes": 24078,
+      "path": "reports/phase3b/phase3b_v01_permutation_importance.csv",
+      "sha256": "dd6265b7079e607a442fa72a6a1bb09b480e7e03e5d5a95a958d4455d06a10b1"
+    },
+    {
+      "bytes": 11046,
+      "path": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+      "sha256": "f45b3bed422e1ca42275bbdcaf9290a40b0aeb509a542c94b41b59d1af621be7"
+    },
+    {
+      "bytes": 2156,
+      "path": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+      "sha256": "a93f0c48b73381e6551e80df62d120464e05a24c8a3bb6c2e45869a9311f2dcb"
+    },
+    {
+      "bytes": 1712,
+      "path": "reports/phase3b/phase3b_v01_review_support_band_performance.csv",
+      "sha256": "9e4f04fedb84163c4457347b5f54e84f29433054a72ff146c9c7b60f2cc316d3"
+    },
+    {
+      "bytes": 4209,
+      "path": "reports/phase3b/phase3b_v01_review_support_sensitivity.csv",
+      "sha256": "30d73f8532259e09ba15ef129099682cfcf4b644a81663df630a86a816f023f3"
+    },
+    {
+      "bytes": 1337,
+      "path": "reports/phase3b/phase3b_v01_sensitivity_registry.csv",
+      "sha256": "09029d88ff8b8b24bbc1ea2966fc56e390040cf5d85ce28f996dba25ac04059e"
+    },
+    {
+      "bytes": 2151,
+      "path": "reports/phase3b/phase3b_v01_summary.json",
+      "sha256": "0c7c73463f02d6ce6ecb0ac0985362b7df98fdcc34ff8d7e7f461d1e4f545204"
+    },
+    {
+      "bytes": 601,
+      "path": "reports/phase3b/phase3b_v01_top_error_review_support_enrichment.csv",
+      "sha256": "ac1034bdb9fd6040cacdada0fdf284d9a44548072442344943df33399434cb29"
+    }
+  ],
+  "self_hash_included": false
+}
+
+================================================================================
+FILE: phase3b_v01_permutation_importance.csv
+================================================================================
+period,task_id,feature,permutation_repeats,importance_mean_primary_metric_decrease,importance_sd,positive_means_feature_helped_frozen_model,post_primary_interpretive_not_causal,rank_within_period_task
+final_test_2019_2023,primary_gap_direction_t10,mpa_rating_group,20,0.030031106996,0.007906963675,True,True,1
+final_test_2019_2023,primary_gap_direction_t10,genre_action,20,0.019757368717,0.004710848078,True,True,2
+final_test_2019_2023,primary_gap_direction_t10,tmdb_release_pattern,20,0.01523654232,0.005436898688,True,True,3
+final_test_2019_2023,primary_gap_direction_t10,genre_documentary,20,0.014124167961,0.003270503158,True,True,4
+final_test_2019_2023,primary_gap_direction_t10,language_english,20,0.013706682112,0.003401375148,True,True,5
+final_test_2019_2023,primary_gap_direction_t10,genre_mystery_thriller,20,0.007729576036,0.003724519978,True,True,6
+final_test_2019_2023,primary_gap_direction_t10,writer_count,20,0.007500102588,0.003622164482,True,True,7
+final_test_2019_2023,primary_gap_direction_t10,genre_horror,20,0.006554481859,0.004798032076,True,True,8
+final_test_2019_2023,primary_gap_direction_t10,runtime_minutes,20,0.003634187219,0.005622810366,True,True,9
+final_test_2019_2023,primary_gap_direction_t10,genre_biography,20,0.003541861271,0.001288122422,True,True,10
+final_test_2019_2023,primary_gap_direction_t10,principal_cast_count,20,0.003308003392,0.002984402116,True,True,11
+final_test_2019_2023,primary_gap_direction_t10,genre_comedy,20,0.003154712953,0.002381959137,True,True,12
+final_test_2019_2023,primary_gap_direction_t10,genre_anime,20,0.002663449292,0.001288041059,True,True,13
+final_test_2019_2023,primary_gap_direction_t10,release_day_of_week_us,20,0.001880501458,0.002471691854,True,True,14
+final_test_2019_2023,primary_gap_direction_t10,genre_crime,20,0.001633202914,0.001204121307,True,True,15
+final_test_2019_2023,primary_gap_direction_t10,genre_sci_fi,20,0.001607781883,0.001864355948,True,True,16
+final_test_2019_2023,primary_gap_direction_t10,genre_drama,20,0.001566431445,0.003583335716,True,True,17
+final_test_2019_2023,primary_gap_direction_t10,genre_history,20,0.001403922072,0.000742954213,True,True,18
+final_test_2019_2023,primary_gap_direction_t10,genre_adventure,20,0.001264004012,0.001033799954,True,True,19
+final_test_2019_2023,primary_gap_direction_t10,genre_musical,20,0.000874499784,0.001364160737,True,True,20
+final_test_2019_2023,primary_gap_direction_t10,genre_fantasy,20,0.000872238766,0.001398484074,True,True,21
+final_test_2019_2023,primary_gap_direction_t10,genre_war,20,0.000869637139,0.000647715059,True,True,22
+final_test_2019_2023,primary_gap_direction_t10,release_month_cos,20,0.000374228587,0.005060197609,True,True,23
+final_test_2019_2023,primary_gap_direction_t10,genre_animation,20,0.000351731679,0.002880846857,True,True,24
+final_test_2019_2023,primary_gap_direction_t10,director_count,20,0.000318667442,0.0018556267,True,True,25
+final_test_2019_2023,primary_gap_direction_t10,genre_holiday,20,0.000122969425,0.001549192553,True,True,26
+final_test_2019_2023,primary_gap_direction_t10,genre_western,20,0.000117037662,0.00029902195,True,True,27
+final_test_2019_2023,primary_gap_direction_t10,genre_lgbtq,20,0.000100621158,0.000939674839,True,True,28
+final_test_2019_2023,primary_gap_direction_t10,release_year_us,20,0,0,True,True,29
+final_test_2019_2023,primary_gap_direction_t10,genre_sports,20,0,0,True,True,30
+final_test_2019_2023,primary_gap_direction_t10,genre_sports_fitness,20,0,0,True,True,31
+final_test_2019_2023,primary_gap_direction_t10,language_missing,20,0,0,True,True,32
+final_test_2019_2023,primary_gap_direction_t10,genre_music,20,-0.000178240284,0.000746563735,True,True,33
+final_test_2019_2023,primary_gap_direction_t10,genre_romance,20,-0.000344299349,0.001861460232,True,True,34
+final_test_2019_2023,primary_gap_direction_t10,genre_count,20,-0.001536105806,0.00408825316,True,True,35
+final_test_2019_2023,primary_gap_direction_t10,genre_kids_family,20,-0.002253680283,0.00082632567,True,True,36
+final_test_2019_2023,primary_gap_direction_t10,release_month_sin,20,-0.003958274456,0.003548776212,True,True,37
+validation_2015_2018,primary_gap_direction_t10,mpa_rating_group,20,0.039751968821,0.007101250847,True,True,1
+validation_2015_2018,primary_gap_direction_t10,runtime_minutes,20,0.022656391792,0.007498507987,True,True,2
+validation_2015_2018,primary_gap_direction_t10,tmdb_release_pattern,20,0.019741722834,0.007082520909,True,True,3
+validation_2015_2018,primary_gap_direction_t10,genre_documentary,20,0.013341618888,0.00412167841,True,True,4
+validation_2015_2018,primary_gap_direction_t10,language_english,20,0.012692509474,0.004396039245,True,True,5
+validation_2015_2018,primary_gap_direction_t10,genre_count,20,0.010651155791,0.004195915382,True,True,6
+validation_2015_2018,primary_gap_direction_t10,genre_action,20,0.008013379615,0.005106086428,True,True,7
+validation_2015_2018,primary_gap_direction_t10,release_month_cos,20,0.007467191836,0.004839045192,True,True,8
+validation_2015_2018,primary_gap_direction_t10,principal_cast_count,20,0.006188825316,0.002234334011,True,True,9
+validation_2015_2018,primary_gap_direction_t10,genre_romance,20,0.003993960402,0.002118199335,True,True,10
+validation_2015_2018,primary_gap_direction_t10,director_count,20,0.003475502278,0.001768667711,True,True,11
+validation_2015_2018,primary_gap_direction_t10,release_month_sin,20,0.003234000923,0.003432631124,True,True,12
+validation_2015_2018,primary_gap_direction_t10,genre_holiday,20,0.00258597101,0.001084198262,True,True,13
+validation_2015_2018,primary_gap_direction_t10,genre_lgbtq,20,0.002315082134,0.001040739786,True,True,14
+validation_2015_2018,primary_gap_direction_t10,genre_animation,20,0.002271490255,0.001624208543,True,True,15
+validation_2015_2018,primary_gap_direction_t10,genre_adventure,20,0.002266568674,0.002086392609,True,True,16
+validation_2015_2018,primary_gap_direction_t10,genre_horror,20,0.00213702327,0.002098168852,True,True,17
+validation_2015_2018,primary_gap_direction_t10,genre_drama,20,0.0019228893,0.002605800426,True,True,18
+validation_2015_2018,primary_gap_direction_t10,genre_war,20,0.001853573442,0.000938667983,True,True,19
+validation_2015_2018,primary_gap_direction_t10,genre_sci_fi,20,0.001392627502,0.002343205733,True,True,20
+validation_2015_2018,primary_gap_direction_t10,writer_count,20,0.001323745246,0.003238729339,True,True,21
+validation_2015_2018,primary_gap_direction_t10,genre_kids_family,20,0.001136753728,0.00076767335,True,True,22
+validation_2015_2018,primary_gap_direction_t10,genre_music,20,0.000804713929,0.00051263093,True,True,23
+validation_2015_2018,primary_gap_direction_t10,genre_western,20,0.00051522209,0.000482039859,True,True,24
+validation_2015_2018,primary_gap_direction_t10,genre_musical,20,0.000385586374,0.000484850406,True,True,25
+validation_2015_2018,primary_gap_direction_t10,release_year_us,20,0,0,True,True,26
+validation_2015_2018,primary_gap_direction_t10,genre_anime,20,0,0,True,True,27
+validation_2015_2018,primary_gap_direction_t10,genre_sports,20,0,0,True,True,28
+validation_2015_2018,primary_gap_direction_t10,genre_sports_fitness,20,0,0,True,True,29
+validation_2015_2018,primary_gap_direction_t10,language_missing,20,0,0,True,True,30
+validation_2015_2018,primary_gap_direction_t10,genre_comedy,20,-0.000669219708,0.00172485031,True,True,31
+validation_2015_2018,primary_gap_direction_t10,genre_fantasy,20,-0.000894971775,0.000964188386,True,True,32
+validation_2015_2018,primary_gap_direction_t10,genre_biography,20,-0.001107195103,0.001314177538,True,True,33
+validation_2015_2018,primary_gap_direction_t10,genre_crime,20,-0.002060335773,0.001618479501,True,True,34
+validation_2015_2018,primary_gap_direction_t10,genre_history,20,-0.003287223214,0.001635327951,True,True,35
+validation_2015_2018,primary_gap_direction_t10,release_day_of_week_us,20,-0.003629852999,0.002208800897,True,True,36
+validation_2015_2018,primary_gap_direction_t10,genre_mystery_thriller,20,-0.00485811734,0.0028065236,True,True,37
+final_test_2019_2023,secondary_polarization_binary,mpa_rating_group,20,0.005305925256,0.004444739671,True,True,1
+final_test_2019_2023,secondary_polarization_binary,principal_cast_count,20,0.004057046261,0.003476945273,True,True,2
+final_test_2019_2023,secondary_polarization_binary,genre_horror,20,0.004024705761,0.001444709474,True,True,3
+final_test_2019_2023,secondary_polarization_binary,genre_documentary,20,0.003882645651,0.001946249133,True,True,4
+final_test_2019_2023,secondary_polarization_binary,runtime_minutes,20,0.002666107156,0.005677154087,True,True,5
+final_test_2019_2023,secondary_polarization_binary,genre_action,20,0.002175642643,0.001476118991,True,True,6
+final_test_2019_2023,secondary_polarization_binary,release_month_sin,20,0.00181553217,0.003702954873,True,True,7
+final_test_2019_2023,secondary_polarization_binary,genre_adventure,20,0.001029538979,0.00113331981,True,True,8
+final_test_2019_2023,secondary_polarization_binary,genre_biography,20,0.001020908232,0.001152584776,True,True,9
+final_test_2019_2023,secondary_polarization_binary,tmdb_release_pattern,20,0.000833511901,0.002922176929,True,True,10
+final_test_2019_2023,secondary_polarization_binary,writer_count,20,0.000750378959,0.004065800911,True,True,11
+final_test_2019_2023,secondary_polarization_binary,genre_anime,20,0.000715161544,0.000593440034,True,True,12
+final_test_2019_2023,secondary_polarization_binary,genre_musical,20,0.000656035967,0.00058994878,True,True,13
+final_test_2019_2023,secondary_polarization_binary,release_month_cos,20,0.000654647112,0.003138042406,True,True,14
+final_test_2019_2023,secondary_polarization_binary,genre_sci_fi,20,0.000444334659,0.001427167948,True,True,15
+final_test_2019_2023,secondary_polarization_binary,genre_mystery_thriller,20,0.000341956144,0.002147751914,True,True,16
+final_test_2019_2023,secondary_polarization_binary,genre_war,20,0.000131941303,0.000407674316,True,True,17
+final_test_2019_2023,secondary_polarization_binary,genre_kids_family,20,0.000128865979,0.000959455602,True,True,18
+final_test_2019_2023,secondary_polarization_binary,genre_western,20,1.3392538e-05,0.000446569533,True,True,19
+final_test_2019_2023,secondary_polarization_binary,release_year_us,20,0,0,True,True,20
+final_test_2019_2023,secondary_polarization_binary,genre_sports,20,0,0,True,True,21
+final_test_2019_2023,secondary_polarization_binary,genre_sports_fitness,20,0,0,True,True,22
+final_test_2019_2023,secondary_polarization_binary,language_missing,20,0,0,True,True,23
+final_test_2019_2023,secondary_polarization_binary,genre_animation,20,-0.000128568367,0.001285604768,True,True,24
+final_test_2019_2023,secondary_polarization_binary,genre_history,20,-0.000142258518,0.000476840081,True,True,25
+final_test_2019_2023,secondary_polarization_binary,genre_fantasy,20,-0.00022092728,0.000770138456,True,True,26
+final_test_2019_2023,secondary_polarization_binary,genre_comedy,20,-0.000323008182,0.001138372492,True,True,27
+final_test_2019_2023,secondary_polarization_binary,genre_music,20,-0.000460504909,0.001167602508,True,True,28
+final_test_2019_2023,secondary_polarization_binary,release_day_of_week_us,20,-0.000461100133,0.001904196427,True,True,29
+final_test_2019_2023,secondary_polarization_binary,language_english,20,-0.000491456553,0.001652403874,True,True,30
+final_test_2019_2023,secondary_polarization_binary,genre_romance,20,-0.000611493377,0.002657325088,True,True,31
+final_test_2019_2023,secondary_polarization_binary,genre_lgbtq,20,-0.001450163885,0.000813794415,True,True,32
+final_test_2019_2023,secondary_polarization_binary,genre_count,20,-0.00178517575,0.002461632944,True,True,33
+final_test_2019_2023,secondary_polarization_binary,director_count,20,-0.001963941335,0.001175155421,True,True,34
+final_test_2019_2023,secondary_polarization_binary,genre_crime,20,-0.002296175488,0.000719394347,True,True,35
+final_test_2019_2023,secondary_polarization_binary,genre_holiday,20,-0.002463235002,0.000909929017,True,True,36
+final_test_2019_2023,secondary_polarization_binary,genre_drama,20,-0.002988420911,0.002872133073,True,True,37
+validation_2015_2018,secondary_polarization_binary,mpa_rating_group,20,0.005899261603,0.001284627722,True,True,1
+validation_2015_2018,secondary_polarization_binary,runtime_minutes,20,0.004172012202,0.002836516465,True,True,2
+validation_2015_2018,secondary_polarization_binary,genre_drama,20,0.002859386285,0.00193067848,True,True,3
+validation_2015_2018,secondary_polarization_binary,release_month_cos,20,0.002695361501,0.002537544081,True,True,4
+validation_2015_2018,secondary_polarization_binary,genre_mystery_thriller,20,0.002600401034,0.002240627443,True,True,5
+validation_2015_2018,secondary_polarization_binary,genre_count,20,0.00197464078,0.00269333558,True,True,6
+validation_2015_2018,secondary_polarization_binary,language_english,20,0.001645237009,0.001642544591,True,True,7
+validation_2015_2018,secondary_polarization_binary,genre_romance,20,0.001450136846,0.001753375325,True,True,8
+validation_2015_2018,secondary_polarization_binary,writer_count,20,0.001330848253,0.002100365091,True,True,9
+validation_2015_2018,secondary_polarization_binary,genre_adventure,20,0.000433986201,0.000716566379,True,True,10
+validation_2015_2018,secondary_polarization_binary,genre_comedy,20,0.000345036492,0.000770232042,True,True,11
+validation_2015_2018,secondary_polarization_binary,genre_documentary,20,0.000322157601,0.001565479319,True,True,12
+validation_2015_2018,secondary_polarization_binary,release_day_of_week_us,20,0.000305788383,0.000806494391,True,True,13
+validation_2015_2018,secondary_polarization_binary,genre_action,20,0.000290155662,0.000815911933,True,True,14
+validation_2015_2018,secondary_polarization_binary,genre_horror,20,0.000256395636,0.001182368646,True,True,15
+validation_2015_2018,secondary_polarization_binary,genre_crime,20,0.000238791006,0.000229072846,True,True,16
+validation_2015_2018,secondary_polarization_binary,tmdb_release_pattern,20,0.000222944463,0.002533809714,True,True,17
+validation_2015_2018,secondary_polarization_binary,genre_music,20,0.00013772475,0.000476604059,True,True,18
+validation_2015_2018,secondary_polarization_binary,genre_kids_family,20,8.7191622e-05,0.000505577267,True,True,19
+validation_2015_2018,secondary_polarization_binary,genre_war,20,3.9556962e-05,0.0001724248,True,True,20
+validation_2015_2018,secondary_polarization_binary,release_year_us,20,0,0,True,True,21
+validation_2015_2018,secondary_polarization_binary,genre_anime,20,0,0,True,True,22
+validation_2015_2018,secondary_polarization_binary,genre_sports,20,0,0,True,True,23
+validation_2015_2018,secondary_polarization_binary,genre_sports_fitness,20,0,0,True,True,24
+validation_2015_2018,secondary_polarization_binary,genre_western,20,0,0,True,True,25
+validation_2015_2018,secondary_polarization_binary,language_missing,20,0,0,True,True,26
+validation_2015_2018,secondary_polarization_binary,genre_animation,20,-1.0976166e-05,0.000466904851,True,True,27
+validation_2015_2018,secondary_polarization_binary,genre_history,20,-0.00012012012,0.000776524621,True,True,28
+validation_2015_2018,secondary_polarization_binary,genre_holiday,20,-0.00013772475,0.00048597269,True,True,29
+validation_2015_2018,secondary_polarization_binary,genre_lgbtq,20,-0.000152739765,0.000451155381,True,True,30
+validation_2015_2018,secondary_polarization_binary,genre_fantasy,20,-0.000237341772,0.000319310909,True,True,31
+validation_2015_2018,secondary_polarization_binary,genre_sci_fi,20,-0.000468886608,0.001709086862,True,True,32
+validation_2015_2018,secondary_polarization_binary,release_month_sin,20,-0.000472925457,0.001898585631,True,True,33
+validation_2015_2018,secondary_polarization_binary,genre_biography,20,-0.000491147793,0.000673143774,True,True,34
+validation_2015_2018,secondary_polarization_binary,genre_musical,20,-0.000698459535,0.000859834321,True,True,35
+validation_2015_2018,secondary_polarization_binary,director_count,20,-0.000905153571,0.001425599118,True,True,36
+validation_2015_2018,secondary_polarization_binary,principal_cast_count,20,-0.001301459688,0.002154577974,True,True,37
+final_test_2019_2023,secondary_score_gap_regression,mpa_rating_group,20,0.643381842083,0.086655920352,True,True,1
+final_test_2019_2023,secondary_score_gap_regression,language_english,20,0.418384088357,0.057429119228,True,True,2
+final_test_2019_2023,secondary_score_gap_regression,genre_horror,20,0.314586311062,0.062893822106,True,True,3
+final_test_2019_2023,secondary_score_gap_regression,tmdb_release_pattern,20,0.280578618809,0.04546568947,True,True,4
+final_test_2019_2023,secondary_score_gap_regression,genre_action,20,0.270737790415,0.045610170412,True,True,5
+final_test_2019_2023,secondary_score_gap_regression,runtime_minutes,20,0.143271317798,0.04132581557,True,True,6
+final_test_2019_2023,secondary_score_gap_regression,genre_documentary,20,0.084962860514,0.029178474038,True,True,7
+final_test_2019_2023,secondary_score_gap_regression,principal_cast_count,20,0.07648737496,0.021517033001,True,True,8
+final_test_2019_2023,secondary_score_gap_regression,genre_mystery_thriller,20,0.065738795401,0.021710781929,True,True,9
+final_test_2019_2023,secondary_score_gap_regression,release_day_of_week_us,20,0.047715497332,0.018538601999,True,True,10
+final_test_2019_2023,secondary_score_gap_regression,writer_count,20,0.036192818897,0.01857315102,True,True,11
+final_test_2019_2023,secondary_score_gap_regression,release_month_sin,20,0.034485313193,0.018488844594,True,True,12
+final_test_2019_2023,secondary_score_gap_regression,genre_comedy,20,0.028575668936,0.018262248347,True,True,13
+final_test_2019_2023,secondary_score_gap_regression,genre_drama,20,0.027955225607,0.024745275121,True,True,14
+final_test_2019_2023,secondary_score_gap_regression,genre_anime,20,0.009784725463,0.006028582562,True,True,15
+final_test_2019_2023,secondary_score_gap_regression,genre_romance,20,0.008452741988,0.013383861799,True,True,16
+final_test_2019_2023,secondary_score_gap_regression,genre_adventure,20,0.007603714426,0.005060058237,True,True,17
+final_test_2019_2023,secondary_score_gap_regression,genre_sci_fi,20,0.006297544522,0.008292834453,True,True,18
+final_test_2019_2023,secondary_score_gap_regression,genre_fantasy,20,0.004222551459,0.00232548953,True,True,19
+final_test_2019_2023,secondary_score_gap_regression,genre_lgbtq,20,0.003623494888,0.003270861056,True,True,20
+final_test_2019_2023,secondary_score_gap_regression,genre_holiday,20,0.002509100994,0.00312820268,True,True,21
+final_test_2019_2023,secondary_score_gap_regression,genre_kids_family,20,0.001867210501,0.002952174559,True,True,22
+final_test_2019_2023,secondary_score_gap_regression,genre_animation,20,0.000330222429,0.000572374982,True,True,23
+final_test_2019_2023,secondary_score_gap_regression,genre_western,20,0.000245130046,0.000797849446,True,True,24
+final_test_2019_2023,secondary_score_gap_regression,genre_history,20,0.000106148315,0.000975231254,True,True,25
+final_test_2019_2023,secondary_score_gap_regression,release_year_us,20,0,0,True,True,26
+final_test_2019_2023,secondary_score_gap_regression,genre_sports,20,0,0,True,True,27
+final_test_2019_2023,secondary_score_gap_regression,genre_sports_fitness,20,0,0,True,True,28
+final_test_2019_2023,secondary_score_gap_regression,language_missing,20,0,0,True,True,29
+final_test_2019_2023,secondary_score_gap_regression,genre_music,20,-5.0536083e-05,0.000908080043,True,True,30
+final_test_2019_2023,secondary_score_gap_regression,genre_biography,20,-0.000175317865,0.00269305084,True,True,31
+final_test_2019_2023,secondary_score_gap_regression,genre_musical,20,-0.001440738996,0.005790888908,True,True,32
+final_test_2019_2023,secondary_score_gap_regression,genre_crime,20,-0.001455247056,0.002069699062,True,True,33
+final_test_2019_2023,secondary_score_gap_regression,genre_war,20,-0.002106276158,0.001032529194,True,True,34
+final_test_2019_2023,secondary_score_gap_regression,director_count,20,-0.002488984715,0.007946409653,True,True,35
+final_test_2019_2023,secondary_score_gap_regression,release_month_cos,20,-0.024933573437,0.036008023695,True,True,36
+final_test_2019_2023,secondary_score_gap_regression,genre_count,20,-0.036325637199,0.018626240721,True,True,37
+validation_2015_2018,secondary_score_gap_regression,mpa_rating_group,20,0.730768644576,0.085822623448,True,True,1
+validation_2015_2018,secondary_score_gap_regression,tmdb_release_pattern,20,0.365665867903,0.064109106543,True,True,2
+validation_2015_2018,secondary_score_gap_regression,language_english,20,0.312988795054,0.047289662563,True,True,3
+validation_2015_2018,secondary_score_gap_regression,runtime_minutes,20,0.232879628842,0.052964159509,True,True,4
+validation_2015_2018,secondary_score_gap_regression,genre_documentary,20,0.179883657419,0.029091020666,True,True,5
+validation_2015_2018,secondary_score_gap_regression,genre_action,20,0.14629264434,0.033817789797,True,True,6
+validation_2015_2018,secondary_score_gap_regression,genre_count,20,0.104003078479,0.021129664033,True,True,7
+validation_2015_2018,secondary_score_gap_regression,genre_horror,20,0.075857316029,0.025557657744,True,True,8
+validation_2015_2018,secondary_score_gap_regression,genre_drama,20,0.074943162666,0.020098292802,True,True,9
+validation_2015_2018,secondary_score_gap_regression,release_month_cos,20,0.063132851792,0.033804268645,True,True,10
+validation_2015_2018,secondary_score_gap_regression,release_day_of_week_us,20,0.036952448262,0.00901843921,True,True,11
+validation_2015_2018,secondary_score_gap_regression,writer_count,20,0.031743075276,0.013412939088,True,True,12
+validation_2015_2018,secondary_score_gap_regression,genre_comedy,20,0.019190233268,0.013095804473,True,True,13
+validation_2015_2018,secondary_score_gap_regression,release_month_sin,20,0.01625530618,0.014667479782,True,True,14
+validation_2015_2018,secondary_score_gap_regression,principal_cast_count,20,0.013577851115,0.006617207408,True,True,15
+validation_2015_2018,secondary_score_gap_regression,genre_sci_fi,20,0.008729625507,0.008563798958,True,True,16
+validation_2015_2018,secondary_score_gap_regression,director_count,20,0.006501147045,0.001984240832,True,True,17
+validation_2015_2018,secondary_score_gap_regression,genre_kids_family,20,0.005789758466,0.002897538656,True,True,18
+validation_2015_2018,secondary_score_gap_regression,genre_musical,20,0.004581927737,0.004834658359,True,True,19
+validation_2015_2018,secondary_score_gap_regression,genre_adventure,20,0.003423423844,0.00245343479,True,True,20
+validation_2015_2018,secondary_score_gap_regression,genre_animation,20,0.002872282521,0.002410678274,True,True,21
+validation_2015_2018,secondary_score_gap_regression,genre_romance,20,0.002726570463,0.005054364041,True,True,22
+validation_2015_2018,secondary_score_gap_regression,genre_holiday,20,0.001158689836,0.006602641205,True,True,23
+validation_2015_2018,secondary_score_gap_regression,genre_biography,20,0.001087680703,0.001286592359,True,True,24
+validation_2015_2018,secondary_score_gap_regression,genre_crime,20,0.000432215626,0.003978370056,True,True,25
+validation_2015_2018,secondary_score_gap_regression,genre_western,20,0.000427630351,0.003991358424,True,True,26
+validation_2015_2018,secondary_score_gap_regression,release_year_us,20,0,0,True,True,27
+validation_2015_2018,secondary_score_gap_regression,genre_anime,20,0,0,True,True,28
+validation_2015_2018,secondary_score_gap_regression,genre_lgbtq,20,0,0,True,True,29
+validation_2015_2018,secondary_score_gap_regression,genre_music,20,0,0,True,True,30
+validation_2015_2018,secondary_score_gap_regression,genre_sports,20,0,0,True,True,31
+validation_2015_2018,secondary_score_gap_regression,genre_sports_fitness,20,0,0,True,True,32
+validation_2015_2018,secondary_score_gap_regression,genre_war,20,0,0,True,True,33
+validation_2015_2018,secondary_score_gap_regression,language_missing,20,0,0,True,True,34
+validation_2015_2018,secondary_score_gap_regression,genre_history,20,-0.00122000661,0.001510716243,True,True,35
+validation_2015_2018,secondary_score_gap_regression,genre_fantasy,20,-0.001480393815,0.002540675054,True,True,36
+validation_2015_2018,secondary_score_gap_regression,genre_mystery_thriller,20,-0.009872268719,0.029355610278,True,True,37
+
+================================================================================
+FILE: phase3b_v01_permutation_importance_stability.csv
+================================================================================
+task_id,feature,validation_importance,validation_rank,final_test_importance,final_test_rank,test_minus_validation_importance,absolute_rank_change,post_primary_interpretive_not_causal
+primary_gap_direction_t10,mpa_rating_group,0.039751968821,1,0.030031106996,1,-0.009720861825,0,True
+primary_gap_direction_t10,genre_action,0.008013379615,7,0.019757368717,2,0.011743989102,5,True
+primary_gap_direction_t10,tmdb_release_pattern,0.019741722834,3,0.01523654232,3,-0.004505180514,0,True
+primary_gap_direction_t10,genre_documentary,0.013341618888,4,0.014124167961,4,0.000782549073,0,True
+primary_gap_direction_t10,language_english,0.012692509474,5,0.013706682112,5,0.001014172637,0,True
+primary_gap_direction_t10,genre_mystery_thriller,-0.00485811734,37,0.007729576036,6,0.012587693376,31,True
+primary_gap_direction_t10,writer_count,0.001323745246,21,0.007500102588,7,0.006176357342,14,True
+primary_gap_direction_t10,genre_horror,0.00213702327,17,0.006554481859,8,0.004417458589,9,True
+primary_gap_direction_t10,runtime_minutes,0.022656391792,2,0.003634187219,9,-0.019022204573,7,True
+primary_gap_direction_t10,genre_biography,-0.001107195103,33,0.003541861271,10,0.004649056374,23,True
+primary_gap_direction_t10,principal_cast_count,0.006188825316,9,0.003308003392,11,-0.002880821925,2,True
+primary_gap_direction_t10,genre_comedy,-0.000669219708,31,0.003154712953,12,0.00382393266,19,True
+primary_gap_direction_t10,genre_anime,0,27,0.002663449292,13,0.002663449292,14,True
+primary_gap_direction_t10,release_day_of_week_us,-0.003629852999,36,0.001880501458,14,0.005510354456,22,True
+primary_gap_direction_t10,genre_crime,-0.002060335773,34,0.001633202914,15,0.003693538687,19,True
+primary_gap_direction_t10,genre_sci_fi,0.001392627502,20,0.001607781883,16,0.000215154381,4,True
+primary_gap_direction_t10,genre_drama,0.0019228893,18,0.001566431445,17,-0.000356457855,1,True
+primary_gap_direction_t10,genre_history,-0.003287223214,35,0.001403922072,18,0.004691145286,17,True
+primary_gap_direction_t10,genre_adventure,0.002266568674,16,0.001264004012,19,-0.001002564663,3,True
+primary_gap_direction_t10,genre_musical,0.000385586374,25,0.000874499784,20,0.00048891341,5,True
+primary_gap_direction_t10,genre_fantasy,-0.000894971775,32,0.000872238766,21,0.001767210541,11,True
+primary_gap_direction_t10,genre_war,0.001853573442,19,0.000869637139,22,-0.000983936303,3,True
+primary_gap_direction_t10,release_month_cos,0.007467191836,8,0.000374228587,23,-0.007092963249,15,True
+primary_gap_direction_t10,genre_animation,0.002271490255,15,0.000351731679,24,-0.001919758575,9,True
+primary_gap_direction_t10,director_count,0.003475502278,11,0.000318667442,25,-0.003156834836,14,True
+primary_gap_direction_t10,genre_holiday,0.00258597101,13,0.000122969425,26,-0.002463001585,13,True
+primary_gap_direction_t10,genre_western,0.00051522209,24,0.000117037662,27,-0.000398184429,3,True
+primary_gap_direction_t10,genre_lgbtq,0.002315082134,14,0.000100621158,28,-0.002214460977,14,True
+primary_gap_direction_t10,release_year_us,0,26,0,29,0,3,True
+primary_gap_direction_t10,genre_sports,0,28,0,30,0,2,True
+primary_gap_direction_t10,genre_sports_fitness,0,29,0,31,0,2,True
+primary_gap_direction_t10,language_missing,0,30,0,32,0,2,True
+primary_gap_direction_t10,genre_music,0.000804713929,23,-0.000178240284,33,-0.000982954213,10,True
+primary_gap_direction_t10,genre_romance,0.003993960402,10,-0.000344299349,34,-0.004338259751,24,True
+primary_gap_direction_t10,genre_count,0.010651155791,6,-0.001536105806,35,-0.012187261598,29,True
+primary_gap_direction_t10,genre_kids_family,0.001136753728,22,-0.002253680283,36,-0.003390434011,14,True
+primary_gap_direction_t10,release_month_sin,0.003234000923,12,-0.003958274456,37,-0.00719227538,25,True
+secondary_polarization_binary,mpa_rating_group,0.005899261603,1,0.005305925256,1,-0.000593336348,0,True
+secondary_polarization_binary,principal_cast_count,-0.001301459688,37,0.004057046261,2,0.005358505948,35,True
+secondary_polarization_binary,genre_horror,0.000256395636,15,0.004024705761,3,0.003768310125,12,True
+secondary_polarization_binary,genre_documentary,0.000322157601,12,0.003882645651,4,0.003560488051,8,True
+secondary_polarization_binary,runtime_minutes,0.004172012202,2,0.002666107156,5,-0.001505905046,3,True
+secondary_polarization_binary,genre_action,0.000290155662,14,0.002175642643,6,0.001885486981,8,True
+secondary_polarization_binary,release_month_sin,-0.000472925457,33,0.00181553217,7,0.002288457627,26,True
+secondary_polarization_binary,genre_adventure,0.000433986201,10,0.001029538979,8,0.000595552778,2,True
+secondary_polarization_binary,genre_biography,-0.000491147793,34,0.001020908232,9,0.001512056026,25,True
+secondary_polarization_binary,tmdb_release_pattern,0.000222944463,17,0.000833511901,10,0.000610567437,7,True
+secondary_polarization_binary,writer_count,0.001330848253,9,0.000750378959,11,-0.000580469294,2,True
+secondary_polarization_binary,genre_anime,0,22,0.000715161544,12,0.000715161544,10,True
+secondary_polarization_binary,genre_musical,-0.000698459535,35,0.000656035967,13,0.001354495503,22,True
+secondary_polarization_binary,release_month_cos,0.002695361501,4,0.000654647112,14,-0.002040714389,10,True
+secondary_polarization_binary,genre_sci_fi,-0.000468886608,32,0.000444334659,15,0.000913221267,17,True
+secondary_polarization_binary,genre_mystery_thriller,0.002600401034,5,0.000341956144,16,-0.00225844489,11,True
+secondary_polarization_binary,genre_war,3.9556962e-05,20,0.000131941303,17,9.2384341e-05,3,True
+secondary_polarization_binary,genre_kids_family,8.7191622e-05,19,0.000128865979,18,4.1674357e-05,1,True
+secondary_polarization_binary,genre_western,0,25,1.3392538e-05,19,1.3392538e-05,6,True
+secondary_polarization_binary,release_year_us,0,21,0,20,0,1,True
+secondary_polarization_binary,genre_sports,0,23,0,21,0,2,True
+secondary_polarization_binary,genre_sports_fitness,0,24,0,22,0,2,True
+secondary_polarization_binary,language_missing,0,26,0,23,0,3,True
+secondary_polarization_binary,genre_animation,-1.0976166e-05,27,-0.000128568367,24,-0.000117592201,3,True
+secondary_polarization_binary,genre_history,-0.00012012012,28,-0.000142258518,25,-2.2138398e-05,3,True
+secondary_polarization_binary,genre_fantasy,-0.000237341772,31,-0.00022092728,26,1.6414493e-05,5,True
+secondary_polarization_binary,genre_comedy,0.000345036492,11,-0.000323008182,27,-0.000668044675,16,True
+secondary_polarization_binary,genre_music,0.00013772475,18,-0.000460504909,28,-0.000598229659,10,True
+secondary_polarization_binary,release_day_of_week_us,0.000305788383,13,-0.000461100133,29,-0.000766888516,16,True
+secondary_polarization_binary,language_english,0.001645237009,7,-0.000491456553,30,-0.002136693562,23,True
+secondary_polarization_binary,genre_romance,0.001450136846,8,-0.000611493377,31,-0.002061630223,23,True
+secondary_polarization_binary,genre_lgbtq,-0.000152739765,30,-0.001450163885,32,-0.00129742412,2,True
+secondary_polarization_binary,genre_count,0.00197464078,6,-0.00178517575,33,-0.00375981653,27,True
+secondary_polarization_binary,director_count,-0.000905153571,36,-0.001963941335,34,-0.001058787763,2,True
+secondary_polarization_binary,genre_crime,0.000238791006,16,-0.002296175488,35,-0.002534966494,19,True
+secondary_polarization_binary,genre_holiday,-0.00013772475,29,-0.002463235002,36,-0.002325510252,7,True
+secondary_polarization_binary,genre_drama,0.002859386285,3,-0.002988420911,37,-0.005847807196,34,True
+secondary_score_gap_regression,mpa_rating_group,0.730768644576,1,0.643381842083,1,-0.087386802493,0,True
+secondary_score_gap_regression,language_english,0.312988795054,3,0.418384088357,2,0.105395293303,1,True
+secondary_score_gap_regression,genre_horror,0.075857316029,8,0.314586311062,3,0.238728995033,5,True
+secondary_score_gap_regression,tmdb_release_pattern,0.365665867903,2,0.280578618809,4,-0.085087249095,2,True
+secondary_score_gap_regression,genre_action,0.14629264434,6,0.270737790415,5,0.124445146075,1,True
+secondary_score_gap_regression,runtime_minutes,0.232879628842,4,0.143271317798,6,-0.089608311044,2,True
+secondary_score_gap_regression,genre_documentary,0.179883657419,5,0.084962860514,7,-0.094920796905,2,True
+secondary_score_gap_regression,principal_cast_count,0.013577851115,15,0.07648737496,8,0.062909523845,7,True
+secondary_score_gap_regression,genre_mystery_thriller,-0.009872268719,37,0.065738795401,9,0.07561106412,28,True
+secondary_score_gap_regression,release_day_of_week_us,0.036952448262,11,0.047715497332,10,0.01076304907,1,True
+secondary_score_gap_regression,writer_count,0.031743075276,12,0.036192818897,11,0.004449743621,1,True
+secondary_score_gap_regression,release_month_sin,0.01625530618,14,0.034485313193,12,0.018230007013,2,True
+secondary_score_gap_regression,genre_comedy,0.019190233268,13,0.028575668936,13,0.009385435669,0,True
+secondary_score_gap_regression,genre_drama,0.074943162666,9,0.027955225607,14,-0.046987937059,5,True
+secondary_score_gap_regression,genre_anime,0,28,0.009784725463,15,0.009784725463,13,True
+secondary_score_gap_regression,genre_romance,0.002726570463,22,0.008452741988,16,0.005726171526,6,True
+secondary_score_gap_regression,genre_adventure,0.003423423844,20,0.007603714426,17,0.004180290581,3,True
+secondary_score_gap_regression,genre_sci_fi,0.008729625507,16,0.006297544522,18,-0.002432080984,2,True
+secondary_score_gap_regression,genre_fantasy,-0.001480393815,36,0.004222551459,19,0.005702945274,17,True
+secondary_score_gap_regression,genre_lgbtq,0,29,0.003623494888,20,0.003623494888,9,True
+secondary_score_gap_regression,genre_holiday,0.001158689836,23,0.002509100994,21,0.001350411157,2,True
+secondary_score_gap_regression,genre_kids_family,0.005789758466,18,0.001867210501,22,-0.003922547965,4,True
+secondary_score_gap_regression,genre_animation,0.002872282521,21,0.000330222429,23,-0.002542060092,2,True
+secondary_score_gap_regression,genre_western,0.000427630351,26,0.000245130046,24,-0.000182500305,2,True
+secondary_score_gap_regression,genre_history,-0.00122000661,35,0.000106148315,25,0.001326154925,10,True
+secondary_score_gap_regression,release_year_us,0,27,0,26,0,1,True
+secondary_score_gap_regression,genre_sports,0,31,0,27,0,4,True
+secondary_score_gap_regression,genre_sports_fitness,0,32,0,28,0,4,True
+secondary_score_gap_regression,language_missing,0,34,0,29,0,5,True
+secondary_score_gap_regression,genre_music,0,30,-5.0536083e-05,30,-5.0536083e-05,0,True
+secondary_score_gap_regression,genre_biography,0.001087680703,24,-0.000175317865,31,-0.001262998568,7,True
+secondary_score_gap_regression,genre_musical,0.004581927737,19,-0.001440738996,32,-0.006022666733,13,True
+secondary_score_gap_regression,genre_crime,0.000432215626,25,-0.001455247056,33,-0.001887462682,8,True
+secondary_score_gap_regression,genre_war,0,33,-0.002106276158,34,-0.002106276158,1,True
+secondary_score_gap_regression,director_count,0.006501147045,17,-0.002488984715,35,-0.00899013176,18,True
+secondary_score_gap_regression,release_month_cos,0.063132851792,10,-0.024933573437,36,-0.088066425229,26,True
+secondary_score_gap_regression,genre_count,0.104003078479,7,-0.036325637199,37,-0.140328715678,30,True
+
+================================================================================
+FILE: phase3b_v01_primary_results_table.csv
+================================================================================
+task_id,model_id,config_id,stage,period,primary_metric_name,primary_metric_value,primary_metric_sd,selection_direction,model_change_permitted_from_stage,percentile_95_ci_lower,percentile_95_ci_upper,status
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,macro_f1,0.425330267155,0.031765671998,maximize,False,,,historical_model_development_reference
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2b_validation_checkpoint,2015-2018,macro_f1,0.468561149845,,maximize,False,,,historical_model_development_reference
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2c_final_test,2019-2023,macro_f1,0.420170654119,,maximize,False,0.397887841487,0.441668154164,locked_primary_final_test
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,balanced_accuracy,0.507191367342,0.013152131721,maximize,False,,,historical_model_development_reference
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2b_validation_checkpoint,2015-2018,balanced_accuracy,0.509296955183,,maximize,False,,,historical_model_development_reference
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2c_final_test,2019-2023,balanced_accuracy,0.520039205416,,maximize,False,0.507506120886,0.532273735546,locked_primary_final_test
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,mae,15.1446567882,0.630097219163,minimize,False,,,historical_model_development_reference
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2b_validation_checkpoint,2015-2018,mae,16.485353084,,minimize,False,,,historical_model_development_reference
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2c_final_test,2019-2023,mae,19.2671729345,,minimize,False,18.5475301715,20.0193872803,locked_primary_final_test
+
+================================================================================
+FILE: phase3b_v01_review_support_band_performance.csv
+================================================================================
+task_id,archived_critic_review_count_band,film_count,primary_metric_name,primary_metric_value,minimum_rows_50_met,post_primary_reliability_sensitivity
+primary_gap_direction_t10,10-19,283,macro_f1,0.293806940068,True,True
+primary_gap_direction_t10,160+,374,macro_f1,0.482870749455,True,True
+primary_gap_direction_t10,20-39,316,macro_f1,0.391377167768,True,True
+primary_gap_direction_t10,40-79,370,macro_f1,0.445729554652,True,True
+primary_gap_direction_t10,5-9,179,macro_f1,0.262685560054,True,True
+primary_gap_direction_t10,80-159,348,macro_f1,0.493829643562,True,True
+primary_gap_direction_t10,not_available,11,macro_f1,0.181818181818,False,True
+secondary_polarization_binary,10-19,283,balanced_accuracy,0.502257643347,True,True
+secondary_polarization_binary,160+,374,balanced_accuracy,0.505514705882,True,True
+secondary_polarization_binary,20-39,316,balanced_accuracy,0.521238938053,True,True
+secondary_polarization_binary,40-79,370,balanced_accuracy,0.546151548342,True,True
+secondary_polarization_binary,5-9,179,balanced_accuracy,0.519555555556,True,True
+secondary_polarization_binary,80-159,348,balanced_accuracy,0.510383478561,True,True
+secondary_polarization_binary,not_available,11,balanced_accuracy,0.6,False,True
+secondary_score_gap_regression,10-19,283,mae,25.7342786405,True,True
+secondary_score_gap_regression,160+,374,mae,15.7078286675,True,True
+secondary_score_gap_regression,20-39,316,mae,19.0728557944,True,True
+secondary_score_gap_regression,40-79,370,mae,16.5485430444,True,True
+secondary_score_gap_regression,5-9,179,mae,27.6188442863,True,True
+secondary_score_gap_regression,80-159,348,mae,16.7739147357,True,True
+secondary_score_gap_regression,not_available,11,mae,13.9040636471,False,True
+
+================================================================================
+FILE: phase3b_v01_review_support_sensitivity.csv
+================================================================================
+period,task_id,minimum_archived_critic_reviews,film_count,pct_period_retained,support_available_rate,primary_metric_name,primary_metric_value,difference_vs_all_positive_is_better,selection_direction,critic_support_filter_is_predictor,post_primary_reliability_sensitivity
+final_test_2019_2023,primary_gap_direction_t10,0,1881,100,0.994152046784,macro_f1,0.420170654119,0,maximize,False,True
+final_test_2019_2023,primary_gap_direction_t10,5,1870,99.4152046784,1,macro_f1,0.421458545436,0.001287891317,maximize,False,True
+final_test_2019_2023,primary_gap_direction_t10,10,1691,89.898989899,1,macro_f1,0.436256800329,0.01608614621,maximize,False,True
+final_test_2019_2023,primary_gap_direction_t10,20,1408,74.8538011696,1,macro_f1,0.46499609141,0.044825437291,maximize,False,True
+final_test_2019_2023,primary_gap_direction_t10,40,1092,58.0542264753,1,macro_f1,0.48546605976,0.06529540564,maximize,False,True
+validation_2015_2018,primary_gap_direction_t10,0,2297,100,0.993469743143,macro_f1,0.468561149845,0,maximize,False,True
+validation_2015_2018,primary_gap_direction_t10,5,2282,99.3469743143,1,macro_f1,0.468040109533,-0.000521040312,maximize,False,True
+validation_2015_2018,primary_gap_direction_t10,10,1986,86.4606007836,1,macro_f1,0.487169195497,0.018608045652,maximize,False,True
+validation_2015_2018,primary_gap_direction_t10,20,1613,70.2220287331,1,macro_f1,0.502263473989,0.033702324144,maximize,False,True
+validation_2015_2018,primary_gap_direction_t10,40,1219,53.0692207227,1,macro_f1,0.514368519551,0.045807369706,maximize,False,True
+final_test_2019_2023,secondary_polarization_binary,0,1881,100,0.994152046784,balanced_accuracy,0.520039205416,0,maximize,False,True
+final_test_2019_2023,secondary_polarization_binary,5,1870,99.4152046784,1,balanced_accuracy,0.519445460894,-0.000593744522,maximize,False,True
+final_test_2019_2023,secondary_polarization_binary,10,1691,89.898989899,1,balanced_accuracy,0.519476511957,-0.000562693459,maximize,False,True
+final_test_2019_2023,secondary_polarization_binary,20,1408,74.8538011696,1,balanced_accuracy,0.522028782096,0.001989576681,maximize,False,True
+final_test_2019_2023,secondary_polarization_binary,40,1092,58.0542264753,1,balanced_accuracy,0.522519023462,0.002479818047,maximize,False,True
+validation_2015_2018,secondary_polarization_binary,0,2297,100,0.993469743143,balanced_accuracy,0.509296955183,0,maximize,False,True
+validation_2015_2018,secondary_polarization_binary,5,2282,99.3469743143,1,balanced_accuracy,0.509419711071,0.000122755888,maximize,False,True
+validation_2015_2018,secondary_polarization_binary,10,1986,86.4606007836,1,balanced_accuracy,0.509758883564,0.000461928381,maximize,False,True
+validation_2015_2018,secondary_polarization_binary,20,1613,70.2220287331,1,balanced_accuracy,0.50835367776,-0.000943277423,maximize,False,True
+validation_2015_2018,secondary_polarization_binary,40,1219,53.0692207227,1,balanced_accuracy,0.505666359364,-0.003630595819,maximize,False,True
+final_test_2019_2023,secondary_score_gap_regression,0,1881,100,0.994152046784,mae,19.2671729345,0,minimize,False,True
+final_test_2019_2023,secondary_score_gap_regression,5,1870,99.4152046784,1,mae,19.2987206362,-0.031547701691,minimize,False,True
+final_test_2019_2023,secondary_score_gap_regression,10,1691,89.898989899,1,mae,18.417997908,0.849175026496,minimize,False,True
+final_test_2019_2023,secondary_score_gap_regression,20,1408,74.8538011696,1,mae,16.9474670505,2.31970588396,minimize,False,True
+final_test_2019_2023,secondary_score_gap_regression,40,1092,58.0542264753,1,mae,16.3324278169,2.93474511754,minimize,False,True
+validation_2015_2018,secondary_score_gap_regression,0,2297,100,0.993469743143,mae,16.485353084,0,minimize,False,True
+validation_2015_2018,secondary_score_gap_regression,5,2282,99.3469743143,1,mae,16.4721501145,0.013202969456,minimize,False,True
+validation_2015_2018,secondary_score_gap_regression,10,1986,86.4606007836,1,mae,15.3047487624,1.18060432153,minimize,False,True
+validation_2015_2018,secondary_score_gap_regression,20,1613,70.2220287331,1,mae,14.232191209,2.25316187493,minimize,False,True
+validation_2015_2018,secondary_score_gap_regression,40,1219,53.0692207227,1,mae,13.7983080517,2.68704503229,minimize,False,True
+
+================================================================================
+FILE: phase3b_v01_sensitivity_registry.csv
+================================================================================
+analysis,status,definition
+locked_primary_T10,reference_only,Official Phase 2C result; never replaced by Phase 3B.
+gap_threshold_T5_T15,executed_post_primary_sensitivity,"Predeclared target-definition robustness; same frozen primary HGB hyperparameters, no retuning."
+critic_review_support,executed_post_primary_reliability_sensitivity,Filters frozen predictions by archived critic-review support; support count is not a predictor; audience count unavailable.
+permutation_importance,executed_post_primary_interpretive_refit,"Exact frozen-specification refits for importance only; results are associations, not causal effects."
+probability_calibration,future_post_primary_sensitivity,May fit calibration using pre-test validation only in a separately versioned stage; cannot revise primary metrics.
+alternate_classification_threshold,future_post_primary_sensitivity,May examine validation-trained threshold for polarization only as secondary sensitivity; frozen 0.5 result remains official.
+expanded_secondary_predictors,future_post_primary_sensitivity,Any core-plus-secondary model must be explicitly post-primary and cannot replace Phase 2C.
+revised_population_after_phase0b_adjudication,future_reproducibility_sensitivity,Rebuild on a versioned corrected scope after pending identity/scope work; never silently replace primary corpus.
+
+================================================================================
+FILE: phase3b_v01_summary.json
+================================================================================
+{
+  "audience_rating_count_available": false,
+  "critic_review_support_is_predictor": false,
+  "future_calibration_or_threshold_adjustment_status": "separately_versioned_post_primary_sensitivity_only",
+  "future_scope_correction_status": "versioned_reproducibility_sensitivity_only",
+  "gap_threshold_sensitivity_final_test_macro_f1": {
+    "10": 0.420170654119,
+    "15": 0.39219645866112396,
+    "5": 0.3775034336170129
+  },
+  "input_hashes": {
+    "phase0_output_hash_manifest_sha256": "f72a088e3d6e37001a0672a17016538982d8d98512636c66da573bbb8f6e6328",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79",
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531"
+  },
+  "interpretive_exact_refits": 6,
+  "next_stage": "Phase_3C_optional_post_primary_calibration_expanded_predictor_or_scope_sensitivities_then_final_reporting",
+  "phase": "Phase_3B_v0.1_interpretive_figures_tables_and_post_primary_sensitivity",
+  "post_primary_model_fits_total": 10,
+  "primary_phase2c_result_remains_authoritative": true,
+  "publication_figures": 13,
+  "sensitivity_model_fits": 4,
+  "top_primary_final_test_permutation_features": [
+    "mpa_rating_group",
+    "genre_action",
+    "tmdb_release_pattern",
+    "genre_documentary",
+    "language_english",
+    "genre_mystery_thriller",
+    "writer_count",
+    "genre_horror",
+    "runtime_minutes",
+    "genre_biography"
+  ]
+}
+
+================================================================================
+FILE: phase3b_v01_top_error_review_support_enrichment.csv
+================================================================================
+error_set,film_count,support_available_count,support_available_pct,median_archived_critic_reviews,mean_archived_critic_reviews,pct_support_available_with_lt5_reviews,pct_support_available_with_lt10_reviews,pct_support_available_with_lt20_reviews,pct_support_available_with_lt40_reviews,post_primary_reliability_diagnostic
+all_final_test_films,1881,1870,99.4152046784,52,93.6780748663,0,9.57219251337,24.7058823529,41.6042780749,True
+primary_top_high_confidence_errors,25,24,96,23,52.8333333333,0,29.1666666667,50,62.5,True
+regression_top_largest_errors,25,24,96,12,24.875,0,41.6666666667,75,87.5,True
+

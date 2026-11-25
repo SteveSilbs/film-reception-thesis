@@ -1,0 +1,653 @@
+================================================================================
+FILE: phase3a_v01_categorical_level_shift_validation_to_test.csv
+================================================================================
+feature,level,validation_rate,final_test_rate,test_minus_validation_rate,appears_only_in_final_test
+mpa_rating_group,NC-17,0,0.000531632111,0.000531632111,True
+mpa_rating_group,PG,0.073138876796,0.065922381712,-0.007216495084,False
+mpa_rating_group,PG-13,0.188506747932,0.155236576289,-0.033270171643,False
+mpa_rating_group,R,0.363082281236,0.347687400319,-0.015394880917,False
+mpa_rating_group,other,0,0.001063264221,0.001063264221,True
+mpa_rating_group,unrated_or_missing,0.375272094036,0.429558745348,0.054286651313,False
+release_day_of_week_us,Friday,0.915106660862,0.911217437533,-0.003889223329,False
+release_day_of_week_us,Monday,0.0030474532,0.005316321106,0.002268867906,False
+release_day_of_week_us,Saturday,0.001741401828,0.003189792663,0.001448390835,False
+release_day_of_week_us,Sunday,0.002612102743,0.001594896332,-0.001017206411,False
+release_day_of_week_us,Thursday,0.011319111885,0.013290802764,0.001971690879,False
+release_day_of_week_us,Tuesday,0.008707009142,0.010101010101,0.001394000959,False
+release_day_of_week_us,Wednesday,0.05746626034,0.0552897395,-0.002176520839,False
+tmdb_release_pattern,limited_and_theatrical,0.060949063997,0.053694843169,-0.007254220828,False
+tmdb_release_pattern,limited_only,0.299521114497,0.544391281233,0.244870166736,False
+tmdb_release_pattern,theatrical_only,0.639529821506,0.401913875598,-0.237615945908,False
+
+================================================================================
+FILE: phase3a_v01_core_predictor_shift_validation_to_test.csv
+================================================================================
+feature,feature_role,validation_mean_or_rate,final_test_mean_or_rate,test_minus_validation,standardized_mean_difference_test_minus_validation,total_variation_distance,validation_missing_rate,final_test_missing_rate,structural_time_feature
+genre_action,binary,0.140618197649,0.143009037746,0.002390840097,0.006853315938,0.002390840097,0,0,False
+genre_adventure,binary,0.115803221593,0.098883572568,-0.016919649026,-0.054658973515,0.016919649026,0,0,False
+genre_animation,binary,0.034392686112,0.03668261563,0.002289929518,0.01236901505,0.002289929518,0,0,False
+genre_anime,binary,0.003918154114,0.014885699096,0.010967544982,0.113645503342,0.010967544982,0,0,False
+genre_biography,binary,0.064431867653,0.044657097289,-0.019774770365,-0.087079411612,0.019774770365,0,0,False
+genre_comedy,binary,0.278624292556,0.250930356194,-0.027693936362,-0.062767502533,0.027693936362,0,0,False
+genre_crime,binary,0.05137135394,0.060074428495,0.008703074556,0.037940771013,0.008703074556,0,0,False
+genre_documentary,binary,0.135829342621,0.112706007443,-0.023123335178,-0.070094783321,0.023123335178,0,0,False
+genre_drama,binary,0.452764475403,0.463583200425,0.010818725023,0.021713556019,0.010818725023,0,0,False
+genre_fantasy,binary,0.060513713539,0.069643806486,0.009130092947,0.037014173032,0.009130092947,0,0,False
+genre_history,binary,0.069656073139,0.035087719298,-0.034568353841,-0.155171008735,0.034568353841,0,0,False
+genre_holiday,binary,0.014801915542,0.01860712387,0.003805208328,0.029690630522,0.003805208328,0,0,False
+genre_horror,binary,0.107096212451,0.135566188198,0.028469975747,0.0871943305,0.028469975747,0,0,False
+genre_kids_family,binary,0.035263387027,0.041467304625,0.006203917599,0.032299173505,0.006203917599,0,0,False
+genre_lgbtq,binary,0.029168480627,0.028176501861,-0.000991978766,-0.00594410972,0.000991978766,0,0,False
+genre_music,binary,0.030909882455,0.035087719298,0.004177836843,0.023387774071,0.004177836843,0,0,False
+genre_musical,binary,0.010448410971,0.013822434875,0.003374023904,0.030815696678,0.003374023904,0,0,False
+genre_mystery_thriller,binary,0.268611232042,0.308878256247,0.040267024205,0.088854565509,0.040267024205,0,0,False
+genre_romance,binary,0.093164997823,0.087719298246,-0.005445699578,-0.018986857069,0.005445699578,0,0,False
+genre_sci_fi,binary,0.052242054854,0.056353003721,0.004110948867,0.018141566247,0.004110948867,0,0,False
+genre_sports,binary,0,0.000531632111,0.000531632111,0.03261206723,0.000531632111,0,0,False
+genre_sports_fitness,binary,0,0.001063264221,0.001063264221,0.046126560401,0.001063264221,0,0,False
+genre_war,binary,0.019155420113,0.017012227539,-0.002143192575,-0.016083436727,0.002143192575,0,0,False
+genre_western,binary,0.013931214628,0.010632642212,-0.003298572416,-0.029948580465,0.003298572416,0,0,False
+language_english,binary,0.87461906835,0.854864433812,-0.019754634538,-0.057762223862,0.019754634538,0,0,False
+language_missing,binary,0.001306051371,0.001063264221,-0.00024278715,-0.007058080977,0.00024278715,0,0,False
+mpa_rating_group,categorical,,,,,0.055881547644,0,0,False
+release_day_of_week_us,categorical,,,,,0.007082950579,0,0,False
+tmdb_release_pattern,categorical,,,,,0.244870166736,0,0,False
+director_count,numeric,1.13016978668,1.1254651781,-0.004704608582,-0.008553980366,,0,0,False
+genre_count,numeric,2.08271658685,2.08506113769,0.00234455084,0.002393836112,,0,0,False
+principal_cast_count,numeric,9.32520679147,9.33120680489,0.006000013424,0.003335916623,,0,0,False
+release_month_cos,numeric,-0.035502821722,0.043488181919,0.078991003641,0.114569746016,,0,0,False
+release_month_sin,numeric,-0.048423802098,-0.054353584457,-0.005929782358,-0.008215988622,,0,0,False
+release_year_us,numeric,2016.48933391,2020.71398192,4.22464801071,3.4727905817,,0,0,True
+runtime_minutes,numeric,101.973008272,104.300903775,2.32789550293,0.128803871902,,0,0,False
+writer_count,numeric,2.07226817588,2.05741626794,-0.014851907939,-0.009226977796,,0,0,False
+
+================================================================================
+FILE: phase3a_v01_design_compliance.json
+================================================================================
+{
+  "bootstrap_replicates_from_frozen_predictions": 2000,
+  "class_weight_changes_performed": false,
+  "classification_threshold_tuned": false,
+  "core_predictor_features_available_for_diagnostics": 37,
+  "feature_selection_performed": false,
+  "final_test_rows_analyzed": 1881,
+  "future_model_changes_must_remain_labeled_sensitivity_or_exploratory": true,
+  "hyperparameter_search_performed": false,
+  "input_hashes": {
+    "phase1a_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79"
+  },
+  "model_family_selection_performed": false,
+  "model_fits_performed": 0,
+  "phase": "final_results_error_analysis_interpretive_diagnostics_v0.1",
+  "predictor_shift_diagnostics_are_post_primary_descriptive": true,
+  "primary_conclusions_may_not_be_redefined_from_phase3a": true,
+  "primary_metrics_recomputed_only_from_frozen_predictions_for_integrity": true,
+  "primary_model_specifications_locked": true,
+  "primary_test_already_consumed_before_phase3a": true,
+  "probability_calibration_fitted": false,
+  "secondary_predictor_models_fitted": false,
+  "subgroup_diagnostics_are_post_primary_exploratory": true,
+  "validation_rows_analyzed": 2297
+}
+
+================================================================================
+FILE: phase3a_v01_diagnostic_scope_registry.csv
+================================================================================
+diagnostic,status,definition
+results_timeline,descriptive,Consolidates already-recorded Phase 2A/2B/2C primary metrics; no selection.
+final_metric_bootstrap_ci,post_primary_descriptive,Uncertainty from resampling frozen predictions only; no refit.
+classification_confusion_and_per_class,descriptive,Error composition of locked final predictions.
+classification_confidence_bins,post_primary_diagnostic,Describes confidence versus correctness; not calibration fitting.
+polarization_probability_bins,post_primary_diagnostic,Describes predicted probabilities versus observed rates; not calibration fitting.
+regression_residuals,descriptive,"Residual magnitude, bias, year pattern, and largest locked errors."
+outcome_shift,post_primary_diagnostic,Describes validation-to-test outcome distribution change.
+core_predictor_shift,post_primary_diagnostic,Describes validation-to-test covariate distribution change.
+subgroup_performance,post_primary_exploratory,Performance slices using predictor-defined groups; cannot redefine primary result.
+genre_performance,post_primary_exploratory,All preexisting core genre indicators examined without selection.
+model_refit_or_retuning,prohibited_in_phase3a,No estimator fitting or parameter search is permitted.
+threshold_or_calibration_fit,prohibited_in_phase3a,No threshold tuning or calibration transformation is fitted.
+feature_or_model_family_selection,prohibited_in_phase3a,Final-test diagnostics cannot alter the primary specification.
+
+================================================================================
+FILE: phase3a_v01_final_metric_bootstrap_ci.csv
+================================================================================
+task_id,primary_metric_name,observed_final_test_metric,bootstrap_replicates,bootstrap_seed,bootstrap_mean,bootstrap_sd,percentile_95_ci_lower,percentile_95_ci_upper,stratified_by_actual_class_for_classification,post_primary_descriptive_uncertainty
+primary_gap_direction_t10,macro_f1,0.420170654119,2000,750,0.419757399446,0.011350455072,0.397887841487,0.441668154164,True,True
+secondary_score_gap_regression,mae,19.2671729345,2000,750,19.2538619026,0.372509664108,18.5475301715,20.0193872803,False,True
+secondary_polarization_binary,balanced_accuracy,0.520039205416,2000,750,0.519979052086,0.006486244072,0.507506120886,0.532273735546,True,True
+
+================================================================================
+FILE: phase3a_v01_final_test_metrics.csv
+================================================================================
+task_id,model_id,config_id,params_json,fit_years,evaluation_years,fit_rows,evaluation_rows,primary_metric_name,primary_metric_value,transformed_feature_count,macro_f1,balanced_accuracy,accuracy,multiclass_log_loss,roc_auc,average_precision,log_loss,brier_score,mae,rmse,r2
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,"{""l2_regularization"":1.0,""learning_rate"":0.05,""max_iter"":150,""max_leaf_nodes"":31}",1970-2018,2019-2023,11299,1881,macro_f1,0.420170654119,49,0.420170654119,0.44379223529,0.446570972887,1.06596163349,,,,,,,
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,"{""l2_regularization"":0.0,""learning_rate"":0.1,""max_iter"":150,""max_leaf_nodes"":31}",1970-2018,2019-2023,11299,1881,balanced_accuracy,0.520039205416,49,0.477566452453,0.520039205416,,,0.56265128608,0.36326152359,0.635820633817,0.218819982847,,,
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,"{""l2_regularization"":1.0,""learning_rate"":0.05,""max_iter"":150,""max_leaf_nodes"":15}",1970-2018,2019-2023,11299,1881,mae,19.2671729345,49,,,,,,,,,19.2671729345,25.1210065705,0.106144227366
+
+================================================================================
+FILE: phase3a_v01_final_test_per_class_metrics.csv
+================================================================================
+task_id,class_label,precision,recall,f1,support
+primary_gap_direction_t10,critic_higher,0.431079894644,0.768388106416,0.552305961755,639
+primary_gap_direction_t10,similar_reception,0.407582938389,0.267496111975,0.323004694836,643
+primary_gap_direction_t10,audience_higher,0.553125,0.295492487479,0.385201305767,599
+secondary_polarization_binary,false,0.699716713881,0.950731331794,0.806135770235,1299
+secondary_polarization_binary,true,0.448275862069,0.089347079038,0.14899713467,582
+
+================================================================================
+FILE: phase3a_v01_genre_performance.csv
+================================================================================
+task_id,genre_feature,film_count,actual_class_coverage,primary_metric_name,genre_primary_metric,overall_final_test_primary_metric,difference_positive_is_better_than_overall,minimum_rows_required,eligible_for_descriptive_metric,post_primary_exploratory
+primary_gap_direction_t10,genre_action,269,3,macro_f1,0.421787790478,0.420170654119,0.001617136358,50,True,True
+primary_gap_direction_t10,genre_adventure,186,3,macro_f1,0.433267216322,0.420170654119,0.013096562203,50,True,True
+primary_gap_direction_t10,genre_animation,69,3,macro_f1,0.40119047619,0.420170654119,-0.018980177929,50,True,True
+primary_gap_direction_t10,genre_anime,28,3,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_biography,84,3,macro_f1,0.429362739467,0.420170654119,0.009192085348,50,True,True
+primary_gap_direction_t10,genre_comedy,472,3,macro_f1,0.409093494776,0.420170654119,-0.011077159343,50,True,True
+primary_gap_direction_t10,genre_crime,113,3,macro_f1,0.392590490902,0.420170654119,-0.027580163217,50,True,True
+primary_gap_direction_t10,genre_documentary,212,3,macro_f1,0.328295424315,0.420170654119,-0.091875229804,50,True,True
+primary_gap_direction_t10,genre_drama,872,3,macro_f1,0.377198085161,0.420170654119,-0.042972568958,50,True,True
+primary_gap_direction_t10,genre_fantasy,131,3,macro_f1,0.529109662021,0.420170654119,0.108939007902,50,True,True
+primary_gap_direction_t10,genre_history,66,3,macro_f1,0.419523809524,0.420170654119,-0.000646844595,50,True,True
+primary_gap_direction_t10,genre_holiday,35,3,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_horror,255,3,macro_f1,0.37026111712,0.420170654119,-0.049909537,50,True,True
+primary_gap_direction_t10,genre_kids_family,78,3,macro_f1,0.371684905846,0.420170654119,-0.048485748273,50,True,True
+primary_gap_direction_t10,genre_lgbtq,53,3,macro_f1,0.344587407789,0.420170654119,-0.075583246331,50,True,True
+primary_gap_direction_t10,genre_music,66,3,macro_f1,0.494381378282,0.420170654119,0.074210724163,50,True,True
+primary_gap_direction_t10,genre_musical,26,3,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_mystery_thriller,581,3,macro_f1,0.36534653776,0.420170654119,-0.054824116359,50,True,True
+primary_gap_direction_t10,genre_romance,165,3,macro_f1,0.377034694942,0.420170654119,-0.043135959177,50,True,True
+primary_gap_direction_t10,genre_sci_fi,106,3,macro_f1,0.497101531612,0.420170654119,0.076930877493,50,True,True
+primary_gap_direction_t10,genre_sports,1,1,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_sports_fitness,2,1,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_war,32,3,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,genre_western,20,3,macro_f1,,0.420170654119,,50,False,True
+secondary_score_gap_regression,genre_action,269,1,mae,20.8921661346,19.2671729345,-1.62499320009,50,True,True
+secondary_score_gap_regression,genre_adventure,186,1,mae,18.4529515043,19.2671729345,0.814221430186,50,True,True
+secondary_score_gap_regression,genre_animation,69,1,mae,14.7821070426,19.2671729345,4.48506589191,50,True,True
+secondary_score_gap_regression,genre_anime,28,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_biography,84,1,mae,16.5225178821,19.2671729345,2.74465505242,50,True,True
+secondary_score_gap_regression,genre_comedy,472,1,mae,18.582033241,19.2671729345,0.68513969351,50,True,True
+secondary_score_gap_regression,genre_crime,113,1,mae,18.7481513066,19.2671729345,0.519021627854,50,True,True
+secondary_score_gap_regression,genre_documentary,212,1,mae,14.2115683955,19.2671729345,5.05560453899,50,True,True
+secondary_score_gap_regression,genre_drama,872,1,mae,19.0471067617,19.2671729345,0.220066172802,50,True,True
+secondary_score_gap_regression,genre_fantasy,131,1,mae,19.2727170697,19.2671729345,-0.005544135195,50,True,True
+secondary_score_gap_regression,genre_history,66,1,mae,18.8404778028,19.2671729345,0.426695131652,50,True,True
+secondary_score_gap_regression,genre_holiday,35,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_horror,255,1,mae,19.3845891624,19.2671729345,-0.117416227886,50,True,True
+secondary_score_gap_regression,genre_kids_family,78,1,mae,18.1107126023,19.2671729345,1.15646033223,50,True,True
+secondary_score_gap_regression,genre_lgbtq,53,1,mae,14.5116415627,19.2671729345,4.75553137176,50,True,True
+secondary_score_gap_regression,genre_music,66,1,mae,12.486215048,19.2671729345,6.78095788651,50,True,True
+secondary_score_gap_regression,genre_musical,26,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_mystery_thriller,581,1,mae,21.2385859813,19.2671729345,-1.97141304683,50,True,True
+secondary_score_gap_regression,genre_romance,165,1,mae,19.0959597333,19.2671729345,0.171213201219,50,True,True
+secondary_score_gap_regression,genre_sci_fi,106,1,mae,21.3952488836,19.2671729345,-2.12807594907,50,True,True
+secondary_score_gap_regression,genre_sports,1,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_sports_fitness,2,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_war,32,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,genre_western,20,1,mae,,19.2671729345,,50,False,True
+secondary_polarization_binary,genre_action,269,2,balanced_accuracy,0.488517100877,0.520039205416,-0.031522104539,50,True,True
+secondary_polarization_binary,genre_adventure,186,2,balanced_accuracy,0.515151515152,0.520039205416,-0.004887690264,50,True,True
+secondary_polarization_binary,genre_animation,69,2,balanced_accuracy,0.5,0.520039205416,-0.020039205416,50,True,True
+secondary_polarization_binary,genre_anime,28,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_biography,84,2,balanced_accuracy,0.533333333333,0.520039205416,0.013294127918,50,True,True
+secondary_polarization_binary,genre_comedy,472,2,balanced_accuracy,0.524302174619,0.520039205416,0.004262969203,50,True,True
+secondary_polarization_binary,genre_crime,113,2,balanced_accuracy,0.487179487179,0.520039205416,-0.032859718236,50,True,True
+secondary_polarization_binary,genre_documentary,212,2,balanced_accuracy,0.497340425532,0.520039205416,-0.022698779884,50,True,True
+secondary_polarization_binary,genre_drama,872,2,balanced_accuracy,0.516238062093,0.520039205416,-0.003801143323,50,True,True
+secondary_polarization_binary,genre_fantasy,131,2,balanced_accuracy,0.546323529412,0.520039205416,0.026284323996,50,True,True
+secondary_polarization_binary,genre_history,66,2,balanced_accuracy,0.5,0.520039205416,-0.020039205416,50,True,True
+secondary_polarization_binary,genre_holiday,35,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_horror,255,2,balanced_accuracy,0.530792607293,0.520039205416,0.010753401878,50,True,True
+secondary_polarization_binary,genre_kids_family,78,2,balanced_accuracy,0.5,0.520039205416,-0.020039205416,50,True,True
+secondary_polarization_binary,genre_lgbtq,53,2,balanced_accuracy,0.564935064935,0.520039205416,0.044895859519,50,True,True
+secondary_polarization_binary,genre_music,66,2,balanced_accuracy,0.5,0.520039205416,-0.020039205416,50,True,True
+secondary_polarization_binary,genre_musical,26,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_mystery_thriller,581,2,balanced_accuracy,0.507210355987,0.520039205416,-0.012828849429,50,True,True
+secondary_polarization_binary,genre_romance,165,2,balanced_accuracy,0.506006006006,0.520039205416,-0.01403319941,50,True,True
+secondary_polarization_binary,genre_sci_fi,106,2,balanced_accuracy,0.524560117302,0.520039205416,0.004520911886,50,True,True
+secondary_polarization_binary,genre_sports,1,1,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_sports_fitness,2,1,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_war,32,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,genre_western,20,2,balanced_accuracy,,0.520039205416,,50,False,True
+
+================================================================================
+FILE: phase3a_v01_outcome_shift_validation_to_test.csv
+================================================================================
+period,measure,level,value,film_count,test_minus_validation
+final_test_2019_2023,audience_score_mean,all,67.74056353,1881,9.73229187135
+validation_2015_2018,audience_score_mean,all,58.0082716587,2297,9.73229187135
+final_test_2019_2023,critic_score_mean,all,66.6937799043,1881,5.71990093173
+validation_2015_2018,critic_score_mean,all,60.9738789726,2297,5.71990093173
+final_test_2019_2023,gap_direction_class_rate,audience_higher,0.318447634237,1881,0.075086728708
+validation_2015_2018,gap_direction_class_rate,audience_higher,0.243360905529,2297,0.075086728708
+final_test_2019_2023,gap_direction_class_rate,critic_higher,0.33971291866,1881,-0.066904408288
+validation_2015_2018,gap_direction_class_rate,critic_higher,0.406617326948,2297,-0.066904408288
+final_test_2019_2023,gap_direction_class_rate,similar_reception,0.341839447103,1881,-0.00818232042
+validation_2015_2018,gap_direction_class_rate,similar_reception,0.350021767523,2297,-0.00818232042
+final_test_2019_2023,polarization_rate,true,0.309409888357,1881,0.034268399459
+validation_2015_2018,polarization_rate,true,0.275141488899,2297,0.034268399459
+final_test_2019_2023,score_gap_mean,all,1.04678362573,1881,4.01239093962
+validation_2015_2018,score_gap_mean,all,-2.96560731389,2297,4.01239093962
+final_test_2019_2023,score_gap_median,all,-1,1881,5
+validation_2015_2018,score_gap_median,all,-6,2297,5
+
+================================================================================
+FILE: phase3a_v01_output_hashes.json
+================================================================================
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 1368,
+      "path": "reports/phase3a/phase3a_v01_categorical_level_shift_validation_to_test.csv",
+      "sha256": "f818b20782cd45de9f93a6dd4a5095b4944a80e75be9ac1e2b841bb6f64a75a2"
+    },
+    {
+      "bytes": 3932,
+      "path": "reports/phase3a/phase3a_v01_core_predictor_shift_validation_to_test.csv",
+      "sha256": "38de5500f1cdfcf6051ce1195ce638558fa9d02fc5b00eff25afd09b665451b5"
+    },
+    {
+      "bytes": 1975,
+      "path": "reports/phase3a/phase3a_v01_design_compliance.json",
+      "sha256": "0194c8fadd1cf2768cbd67cad119b52b781b204e48838fffdd736bb9e5a0aab3"
+    },
+    {
+      "bytes": 1476,
+      "path": "reports/phase3a/phase3a_v01_diagnostic_scope_registry.csv",
+      "sha256": "0c43b7cd4fcd21e3c72d49bb0d4cf25c117dce6094cdd099e4fd6ad6806b0476"
+    },
+    {
+      "bytes": 645,
+      "path": "reports/phase3a/phase3a_v01_final_metric_bootstrap_ci.csv",
+      "sha256": "0806980d571d75020b5c9e6b99fdbcf9a36617d9a1a34c6d64b9990010618c73"
+    },
+    {
+      "bytes": 1170,
+      "path": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+      "sha256": "5c018b412c01f4ce3ca7648292a6b7fd3b98a7cfa871682cbb6bbbc3a212570c"
+    },
+    {
+      "bytes": 484,
+      "path": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+      "sha256": "cfebe042ff66ab9adc0acb0c0580ec9bb4b5eaa9b3385ad2344ae193bea3dc5b"
+    },
+    {
+      "bytes": 8044,
+      "path": "reports/phase3a/phase3a_v01_genre_performance.csv",
+      "sha256": "a88186fa3204e7837cef5ae74f1bc8e7b511f68abb3915dac726243837dd5f40"
+    },
+    {
+      "bytes": 1358,
+      "path": "reports/phase3a/phase3a_v01_outcome_shift_validation_to_test.csv",
+      "sha256": "99e5e3f403ba34f3f50ab0c1628b99d1f46ee54d761eaccda6d0873e884e7a46"
+    },
+    {
+      "bytes": 368,
+      "path": "reports/phase3a/phase3a_v01_polarization_confusion_with_rates.csv",
+      "sha256": "b93d255999c681c95c02612331a3fd63e426d2c83b33708135d79812a8769b79"
+    },
+    {
+      "bytes": 706,
+      "path": "reports/phase3a/phase3a_v01_polarization_probability_bins.csv",
+      "sha256": "6f6ff3656bee5f86dc27deb2ce2b9a01e1310928ff66c0273968ccd75b92a4e6"
+    },
+    {
+      "bytes": 676,
+      "path": "reports/phase3a/phase3a_v01_primary_confidence_bins.csv",
+      "sha256": "4db609260f15d8183247679d78d61ab29d1b543c487be6a890415eb575ba452d"
+    },
+    {
+      "bytes": 864,
+      "path": "reports/phase3a/phase3a_v01_primary_confusion_with_rates.csv",
+      "sha256": "3d45e33d352449952724d94bdd9d90bb0ebe0ccb5e058f39f32609e8659d7631"
+    },
+    {
+      "bytes": 5424,
+      "path": "reports/phase3a/phase3a_v01_primary_high_confidence_errors.csv",
+      "sha256": "ad3475d6ca798e522d206006fb4fa273d16f9f271be22e336379146a3ced1483"
+    },
+    {
+      "bytes": 3782,
+      "path": "reports/phase3a/phase3a_v01_regression_largest_errors.csv",
+      "sha256": "50db63e0aed9236c99279077a9ced7384f8d2f0544000037bd72e3eb7a5a1781"
+    },
+    {
+      "bytes": 989,
+      "path": "reports/phase3a/phase3a_v01_regression_residual_summary.csv",
+      "sha256": "d1dabc44010f3d58ffebcc221d5b176c1b009bf976ebb411fed0d7192d7897ae"
+    },
+    {
+      "bytes": 1691,
+      "path": "reports/phase3a/phase3a_v01_results_timeline.csv",
+      "sha256": "79d8e339d3a51161b5bdf630d79bfb11d26f1d8183785e9423a31cc832876d5d"
+    },
+    {
+      "bytes": 8800,
+      "path": "reports/phase3a/phase3a_v01_subgroup_performance.csv",
+      "sha256": "841c1c6207a72e0bfb582adee6f3b275aebcd48b58b7a13afcc42932a0dcfffe"
+    },
+    {
+      "bytes": 3561,
+      "path": "reports/phase3a/phase3a_v01_summary.json",
+      "sha256": "8b820f04b35eeb845d8e15aac86059ff00b559a210bdf3dc37d375e941aced21"
+    },
+    {
+      "bytes": 749,
+      "path": "reports/phase3a/phase3a_v01_validation_to_test_change.csv",
+      "sha256": "99950889e9cb7c96423c0743ff17c0b375cc0f4d9674cf94142ae286efae3a40"
+    }
+  ],
+  "self_hash_included": false
+}
+
+================================================================================
+FILE: phase3a_v01_polarization_confusion_with_rates.csv
+================================================================================
+task_id,actual_class,predicted_class,count,actual_class_support,row_rate,is_correct_cell
+secondary_polarization_binary,false,false,1235,1299,0.950731331794,True
+secondary_polarization_binary,false,true,64,1299,0.049268668206,False
+secondary_polarization_binary,true,false,530,582,0.910652920962,False
+secondary_polarization_binary,true,true,52,582,0.089347079038,True
+
+================================================================================
+FILE: phase3a_v01_polarization_probability_bins.csv
+================================================================================
+probability_bin,film_count,mean_predicted_probability,observed_polarization_rate,predicted_positive_rate,prediction_minus_observed,diagnostic_only_not_calibration_fit
+0.0-0.1,170,0.064254165741,0.182352941176,0,-0.118098775435,True
+0.1-0.2,346,0.155593290982,0.291907514451,0,-0.136314223469,True
+0.2-0.3,548,0.248488195379,0.297445255474,0,-0.048957060096,True
+0.3-0.4,431,0.343852510287,0.359628770302,0,-0.015776260015,True
+0.4-0.5,270,0.443888837214,0.296296296296,0,0.147592540918,True
+0.5-0.6,89,0.542230457649,0.426966292135,1,0.115264165514,True
+0.6-0.7,22,0.646228274155,0.590909090909,1,0.055319183246,True
+0.7-0.8,5,0.758638664097,0.2,1,0.558638664097,True
+0.8-0.9,0,,,,,True
+0.9-1.0,0,,,,,True
+
+================================================================================
+FILE: phase3a_v01_primary_confidence_bins.csv
+================================================================================
+confidence_bin,film_count,mean_predicted_confidence,accuracy,mean_confidence_margin,confidence_minus_accuracy,diagnostic_only_not_recalibration
+<0.40,167,0.378271858977,0.377245508982,0.036656739033,0.001026349995,True
+0.40-0.49,615,0.452379747845,0.416260162602,0.102250414817,0.036119585243,True
+0.50-0.59,546,0.548822195453,0.417582417582,0.251208965808,0.13123977787,True
+0.60-0.69,311,0.645054250984,0.463022508039,0.414359976669,0.182031742945,True
+0.70-0.79,185,0.743655315359,0.578378378378,0.571615558833,0.165276936981,True
+0.80-0.89,50,0.842948012815,0.72,0.736178791323,0.122948012815,True
+>=0.90,7,0.914132063992,0.857142857143,0.848211335492,0.056989206849,True
+
+================================================================================
+FILE: phase3a_v01_primary_confusion_with_rates.csv
+================================================================================
+task_id,actual_class,predicted_class,count,actual_class_support,row_rate,is_correct_cell
+primary_gap_direction_t10,critic_higher,critic_higher,491,639,0.768388106416,True
+primary_gap_direction_t10,critic_higher,similar_reception,96,639,0.150234741784,False
+primary_gap_direction_t10,critic_higher,audience_higher,52,639,0.0813771518,False
+primary_gap_direction_t10,similar_reception,critic_higher,380,643,0.590979782271,False
+primary_gap_direction_t10,similar_reception,similar_reception,172,643,0.267496111975,True
+primary_gap_direction_t10,similar_reception,audience_higher,91,643,0.141524105754,False
+primary_gap_direction_t10,audience_higher,critic_higher,268,599,0.447412353923,False
+primary_gap_direction_t10,audience_higher,similar_reception,154,599,0.257095158598,False
+primary_gap_direction_t10,audience_higher,audience_higher,177,599,0.295492487479,True
+
+================================================================================
+FILE: phase3a_v01_primary_high_confidence_errors.csv
+================================================================================
+film_id,imdb_id,title,release_year_us,critic_score,audience_score,score_gap,actual_gap_direction,predicted_gap_direction,predicted_confidence,confidence_margin,prob_critic_higher,prob_similar_reception,prob_audience_higher,runtime_minutes,language_english,language_missing,mpa_rating_group,tmdb_release_pattern
+fire_in_the_mountains,tt12312912,Fire in the Mountains,2022,88,100,12,audience_higher,critic_higher,0.900070733461,0.82242934752,0.900070733461,0.077641385941,0.022287880598,84,False,False,unrated_or_missing,limited_only
+socrates_2019,tt8026554,Socrates,2019,90,83,-7,similar_reception,critic_higher,0.898091090695,0.810513183668,0.898091090695,0.087577907027,0.014331002278,71,False,False,unrated_or_missing,limited_only
+sinphony_a_clubhouse_horror_anthology,tt14202334,Sinphony: A Clubhouse Horror Anthology,2022,83,78,-5,similar_reception,critic_higher,0.879149981352,0.776861883356,0.879149981352,0.102288097996,0.018561920652,88,True,False,unrated_or_missing,limited_only
+the_free_fall,tt10703978,The Free Fall,2022,56,55,-1,similar_reception,critic_higher,0.878436542475,0.803509061034,0.878436542475,0.046635976084,0.074927481441,82,True,False,unrated_or_missing,limited_only
+tethered_2022,tt14112080,Tethered,2022,29,85,56,audience_higher,critic_higher,0.869193478887,0.797335713707,0.869193478887,0.058948755933,0.07185776518,88,True,False,unrated_or_missing,limited_only
+climax,tt8359848,Climax,2019,69,65,-4,similar_reception,critic_higher,0.85607529137,0.757796995427,0.85607529137,0.098278295943,0.045646412687,97,False,False,R,theatrical_only
+dogman_2019,tt6768578,Dogman,2019,84,78,-6,similar_reception,critic_higher,0.85482499016,0.75351222188,0.85482499016,0.10131276828,0.04386224156,103,False,False,unrated_or_missing,theatrical_only
+king_otto,tt14404882,King Otto,2022,81,100,19,audience_higher,critic_higher,0.851576924367,0.725980677766,0.851576924367,0.125596246601,0.022826829032,82,False,False,unrated_or_missing,limited_only
+titane,tt10944760,Titane,2021,90,85,-5,similar_reception,critic_higher,0.849768459888,0.751505385387,0.849768459888,0.098263074501,0.051968465611,108,False,False,R,theatrical_only
+kids_vs_aliens,tt21862626,Kids vs. Aliens,2023,56,69,13,audience_higher,critic_higher,0.846834964885,0.764861719319,0.846834964885,0.081973245566,0.071191789549,75,True,False,unrated_or_missing,limited_only
+the_cellar_2022,tt14550642,The Cellar,2022,31,31,0,similar_reception,critic_higher,0.843252141787,0.761438984289,0.843252141787,0.081813157498,0.074934700715,94,True,False,unrated_or_missing,limited_only
+the_swimmer,tt15041866,The Swimmer,2022,92,85,-7,similar_reception,critic_higher,0.840525103439,0.730818899765,0.840525103439,0.109706203674,0.049768692887,84,False,False,unrated_or_missing,limited_only
+im_leaving_now,tt4384500,I'm Leaving Now,2019,71,71,0,similar_reception,critic_higher,0.819773568783,0.667631728163,0.819773568783,0.15214184062,0.028084590597,74,False,False,unrated_or_missing,limited_only
+painkillers_2019,tt6187620,Painkillers,2019,60,69,9,similar_reception,critic_higher,0.819059316833,0.722568240092,0.819059316833,0.096491076741,0.084449606426,83,True,False,unrated_or_missing,limited_only
+working_woman,tt8844204,Working Woman,2019,98,94,-4,similar_reception,critic_higher,0.817510112462,0.712833931649,0.817510112462,0.104676180813,0.077813706725,93,False,False,unrated_or_missing,theatrical_only
+apollo_11_2019,tt8760684,Apollo 11,2019,99,90,-9,similar_reception,critic_higher,0.797420395322,0.643167193202,0.797420395322,0.15425320212,0.048326402558,93,True,False,unrated_or_missing,limited_and_theatrical
+trick_2019,tt9177040,Trick,2019,36,28,-8,similar_reception,critic_higher,0.79540307785,0.679671981485,0.79540307785,0.115731096365,0.088865825785,100,True,False,unrated_or_missing,limited_only
+the_friendship_game,tt7339862,The Friendship Game,2022,10,14,4,similar_reception,critic_higher,0.793935401556,0.669136149441,0.793935401556,0.124799252115,0.08126534633,87,True,False,unrated_or_missing,limited_only
+utama,tt10984580,Utama,2022,96,88,-8,similar_reception,critic_higher,0.790811417665,0.654568597232,0.790811417665,0.136242820433,0.072945761902,87,False,False,unrated_or_missing,limited_only
+something,tt6185266,Something,2019,50,62,12,audience_higher,critic_higher,0.789158848373,0.655060535566,0.789158848373,0.134098312807,0.07674283882,86,True,False,unrated_or_missing,limited_only
+squeal_2022,tt15944320,Squeal,2022,89,80,-9,similar_reception,critic_higher,0.784120304896,0.638855491188,0.784120304896,0.145264813708,0.070614881396,85,False,False,unrated_or_missing,limited_only
+student_body_2022,tt11010888,Student Body,2022,43,41,-2,similar_reception,critic_higher,0.782952224892,0.664450525302,0.782952224892,0.098546075518,0.11850169959,89,True,False,unrated_or_missing,limited_only
+leonor_will_never_die,tt16377714,Leonor Will Never Die,2022,91,88,-3,similar_reception,critic_higher,0.782060531871,0.623198561589,0.782060531871,0.158861970282,0.059077497847,101,False,False,unrated_or_missing,limited_only
+new_order_2021,tt12474056,New Order,2021,67,67,0,similar_reception,critic_higher,0.775030764751,0.614705168848,0.775030764751,0.160325595903,0.064643639347,86,False,False,R,theatrical_only
+the_seven_faces_of_jane,tt15345936,The Seven Faces of Jane,2023,35,93,58,audience_higher,critic_higher,0.774526925677,0.623305225815,0.774526925677,0.151221699862,0.074251374461,93,True,False,unrated_or_missing,limited_only
+
+================================================================================
+FILE: phase3a_v01_regression_largest_errors.csv
+================================================================================
+film_id,imdb_id,title,release_year_us,critic_score,audience_score,score_gap,actual_score_gap,predicted_score_gap,residual_predicted_minus_actual,absolute_error,runtime_minutes,language_english,language_missing,mpa_rating_group,tmdb_release_pattern
+the_donor_party,tt20413650,The Donor Party,2023,0,89,89,89,-7.30174419778,-96.3017441978,96.3017441978,93,True,False,unrated_or_missing,limited_only
+after_ever_happy,tt13070038,After Ever Happy,2022,0,92,92,92,-2.6196637357,-94.6196637357,94.6196637357,95,True,False,R,theatrical_only
+the_tutor_2023,tt19637278,The Tutor,2023,7,92,85,85,-9.36023318316,-94.3602331832,94.3602331832,92,True,False,unrated_or_missing,limited_only
+sensation_2021,tt10247678,Sensation,2021,13,95,82,82,-7.76298024742,-89.7629802474,89.7629802474,99,True,False,unrated_or_missing,limited_only
+en_brazos_de_un_asesino,tt10080270,En brazos de un asesino,2019,0,76,76,76,-6.80941194681,-82.8094119468,82.8094119468,106,False,False,R,theatrical_only
+after_we_collided,tt10362466,After We Collided,2020,13,93,80,80,-2.77559575998,-82.77559576,82.77559576,105,True,False,R,limited_only
+fauci,tt13984924,Fauci,2021,86,2,-84,-84,-2.71781839716,81.2821816028,81.2821816028,104,True,False,PG-13,limited_only
+american_siege,tt13496236,American Siege,2022,8,92,84,84,3.44602793606,-80.5539720639,80.5539720639,91,True,False,R,limited_only
+tethered_2022,tt14112080,Tethered,2022,29,85,56,56,-20.0327125856,-76.0327125856,76.0327125856,88,True,False,unrated_or_missing,limited_only
+those_who_walk_away,tt12292206,Those Who Walk Away,2022,33,93,60,60,-14.754788282,-74.754788282,74.754788282,94,True,False,unrated_or_missing,limited_only
+the_professor_2019,tt6865690,The Professor,2019,10,78,68,68,-3.79913605563,-71.7991360556,71.7991360556,90,True,False,R,theatrical_only
+the_birthday_cake,tt10719958,The Birthday Cake,2021,23,92,69,69,-2.03678977805,-71.036789778,71.036789778,93,True,False,R,theatrical_only
+warhunt,tt6442686,WarHunt,2022,21,86,65,65,-5.78365352581,-70.7836535258,70.7836535258,93,True,False,R,limited_only
+tar_2020,tt4351684,Tar,2020,29,86,57,57,-13.4739782953,-70.4739782953,70.4739782953,96,True,False,unrated_or_missing,limited_only
+every_breath_you_take,tt2231874,Every Breath You Take,2021,20,89,69,69,-1.45738234929,-70.4573823493,70.4573823493,105,True,False,R,theatrical_only
+created_equal_clarence_thomas_in_his_own_words,tt10256238,Created Equal: Clarence Thomas in His Own Words,2020,33,99,66,66,-3.55550927046,-69.5555092705,69.5555092705,116,True,False,PG-13,limited_only
+last_call_2021,tt6523526,Last Call,2021,0,73,73,73,3.54815729836,-69.4518427016,69.4518427016,102,True,False,R,theatrical_only
+the_sound_of_violet,tt2634732,The Sound of Violet,2022,14,83,69,69,-0.275263645997,-69.275263646,69.275263646,107,True,False,unrated_or_missing,theatrical_only
+still_here,tt4789618,Still Here,2020,25,85,60,60,-9.16813294803,-69.168132948,69.168132948,99,True,False,unrated_or_missing,limited_only
+the_seven_faces_of_jane,tt15345936,The Seven Faces of Jane,2023,35,93,58,58,-10.3172934963,-68.3172934963,68.3172934963,93,True,False,unrated_or_missing,limited_only
+the_class_2022,tt6276272,The Class,2022,29,89,60,60,-8.31578402293,-68.3157840229,68.3157840229,114,True,False,unrated_or_missing,limited_only
+code_name_banshee,tt15438542,Code Name Banshee,2022,0,59,59,59,-8.65114288236,-67.6511428824,67.6511428824,88,True,False,unrated_or_missing,limited_only
+ecco_2019,tt10443252,ECCO,2019,18,80,62,62,-5.4694065654,-67.4694065654,67.4694065654,123,True,False,R,limited_only
+american_night,tt5344054,American Night,2021,20,89,69,69,1.77907677436,-67.2209232256,67.2209232256,123,True,False,R,limited_only
+hillbilly_elegy,tt6772802,Hillbilly Elegy,2020,25,83,58,58,-8.86938786673,-66.8693878667,66.8693878667,116,True,False,R,limited_only
+
+================================================================================
+FILE: phase3a_v01_regression_residual_summary.csv
+================================================================================
+group,film_count,mean_error_bias,median_error,mae,median_absolute_error,rmse,p90_absolute_error,p95_absolute_error,underprediction_rate,overprediction_rate
+overall,1881,-5.0220533116,-3.29938224554,19.2671729345,14.8819266837,25.1210065705,43.1185170686,51.4483568347,0.565656565657,0.434343434343
+2019,527,-5.28147806703,-4.63433201673,18.6696097705,15.4065251605,23.8161497989,40.7363133465,48.1814293442,0.603415559772,0.396584440228
+2020,245,0.397212846529,1.54418662535,18.4091335973,14.5475685437,24.2598402353,39.6186775206,51.5915964442,0.465306122449,0.534693877551
+2021,462,-2.60728539063,-1.05430574708,18.5006402984,13.8210779056,24.1424672853,41.305491284,49.2659238468,0.517316017316,0.482683982684
+2022,533,-7.55748782371,-4.81652609802,19.9134938615,14.7491039416,26.3749673914,46.3843162141,55.9212572777,0.590994371482,0.409005628518
+2023,114,-13.4013475849,-13.8202375147,23.9582645902,19.9533946796,30.184453628,50.3333997825,59.402748464,0.684210526316,0.315789473684
+
+================================================================================
+FILE: phase3a_v01_results_timeline.csv
+================================================================================
+task_id,model_id,config_id,stage,period,primary_metric_name,primary_metric_value,primary_metric_sd,selection_direction,model_change_permitted_from_stage
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,macro_f1,0.425330267155,0.031765671998,maximize,False
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2b_validation_checkpoint,2015-2018,macro_f1,0.468561149845,,maximize,False
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,phase2c_final_test,2019-2023,macro_f1,0.420170654119,,maximize,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,mae,15.1446567882,0.630097219163,minimize,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2b_validation_checkpoint,2015-2018,mae,16.485353084,,minimize,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,phase2c_final_test,2019-2023,mae,19.2671729345,,minimize,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2a_inner_temporal_validation,2000-2014 expanding evaluation folds,balanced_accuracy,0.507191367342,0.013152131721,maximize,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2b_validation_checkpoint,2015-2018,balanced_accuracy,0.509296955183,,maximize,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,phase2c_final_test,2019-2023,balanced_accuracy,0.520039205416,,maximize,False
+
+================================================================================
+FILE: phase3a_v01_subgroup_performance.csv
+================================================================================
+task_id,subgroup_family,subgroup_level,film_count,actual_class_coverage,primary_metric_name,subgroup_primary_metric,overall_final_test_primary_metric,difference_positive_is_better_than_overall,minimum_rows_required,eligible_for_descriptive_metric,post_primary_exploratory
+primary_gap_direction_t10,release_year,2019,527,3,macro_f1,0.408463383894,0.420170654119,-0.011707270226,50,True,True
+primary_gap_direction_t10,release_year,2020,245,3,macro_f1,0.404701777939,0.420170654119,-0.015468876181,50,True,True
+primary_gap_direction_t10,release_year,2021,462,3,macro_f1,0.452339355436,0.420170654119,0.032168701317,50,True,True
+primary_gap_direction_t10,release_year,2022,533,3,macro_f1,0.410977947041,0.420170654119,-0.009192707078,50,True,True
+primary_gap_direction_t10,release_year,2023,114,3,macro_f1,0.373276519635,0.420170654119,-0.046894134484,50,True,True
+primary_gap_direction_t10,language_group,english,1608,3,macro_f1,0.418572773926,0.420170654119,-0.001597880193,50,True,True
+primary_gap_direction_t10,language_group,missing,2,1,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,language_group,non_english,271,3,macro_f1,0.369213532647,0.420170654119,-0.050957121473,50,True,True
+primary_gap_direction_t10,mpa_rating_group,NC-17,1,1,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,mpa_rating_group,PG,124,3,macro_f1,0.433818663606,0.420170654119,0.013648009487,50,True,True
+primary_gap_direction_t10,mpa_rating_group,PG-13,292,3,macro_f1,0.451242937853,0.420170654119,0.031072283734,50,True,True
+primary_gap_direction_t10,mpa_rating_group,R,654,3,macro_f1,0.371119894484,0.420170654119,-0.049050759635,50,True,True
+primary_gap_direction_t10,mpa_rating_group,other,2,2,macro_f1,,0.420170654119,,50,False,True
+primary_gap_direction_t10,mpa_rating_group,unrated_or_missing,808,3,macro_f1,0.325021727924,0.420170654119,-0.095148926195,50,True,True
+primary_gap_direction_t10,tmdb_release_pattern,limited_and_theatrical,101,3,macro_f1,0.358992979908,0.420170654119,-0.061177674211,50,True,True
+primary_gap_direction_t10,tmdb_release_pattern,limited_only,1024,3,macro_f1,0.352592676797,0.420170654119,-0.067577977322,50,True,True
+primary_gap_direction_t10,tmdb_release_pattern,theatrical_only,756,3,macro_f1,0.461561767672,0.420170654119,0.041391113553,50,True,True
+primary_gap_direction_t10,runtime_band_minutes,91-120,1226,3,macro_f1,0.421412724391,0.420170654119,0.001242070272,50,True,True
+primary_gap_direction_t10,runtime_band_minutes,<=90,371,3,macro_f1,0.365763951252,0.420170654119,-0.054406702868,50,True,True
+primary_gap_direction_t10,runtime_band_minutes,>120,284,3,macro_f1,0.41595800159,0.420170654119,-0.004212652529,50,True,True
+primary_gap_direction_t10,genre_count_band,1,582,3,macro_f1,0.389346925061,0.420170654119,-0.030823729058,50,True,True
+primary_gap_direction_t10,genre_count_band,2,748,3,macro_f1,0.431816366436,0.420170654119,0.011645712317,50,True,True
+primary_gap_direction_t10,genre_count_band,3+,551,3,macro_f1,0.425712638093,0.420170654119,0.005541983974,50,True,True
+secondary_score_gap_regression,release_year,2019,527,1,mae,18.6696097705,19.2671729345,0.597563163944,50,True,True
+secondary_score_gap_regression,release_year,2020,245,1,mae,18.4091335973,19.2671729345,0.858039337207,50,True,True
+secondary_score_gap_regression,release_year,2021,462,1,mae,18.5006402984,19.2671729345,0.766532636043,50,True,True
+secondary_score_gap_regression,release_year,2022,533,1,mae,19.9134938615,19.2671729345,-0.646320927036,50,True,True
+secondary_score_gap_regression,release_year,2023,114,1,mae,23.9582645902,19.2671729345,-4.69109165575,50,True,True
+secondary_score_gap_regression,language_group,english,1608,1,mae,19.8199145216,19.2671729345,-0.552741587084,50,True,True
+secondary_score_gap_regression,language_group,missing,2,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,language_group,non_english,271,1,mae,16.1067996134,19.2671729345,3.16037332113,50,True,True
+secondary_score_gap_regression,mpa_rating_group,NC-17,1,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,mpa_rating_group,PG,124,1,mae,19.2761083881,19.2671729345,-0.008935453633,50,True,True
+secondary_score_gap_regression,mpa_rating_group,PG-13,292,1,mae,18.578367722,19.2671729345,0.68880521248,50,True,True
+secondary_score_gap_regression,mpa_rating_group,R,654,1,mae,19.9978903235,19.2671729345,-0.730717388983,50,True,True
+secondary_score_gap_regression,mpa_rating_group,other,2,1,mae,,19.2671729345,,50,False,True
+secondary_score_gap_regression,mpa_rating_group,unrated_or_missing,808,1,mae,18.9187272277,19.2671729345,0.348445706741,50,True,True
+secondary_score_gap_regression,tmdb_release_pattern,limited_and_theatrical,101,1,mae,13.6530503211,19.2671729345,5.61412261338,50,True,True
+secondary_score_gap_regression,tmdb_release_pattern,limited_only,1024,1,mae,19.7263967311,19.2671729345,-0.45922379659,50,True,True
+secondary_score_gap_regression,tmdb_release_pattern,theatrical_only,756,1,mae,19.3951904163,19.2671729345,-0.128017481803,50,True,True
+secondary_score_gap_regression,runtime_band_minutes,91-120,1226,1,mae,19.2557186448,19.2671729345,0.011454289729,50,True,True
+secondary_score_gap_regression,runtime_band_minutes,<=90,371,1,mae,19.6352165149,19.2671729345,-0.368043580388,50,True,True
+secondary_score_gap_regression,runtime_band_minutes,>120,284,1,mae,18.8358306489,19.2671729345,0.43134228562,50,True,True
+secondary_score_gap_regression,genre_count_band,1,582,1,mae,19.5478030113,19.2671729345,-0.280630076854,50,True,True
+secondary_score_gap_regression,genre_count_band,2,748,1,mae,20.0796903382,19.2671729345,-0.812517403663,50,True,True
+secondary_score_gap_regression,genre_count_band,3+,551,1,mae,17.8677360512,19.2671729345,1.39943688325,50,True,True
+secondary_polarization_binary,release_year,2019,527,2,balanced_accuracy,0.51176430931,0.520039205416,-0.008274896105,50,True,True
+secondary_polarization_binary,release_year,2020,245,2,balanced_accuracy,0.49862745098,0.520039205416,-0.021411754435,50,True,True
+secondary_polarization_binary,release_year,2021,462,2,balanced_accuracy,0.514128521127,0.520039205416,-0.005910684289,50,True,True
+secondary_polarization_binary,release_year,2022,533,2,balanced_accuracy,0.542455696203,0.520039205416,0.022416490787,50,True,True
+secondary_polarization_binary,release_year,2023,114,2,balanced_accuracy,0.518181818182,0.520039205416,-0.001857387234,50,True,True
+secondary_polarization_binary,language_group,english,1608,2,balanced_accuracy,0.520706607783,0.520039205416,0.000667402367,50,True,True
+secondary_polarization_binary,language_group,missing,2,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,language_group,non_english,271,2,balanced_accuracy,0.514907910628,0.520039205416,-0.005131294788,50,True,True
+secondary_polarization_binary,mpa_rating_group,NC-17,1,1,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,mpa_rating_group,PG,124,2,balanced_accuracy,0.488235294118,0.520039205416,-0.031803911298,50,True,True
+secondary_polarization_binary,mpa_rating_group,PG-13,292,2,balanced_accuracy,0.504583333333,0.520039205416,-0.015455872082,50,True,True
+secondary_polarization_binary,mpa_rating_group,R,654,2,balanced_accuracy,0.502772103881,0.520039205416,-0.017267101535,50,True,True
+secondary_polarization_binary,mpa_rating_group,other,2,2,balanced_accuracy,,0.520039205416,,50,False,True
+secondary_polarization_binary,mpa_rating_group,unrated_or_missing,808,2,balanced_accuracy,0.550751921577,0.520039205416,0.030712716162,50,True,True
+secondary_polarization_binary,tmdb_release_pattern,limited_and_theatrical,101,2,balanced_accuracy,0.5,0.520039205416,-0.020039205416,50,True,True
+secondary_polarization_binary,tmdb_release_pattern,limited_only,1024,2,balanced_accuracy,0.528792134831,0.520039205416,0.008752929416,50,True,True
+secondary_polarization_binary,tmdb_release_pattern,theatrical_only,756,2,balanced_accuracy,0.51018972332,0.520039205416,-0.009849482096,50,True,True
+secondary_polarization_binary,runtime_band_minutes,91-120,1226,2,balanced_accuracy,0.508775040438,0.520039205416,-0.011264164978,50,True,True
+secondary_polarization_binary,runtime_band_minutes,<=90,371,2,balanced_accuracy,0.567342799189,0.520039205416,0.047303593773,50,True,True
+secondary_polarization_binary,runtime_band_minutes,>120,284,2,balanced_accuracy,0.504815597839,0.520039205416,-0.015223607577,50,True,True
+secondary_polarization_binary,genre_count_band,1,582,2,balanced_accuracy,0.522031823745,0.520039205416,0.00199261833,50,True,True
+secondary_polarization_binary,genre_count_band,2,748,2,balanced_accuracy,0.518137900747,0.520039205416,-0.001901304669,50,True,True
+secondary_polarization_binary,genre_count_band,3+,551,2,balanced_accuracy,0.518459772199,0.520039205416,-0.001579433217,50,True,True
+
+================================================================================
+FILE: phase3a_v01_summary.json
+================================================================================
+{
+  "categorical_level_shift_rows": 16,
+  "core_predictor_features_available_for_diagnostics": 37,
+  "film_rows_in_provisional_corpus": 13180,
+  "final_results": {
+    "primary_gap_direction_t10": {
+      "config_id": "hgb_lr_0.05_leaves_31_l2_1",
+      "final_test_primary_metric": 0.420170654119,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "macro_f1"
+    },
+    "secondary_polarization_binary": {
+      "config_id": "hgb_lr_0.1_leaves_31_l2_0",
+      "final_test_primary_metric": 0.520039205416,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "config_id": "hgb_lr_0.05_leaves_15_l2_1",
+      "final_test_primary_metric": 19.2671729345,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "mae"
+    }
+  },
+  "final_test_rows_analyzed": 1881,
+  "future_model_changes_must_be_labeled_sensitivity_or_exploratory": true,
+  "genre_metric_rows": 72,
+  "input_hashes": {
+    "phase1a_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79"
+  },
+  "model_fits_performed": 0,
+  "next_stage": "Phase_3B_interpretive_figures_tables_and_post_primary_sensitivity_plan",
+  "phase": "Phase_3A_v0.1_final_results_consolidation_error_analysis_and_interpretive_diagnostics",
+  "post_primary_bootstrap_95_ci": {
+    "primary_gap_direction_t10": {
+      "ci_lower": 0.3978878414866285,
+      "ci_upper": 0.44166815416370425
+    },
+    "secondary_polarization_binary": {
+      "ci_lower": 0.5075061208860107,
+      "ci_upper": 0.532273735545979
+    },
+    "secondary_score_gap_regression": {
+      "ci_lower": 18.547530171497872,
+      "ci_upper": 20.019387280285567
+    }
+  },
+  "post_primary_subgroup_results_are_exploratory": true,
+  "predictor_shift_rows": 37,
+  "primary_high_confidence_errors_reported": 25,
+  "primary_model_specifications_changed": false,
+  "primary_test_consumed_before_phase3a": true,
+  "probability_bins_are_diagnostic_not_calibration": true,
+  "regression_largest_errors_reported": 25,
+  "subgroup_metric_rows": 69,
+  "validation_rows_analyzed": 2297,
+  "validation_to_test_change": {
+    "primary_gap_direction_t10": {
+      "change_positive_is_better": -0.048390495726000016,
+      "final_test_primary_metric": 0.420170654119,
+      "validation_primary_metric": 0.468561149845
+    },
+    "secondary_polarization_binary": {
+      "change_positive_is_better": 0.010742250233000017,
+      "final_test_primary_metric": 0.520039205416,
+      "validation_primary_metric": 0.509296955183
+    },
+    "secondary_score_gap_regression": {
+      "change_positive_is_better": -2.7818198505,
+      "final_test_primary_metric": 19.2671729345,
+      "validation_primary_metric": 16.485353084
+    }
+  }
+}
+
+================================================================================
+FILE: phase3a_v01_validation_to_test_change.csv
+================================================================================
+task_id,model_id,config_id,primary_metric_name,selection_direction,validation_value,final_test_value,test_minus_validation,raw_percent_change_from_validation,change_positive_is_better,post_primary_model_change_permitted
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,macro_f1,maximize,0.468561149845,0.420170654119,-0.048390495726,-10.327466488,-0.048390495726,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,mae,minimize,16.485353084,19.2671729345,2.7818198505,16.8744935964,-2.7818198505,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,balanced_accuracy,maximize,0.509296955183,0.520039205416,0.010742250233,2.1092311909,0.010742250233,False
+

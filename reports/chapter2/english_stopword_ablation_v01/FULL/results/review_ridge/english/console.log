@@ -1,0 +1,34 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\review_ridge\english\cross_corpus_analysis.py --repo-root C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --mode reviews --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\review_ridge\english
+DMC CROSS CORPUS v0.1.1 (official split merge hotfix)
+Canonical films: 13,180 | output: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\review_ridge\english
+  Review archive rows processed: 100,000; development reviews kept: 51,253
+  Review archive rows processed: 200,000; development reviews kept: 106,099
+  Review archive rows processed: 300,000; development reviews kept: 159,897
+  Review archive rows processed: 400,000; development reviews kept: 212,542
+  Review archive rows processed: 500,000; development reviews kept: 265,743
+  Review archive rows processed: 600,000; development reviews kept: 319,578
+  Review archive rows processed: 700,000; development reviews kept: 375,854
+  Review archive rows processed: 800,000; development reviews kept: 430,250
+  Review archive rows processed: 900,000; development reviews kept: 484,856
+  Review archive rows processed: 1,000,000; development reviews kept: 537,407
+  Review archive rows processed: 1,100,000; development reviews kept: 594,277
+  Review archive rows processed: 1,200,000; development reviews kept: 648,151
+  Review archive rows processed: 1,300,000; development reviews kept: 703,002
+  Review archive rows processed: 1,400,000; development reviews kept: 752,234
+  Review archive rows processed: 1,444,963; development reviews kept: 774,510
+TF-IDF review corpus: train=8,927, validation=2,282; final test vectorized/scored=0
+DMC Chapter 2 Cross-Corpus Text Experiment v0.1.1
+Status: PASS_COMPLETE
+Canonical films: 13,180
+Selected plot-description TextBlob and VADER sentiment:
+Retrospective review-excerpt TF-IDF Ridge validation:
+  training_mean_only all_validation: n=2,282, MAE=25.388, RMSE=28.957, R2=-0.013
+  review_excerpt_word_tfidf_ridge all_validation: n=2,282, MAE=12.612, RMSE=16.141, R2=0.685
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_5: n=2,282, MAE=12.612, RMSE=16.141, R2=0.685
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_20: n=1,613, MAE=9.750, RMSE=12.267, R2=0.793
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_50: n=1,111, MAE=7.895, RMSE=9.885, R2=0.857
+IMPORTANT: review excerpts overlap the RT critic-scoring process, so review TF-IDF is NOT an independent prerelease predictor.
+IMPORTANT: Chapter 2.2 selected plot description corpus is TMDb-dominant; OMDb standalone counts need separate corpus input.
+The frozen Phase 1C test split was not used for model fitting or validation.
+Previous source files were read only, never rewritten.
+EXIT_CODE: 0

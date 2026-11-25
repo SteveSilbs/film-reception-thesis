@@ -1,0 +1,28 @@
+COMMAND: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\.venv_phase6s\Scripts\python.exe C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\source_copies\divisive\english\divisive_review_tfidf_v01.py --repo C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis --output C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\divisive\english
+  Review archive rows processed: 100,000; development reviews kept: 66,274
+  Review archive rows processed: 200,000; development reviews kept: 132,370
+  Review archive rows processed: 300,000; development reviews kept: 197,629
+  Review archive rows processed: 400,000; development reviews kept: 263,468
+  Review archive rows processed: 500,000; development reviews kept: 329,894
+  Review archive rows processed: 600,000; development reviews kept: 395,525
+  Review archive rows processed: 700,000; development reviews kept: 462,759
+  Review archive rows processed: 800,000; development reviews kept: 529,953
+  Review archive rows processed: 900,000; development reviews kept: 595,611
+  Review archive rows processed: 1,000,000; development reviews kept: 660,361
+  Review archive rows processed: 1,100,000; development reviews kept: 727,162
+  Review archive rows processed: 1,200,000; development reviews kept: 791,789
+  Review archive rows processed: 1,300,000; development reviews kept: 858,539
+  Review archive rows processed: 1,400,000; development reviews kept: 920,185
+  Review archive rows processed: 1,444,963; development reviews kept: 949,675
+Eligible films: 12,647; selected local example: Doobious Sources (doobious_sources)
+  Completed outer fold 1/5: train=10,117, evaluation=2,530
+  Completed outer fold 2/5: train=10,117, evaluation=2,530
+  Completed outer fold 3/5: train=10,118, evaluation=2,529
+  Completed outer fold 4/5: train=10,118, evaluation=2,529
+  Completed outer fold 5/5: train=10,118, evaluation=2,529
+SUCCESS: PASS_DESCRIPTIVE_TFIDF_DISAGREEMENT_ANALYSIS
+Results: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter2\english_stopword_ablation_v01\FULL\results\divisive\english
+Selected example: Doobious Sources
+signed_gap OOF MAE 12.675
+absolute_gap OOF MAE 9.928
+EXIT_CODE: 0

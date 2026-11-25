@@ -6,3 +6,4 @@ data/raw/imdb/title.akas.tsv.gz filter=lfs diff=lfs merge=lfs -text
 data/raw/imdb/title.basics.tsv.gz filter=lfs diff=lfs merge=lfs -text
 data/raw/imdb/title.principals.tsv.gz filter=lfs diff=lfs merge=lfs -text
 reports/critic_review_metadata_v02/critic_reviews_metadata_v02.parquet filter=lfs diff=lfs merge=lfs -text
+reports/rf_four_targets_70_20_10_v01/rf_four_targets_70_20_10_v01.joblib filter=lfs diff=lfs merge=lfs -text

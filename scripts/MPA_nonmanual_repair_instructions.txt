@@ -1,0 +1,27 @@
+DMC MPA NONMANUAL REPAIR — RUN FROM REPOSITORY ROOT
+
+1) Put:
+   build_mpa_nonmanual_repairs_v01.py
+   into:
+   scripts\
+
+2) Keep your current evidence-based override file at:
+   reports\mpa_enrichment\mpa_enrichment_v03_nonmanual_overrides.csv
+
+3) Build/extend the override file:
+
+python scripts\build_mpa_nonmanual_repairs_v01.py
+
+This will:
+- preserve existing override rows,
+- inspect all nonmanual invalid values in v02,
+- use a unique U.S. theatrical TMDb certification only when available and recognized,
+- otherwise terminalize the MPA field as MISSING,
+- create a QA ledger,
+- never modify v02.
+
+4) Then rerun the final merge:
+
+python scripts\finalize_mpa_enrichment_v03_1.py `
+    --closeout "reports\mpa_enrichment\mpa_enrichment_v01_manual_adjudications_FINAL.csv" `
+    --nonmanual-overrides "reports\mpa_enrichment\mpa_enrichment_v03_nonmanual_overrides.csv"

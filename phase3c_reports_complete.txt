@@ -1,0 +1,518 @@
+================================================================================
+FILE: phase3c_v01_calibration_parameters.csv
+================================================================================
+task_id,calibration_method,fit_period,objective,parameter_1_name,parameter_1_value,parameter_2_name,parameter_2_value,optimizer_success,final_test_used_for_parameter_selection,post_primary_sensitivity
+primary_gap_direction_t10,single_temperature_scaling,validation_2015_2018,multiclass_log_loss,temperature,1.36727515682,,,True,False,True
+secondary_polarization_binary,monotonic_logistic_recalibration,validation_2015_2018,binary_log_loss,intercept,-0.426654281629,positive_slope,0.420378064247,True,False,True
+
+================================================================================
+FILE: phase3c_v01_closeout_registry.csv
+================================================================================
+analysis,status,selection_source,final_test_role,primary_result_redefinition_allowed
+multiclass_temperature_scaling,executed_post_primary_probability_sensitivity,2015-2018 validation only,transport evaluation only,False
+polarization_logistic_recalibration,executed_post_primary_probability_sensitivity,2015-2018 validation only,transport evaluation only,False
+polarization_decision_threshold,executed_post_primary_decision_sensitivity,2015-2018 validation balanced accuracy only,single transported threshold evaluation only,False
+additional_model_development,closed_not_permitted_in_phase3c,none,none,False
+future_corrected_population_reproduction,separate_versioned_reproducibility_analysis_only,requires completed scope adjudication,new versioned population; never silently replaces primary corpus,False
+
+================================================================================
+FILE: phase3c_v01_design_compliance.json
+================================================================================
+{
+  "analysis_status": "narrow_post_primary_probability_and_decision_closeout_only",
+  "calibration_fit_period": "2015-2018_validation_only",
+  "calibration_method_search_performed": false,
+  "calibration_objectives": [
+    "multiclass_log_loss",
+    "binary_log_loss"
+  ],
+  "calibration_source_estimator_training_period": "1970-2014",
+  "calibration_transport_across_same_specification_enlarged_training_window": true,
+  "calibration_transport_limitation_acknowledged": true,
+  "class_weight_changes_performed": false,
+  "estimator_model_refits_performed": 0,
+  "expanded_predictor_models_fitted": false,
+  "feature_selection_performed": false,
+  "final_test_estimator_training_period": "1970-2018",
+  "final_test_threshold_curve_generated": false,
+  "final_test_used_for_calibration_parameter_selection": false,
+  "final_test_used_for_threshold_selection": false,
+  "future_model_development_status": "closed",
+  "future_population_scope_change_status": "separate_versioned_reproducibility_analysis_only",
+  "hyperparameter_search_performed": false,
+  "input_hashes": {
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79",
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531",
+    "phase3b_output_hash_manifest_sha256": "973e5a149cd877a812561ff969c6cd05e81cc8e9c4f6e981f8dbad5c01864802"
+  },
+  "locked_phase2c_results_remain_authoritative": true,
+  "model_family_selection_performed": false,
+  "official_phase2c_default_threshold_result_replaced": false,
+  "phase": "post_primary_calibration_threshold_closeout_v0.1",
+  "polarization_calibration_method": "monotonic_logistic_recalibration",
+  "polarization_selected_threshold": 0.31,
+  "polarization_threshold_grid_end": 0.95,
+  "polarization_threshold_grid_start": 0.05,
+  "polarization_threshold_grid_step": 0.01,
+  "polarization_threshold_selection_metric": "balanced_accuracy",
+  "primary_multiclass_argmax_predictions_allowed_to_change": false,
+  "primary_multiclass_calibration_method": "single_temperature_scaling",
+  "probability_transformations_fitted": 2,
+  "threshold_selection_period": "2015-2018_validation_only",
+  "threshold_source_estimator_training_period": "1970-2014",
+  "threshold_transport_across_same_specification_enlarged_training_window": true,
+  "threshold_transport_target_estimator_training_period": "1970-2018"
+}
+
+================================================================================
+FILE: phase3c_v01_figure_registry.csv
+================================================================================
+figure_number,figure_stem,png_path,svg_path,status,primary_result_redefinition_allowed
+1,phase3c_fig01_primary_final_test_reliability,reports/figures/phase3c/phase3c_fig01_primary_final_test_reliability.png,reports/figures/phase3c/phase3c_fig01_primary_final_test_reliability.svg,post_primary_closeout_sensitivity,False
+2,phase3c_fig02_polarization_final_test_reliability,reports/figures/phase3c/phase3c_fig02_polarization_final_test_reliability.png,reports/figures/phase3c/phase3c_fig02_polarization_final_test_reliability.svg,post_primary_closeout_sensitivity,False
+3,phase3c_fig03_polarization_validation_threshold_curve,reports/figures/phase3c/phase3c_fig03_polarization_validation_threshold_curve.png,reports/figures/phase3c/phase3c_fig03_polarization_validation_threshold_curve.svg,post_primary_closeout_sensitivity,False
+4,phase3c_fig04_polarization_threshold_transport,reports/figures/phase3c/phase3c_fig04_polarization_threshold_transport.png,reports/figures/phase3c/phase3c_fig04_polarization_threshold_transport.svg,post_primary_closeout_sensitivity,False
+
+================================================================================
+FILE: phase3c_v01_output_hashes.json
+================================================================================
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 164873,
+      "path": "reports/figures/phase3c/phase3c_fig01_primary_final_test_reliability.png",
+      "sha256": "a70d898caa3ee1fb56fc42bcfc4a7ccdb0ad8c43cc070182321c9beac176f3be"
+    },
+    {
+      "bytes": 41637,
+      "path": "reports/figures/phase3c/phase3c_fig01_primary_final_test_reliability.svg",
+      "sha256": "c79b9f06179095c43607d7725748daa52cac14612ed74164d33a2a7c9da8f5ff"
+    },
+    {
+      "bytes": 177863,
+      "path": "reports/figures/phase3c/phase3c_fig02_polarization_final_test_reliability.png",
+      "sha256": "b826ed1fcd4cd1635a6d9b379ca0a7702ddb5dbe230f1e43a2e8ffae08ee6902"
+    },
+    {
+      "bytes": 42672,
+      "path": "reports/figures/phase3c/phase3c_fig02_polarization_final_test_reliability.svg",
+      "sha256": "996df2cd6c74fab2b0514b3939083e82c47432c690eb9c2eb691fd977b62dc65"
+    },
+    {
+      "bytes": 154490,
+      "path": "reports/figures/phase3c/phase3c_fig03_polarization_validation_threshold_curve.png",
+      "sha256": "69ca83bf106b28780ff0b6fd016a7e5bec51da16eae497f563f4a24a01b12a41"
+    },
+    {
+      "bytes": 50119,
+      "path": "reports/figures/phase3c/phase3c_fig03_polarization_validation_threshold_curve.svg",
+      "sha256": "22ac6fd27bff6d8c5ab45a68f32e5e43ad0664b56525f02046b8f5e039edb157"
+    },
+    {
+      "bytes": 83931,
+      "path": "reports/figures/phase3c/phase3c_fig04_polarization_threshold_transport.png",
+      "sha256": "680ae5fa30361030e1bc6d7f335373eaec5a326ed1ae3a2ec673d7a0bf3fff0e"
+    },
+    {
+      "bytes": 35601,
+      "path": "reports/figures/phase3c/phase3c_fig04_polarization_threshold_transport.svg",
+      "sha256": "100d64e95382b2410ceaadd2dbfbb2ec2f3f97babbdc423d40e1ea2c0938b27a"
+    },
+    {
+      "bytes": 511,
+      "path": "reports/phase3c/phase3c_v01_calibration_parameters.csv",
+      "sha256": "29b159bb4d965b8ea6e08d598a923827acc30d968190656e4821b8323f674363"
+    },
+    {
+      "bytes": 806,
+      "path": "reports/phase3c/phase3c_v01_closeout_registry.csv",
+      "sha256": "6d155216109e646bef994808ab20b46b9d7a734efd97fe626d2dd678f8988081"
+    },
+    {
+      "bytes": 2753,
+      "path": "reports/phase3c/phase3c_v01_design_compliance.json",
+      "sha256": "fb9be6a6e85b75a3b33262e198c2ef586a0bfa0f52264edf8f2966d521b0ed61"
+    },
+    {
+      "bytes": 1067,
+      "path": "reports/phase3c/phase3c_v01_figure_registry.csv",
+      "sha256": "900f05b137443548c71620a0f4f285d43be8f4b187fc45b630409f3629e7b60a"
+    },
+    {
+      "bytes": 3096,
+      "path": "reports/phase3c/phase3c_v01_polarization_reliability_bins.csv",
+      "sha256": "211cb1772db9a6110bb64c96fef2e07fcf4fe96ba551e42fecbbf7850f1a2d2d"
+    },
+    {
+      "bytes": 1350,
+      "path": "reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+      "sha256": "06f8baf180ad0279e8a317f29c81d8ebb95c34359dce5cbe393219326811d5f2"
+    },
+    {
+      "bytes": 18073,
+      "path": "reports/phase3c/phase3c_v01_polarization_threshold_validation_curve.csv",
+      "sha256": "454b6316993e4e4a5422df4321662cfb080148224ac55abe21b4cf5d64e17e19"
+    },
+    {
+      "bytes": 3084,
+      "path": "reports/phase3c/phase3c_v01_primary_reliability_bins.csv",
+      "sha256": "9009d8a15c2c1b60f11441799d0ffe24f6e47c8151561f1f63b94cb6b34b8ea1"
+    },
+    {
+      "bytes": 1478,
+      "path": "reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+      "sha256": "03d377f3345d9bcea44ac8a8d02cf4e3f43f08ab2a5218c4c3cfb87ebd8b3082"
+    },
+    {
+      "bytes": 5411,
+      "path": "reports/phase3c/phase3c_v01_summary.json",
+      "sha256": "2b3b96ef79c9c23a4be356a2b1fe2b09ba002b5c5f06af78ab72a2cdd842c8af"
+    }
+  ],
+  "self_hash_included": false
+}
+
+================================================================================
+FILE: phase3c_v01_polarization_reliability_bins.csv
+================================================================================
+period,probability_state,bin,film_count,mean_predicted_probability,observed_polarization_rate
+validation_2015_2018,uncalibrated_frozen,0.0-0.1,310,0.064206319897,0.183870967742
+validation_2015_2018,uncalibrated_frozen,0.1-0.2,694,0.153076101649,0.252161383285
+validation_2015_2018,uncalibrated_frozen,0.2-0.3,660,0.247791769759,0.24696969697
+validation_2015_2018,uncalibrated_frozen,0.3-0.4,411,0.341483359286,0.360097323601
+validation_2015_2018,uncalibrated_frozen,0.4-0.5,173,0.438399719206,0.387283236994
+validation_2015_2018,uncalibrated_frozen,0.5-0.6,42,0.540975543694,0.5
+validation_2015_2018,uncalibrated_frozen,0.6-0.7,7,0.629934786485,0.142857142857
+validation_2015_2018,uncalibrated_frozen,0.7-0.8,0,,
+validation_2015_2018,uncalibrated_frozen,0.8-0.9,0,,
+validation_2015_2018,uncalibrated_frozen,0.9-1.0,0,,
+validation_2015_2018,validation_fitted_calibrated,0.0-0.1,2,0.092487210334,0
+validation_2015_2018,validation_fitted_calibrated,0.1-0.2,272,0.167905535691,0.176470588235
+validation_2015_2018,validation_fitted_calibrated,0.2-0.3,1204,0.256280219158,0.252491694352
+validation_2015_2018,validation_fitted_calibrated,0.3-0.4,779,0.334690568298,0.340179717587
+validation_2015_2018,validation_fitted_calibrated,0.4-0.5,40,0.421484454419,0.375
+validation_2015_2018,validation_fitted_calibrated,0.5-0.6,0,,
+validation_2015_2018,validation_fitted_calibrated,0.6-0.7,0,,
+validation_2015_2018,validation_fitted_calibrated,0.7-0.8,0,,
+validation_2015_2018,validation_fitted_calibrated,0.8-0.9,0,,
+validation_2015_2018,validation_fitted_calibrated,0.9-1.0,0,,
+final_test_2019_2023,uncalibrated_frozen,0.0-0.1,170,0.064254165741,0.182352941176
+final_test_2019_2023,uncalibrated_frozen,0.1-0.2,346,0.155593290982,0.291907514451
+final_test_2019_2023,uncalibrated_frozen,0.2-0.3,548,0.248488195379,0.297445255474
+final_test_2019_2023,uncalibrated_frozen,0.3-0.4,431,0.343852510287,0.359628770302
+final_test_2019_2023,uncalibrated_frozen,0.4-0.5,270,0.443888837214,0.296296296296
+final_test_2019_2023,uncalibrated_frozen,0.5-0.6,89,0.542230457649,0.426966292135
+final_test_2019_2023,uncalibrated_frozen,0.6-0.7,22,0.646228274155,0.590909090909
+final_test_2019_2023,uncalibrated_frozen,0.7-0.8,5,0.758638664097,0.2
+final_test_2019_2023,uncalibrated_frozen,0.8-0.9,0,,
+final_test_2019_2023,uncalibrated_frozen,0.9-1.0,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.0-0.1,5,0.081176995591,0.2
+final_test_2019_2023,validation_fitted_calibrated,0.1-0.2,141,0.168763227224,0.148936170213
+final_test_2019_2023,validation_fitted_calibrated,0.2-0.3,754,0.261769321974,0.287798408488
+final_test_2019_2023,validation_fitted_calibrated,0.3-0.4,880,0.340873636751,0.3375
+final_test_2019_2023,validation_fitted_calibrated,0.4-0.5,98,0.425979991508,0.459183673469
+final_test_2019_2023,validation_fitted_calibrated,0.5-0.6,3,0.532510539309,0.333333333333
+final_test_2019_2023,validation_fitted_calibrated,0.6-0.7,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.7-0.8,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.8-0.9,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.9-1.0,0,,
+
+================================================================================
+FILE: phase3c_v01_polarization_threshold_transport.csv
+================================================================================
+threshold,balanced_accuracy,macro_f1,accuracy,precision_polarized,recall_polarized,f1_polarized,specificity_nonpolarized,predicted_polarized_rate,observed_polarized_rate,tn,fp,fn,tp,period,threshold_policy,threshold_selection_source,selection_metric,final_test_used_for_threshold_selection,official_phase2c_result_replaced,post_primary_sensitivity
+0.5,0.509296955183,0.450910084349,0.722681758816,0.448979591837,0.034810126582,0.064610866373,0.983783783784,0.021332172399,0.275141488899,1638,27,610,22,validation_2015_2018,locked_default_0.5,phase2c_locked_default,none,False,False,True
+0.31,0.569736667047,0.571498610203,0.668698302133,0.38704028021,0.349683544304,0.367414796342,0.78978978979,0.248585111014,0.275141488899,1315,350,411,221,validation_2015_2018,validation_selected_transport,validation_2015_2018,balanced_accuracy,False,False,True
+0.5,0.520039205416,0.477566452453,0.684210526316,0.448275862069,0.089347079038,0.14899713467,0.950731331794,0.061669324827,0.309409888357,1235,64,530,52,final_test_2019_2023,locked_default_0.5,phase2c_locked_default,none,False,False,True
+0.31,0.542286691587,0.534095742196,0.571504518873,0.353785900783,0.465635738832,0.402077151335,0.618937644342,0.407230196704,0.309409888357,804,495,311,271,final_test_2019_2023,validation_selected_transport,validation_2015_2018,balanced_accuracy,False,False,True
+
+================================================================================
+FILE: phase3c_v01_polarization_threshold_validation_curve.csv
+================================================================================
+threshold,balanced_accuracy,macro_f1,accuracy,precision_polarized,recall_polarized,f1_polarized,specificity_nonpolarized,predicted_polarized_rate,observed_polarized_rate,tn,fp,fn,tp,period,selection_metric,eligible_for_selection,final_test_used_for_threshold_selection,post_primary_sensitivity,selected_on_validation,default_threshold
+0.05,0.516112631619,0.26467527489,0.305616020897,0.281830539193,0.98417721519,0.438182458612,0.048048048048,0.960818458859,0.275141488899,80,1585,10,622,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.06,0.519583665944,0.280870009942,0.315629081411,0.283410138249,0.973101265823,0.438972162741,0.066066066066,0.944710491946,0.275141488899,110,1555,17,615,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.07,0.522073022389,0.296954324249,0.325642141924,0.284640676374,0.958860759494,0.438971387179,0.085285285285,0.926861123204,0.275141488899,142,1523,26,606,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.08,0.527374843198,0.318739087204,0.340444057466,0.287228915663,0.943037974684,0.440339859623,0.111711711712,0.90335219852,0.275141488899,186,1479,36,596,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.09,0.52598928042,0.329482455034,0.346974314323,0.286836935167,0.924050632911,0.437781109445,0.127927927928,0.886373530692,0.275141488899,213,1452,48,584,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.1,0.530881039267,0.347650712176,0.360470178494,0.289380976346,0.909810126582,0.439098892707,0.151951951952,0.865041358293,0.275141488899,253,1412,57,575,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.11,0.533809442354,0.36552129242,0.373966042664,0.291191709845,0.889240506329,0.438719750195,0.178378378378,0.840226382238,0.275141488899,297,1368,70,562,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.12,0.535536644239,0.380442971251,0.385720505007,0.292488012786,0.868670886076,0.437624551614,0.202402402402,0.81715280801,0.275141488899,337,1328,83,549,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.13,0.54187811229,0.402656921981,0.40487592512,0.296398891967,0.846518987342,0.439064423471,0.237237237237,0.785807575098,0.275141488899,395,1270,97,535,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.14,0.545216577337,0.419007898295,0.419677840662,0.298909925416,0.824367088608,0.438736842105,0.266066066066,0.758815846757,0.275141488899,443,1222,111,521,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.15,0.548254742084,0.434013404297,0.434044405747,0.301426872771,0.802215189873,0.438202247191,0.294294294294,0.732259468872,0.275141488899,490,1175,125,507,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.16,0.550449975292,0.451045475927,0.451458424031,0.303995006242,0.770569620253,0.435989256938,0.33033033033,0.697431432303,0.275141488899,550,1115,145,487,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.17,0.543122552933,0.459346665847,0.461471484545,0.301117685733,0.724683544304,0.425452856479,0.361561561562,0.662168045276,0.275141488899,602,1063,174,458,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.18,0.54490772418,0.472787059833,0.477579451458,0.303596127248,0.694620253165,0.422521655438,0.395195195195,0.629516760993,0.275141488899,658,1007,193,439,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.19,0.544128939066,0.484015202627,0.492816717458,0.304761904762,0.658227848101,0.416624937406,0.43003003003,0.594253373966,0.275141488899,716,949,216,416,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.2,0.548287528034,0.497039116747,0.510230735742,0.30935808198,0.632911392405,0.415584415584,0.463663663664,0.562908141054,0.275141488899,772,893,232,400,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.21,0.549362337021,0.506403333669,0.524597300827,0.312091503268,0.604430379747,0.411637931034,0.494294294294,0.532868959512,0.275141488899,823,842,250,382,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.22,0.556275420991,0.519304216306,0.542446669569,0.31955211025,0.587025316456,0.413831567206,0.525525525526,0.505441880714,0.275141488899,875,790,261,371,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.23,0.559232808758,0.528906198696,0.558119286025,0.324794144556,0.561708860759,0.411594202899,0.556756756757,0.47583804963,0.275141488899,927,738,277,355,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.24,0.563720682708,0.540682762425,0.578145407053,0.333002973241,0.53164556962,0.409506398537,0.595795795796,0.439268611232,0.275141488899,992,673,296,336,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.25,0.564114114114,0.547215878198,0.592947322595,0.337967914439,0.5,0.403318442884,0.628228228228,0.407052677405,0.275141488899,1046,619,316,316,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.26,0.5648886228,0.552918747124,0.606878537222,0.343713956171,0.471518987342,0.397598398933,0.658258258258,0.377448846321,0.275141488899,1096,569,334,298,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.27,0.5592760482,0.551231620738,0.612973443622,0.341943419434,0.439873417722,0.384775086505,0.678678678679,0.353939921637,0.275141488899,1130,535,354,278,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.28,0.556285399323,0.552133977237,0.624292555507,0.344549125168,0.405063291139,0.372363636364,0.707507507508,0.323465389639,0.275141488899,1178,487,376,256,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.29,0.563879860874,0.561975286673,0.641706573792,0.360583941606,0.39082278481,0.37509491268,0.736936936937,0.298215063126,0.275141488899,1227,438,385,247,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.3,0.568581081081,0.568547332877,0.65563778842,0.374407582938,0.375,0.374703557312,0.762162162162,0.275576839356,0.275141488899,1269,396,395,237,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.31,0.569736667047,0.571498610203,0.668698302133,0.38704028021,0.349683544304,0.367414796342,0.78978978979,0.248585111014,0.275141488899,1315,350,411,221,validation_2015_2018,balanced_accuracy,True,False,True,True,False
+0.32,0.560768996845,0.562996044832,0.673487157162,0.38431372549,0.310126582278,0.343257443082,0.811411411411,0.22202873313,0.275141488899,1351,314,436,196,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.33,0.550680902421,0.551914343034,0.67522855899,0.376086956522,0.273734177215,0.31684981685,0.827627627628,0.200261210274,0.275141488899,1378,287,459,173,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.34,0.552298342646,0.552841717713,0.686112320418,0.391727493917,0.254746835443,0.308724832215,0.84984984985,0.178929037875,0.275141488899,1415,250,471,161,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.35,0.548129300186,0.546903639479,0.690030474532,0.393048128342,0.232594936709,0.292246520875,0.863663663664,0.162821070962,0.275141488899,1438,227,485,147,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.36,0.539894799863,0.535360436334,0.690901175446,0.383928571429,0.204113924051,0.26652892562,0.875675675676,0.146277753592,0.275141488899,1458,207,503,129,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.37,0.539271391645,0.532911822144,0.695690030475,0.391585760518,0.191455696203,0.257173219979,0.887087087087,0.134523291249,0.275141488899,1477,188,511,121,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.38,0.541922302049,0.534251617353,0.703090988246,0.41134751773,0.183544303797,0.253829321663,0.9003003003,0.122768828907,0.275141488899,1499,166,516,116,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.39,0.533277739765,0.520398159303,0.702655637788,0.397590361446,0.15664556962,0.2247446084,0.90990990991,0.108402263822,0.275141488899,1515,150,533,99,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.4,0.530471452465,0.513841125124,0.705703090988,0.400900900901,0.14082278481,0.208430913349,0.92012012012,0.09664780148,0.275141488899,1532,133,543,89,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.41,0.530829722127,0.511519312273,0.710491946017,0.417085427136,0.131329113924,0.199759326113,0.93033033033,0.086634740966,0.275141488899,1549,116,549,83,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.42,0.526521933326,0.502652295102,0.711362646931,0.412429378531,0.115506329114,0.180469715698,0.937537537538,0.07705703091,0.275141488899,1561,104,559,73,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.43,0.520551089064,0.489357488157,0.712668698302,0.404109589041,0.09335443038,0.151670951157,0.947747747748,0.063561166739,0.275141488899,1578,87,573,59,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.44,0.520609058426,0.485426299522,0.717022202873,0.427419354839,0.083860759494,0.140211640212,0.957357357357,0.053983456683,0.275141488899,1594,71,579,53,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.45,0.517282947504,0.476950713491,0.717892903788,0.424528301887,0.071202531646,0.121951219512,0.963363363363,0.046147148455,0.275141488899,1604,61,587,45,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.46,0.516058938686,0.469569264873,0.721811057902,0.456790123457,0.058544303797,0.103786816269,0.973573573574,0.035263387027,0.275141488899,1621,44,595,37,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.47,0.513604743984,0.463406635951,0.721811057902,0.450704225352,0.050632911392,0.091038406828,0.976576576577,0.030909882455,0.275141488899,1626,39,600,32,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.48,0.511341087923,0.458136503836,0.721375707444,0.4375,0.044303797468,0.080459770115,0.978378378378,0.027862429256,0.275141488899,1629,36,604,28,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.49,0.510960010644,0.455970093847,0.722246408359,0.448275862069,0.041139240506,0.075362318841,0.980780780781,0.025250326513,0.275141488899,1633,32,606,26,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.5,0.509296955183,0.450910084349,0.722681758816,0.448979591837,0.034810126582,0.064610866373,0.983783783784,0.021332172399,0.275141488899,1638,27,610,22,validation_2015_2018,balanced_accuracy,True,False,True,False,True
+0.51,0.505150720341,0.442034793411,0.720940356987,0.390243902439,0.025316455696,0.047548291233,0.984984984985,0.017849368742,0.275141488899,1640,25,616,16,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.52,0.502586763979,0.436121893217,0.720069656073,0.342857142857,0.018987341772,0.035982008996,0.986186186186,0.015237265999,0.275141488899,1642,23,620,12,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.53,0.50269652564,0.435059834943,0.720940356987,0.354838709677,0.017405063291,0.033182503771,0.987987987988,0.013495864171,0.275141488899,1645,20,621,11,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.54,0.50231544836,0.432545467831,0.721811057902,0.36,0.014240506329,0.027397260274,0.99039039039,0.010883761428,0.275141488899,1649,16,623,9,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.55,0.50261574866,0.432713925603,0.722246408359,0.375,0.014240506329,0.02743902439,0.990990990991,0.010448410971,0.275141488899,1650,15,623,9,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.56,0.50193437108,0.429976629334,0.722681758816,0.368421052632,0.011075949367,0.021505376344,0.992792792793,0.008271658685,0.275141488899,1653,12,625,7,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.57,0.50204413274,0.428832729179,0.72355245973,0.4,0.009493670886,0.018547140649,0.994594594595,0.006530256857,0.275141488899,1656,9,626,6,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.58,0.5012529935,0.427192825618,0.723117109273,0.357142857143,0.007911392405,0.015479876161,0.994594594595,0.0060949064,0.275141488899,1656,9,627,5,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.59,0.499480176379,0.422548407122,0.722681758816,0.222222222222,0.003164556962,0.00624024961,0.995795795796,0.003918154114,0.275141488899,1658,7,630,2,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.6,0.498989337439,0.421033971776,0.722681758816,0.142857142857,0.001582278481,0.003129890454,0.996396396396,0.0030474532,0.275141488899,1659,6,631,1,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.61,0.498989337439,0.421033971776,0.722681758816,0.142857142857,0.001582278481,0.003129890454,0.996396396396,0.0030474532,0.275141488899,1659,6,631,1,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.62,0.499099099099,0.419802980551,0.72355245973,0,0,0,0.998198198198,0.001306051371,0.275141488899,1662,3,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.63,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.64,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.65,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.66,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.67,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.68,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.69,0.4996996997,0.42009593537,0.724423160644,0,0,0,0.999399399399,0.000435350457,0.275141488899,1664,1,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.7,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.71,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.72,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.73,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.74,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.75,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.76,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.77,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.78,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.79,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.8,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.81,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.82,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.83,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.84,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.85,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.86,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.87,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.88,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.89,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.9,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.91,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.92,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.93,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.94,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+0.95,0.5,0.420242301868,0.724858511101,0,0,0,1,0,0.275141488899,1665,0,632,0,validation_2015_2018,balanced_accuracy,True,False,True,False,False
+
+================================================================================
+FILE: phase3c_v01_primary_reliability_bins.csv
+================================================================================
+period,probability_state,bin,film_count,mean_confidence,accuracy
+validation_2015_2018,uncalibrated_frozen,0.0-0.1,0,,
+validation_2015_2018,uncalibrated_frozen,0.1-0.2,0,,
+validation_2015_2018,uncalibrated_frozen,0.2-0.3,0,,
+validation_2015_2018,uncalibrated_frozen,0.3-0.4,186,0.37845262314,0.295698924731
+validation_2015_2018,uncalibrated_frozen,0.4-0.5,771,0.452973552346,0.417639429313
+validation_2015_2018,uncalibrated_frozen,0.5-0.6,685,0.546807292666,0.502189781022
+validation_2015_2018,uncalibrated_frozen,0.6-0.7,429,0.64495658602,0.566433566434
+validation_2015_2018,uncalibrated_frozen,0.7-0.8,177,0.742461995177,0.666666666667
+validation_2015_2018,uncalibrated_frozen,0.8-0.9,48,0.832913214174,0.770833333333
+validation_2015_2018,uncalibrated_frozen,0.9-1.0,1,0.923362841291,1
+validation_2015_2018,validation_fitted_calibrated,0.0-0.1,0,,
+validation_2015_2018,validation_fitted_calibrated,0.1-0.2,0,,
+validation_2015_2018,validation_fitted_calibrated,0.2-0.3,0,,
+validation_2015_2018,validation_fitted_calibrated,0.3-0.4,345,0.378011864761,0.379710144928
+validation_2015_2018,validation_fitted_calibrated,0.4-0.5,1008,0.449858580841,0.425595238095
+validation_2015_2018,validation_fitted_calibrated,0.5-0.6,658,0.542843978244,0.563829787234
+validation_2015_2018,validation_fitted_calibrated,0.6-0.7,233,0.638640914807,0.639484978541
+validation_2015_2018,validation_fitted_calibrated,0.7-0.8,49,0.728607791258,0.734693877551
+validation_2015_2018,validation_fitted_calibrated,0.8-0.9,4,0.81633167597,1
+validation_2015_2018,validation_fitted_calibrated,0.9-1.0,0,,
+final_test_2019_2023,uncalibrated_frozen,0.0-0.1,0,,
+final_test_2019_2023,uncalibrated_frozen,0.1-0.2,0,,
+final_test_2019_2023,uncalibrated_frozen,0.2-0.3,0,,
+final_test_2019_2023,uncalibrated_frozen,0.3-0.4,167,0.378271858977,0.377245508982
+final_test_2019_2023,uncalibrated_frozen,0.4-0.5,615,0.452379747845,0.416260162602
+final_test_2019_2023,uncalibrated_frozen,0.5-0.6,546,0.548822195453,0.417582417582
+final_test_2019_2023,uncalibrated_frozen,0.6-0.7,311,0.645054250984,0.463022508039
+final_test_2019_2023,uncalibrated_frozen,0.7-0.8,185,0.743655315359,0.578378378378
+final_test_2019_2023,uncalibrated_frozen,0.8-0.9,50,0.842948012815,0.72
+final_test_2019_2023,uncalibrated_frozen,0.9-1.0,7,0.914132063992,0.857142857143
+final_test_2019_2023,validation_fitted_calibrated,0.0-0.1,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.1-0.2,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.2-0.3,0,,
+final_test_2019_2023,validation_fitted_calibrated,0.3-0.4,295,0.377205195056,0.386440677966
+final_test_2019_2023,validation_fitted_calibrated,0.4-0.5,815,0.449490803079,0.403680981595
+final_test_2019_2023,validation_fitted_calibrated,0.5-0.6,500,0.542270938246,0.462
+final_test_2019_2023,validation_fitted_calibrated,0.6-0.7,213,0.64218590675,0.577464788732
+final_test_2019_2023,validation_fitted_calibrated,0.7-0.8,49,0.740629735871,0.734693877551
+final_test_2019_2023,validation_fitted_calibrated,0.8-0.9,9,0.82508701088,0.777777777778
+final_test_2019_2023,validation_fitted_calibrated,0.9-1.0,0,,
+
+================================================================================
+FILE: phase3c_v01_probability_calibration_metrics.csv
+================================================================================
+period,task_id,probability_state,log_loss,brier_score,ece_10_bin,roc_auc,average_precision,argmax_prediction_changes_vs_frozen,selection_period,final_test_used_for_parameter_selection,post_primary_sensitivity
+validation_2015_2018,primary_gap_direction_t10,uncalibrated_frozen,1.01109790422,0.608671133505,0.053703270452,,,0,none,False,True
+validation_2015_2018,primary_gap_direction_t10,validation_fitted_calibrated,1.00104896822,0.603745991295,0.017449532797,,,0,validation_2015_2018,False,True
+final_test_2019_2023,primary_gap_direction_t10,uncalibrated_frozen,1.06596163349,0.64877289761,0.099827907803,,,0,none,False,True
+final_test_2019_2023,primary_gap_direction_t10,validation_fitted_calibrated,1.04291821482,0.633157864762,0.050344061342,,,0,validation_2015_2018,False,True
+validation_2015_2018,secondary_polarization_binary,uncalibrated_frozen,0.599856885993,0.20053702189,0.055736961874,0.587677709355,0.345021984066,,none,False,True
+validation_2015_2018,secondary_polarization_binary,validation_fitted_calibrated,0.578474627541,0.195561591392,0.005751623009,0.587677709355,0.345021984066,,validation_2015_2018,False,True
+final_test_2019_2023,secondary_polarization_binary,uncalibrated_frozen,0.635820633817,0.218819982847,0.082396736988,0.56265128608,0.36326152359,,none,False,True
+final_test_2019_2023,secondary_polarization_binary,validation_fitted_calibrated,0.611705082797,0.210957452379,0.01586175124,0.56265128608,0.36326152359,,validation_2015_2018,False,True
+
+================================================================================
+FILE: phase3c_v01_summary.json
+================================================================================
+{
+  "estimator_model_refits": 0,
+  "final_test_probability_metrics": [
+    {
+      "argmax_prediction_changes_vs_frozen": 0.0,
+      "average_precision": null,
+      "brier_score": 0.6487728976103145,
+      "ece_10_bin": 0.09982790780275147,
+      "final_test_used_for_parameter_selection": false,
+      "log_loss": 1.0659616334945672,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "probability_state": "uncalibrated_frozen",
+      "roc_auc": null,
+      "selection_period": "none",
+      "task_id": "primary_gap_direction_t10"
+    },
+    {
+      "argmax_prediction_changes_vs_frozen": 0.0,
+      "average_precision": null,
+      "brier_score": 0.6331578647622051,
+      "ece_10_bin": 0.0503440613420579,
+      "final_test_used_for_parameter_selection": false,
+      "log_loss": 1.0429182148163247,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "probability_state": "validation_fitted_calibrated",
+      "roc_auc": null,
+      "selection_period": "validation_2015_2018",
+      "task_id": "primary_gap_direction_t10"
+    },
+    {
+      "argmax_prediction_changes_vs_frozen": null,
+      "average_precision": 0.3632615235898905,
+      "brier_score": 0.2188199828465231,
+      "ece_10_bin": 0.08239673698759649,
+      "final_test_used_for_parameter_selection": false,
+      "log_loss": 0.6358206338169224,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "probability_state": "uncalibrated_frozen",
+      "roc_auc": 0.5626512860804902,
+      "selection_period": "none",
+      "task_id": "secondary_polarization_binary"
+    },
+    {
+      "argmax_prediction_changes_vs_frozen": null,
+      "average_precision": 0.3632615235898905,
+      "brier_score": 0.21095745237864047,
+      "ece_10_bin": 0.015861751240492036,
+      "final_test_used_for_parameter_selection": false,
+      "log_loss": 0.6117050827965997,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "probability_state": "validation_fitted_calibrated",
+      "roc_auc": 0.5626512860804902,
+      "selection_period": "validation_2015_2018",
+      "task_id": "secondary_polarization_binary"
+    }
+  ],
+  "final_test_threshold_comparison": [
+    {
+      "accuracy": 0.6842105263157895,
+      "balanced_accuracy": 0.520039205415744,
+      "f1_polarized": 0.1489971346704871,
+      "final_test_used_for_threshold_selection": false,
+      "fn": 530,
+      "fp": 64,
+      "macro_f1": 0.47756645245273704,
+      "observed_polarized_rate": 0.3094098883572568,
+      "official_phase2c_result_replaced": false,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "precision_polarized": 0.4482758620689655,
+      "predicted_polarized_rate": 0.06166932482721956,
+      "recall_polarized": 0.08934707903780069,
+      "selection_metric": "none",
+      "specificity_nonpolarized": 0.9507313317936874,
+      "threshold": 0.5,
+      "threshold_policy": "locked_default_0.5",
+      "threshold_selection_source": "phase2c_locked_default",
+      "tn": 1235,
+      "tp": 52
+    },
+    {
+      "accuracy": 0.57150451887294,
+      "balanced_accuracy": 0.5422866915867083,
+      "f1_polarized": 0.4020771513353116,
+      "final_test_used_for_threshold_selection": false,
+      "fn": 311,
+      "fp": 495,
+      "macro_f1": 0.534095742196239,
+      "observed_polarized_rate": 0.3094098883572568,
+      "official_phase2c_result_replaced": false,
+      "period": "final_test_2019_2023",
+      "post_primary_sensitivity": true,
+      "precision_polarized": 0.3537859007832898,
+      "predicted_polarized_rate": 0.4072301967038809,
+      "recall_polarized": 0.46563573883161513,
+      "selection_metric": "balanced_accuracy",
+      "specificity_nonpolarized": 0.6189376443418014,
+      "threshold": 0.31,
+      "threshold_policy": "validation_selected_transport",
+      "threshold_selection_source": "validation_2015_2018",
+      "tn": 804,
+      "tp": 271
+    }
+  ],
+  "final_test_used_for_any_parameter_selection": false,
+  "input_hashes": {
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79",
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531",
+    "phase3b_output_hash_manifest_sha256": "973e5a149cd877a812561ff969c6cd05e81cc8e9c4f6e981f8dbad5c01864802"
+  },
+  "modeling_development_status_after_phase3c": "closed",
+  "next_stage": "final_reporting_and_separate_versioned_population_reproducibility_analysis_only_if_scope_adjudication_is_completed",
+  "official_phase2c_results_remain_authoritative": true,
+  "phase": "Phase_3C_v0.1_post_primary_probability_and_decision_closeout",
+  "polarization_recalibration_intercept": -0.42665428162894137,
+  "polarization_recalibration_slope": 0.4203780642467506,
+  "polarization_selected_threshold": 0.31,
+  "polarization_threshold_selected_on": "2015-2018_validation_balanced_accuracy_only",
+  "primary_temperature": 1.367275156823004,
+  "validation_fitted_probability_transformations": 2
+}
+

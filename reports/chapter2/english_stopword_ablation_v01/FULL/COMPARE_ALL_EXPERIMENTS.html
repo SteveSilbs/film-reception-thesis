@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>DMC TF-IDF stopword ablation</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:1350px;margin:40px auto;padding:0 20px;color:#1a2530}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid #ddd;padding:7px;text-align:left}th{background:#e8f1f7;position:sticky;top:0}tr:nth-child(even){background:#f8f9fa}.note{border-left:3px solid #888;padding:10px 15px;background:#f7f7f7}</style></head>
+<body><h1>Chapter 2: English-stopword ablation</h1>
+<p><b>Same code + data + folds for both arms, except TfidfVectorizer stop_words=None versus "english".</b></p>
+<p class="note"><b>FULL EVALUATION</b><br>
+Positive improvement % means English-stopword error is lower. Always verify the comparison key and film cohort. 
+These are exploratory retrospective fits; critic-review wording is post-release. Results do not establish causality.</p>
+<h2>Experiment status</h2><ul><li>word_svd: COMPARABLE (9 numeric comparisons)</li>
+<li>word_selection: COMPARABLE (12 numeric comparisons)</li>
+<li>matched_plot_review: COMPARABLE (9 numeric comparisons)</li>
+<li>review_ridge: COMPARABLE (15 numeric comparisons)</li>
+<li>divisive: COMPARABLE (12 numeric comparisons)</li>
+<li>review_ablation: COMPARABLE (42 numeric comparisons)</li>
+<li>chronological_stack: COMPARABLE (144 numeric comparisons)</li>
+<li>full_data_stack: COMPARABLE (864 numeric comparisons)</li></ul><h2>Model MAE comparison (sample)</h2>
+<table><thead><tr><th>Experiment</th><th>Model/cohort</th><th>Metric</th><th>None</th><th>English</th><th>Improvement %</th><th>Winner</th></tr></thead><tbody><tr><td>word_svd</td><td>model=word_tfidf_ridge_no_reduction; n=2293</td><td>mae</td><td>24.10869954</td><td>24.13165855</td><td>-0.09523</td><td>none</td></tr>
+<tr><td>word_svd</td><td>model=word_tfidf_svd_ridge; n=2293</td><td>mae</td><td>23.83278641</td><td>23.98746896</td><td>-0.64903</td><td>none</td></tr>
+<tr><td>word_selection</td><td>model=tfidf_kbest5000_ridge; n=2293</td><td>mae</td><td>24.18609922</td><td>24.1876101</td><td>-0.00625</td><td>none</td></tr>
+<tr><td>word_selection</td><td>model=tfidf_ridge_direct; n=2293</td><td>mae</td><td>24.10869924</td><td>24.1316587</td><td>-0.09523</td><td>none</td></tr>
+<tr><td>word_selection</td><td>model=tfidf_svd200_ridge; n=2293</td><td>mae</td><td>23.94304438</td><td>23.92070348</td><td>0.09331</td><td>english</td></tr>
+<tr><td>matched_plot_review</td><td>group=same_validation_films; model=plot_description_tfidf_ridge; n=2278</td><td>mae</td><td>24.09706894</td><td>24.1268685</td><td>-0.12366</td><td>none</td></tr>
+<tr><td>matched_plot_review</td><td>group=same_validation_films; model=review_excerpt_tfidf_ridge; n=2278</td><td>mae</td><td>12.41284708</td><td>12.60650108</td><td>-1.56011</td><td>none</td></tr>
+<tr><td>review_ridge</td><td>group=all_validation; model=review_excerpt_word_tfidf_ridge; n=2282</td><td>mae</td><td>12.42207854</td><td>12.61229844</td><td>-1.5313</td><td>none</td></tr>
+<tr><td>review_ridge</td><td>group=validation_reviews_ge_20; model=review_excerpt_word_tfidf_ridge; n=1613</td><td>mae</td><td>9.63731841</td><td>9.74972035</td><td>-1.16632</td><td>none</td></tr>
+<tr><td>review_ridge</td><td>group=validation_reviews_ge_5; model=review_excerpt_word_tfidf_ridge; n=2282</td><td>mae</td><td>12.42207854</td><td>12.61229844</td><td>-1.5313</td><td>none</td></tr>
+<tr><td>review_ridge</td><td>group=validation_reviews_ge_50; model=review_excerpt_word_tfidf_ridge; n=1111</td><td>mae</td><td>7.73785588</td><td>7.89454787</td><td>-2.02501</td><td>none</td></tr>
+<tr><td>divisive</td><td>model=tfidf_ridge_oof; n=12647; target=absolute_gap</td><td>mae</td><td>9.95386049</td><td>9.92785433</td><td>0.26127</td><td>english</td></tr>
+<tr><td>divisive</td><td>model=tfidf_ridge_oof; n=12647; target=signed_gap</td><td>mae</td><td>12.70339912</td><td>12.67532896</td><td>0.22097</td><td>english</td></tr>
+<tr><td>divisive</td><td>model=training_fold_median_baseline_oof; n=12647; target=absolute_gap</td><td>mae</td><td>10.45402072</td><td>10.45402072</td><td>0.0</td><td>tied</td></tr>
+<tr><td>divisive</td><td>model=training_fold_median_baseline_oof; n=12647; target=signed_gap</td><td>mae</td><td>16.92891595</td><td>16.92891595</td><td>0.0</td><td>tied</td></tr>
+<tr><td>review_ablation</td><td>condition=baseline_full; n=2278</td><td>mae</td><td>12.41284708</td><td>12.60650108</td><td>-1.56011</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=baseline_plus_log_count; n=2278</td><td>mae</td><td>12.39355864</td><td>12.57291534</td><td>-1.44718</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=bigrams_only; n=2278</td><td>mae</td><td>14.45013997</td><td>17.69842145</td><td>-22.47924</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=cap_10; n=2278</td><td>mae</td><td>17.9946767</td><td>18.07668967</td><td>-0.45576</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=cap_20; n=2278</td><td>mae</td><td>15.70240625</td><td>15.90264797</td><td>-1.27523</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=cap_5; n=2278</td><td>mae</td><td>20.1868319</td><td>20.24935658</td><td>-0.30973</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=cap_50; n=2278</td><td>mae</td><td>13.46629423</td><td>13.64626996</td><td>-1.33649</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=review_count_only; n=2278</td><td>mae</td><td>24.60629399</td><td>24.60629399</td><td>0.0</td><td>tied</td></tr>
+<tr><td>review_ablation</td><td>condition=unigrams_only; n=2278</td><td>mae</td><td>12.40831393</td><td>12.55632985</td><td>-1.19288</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=without_genre; n=2278</td><td>mae</td><td>12.60624477</td><td>12.83706774</td><td>-1.83102</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=without_manual_eval; n=2278</td><td>mae</td><td>12.94594117</td><td>13.22564584</td><td>-2.16056</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=without_numeric; n=2278</td><td>mae</td><td>12.39755968</td><td>12.59073232</td><td>-1.55815</td><td>none</td></tr>
+<tr><td>review_ablation</td><td>condition=without_stopwords; n=2278</td><td>mae</td><td>13.74745977</td><td>12.60650108</td><td>8.29941</td><td>english</td></tr>
+<tr><td>review_ablation</td><td>condition=without_vader_lexicon; n=2278</td><td>mae</td><td>13.80900149</td><td>14.23591718</td><td>-3.09158</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=2282; population=exposed_phase1c_validation; target=absolute_gap</td><td>mae</td><td>10.57438113</td><td>10.53462295</td><td>0.37599</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=2282; population=exposed_phase1c_validation; target=audience_score</td><td>mae</td><td>12.69706661</td><td>12.72558684</td><td>-0.22462</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=2282; population=exposed_phase1c_validation; target=critic_score</td><td>mae</td><td>12.53065683</td><td>12.79373106</td><td>-2.09944</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=2282; population=exposed_phase1c_validation; target=signed_gap</td><td>mae</td><td>14.23891294</td><td>14.13746274</td><td>0.71249</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=5534; population=historical_training_outer_folds; target=absolute_gap</td><td>mae</td><td>9.41021868</td><td>9.38248781</td><td>0.29469</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=5534; population=historical_training_outer_folds; target=audience_score</td><td>mae</td><td>12.37581785</td><td>12.35784528</td><td>0.14522</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=5534; population=historical_training_outer_folds; target=critic_score</td><td>mae</td><td>14.78495709</td><td>14.86858778</td><td>-0.56565</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=convex; n=5534; population=historical_training_outer_folds; target=signed_gap</td><td>mae</td><td>13.35471457</td><td>13.33002928</td><td>0.18484</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=2282; population=exposed_phase1c_validation; target=absolute_gap</td><td>mae</td><td>10.39170292</td><td>10.36623547</td><td>0.24507</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=2282; population=exposed_phase1c_validation; target=audience_score</td><td>mae</td><td>12.73091322</td><td>12.7592068</td><td>-0.22224</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=2282; population=exposed_phase1c_validation; target=critic_score</td><td>mae</td><td>14.9731076</td><td>15.0771907</td><td>-0.69513</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=2282; population=exposed_phase1c_validation; target=signed_gap</td><td>mae</td><td>14.57269372</td><td>14.53020591</td><td>0.29156</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=5534; population=historical_training_outer_folds; target=absolute_gap</td><td>mae</td><td>9.55501273</td><td>9.5364291</td><td>0.19449</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=5534; population=historical_training_outer_folds; target=audience_score</td><td>mae</td><td>12.32174494</td><td>12.30181098</td><td>0.16178</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=5534; population=historical_training_outer_folds; target=critic_score</td><td>mae</td><td>15.51627526</td><td>15.57276029</td><td>-0.36404</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=equal_blend; n=5534; population=historical_training_outer_folds; target=signed_gap</td><td>mae</td><td>13.63533902</td><td>13.61515985</td><td>0.14799</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=2282; population=exposed_phase1c_validation; target=absolute_gap</td><td>mae</td><td>10.49573928</td><td>10.49573928</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=2282; population=exposed_phase1c_validation; target=audience_score</td><td>mae</td><td>13.79392391</td><td>13.79392391</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=2282; population=exposed_phase1c_validation; target=critic_score</td><td>mae</td><td>19.33170044</td><td>19.33170044</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=2282; population=exposed_phase1c_validation; target=signed_gap</td><td>mae</td><td>16.03167072</td><td>16.03167072</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=5534; population=historical_training_outer_folds; target=absolute_gap</td><td>mae</td><td>9.91121435</td><td>9.91121435</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=5534; population=historical_training_outer_folds; target=audience_score</td><td>mae</td><td>13.03687336</td><td>13.03687336</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=5534; population=historical_training_outer_folds; target=critic_score</td><td>mae</td><td>18.44572785</td><td>18.44572785</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=metadata; n=5534; population=historical_training_outer_folds; target=signed_gap</td><td>mae</td><td>14.71617189</td><td>14.71617189</td><td>0.0</td><td>tied</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=2282; population=exposed_phase1c_validation; target=absolute_gap</td><td>mae</td><td>10.57438113</td><td>10.53462295</td><td>0.37599</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=2282; population=exposed_phase1c_validation; target=audience_score</td><td>mae</td><td>13.049441</td><td>13.07481577</td><td>-0.19445</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=2282; population=exposed_phase1c_validation; target=critic_score</td><td>mae</td><td>12.53065683</td><td>12.70917494</td><td>-1.42465</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=2282; population=exposed_phase1c_validation; target=signed_gap</td><td>mae</td><td>14.23891294</td><td>14.13746274</td><td>0.71249</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=5534; population=historical_training_outer_folds; target=absolute_gap</td><td>mae</td><td>9.4047267</td><td>9.37678825</td><td>0.29707</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=5534; population=historical_training_outer_folds; target=audience_score</td><td>mae</td><td>12.77857675</td><td>12.73392749</td><td>0.34941</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=5534; population=historical_training_outer_folds; target=critic_score</td><td>mae</td><td>14.25996902</td><td>14.43187476</td><td>-1.20551</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=review; n=5534; population=historical_training_outer_folds; target=signed_gap</td><td>mae</td><td>13.30869488</td><td>13.26991378</td><td>0.2914</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=ridge_stack; n=2282; population=exposed_phase1c_validation; target=absolute_gap</td><td>mae</td><td>10.58927374</td><td>10.54656645</td><td>0.40331</td><td>english</td></tr>
+<tr><td>chronological_stack</td><td>model=ridge_stack; n=2282; population=exposed_phase1c_validation; target=audience_score</td><td>mae</td><td>11.75034636</td><td>11.83754215</td><td>-0.74207</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=ridge_stack; n=2282; population=exposed_phase1c_validation; target=critic_score</td><td>mae</td><td>12.37685654</td><td>12.62522098</td><td>-2.00668</td><td>none</td></tr>
+<tr><td>chronological_stack</td><td>model=ridge_stack; n=2282; population=exposed_phase1c_validation; target=signed_gap</td><td>mae</td><td>13.68077608</td><td>13.53756503</td><td>1.04681</td><td>english</td></tr></tbody></table>
+<p>For the complete list of metrics, see ALL_METRIC_COMPARISONS.csv. For paired film-level uncertainty see ALL_PAIRED_FILM_BOOTSTRAPS.csv. For cases where model selection or cohort changes prevented a valid match, see ALL_UNMATCHED_METRICS.csv.</p>
+<h2>Reading the result</h2><p>Lower MAE/RMSE and higher R² are favorable. Per-target or per-model winners are observations, not significance tests. Different models and time frames are not interchangeable; comparisons should be read within the same model and sample.</p>
+<p>Character TF-IDF was deliberately not modified; it does not use word stop_words. The pre-existing feature ablation's 'without_stopwords' condition becomes partly redundant in the English arm and must not be interpreted as an independent second stopword-removal test.</p>
+</body></html>
