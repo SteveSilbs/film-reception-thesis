@@ -1,0 +1,38 @@
+{
+  "phase": "6S",
+  "version": "v0.3.1",
+  "purpose": "Conventions for frozen Phase 6S v0.3 blinded human annotation sheets; no change to sample, analyses, or scores",
+  "required_columns_in_order": [
+    "annotation_id", "excerpt_text", "human_stance", "confidence",
+    "irony_suspected", "topic_negativity", "uninterpretable", "notes"
+  ],
+  "fixed_columns": ["annotation_id", "excerpt_text"],
+  "human_stance": ["positive", "negative", "neutral_mixed"],
+  "confidence": ["1", "2", "3"],
+  "yes_no_columns": ["irony_suspected", "topic_negativity", "uninterpretable"],
+  "notes_required_when_uninterpretable": true,
+  "uninterpretable_yes_requires_blank": ["human_stance", "confidence"],
+  "uninterpretable_no_requires_nonblank": ["human_stance", "confidence"],
+  "sample": {
+    "primary_reviews": 400,
+    "secondary_reviews": 80,
+    "sampling_strata": 8,
+    "primary_per_stratum": 50,
+    "secondary_per_stratum": 10,
+    "selection_seed": 6202601
+  },
+  "guidance": {
+    "stance": "Overall evaluation of FILM in this excerpt, not sentiment of the film's story or subject matter",
+    "positive": "Predominantly favorable evaluation, even with disturbing subject matter or minor flaws",
+    "negative": "Predominantly unfavorable evaluation, even with isolated compliments",
+    "neutral_mixed": "Genuinely balanced evaluation or clearly neutral evaluative tone, with no prevailing verdict",
+    "uninterpretable": "No supportable evaluative stance (e.g. synopsis-only, insufficient context, ambiguous irony); never treat as neutral_mixed by default",
+    "confidence_1": "Tentative; plausible competing interpretation",
+    "confidence_2": "Moderately confident; some qualification/ambiguity",
+    "confidence_3": "High confidence; stance explicit and clear",
+    "irony_suspected": "yes when sarcasm or irony is present/suspected, regardless of inferred direction",
+    "topic_negativity": "yes when negative wording pertains to story/subject/depicted events rather than criticism of filmmaking",
+    "notes": "Optional free text except required explanatory note when uninterpretable=yes"
+  },
+  "privacy": "Input excerpts stay local; validator emits only aggregate QA counts, row numbers and field/error codes. It never exports excerpts, annotation IDs, notes or individual annotations."
+}

@@ -1,0 +1,88 @@
+{
+  "exact_3way_method_agreement_n": 575140,
+  "film_release_year_field": "us_theatrical_release_year",
+  "input_hashes": {
+    "master_release_year_metadata": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "v02_film_parquet": "3ebbcfbae1179e16fd181e7535fef604bff9d660d5331201b1616221e9db9cf8",
+    "v02_report": "d772f834d58a1368dbcc1bad93c575dfa2459a586c743678440af1b0abe6b73b",
+    "v02_review_parquet": "87db6650f05f34d8e6195c4048d82f7cccc78f85e547d6721c1eeef581ae344e",
+    "v03_spec": "21861d78ccb8e113a4b44d62944db4ad05963f66d0d03f74978dfbb726e1746d"
+  },
+  "interpretation": "DESCRIPTIVE_VERDICT_CONCORDANCE_ONLY_NO_GOLD_STANDARD_ACCURACY",
+  "n_films_with_text": 13079,
+  "n_review_scores": 949675,
+  "output_paths": {
+    "sample_registry": "data/processed/phase6s_v03_blind_sample_registry.parquet",
+    "sample_strata": "reports/phase6s/v03_validation/sample_strata_counts.csv",
+    "validation_groups": "reports/phase6s/v03_validation/validation_groups.csv"
+  },
+  "output_sha256": {
+    "sample_registry": "d6d5d00d997292ef7a53b665848af3013ab4b54c29b9eda9546b1341f5826030",
+    "sample_strata": "8c06a5d8ae6709fc5e5202828f8551c4016b172ba3426231fecea289020991b3",
+    "validation_groups": "2ecabc77f9b9b869ce44352ea27c19bca018127626cd18f4b04e25cd3ab07893"
+  },
+  "paired_common_nonneutral": {
+    "both_correct": 393378,
+    "both_nonneutral_n": 663644,
+    "neither_correct": 129398,
+    "textblob_only_correct": 74065,
+    "vader_only_correct": 66803
+  },
+  "phase": "6S",
+  "sample_plan": {
+    "annotation_setup": "Use separate local-only excerpt resolver; coders must not receive registry or model outputs",
+    "blinded_review_text_not_exported": true,
+    "double_coded_n": 80,
+    "inverse_selection_weights_recorded": true,
+    "method": "deterministic SHA256-ranked independent per stratum",
+    "per_cell_cap": 50,
+    "sample_n": 400,
+    "sampling_nonrepresentative": true,
+    "seed": 6202601,
+    "selection_frozen_in_original_v01": true,
+    "strata": "Fresh/Rotten \u00d7 TopCritic status \u00d7 <10-vs-\u226510 words (original v0.1 design)",
+    "strata_nonempty": 8
+  },
+  "status": "PASS_V03_VALIDATION_AND_BLIND_SAMPLE",
+  "textblob": {
+    "n": 949675,
+    "negative_n": 178432,
+    "neutral_abstain_fraction": 0.22100823966093663,
+    "neutral_n": 209886,
+    "nonneutral_coverage": 0.7789917603390634,
+    "nonneutral_n": 739789,
+    "positive_n": 561357,
+    "reference_negative_n": 334463,
+    "reference_positive_n": 615212,
+    "selective_balanced_reference_concordance": 0.623968232379731,
+    "selective_negative_recall": 0.40690110535067986,
+    "selective_positive_recall": 0.8410353594087822,
+    "selective_reference_concordance": 0.6970541600375242,
+    "strict_binary_reference_concordance": 0.5429994471792982
+  },
+  "vader": {
+    "n": 949675,
+    "negative_n": 251652,
+    "neutral_abstain_fraction": 0.13531892489535893,
+    "neutral_n": 128509,
+    "nonneutral_coverage": 0.8646810751046411,
+    "nonneutral_n": 821166,
+    "positive_n": 569514,
+    "reference_negative_n": 334463,
+    "reference_positive_n": 615212,
+    "selective_balanced_reference_concordance": 0.625439879990157,
+    "selective_negative_recall": 0.47215776013887945,
+    "selective_positive_recall": 0.7787219998414346,
+    "selective_reference_concordance": 0.6746370405009462,
+    "strict_binary_reference_concordance": 0.5833458814857715
+  },
+  "version": "v0.3",
+  "warnings": [
+    "Rotten Tomatoes Fresh/Rotten labels are editorial verdicts, not an independent human text-sentiment gold standard.",
+    "TextBlob/VADER agreement and reference alignment are descriptive; no inference or causal interpretation.",
+    "Selective non-neutral metrics have different denominators; compare models on the same-review subset.",
+    "Reviews are clustered within films, critics and publications. No review-level iid confidence intervals.",
+    "Human sample is intentionally stratified and nonrepresentative; use design weights for population estimation.",
+    "Review identifier hashes in the sample registry are pseudonymous, not anonymous. Keep registry local."
+  ]
+}

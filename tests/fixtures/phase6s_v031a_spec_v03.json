@@ -1,0 +1,46 @@
+{
+  "annotation_sampling": {
+    "annotation_labels": [
+      "positive",
+      "negative",
+      "neutral_mixed"
+    ],
+    "cell_dimensions": [
+      "Fresh/Rotten verdict",
+      "Top Critic flag",
+      "under 10 words vs 10+ words"
+    ],
+    "double_coded_selection": "10 per original cell chosen independently from first 50",
+    "manual_annotation_source": "separate optional local-only blinded excerpt resolver",
+    "per_cell": 50,
+    "planned_double_coded": 80,
+    "planned_total": 400,
+    "seed": 6202601,
+    "selection": "minimum deterministic SHA256 ranks per original 8 cells, 50 each",
+    "source": "inherit original Phase 6S v0.1 frozen design manual_coding"
+  },
+  "canonical_master_path": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "expected_exact_method_agreement_n": 575140,
+  "expected_film_rows": 13180,
+  "expected_films_with_text": 13079,
+  "expected_input_sha256": {
+    "film_parquet": "3ebbcfbae1179e16fd181e7535fef604bff9d660d5331201b1616221e9db9cf8",
+    "review_parquet": "87db6650f05f34d8e6195c4048d82f7cccc78f85e547d6721c1eeef581ae344e"
+  },
+  "expected_review_rows": 949675,
+  "input_report": "reports/phase6s/v02_dual_scoring/report.json",
+  "outputs": {
+    "report_directory": "reports/phase6s/v03_validation",
+    "sample_registry_parquet": "data/processed/phase6s_v03_blind_sample_registry.parquet"
+  },
+  "phase": "6S",
+  "purpose": "post-outcome descriptive verdict concordance & blind human sample; no independent truth claims",
+  "release_year_field": "us_theatrical_release_year",
+  "v02_report_pins": {
+    "design_v01_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+    "review_archive_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "status": "PASS_V02_DUAL_SCORING",
+    "v02_spec_sha256": "c1ae4cdf40bbba5ec5dd7c185068d272e18366ccedb923e6a58648871b3d04ce"
+  },
+  "version": "v0.3"
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "phase": "6S",
+  "stage": "v0.1 preflight/design freeze",
+  "status": "FROZEN_FOR_PREFLIGHT_NOT_FULL_SCALE_SCORING",
+  "frozen_date": "2026-10-22",
+  "purpose": "Reproducible post-outcome critic-review sentiment analysis on the existing 13,180-film DMC canonical population. All original Phase 6A/6A-R and predictive model outputs remain immutable.",
+  "source": {
+    "review_csv_relative_path": "data/raw/rotten_tomatoes_movie_reviews.csv",
+    "expected_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "master_relative_path": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "canonical_film_key": "film_id",
+    "review_film_key": "id",
+    "dedup_key": "reviewId",
+    "snapshot_date": "2023-04-12",
+    "expected_rows": 1444963,
+    "expected_distinct_reviews": 1432569,
+    "expected_duplicate_ids": 12394,
+    "expected_conflicting_duplicates": 0,
+    "expected_nonempty_text_reviews": 1363875,
+    "expected_canonical_films": 13180,
+    "expected_canonical_films_with_text": 13079,
+    "expected_canonical_films_ge5_text_reviews": 12647,
+    "expected_canonical_films_ge3_top_critic_text_reviews": 11196
+  },
+  "unit_of_analysis": {
+    "scoring": "deduplicated review excerpt",
+    "inference": "canonical film (review observations clustered within film)",
+    "principal_minimum_review_count": 5,
+    "top_critic_sensitivity_minimum_review_count": 3,
+    "missing_text_handling": "flag and exclude only from scoring; retain support diagnostics",
+    "missing_review_id_handling": "preflight blocker; do not silently deduplicate by text or film title",
+    "conflicting_review_id_handling": "preflight blocker",
+    "film_join": "exact id-to-film_id only; never join on title, IMDb ID or TMDB ID"
+  },
+  "sentiment_preprocessing": {
+    "name": "phase6s_minimal_v01",
+    "operations_in_order": [
+      "html.unescape on complete original excerpt once",
+      "replace CRLF/CR/LF/TAB and nonbreaking spaces with ordinary spaces",
+      "collapse consecutive whitespace to one ordinary space",
+      "strip leading/trailing whitespace"
+    ],
+    "must_preserve": ["case", "punctuation", "negators", "contractions", "emoji", "words", "word order"],
+    "prohibited": ["stopword deletion", "lowercasing", "stemming", "lemmatization", "punctuation stripping", "Phase 6A-R ngram-specific removal", "synopsis/description concatenation"],
+    "detect_only": ["suspicious literal HTML tags", "review excerpts shorter than 10 words", "date placeholders", "non-English or language-unknown excerpts"]
+  },
+  "required_models": {
+    "textblob": {
+      "package": "textblob",
+      "analyzer": "TextBlob(text).sentiment (default PatternAnalyzer)",
+      "continuous_outputs": ["polarity", "subjectivity"],
+      "primary_polarity_bins": {"negative_if_less_than": -0.05, "neutral_inclusive": [-0.05, 0.05], "positive_if_greater_than": 0.05},
+      "sensitivity_polarity_bins": [0.0, 0.10],
+      "neutral_polarity_is_not_unscored": true
+    },
+    "vader": {
+      "package": "vaderSentiment",
+      "analyzer": "vaderSentiment.vaderSentiment.SentimentIntensityAnalyzer",
+      "continuous_outputs": ["compound", "pos", "neu", "neg"],
+      "primary_compound_bins": {"negative_if_less_than_or_equal": -0.05, "neutral_exclusive": [-0.05, 0.05], "positive_if_greater_than_or_equal": 0.05},
+      "sensitivity_compound_bins": [0.50],
+      "neutral_compound_is_not_unscored": true
+    }
+  },
+  "validation": {
+    "reference_labels": ["reviewState", "scoreSentiment"],
+    "caution": "Fresh/Rotten and scoreSentiment may be identical; treat both as label encodings rather than independent ground truths. Lexical tone is not necessarily the same construct as critical verdict.",
+    "reported_metrics": ["macro_f1", "balanced_accuracy", "three_way_confusion_with_neutral", "positive_negative_reference_coverage", "per_class_recall", "abstention_neutral_rate"],
+    "no_data_driven_threshold_tuning": true,
+    "manual_coding": {
+      "planned_total_reviews": 400,
+      "planned_double_coded_reviews": 80,
+      "selection_seed": 6202601,
+      "primary_strata": ["Fresh/Rotten", "Top Critic status", "under_10_words_vs_at_least_10_words"],
+      "target_per_stratum_if_available": 50,
+      "blind_to": ["TextBlob outputs", "VADER outputs", "Rotten Tomatoes polarity label"],
+      "annotation_question": "Overall evaluative stance toward the film in this excerpt: positive, neutral/mixed, or negative",
+      "scope_note": "Sampling and annotation occur only after preflight; local review text may be shown to authorized annotators but must not be exported in analytic reports."
+    }
+  },
+  "research_questions": {
+    "S1": "How well does each method align with archived Fresh/Rotten verdicts, acknowledging target/construct differences?",
+    "S2": "How do TextBlob and VADER differ across review length, genre, historical era and negation-sensitive contexts?",
+    "S3": "Is within-film dispersion in critic-review sentiment associated with critic-audience reception differences?",
+    "S4": "Does critic-review sentiment contain descriptive information about audience reception conditional on critic score and prespecified covariates?",
+    "S5": "Among the same films, do Top Critics and other critics differ in text sentiment or TextBlob subjectivity?"
+  },
+  "analysis_rules": {
+    "primary_continuous_features": ["film_mean_textblob_polarity", "film_sd_textblob_polarity", "film_mean_vader_compound", "film_sd_vader_compound", "film_mean_textblob_subjectivity"],
+    "secondary_features": ["medians", "interquartile_ranges", "positive_negative_neutral_shares", "method_disagreement_rate", "review_count"],
+    "review_date_is_not_film_release_date": true,
+    "discovery_film_release_years": "1970-2014",
+    "temporal_replication_film_release_years": "2015-2023 (through canonical snapshot)",
+    "primary_inference_cluster": "film_id",
+    "recommended_uncertainty": "film-cluster bootstrap with deterministic seed 6202601",
+    "multiple_comparison_policy": "Benjamini-Hochberg FDR within prespecified families; report effect sizes and 95% confidence intervals",
+    "s4_primary_outcome": "audience_score conditioned on critic_score, release era, genre and review support (descriptive, not causal)",
+    "original_predictive_models": "no changes, no pre-release claims, no retroactive primary/final-test selection"
+  },
+  "v01_go_gate": {
+    "requires": ["source hash and historical counts match", "canonical master unique join and 13,180-film coverage matches audit", "zero missing or conflicting review IDs", "reviewState/scoreSentiment complete concordance or explicit reviewed resolution", "source-code inventory present and hashes unchanged", "TextBlob and VADER import and pass controlled scoring fixtures", "normalization regression tests pass", "no raw excerpts or identifying review metadata in exported report"],
+    "outputs": ["reports/phase6s/v01_preflight/report.json", "reports/phase6s/v01_preflight/summary.txt"]
+  }
+}
