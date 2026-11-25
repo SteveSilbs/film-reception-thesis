@@ -1,0 +1,49 @@
+RF v0.1 RESULTS MATRIX
+======================
+
+Dataset / temporal split
+------------------------
+Total modeling corpus: 13,180 films
+Training:   9,226 films (70.000%), through 2015-06-11
+Validation: 2,642 films (20.046%), through 2020-02-14
+Final test: 1,312 films (9.954%), after 2020-02-14
+
+Random Forest setup
+-------------------
+Random seed: 163
+Trees per fitted forest: 600
+Primary selection metric: Mean Absolute Error (MAE)
+
+Selected RF v0.1 specifications and results
+-------------------------------------------
+        Target Max Depth  Min Samples Leaf Max Features  Trees  Validation MAE  Final Test MAE  Final Test RMSE  Final Test Median AE  Final Test R2
+  Critic Score      None                 5          0.5    600       20.681342       19.100607        22.788501             17.138527       0.288184
+Audience Score        12                 5          0.5    600       14.734741       17.562697        21.212846             15.952880       0.108121
+    Signed Gap      None                 5          0.5    600       17.099612       19.343175        25.038931             15.492236       0.146763
+  Absolute Gap        12                 5         sqrt    600       10.972890       13.348335        17.139926             11.284650      -0.006952
+
+Direct vs. derived disagreement models on the final test
+--------------------------------------------------------
+Signed Gap:
+  Direct RF MAE:  19.343175
+  Derived MAE:    19.150497
+  Direct R2:       0.146763
+  Derived R2:      0.159590
+
+Absolute Gap:
+  Direct RF MAE:  13.348335
+  Derived MAE:    16.318608
+  Direct R2:      -0.006952
+  Derived R2:     -0.700448
+
+Important statistical note
+--------------------------
+The standard deviations reported in the companion aggregate summary are
+CROSS-MODEL standard deviations across the four RF v0.1 target models'
+published aggregate metrics. They are not residual standard deviations.
+
+Exact prediction SD, residual SD, and absolute-error SD require the original
+row-level predictions/residuals. Those arrays are not present in the currently
+available project materials, so they cannot be reconstructed exactly from MAE,
+RMSE, Median AE, and R2 alone. A companion reconstruction script is included
+to reproduce those distributions from the canonical parquet on the local repo.

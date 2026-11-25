@@ -1,0 +1,47 @@
+thesis_item,list_caption,printed_page,source_script,input_or_result,command,rendered_file,status
+Table 2.1,Random Forest and Alternative Models in the Historical Evaluation,21,,,,,Verify provenance against executed checkout
+Table 2.2,Model V1 results on the locked 2019 - 2023 test,22,,,,,Verify provenance against executed checkout
+Table 2.3,Sentiment Score Comparison Table,23,,,,,Verify provenance against executed checkout
+Table 2.4,Plot-only Character TF-IDF on the 2015–2018 Validation Set,24,,,,,Verify provenance against executed checkout
+Table 2.5,"RF Predictive Model Comparison (n = 2,642)",26,,,,,Verify provenance against executed checkout
+Table 2.6,"RF Predictive Model Comparisons (n = 5,875)",26,,,,,Verify provenance against executed checkout
+Table 2.7,"Text / Synopsis Predictive Model Comparisons (n = 2,293)",26,,,,,Verify provenance against executed checkout
+Table 3.1,Top-Scoring Features Among Retrospective Modeling,28,,,,,Verify provenance against executed checkout
+Table 3.2,In-Sample fit With Linear and Nonlinear Release-Year Terms,29,,,,,Verify provenance against executed checkout
+Table 3.3,"Historical Audience Score MAE for Metadata, Review Text, and Ridge Stacking",34,,,,,Verify provenance against executed checkout
+Table 3.4,Full-Corpus Reconstruction Using Ridge Stacking/Shuffled Nested CV,35,,,,,Verify provenance against executed checkout
+Table 3.5,Selected Full-Corpus Pipelines Under Two Different Stopword Settings,37,,,,,Verify provenance against executed checkout
+Table 3.6,Four-Target Comparison Using Shuffled Nested CV for Retrospective Modeling,37,,,,,Verify provenance against executed checkout
+Table 4.1,Actor-Specific Raw Slopes by Support Requirement,40,,,,,Verify provenance against executed checkout
+Table 4.2,Actor film-score contrasts with three fixed-effects specifications,42,,,,,Verify provenance against executed checkout
+Figure 1.1,Ghostbusters Franchise: RT Scores vs. Time,4,,,,,Verify provenance against executed checkout
+Figure 1.2,Reception Direction at the 10-Point Threshold,5,,,,,Verify provenance against executed checkout
+Figure 1.3,RT Critic and Audience Score Distributions Histogram,6,,,,,Verify provenance against executed checkout
+Figure 1.4,Critic v. Audience Scores Across the Corpus with selected highlights,7,,,,,Verify provenance against executed checkout
+Figure 1.5,Construction of the U.S.-Theatrical Film Corpus,7,,,,,Verify provenance against executed checkout
+Figure 1.6,RT Score Availability by Release Decade,8,,,,,Verify provenance against executed checkout
+Figure 1.7,From Score-Complete Candidates to Verified Corpus,9,,,,figures/Figure_1_7_Basic.png,Verify provenance against executed checkout
+Figure 1.8,MPA Rating Reconciliation,10,,,,figures/Figure_1_8_Basic.png,Verify provenance against executed checkout
+Figure 1.9,Mean Critic v. Audience Reception by Genre,10,,,,,Verify provenance against executed checkout
+Figure 1.10,Genre Primary RT vs Mean Audience Score,11,,,,,Verify provenance against executed checkout
+Figure 1.11,Genre Primary RT vs Mean Critic Score,12,,,,,Verify provenance against executed checkout
+Figure 1.12,Genre Composition By Decade as a Percentage of Films,12,,,,,Verify provenance against executed checkout
+Figure 1.13,Runtime vs. Avg. Critic and Audience Scores,13,,,,,Verify provenance against executed checkout
+Figure 2.1,RT Reception Over Time: 5-Year Rolling Average,14,,,,,Verify provenance against executed checkout
+Figure 2.2,Reception-Direction Among Temporal Modeling Split,15,,,,figures/Figure_2_2_Temporal_Split_Class_Balance.png,Verify provenance against executed checkout
+Figure 2.3,"Initial RF MAE Performance: 1,312-film Holdout",16,,,,figures/Figure_2_3_RF_Holdout_MAE.png,Verify provenance against executed checkout
+Figure 2.4,"Initial RF R2 Performance: 1,312-film Holdout",18,,,,,Verify provenance against executed checkout
+Figure 3.1,Sentiment Contribution Beyond Baseline Audience-Score Model,31,,,,,Verify provenance against executed checkout
+Figure 3.2,TextBlob Sentiment and RT Critic Score,31,,,,,Verify provenance against executed checkout
+Figure 3.3,Matched FIlm Critic-Score Reconstruction by Text Corpus,32,,,,,Verify provenance against executed checkout
+Figure 3.4,"Paired-Bootstrap Uncertainty for Model Comparisons on 13,180 films",36,,,,,Verify provenance against executed checkout
+Figure 4.1,Declining Actor-Film Score Before/After Release Year Adjustment,41,,,,,Verify provenance against executed checkout
+Figure 4.2,Critic-Score linear trends for the 15 Most Prolific Actors,42,,,,,Verify provenance against executed checkout
+Figure 4.3,Observed Critic-Score Trajectories for the 15 Most Prolific Actors,43,,,,,Verify provenance against executed checkout
+Figure 4.4,Audience-Score Linear Trends for the 15 Most Prolific Actors,44,,,,,Verify provenance against executed checkout
+Figure 4.5,Critic-Score linear trends for the 16th–30th Most Prolific Actors,45,,,,,Verify provenance against executed checkout
+Figure 4.6,Audience-Score linear trends for the 16th–30th Most Prolific Actors,45,,,,,Verify provenance against executed checkout
+Figure 4.7,Avg. Actor Critic Score Trends vs. Observed Film Appearances,46,,,,,Verify provenance against executed checkout
+Figure 4.8,Distribution of Actor-level Slopes Histogram,47,,,,figures/04_actor_slope_distribution.png,Verify provenance against executed checkout
+Figure 4.9,Actor Slope Uncertainty by Resampling Method,47,,,,figures/05_actor_mean_slope_uncertainty.png,Verify provenance against executed checkout
+Figure 4.10,Actor Critic Score Decline vs. Film-wide Critic Score Trends,48,,,,figures/01_critic_overlay_actor_vs_annual_critic_mean_median.png,Verify provenance against executed checkout

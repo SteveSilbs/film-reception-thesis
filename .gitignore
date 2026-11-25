@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+data/private/
+data/processed/
+cache/
+local-inventory.csv

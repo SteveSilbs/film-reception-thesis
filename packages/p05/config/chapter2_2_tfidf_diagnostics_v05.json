@@ -1,0 +1,38 @@
+{
+  "phase": "chapter2_2_retrospective_plot_tfidf_diagnostics",
+  "version": "v0.5",
+  "study_type": "RETROSPECTIVE_CACHE_TEXT_NOT_CERTIFIED_PRERELEASE",
+  "status_policy": "NO_REFIT_OF_OUTCOME_MODELS_NO_NEW_MODEL_SELECTION_NO_FINAL_TEST_ACCESS",
+  "master_n": 13180,
+  "split_n": {"train": 9002, "validation": 2297, "test": 1881},
+  "target_names": ["critic_score", "audience_score", "signed_gap_audience_minus_critic", "absolute_gap"],
+  "input_paths": {
+    "corpus": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+    "targets": "data/processed/chapter2_2_four_targets_v02.parquet",
+    "v04_config": "config/chapter2_2_tfidf_feature_selection_v04.json",
+    "v04_report": "reports/chapter2/tfidf_feature_selection_v04/report.json",
+    "v04_cv": "reports/chapter2/tfidf_feature_selection_v04/cv_results.csv",
+    "v04_selected": "reports/chapter2/tfidf_feature_selection_v04/selected_configs.csv",
+    "v04_metrics": "reports/chapter2/tfidf_feature_selection_v04/validation_metrics.csv",
+    "v04_val_predictions": "reports/chapter2/tfidf_feature_selection_v04/validation_predictions.csv",
+    "v04_train_oof_predictions": "reports/chapter2/tfidf_feature_selection_v04/selected_train_oof_predictions.csv",
+    "v04_duplicate_audit": "reports/chapter2/tfidf_feature_selection_v04/duplicate_text_audit.json"
+  },
+  "frozen_sha256": {
+    "corpus": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v04_config": "ad7fa3f52646029e01d08f2c501392d1c4aaf402c7b9f40e016fbf12afbaf492",
+    "v04_report": "54dfba3594f1e78522c002aa3c6ca7030bb24a43281b69762c97ab404f4e8fdb",
+    "v04_cv": "6de367e47e242e28e32bdd9f633528564132d87832a346fc52b8b61a15b9e5c0",
+    "v04_selected": "960606fe400e9d91e152d4ee808672c2aeedb62cce5814207f0a599c1372de65",
+    "v04_metrics": "0bd6f290791f2eee834bc9b969474fd8a29d730a449e1a39d2454e24bc82dcd2",
+    "v04_val_predictions": "65dd1f229abc24b7a5e53aa10503925342a03cfa9b41262b86aec22c2a3173eb",
+    "v04_train_oof_predictions": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73",
+    "v04_duplicate_audit": "7365d34ef5e848043b5fe7c889fe0240ef112df32fd5a1211e246a7f74c24793"
+  },
+  "text_length_bins": [0, 10, 25, 50],
+  "gap_magnitude_bins": [0, 10, 20, 40],
+  "out_dir": "reports/chapter2/tfidf_diagnostics_v05",
+  "no_test_transform_or_prediction": true,
+  "no_existing_outputs_overwritten": true
+}

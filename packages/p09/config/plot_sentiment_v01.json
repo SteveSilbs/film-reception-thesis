@@ -1,0 +1,37 @@
+{
+  "phase": "chapter2_6_plot_description_sentiment",
+  "version": "v0.1",
+  "scope": "RETROSPECTIVE_TMDB_OMDB_PLOT_SENTIMENT_NOT_PRERELEASE_CERTIFIED",
+  "corpus_path": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+  "corpus_sha256": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+  "targets_path": "data/processed/chapter2_2_four_targets_v02.parquet",
+  "targets_sha256": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+  "v04_dir": "reports/chapter2/tfidf_feature_selection_v04",
+  "v04_status": "PASS_V04_TFIDF_TRAIN_CV_VALIDATION_ONLY",
+  "expected": {
+    "canonical_films": 13180,
+    "with_text": 13169,
+    "tmdb": 13161,
+    "omdb": 8,
+    "train": 9002,
+    "validation": 2297,
+    "test": 1881
+  },
+  "cleaning": "html.unescape once, whitespace collapse, preserve original case punctuation and negations",
+  "textblob_bins": {"negative_below": -0.05, "positive_above": 0.05},
+  "vader_bins": {"negative_at_or_below": -0.05, "positive_at_or_above": 0.05},
+  "residual_correction": {
+    "alpha": 100.0,
+    "models": {
+      "textblob_only": ["tb_polarity", "tb_subjectivity"],
+      "vader_only": ["vd_compound"],
+      "both_tools": ["tb_polarity", "tb_subjectivity", "vd_compound"],
+      "both_plus_length_sensitivity": ["tb_polarity", "tb_subjectivity", "vd_compound", "log_plot_words"]
+    },
+    "bootstrap_reps": 999,
+    "seed": 2026,
+    "comparison": "frozen_v04_selected_ridge_plus_train_only_OOF_residual_correction_vs_exact_frozen_v04_validation_predictions",
+    "selection_policy": "All four prespecified families shown; no promotion or tuning using validation. Final test outcomes unused."
+  },
+  "output_dir": "reports/chapter2/plot_description_sentiment_v01"
+}

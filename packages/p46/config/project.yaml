@@ -1,0 +1,632 @@
+project:
+  title: Predicting Critic-Audience Reception Gaps
+  start_year: 1970
+  country_scope: United States
+  title_type: theatrical feature film
+schema:
+  film_id_column: film_id
+  title_column: title
+  critic_score_column: critic_score
+  audience_score_column: audience_score
+  theatrical_release_date_column: release_date_theaters
+  streaming_release_date_column: release_date_streaming
+  runtime_minutes_column: runtime_minutes
+source:
+  raw_movies_filename: rotten_tomatoes_movies.csv
+  raw_reviews_filename: rotten_tomatoes_movie_reviews.csv
+  raw_schema_name: massive_rotten_tomatoes_movies_16_column
+  raw_reviews_schema_name: massive_rotten_tomatoes_reviews_11_column
+  raw_movies_sha256: 7a2e0e33d77def8b5da502227d9465a07c4131055c5a4c55d0653e2a490512bf
+  raw_reviews_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+target:
+  gap_definition: audience_minus_critic
+  primary_gap_threshold_points: 10
+  sensitivity_gap_thresholds_points:
+  - 5
+  - 10
+  - 15
+  positive_score_threshold_points: 60
+  gap_direction_labels:
+  - critic_higher
+  - similar_reception
+  - audience_higher
+  polarity_labels:
+  - both_positive
+  - both_negative
+  - audience_positive_critics_negative
+  - critics_positive_audience_negative
+modeling:
+  random_seed: 750
+  primary_metric: macro_f1
+  secondary_metrics:
+  - balanced_accuracy
+  - log_loss
+  - brier_score
+  probability_calibration: true
+  temporal_validation: true
+critic_review_reliability:
+  count_semantics: distinct_reviewId_rows_after_deduplication
+  count_role: measurement_support_diagnostic_not_model_predictor
+  primary_model_weighting: none
+  primary_cohort_filter: none
+  sensitivity_min_review_counts:
+  - 5
+  - 10
+  - 20
+  - 40
+  support_band_edges:
+  - 5
+  - 10
+  - 20
+  - 40
+  - 80
+  - 160
+  reconstruction_agreement_tolerances_pp:
+  - 0
+  - 1
+  - 2
+  - 5
+  audience_count_status: unavailable_in_2023_massive_source
+  audience_count_strategy: acquire_separate_count_source_before_claiming_symmetric_score_reliability
+rt_policy:
+  critic_criteria_refresh_date: '2018-08-28'
+  verified_audience_launch_date: '2019-05-23'
+  indicator_semantics: release_date_proxy_only_not_score_provenance
+  critic_criteria_breakpoint_basis: official_2018_08_28_announcement_date_used_as_operational_release_proxy
+  verified_audience_breakpoint_basis: official_2019_05_23_launch_date
+  feb_2019_audience_update_modeled_as_score_regime: false
+data_snapshot:
+  source_snapshot_date: '2023-04-12'
+  source_snapshot_date_status: provisional_pending_exact_dataset_version_confirmation
+  study_release_start_date: '1970-01-01'
+  study_release_end_date: '2023-04-12'
+  thesis_reference_date: '2026-08-27'
+  score_semantics: point_in_time_snapshot_values_not_guaranteed_release_time_values
+  staleness_disclosure: Source snapshot predates the Fall 2026 thesis by more than
+    three years.
+  snapshot_staleness_days_at_thesis_reference: 1233
+  snapshot_staleness_years_at_thesis_reference: 3.376
+reproducibility:
+  hash_algorithm: sha256
+  source_hash_assertion_required: true
+  canonical_parquet_required: true
+  parquet_engine: pyarrow
+  pyarrow_version: 18.1.0
+  parquet_compression: NONE
+  deterministic_gzip_mtime: 0
+  environment_lock_file: requirements-lock.txt
+  python_version: 3.13.7
+  output_hash_manifest: phase0_output_hashes.json
+  rebuild_review_support_from_raw: true
+  resolved_environment_freeze_file: phase0_resolved_environment.txt
+phase0b:
+  input_parquet: data/processed/phase0_rt_candidate_cohort.parquet
+  expected_phase0_rows: 16492
+  market_scope_definition: at_least_one_documented_us_theatrical_release
+  feature_length_minutes_boundary: 40
+  feature_length_rule: runtime_strictly_greater_than_40_minutes
+  feature_length_boundary_basis: Academy_current_feature_length_definition
+  runtime_screening_role: diagnostic_only_until_external_title_type_and_runtime_evidence
+  external_id_primary: imdb_id
+  imdb_noncommercial_datasets:
+  - title.basics.tsv.gz
+  - title.akas.tsv.gz
+  - title.crew.tsv.gz
+  - name.basics.tsv.gz
+  imdb_dataset_semantics: daily_dynamic_snapshot_retain_raw_files_and_sha256_manifest
+  us_release_evidence_source: TMDB_movie_release_dates_endpoint
+  tmdb_us_country_code: US
+  tmdb_theatrical_release_types:
+  - 2
+  - 3
+  tmdb_release_type_2: theatrical_limited
+  tmdb_release_type_3: theatrical
+  tmdb_semantics: dynamic_api_snapshot_cache_raw_json_and_hashes
+  matching_target_scores_prohibited: true
+  ambiguous_matches_require_manual_review: true
+  match_resolution:
+    scoring_version: imdb_basics_identity_v0.2
+    target_blind_required: true
+    accepted_id_semantics: accepted_imdb_id_only_populated_for_high_confidence_rule_based_auto_match
+    proposed_id_semantics: top_ranked_candidate_only_not_an_accepted_link_unless_auto_accept_rule_passes
+    singleton_min_score: 70
+    singleton_exact_year_max_runtime_diff: 10
+    singleton_offset_year_max_runtime_diff: 5
+    multi_min_score: 85
+    multi_min_margin: 15
+    multi_max_runtime_diff: 5
+    manual_medium_min_score: 60
+    severe_runtime_conflict_minutes: 20
+    preexisting_phase0_manual_review_overrides_auto_acceptance: true
+    no_candidate_action: second_pass_candidate_search
+  second_pass:
+    version: imdb_aka_identity_v0.3
+    scope: only_v0.2_unresolved_rows
+    freeze_v02_accepted_ids: true
+    candidate_year_tolerance: 2
+    year_difference_2_auto_acceptance: false
+    article_stripped_only_auto_acceptance: false
+    aka_us_region_semantics: identity_evidence_only_not_us_theatrical_release_evidence
+    aka_chunksize: 1000000
+    basics_chunksize: 500000
+    resolution:
+      singleton_min_score: 80
+      singleton_exact_year_max_runtime_diff: 10
+      singleton_offset_year_max_runtime_diff: 5
+      multi_min_score: 100
+      multi_min_margin: 20
+      multi_max_runtime_diff: 5
+      manual_medium_min_score: 65
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  crew_residual_v04:
+    version: imdb_crew_identity_v0.4
+    scope: only_v0.3_unresolved_rows
+    freeze_v03_accepted_ids: true
+    identity_sources:
+    - title.crew.tsv.gz
+    - name.basics.tsv.gz
+    crew_role: identity_disambiguation_only_not_model_predictor
+    residual_recovery_method: exact_rt_director_name_to_imdb_nconst_then_title_crew_candidate_retrieval
+    exact_director_recovery_is_auto_acceptance_by_itself: false
+    residual_year_tolerance: 3
+    year_difference_gt1_auto_acceptance: false
+    names_chunksize: 500000
+    crew_chunksize: 500000
+    basics_chunksize: 500000
+    resolution:
+      existing_singleton_min_score: 125
+      existing_multi_min_score: 145
+      residual_singleton_min_score: 100
+      residual_multi_min_score: 125
+      multi_min_margin: 20
+      title_similarity_min: 0.9
+      residual_missing_runtime_title_similarity_min: 0.95
+      max_auto_year_diff: 1
+      max_auto_runtime_diff: 10
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  cast_triage_v05:
+    version: imdb_principals_manual_triage_v0.5
+    scope: only_v0.4_unresolved_rows
+    freeze_v04_accepted_ids: true
+    identity_sources:
+    - title.principals.tsv.gz
+    - name.basics.tsv.gz
+    - title.crew.tsv.gz
+    - title.basics.tsv.gz
+    rt_cast_field_available: false
+    cast_role: manual_review_context_only_not_automatic_cross_source_match_evidence
+    residual_writer_recovery_method: exact_rt_writer_name_to_imdb_nconst_then_title_crew_candidate_retrieval
+    exact_writer_recovery_is_auto_acceptance_by_itself: false
+    residual_year_tolerance: 3
+    top_cast_n: 6
+    max_principal_ordering: 10
+    manual_candidate_top_n: 3
+    principals_chunksize: 500000
+    names_chunksize: 500000
+    crew_chunksize: 500000
+    basics_chunksize: 500000
+    resolution:
+      writer_residual_singleton_min_score: 100
+      writer_residual_multi_min_score: 120
+      multi_min_margin: 25
+      title_similarity_min: 0.98
+      max_auto_year_diff: 0
+      max_auto_runtime_diff: 5
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  manual_adjudication_v06:
+    version: structured_manual_adjudication_identity_freeze_v0.6
+    scope: only_v0.5_unresolved_rows
+    freeze_v05_accepted_ids: true
+    expected_seed_rows: 16492
+    expected_v05_accepted_rows: 14903
+    expected_v05_unresolved_rows: 1589
+    manual_candidate_top_n: 3
+    review_batch_size: 100
+    target_blind_required: true
+    allowed_manual_decisions:
+    - accept_candidate
+    - accept_external
+    - unresolved
+    allowed_manual_confidence:
+    - high
+    - medium
+    - low
+    reviewer_required_for_completed_rows: true
+    review_date_format: YYYY-MM-DD
+    accept_candidate_requires_known_v05_candidate: true
+    accept_external_requires_evidence_url_and_notes: true
+    unresolved_requires_notes_and_blank_imdb_id: true
+    non_editable_context_hash_required: true
+    final_id_column: final_imdb_id
+    preserve_auto_accepted_id_column: accepted_imdb_id
+    duplicate_imdb_identity_policy: report_and_preserve_not_silently_deduplicate
+    downstream_mutation_policy: explicit_new_identity_freeze_version_required
+
+  provisional_scope_v07:
+    version: provisional_identity_feature_us_theatrical_scope_v0.7
+    scope_semantics: current_corpus_as_is_with_later_identity_corrections_allowed
+    uses_incomplete_v06_manual_adjudication: true
+    frozen_v05_auto_ids_preserved: true
+    completed_v06_manual_accepts_may_be_incorporated: true
+    pending_or_unresolved_identity_rows_are_not_dropped: true
+    working_identity_column: phase0b_v07_working_imdb_id
+    feature_length_minutes_boundary: 40
+    imdb_basics_chunksize: 500000
+    manual_candidate_top_n: 3
+    review_batch_size: 100
+    expected_v05_unresolved_rows: 1589
+    feature_scope_semantics: imdb_title_type_movie_plus_runtime_gt40_with_rt_runtime_fallback_only_when_imdb_runtime_missing
+    us_release_evidence_source: TMDB_movie_release_dates_endpoint
+    tmdb_auth_environment_variable: TMDB_API_READ_TOKEN
+    tmdb_find_external_id_endpoint: /3/find/{imdb_id}?external_source=imdb_id
+    tmdb_release_dates_endpoint: /3/movie/{movie_id}/release_dates
+    tmdb_us_country_code: US
+    tmdb_qualifying_release_types:
+    - 2
+    - 3
+    tmdb_type_2_semantics: theatrical_limited
+    tmdb_type_3_semantics: theatrical
+    tmdb_non_documentation_semantics: review_not_final_exclusion_due_to_possible_database_incompleteness
+    raw_api_cache: data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl
+    scope_is_final: false
+    final_exclusions_made: false
+    rerun_policy: rerun_after_new_or_corrected_v06_identity_decisions; cached_tmdb_evidence_reused_by_imdb_id
+    target_scores_used: false
+
+  provisional_scope_audit_v08:
+    version: provisional_scope_audit_selection_diagnostics_v0.8
+    input_artifact: data/processed/phase0b_provisional_scope_v07.parquet
+    expected_seed_rows: 16492
+    expected_provisional_in_scope_rows_from_current_v07_run: 13181
+    expected_retained_pending_review_rows_from_current_v07_run: 3311
+    reclassification_allowed: false
+    v07_scope_flag_is_immutable_input: true
+    scope_is_final: false
+    final_exclusions_made: false
+    diagnostics:
+    - scope_status_counts
+    - release_decade
+    - original_language
+    - primary_genre
+    - identity_state
+    - identity_source
+    - feature_status
+    - tmdb_release_status
+    - tmdb_theatrical_type_2_3_pattern
+    - duplicate_working_imdb_ids
+    - post_scope_target_selection_diagnostics
+    target_policy:
+      target_scores_used_to_define_scope: false
+      target_scores_may_be_used_after_scope_for_selection_diagnostics: true
+      target_diagnostics_semantics: descriptive_only_not_inclusion_evidence
+    duplicate_imdb_policy: flag_and_preserve_not_silently_deduplicate
+    output_hash_manifest: reports/phase0b/phase0b_v08_output_hashes.json
+    next_stage: Phase_1A_provisional_metadata_enrichment
+
+  audit_corrections_v082:
+    version: audit_corrections_genre_repair_identity_override_v0.8.2
+    input_scope_artifact: data/processed/phase0b_provisional_scope_v07.parquet
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    identity_override_ledger: config/phase0b_identity_overrides_v082.csv
+    identity_override_policy: preserve_historical_v07_identity_and_add_effective_corrected_identity_layer
+    non_override_scope_mutation_allowed: false
+    corrected_identity_feature_rule: same_as_v07
+    corrected_identity_us_release_rule: same_tmdb_us_type_2_or_3_rule_as_v07
+    corrected_identity_tmdb_cache: data/raw/tmdb/phase0b_tmdb_identity_override_cache_v082.jsonl
+    genre_repair_source: canonical_phase0_genres_raw
+    genre_repair_join_key: film_id
+    genre_repair_affects_scope: false
+    target_policy:
+      target_scores_used_to_define_scope: false
+      target_scores_used_to_apply_identity_override: false
+      target_scores_used_post_hoc_for_selection_diagnostics: true
+    scope_is_final: false
+    final_exclusions_made: false
+    phase1a_handoff_artifact: data/processed/phase0b_provisional_in_scope_v082.parquet
+    output_hash_manifest: reports/phase0b/phase0b_v082_output_hashes.json
+
+phase1a:
+  metadata_baseline_v01:
+    version: provisional_metadata_enrichment_baseline_v0.1
+    input_scope_artifact: data/processed/phase0b_provisional_in_scope_v082.parquet
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    expected_film_rows: 13180
+    corpus_semantics: provisional_phase0b_v0.8.2_scope_current_as_is_rebuildable_after_later_identity_or_scope_corrections
+    target_policy:
+      critic_score_in_backbone: false
+      audience_score_in_backbone: false
+      score_derived_labels_in_backbone: false
+      target_scores_used_to_construct_or_clean_predictors: false
+    leakage_quarantine:
+    - box_office_raw
+    - release_date_streaming
+    - critic_review_support_counts
+    - award_outcomes
+    imdb_sources:
+      title_crew: data/raw/imdb/title.crew.tsv.gz
+      title_crew_sha256: 0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6
+      title_principals: data/raw/imdb/title.principals.tsv.gz
+      title_principals_sha256: b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46
+      name_basics: data/raw/imdb/name.basics.tsv.gz
+      name_basics_sha256: 3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b
+      chunksize: 500000
+      principal_ordering_max: 10
+      principal_cast_categories:
+      - actor
+      - actress
+      - self
+    outputs:
+      metadata_backbone_parquet: data/processed/phase1a_metadata_backbone_v01.parquet
+      metadata_backbone_csv_gz: data/processed/phase1a_metadata_backbone_v01.csv.gz
+      imdb_person_links_parquet: data/processed/phase1a_imdb_person_links_v01.parquet
+      imdb_person_links_csv_gz: data/processed/phase1a_imdb_person_links_v01.csv.gz
+      output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    predictor_semantics: target_free_metadata_backbone_not_yet_final_model_matrix
+    final_thesis_population_claimed: false
+    rebuild_policy: rerun_after_any_later_phase0b_identity_or_scope_correction
+
+phase1b:
+  feature_engineering_v01:
+    version: feature_engineering_predictor_eligibility_review_v0.1.1
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    input_person_links: data/processed/phase1a_imdb_person_links_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    expected_film_rows: 13180
+    phase1a_status: closed_validated_input
+    phase0b_scope_semantics: provisional_v0.8.2_scope_preserved_without_reclassification
+    canonical_analysis_release_timing_source: Rotten_Tomatoes_releaseDateTheaters_used_in_Phase0_cohort; TMDB_US_type_2_or_3_dates_are_scope_evidence_only
+    target_policy:
+      critic_score_used: false
+      audience_score_used: false
+      score_derived_labels_used: false
+      target_aware_encoding_allowed: false
+    prohibited_post_release_fields:
+    - box_office_raw
+    - release_date_streaming
+    - critic_review_support_counts
+    - award_outcomes
+    primary_predictor_policy:
+      sound_mix: sensitivity_only
+      distributor: secondary_fold_aware_encoding
+      language_base: secondary_fold_aware_encoding
+      language_english: core
+      mpa_rating_group: core_with_unrated_or_missing_level
+      runtime_minutes: core_continuous
+      multi_label_rt_genres: core_binary_indicators
+      tmdb_release_pattern: core_categorical
+      structured_person_counts: core
+    career_history_policy:
+      status: secondary_predictor
+      scope: current_provisional_thesis_corpus_only
+      role_specific: true
+      prior_definition: strictly_earlier_canonical_RT_analysis_release_date
+      same_date_ties_count_as_prior: false
+      future_credits_allowed_to_change_earlier_features: false
+      industry_wide_experience_claimed: false
+    age_feature_policy:
+      status: secondary_predictor
+      age_definition: canonical_RT_analysis_release_year_minus_imdb_birth_year
+      birth_year_missingness_retained: true
+      death_year_used: false
+    preprocessing_policy:
+      static_global_target_encoding: prohibited
+      categorical_encoding_fit_scope: training_fold_only
+      rare_distributor_grouping_fit_scope: training_fold_only
+      rare_language_grouping_fit_scope: training_fold_only
+      numeric_scaling_fit_scope: training_fold_only_when_used
+    outputs:
+      feature_candidates_parquet: data/processed/phase1b_feature_candidates_v01.parquet
+      feature_candidates_csv_gz: data/processed/phase1b_feature_candidates_v01.csv.gz
+      core_predictor_matrix_parquet: data/processed/phase1b_core_predictor_matrix_v01.parquet
+      core_predictor_matrix_csv_gz: data/processed/phase1b_core_predictor_matrix_v01.csv.gz
+      output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    final_model_matrix_claimed: false
+    final_thesis_population_claimed: false
+    next_stage: Phase_1C_modeling_design_and_temporal_split_preflight
+
+phase1c:
+  modeling_design_v01:
+    version: modeling_design_temporal_split_preflight_v0.1.1
+    phase1b_status: closed_validated_input
+    input_feature_candidates: data/processed/phase1b_feature_candidates_v01.parquet
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    phase0_output_hash_manifest: reports/phase0/phase0_output_hashes.json
+    expected_film_rows: 13180
+    model_fitting_performed: false
+    outcomes_attached_after_feature_engineering: true
+    primary_task: primary_gap_direction_t10
+    primary_gap_threshold_points: 10
+    positive_score_threshold_points: 60
+    sensitivity_gap_thresholds_points: [5, 15]
+    preferred_temporal_split:
+      split_id: preferred_2015_2018_validation_2019_2023_test
+      train_years: 1970-2014
+      validation_years: 2015-2018
+      test_years: 2019-2023
+      selection_rule: predeclared_before_model_fitting_use_if_adequacy_passes_otherwise_stop_and_version_revised_design
+    preferred_split_adequacy:
+      min_train_rows: 7000
+      min_validation_rows: 800
+      min_test_rows: 800
+      min_train_rows_per_primary_class: 500
+      min_validation_rows_per_primary_class: 100
+      min_test_rows_per_primary_class: 100
+      min_validation_polarized_rows: 100
+      min_validation_not_polarized_rows: 100
+      min_test_polarized_rows: 100
+      min_test_not_polarized_rows: 100
+    validation_protocol:
+      inner_cv: expanding_window_year_blocks_inside_training_period_only
+      random_kfold_allowed: false
+      validation_period_used_for_model_family_selection: true
+      test_period_used_for_selection: false
+      test_evaluations_per_frozen_final_specification: 1
+    predictor_sets:
+      primary: phase1b_core_predictor_matrix_v01
+      secondary_sensitivity: phase1b_feature_candidates_v01_core_plus_secondary_only
+    preprocessing:
+      fit_scope: training_fold_only
+      target_encoding_allowed: false
+      global_top_n_distributor_grouping_allowed: false
+      global_rare_language_grouping_allowed: false
+      high_cardinality_min_training_count: 20
+    outputs:
+      split_assignments_parquet: data/processed/phase1c_temporal_split_assignments_v01.parquet
+      split_assignments_csv_gz: data/processed/phase1c_temporal_split_assignments_v01.csv.gz
+      outcomes_parquet: data/processed/phase1c_outcomes_v01.parquet
+      outcomes_csv_gz: data/processed/phase1c_outcomes_v01.csv.gz
+      design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+      output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    next_stage: Phase_2_model_fitting_under_frozen_design
+
+phase2a:
+  inner_validation_v01:
+    version: baseline_model_training_inner_temporal_validation_v0.1
+    phase1c_status: frozen_design_required
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_core_predictor_features: 37
+    training_period: 1970-2014
+    validation_period_used_for_performance: false
+    test_period_used_for_performance: false
+    inner_validation:
+      protocol: expanding_window_temporal_folds_from_phase1c
+      fold_count: 4
+      random_cross_validation_allowed: false
+    predictor_policy:
+      core_predictors_only: true
+      secondary_predictors_used: false
+      identifiers_used_as_predictors: false
+      target_encoding_allowed: false
+    preprocessing:
+      numeric_imputation: median_training_fold_only
+      numeric_scaling: linear_models_training_fold_only
+      binary_encoding: deterministic_0_1
+      categorical_encoding: one_hot_training_fold_only
+      unseen_categorical_levels: ignored_using_frozen_training_schema
+      global_frequency_grouping: false
+    model_grids:
+      logistic_l2_C: [0.01, 0.1, 1.0, 10.0]
+      ridge_alpha: [0.1, 1.0, 10.0, 100.0]
+      hist_gradient_boosting_learning_rate: [0.05, 0.1]
+      hist_gradient_boosting_max_leaf_nodes: [15, 31]
+      hist_gradient_boosting_l2_regularization: [0.0, 1.0]
+      hist_gradient_boosting_max_iter: 150
+      hist_gradient_boosting_early_stopping: false
+    selection_policy:
+      hyperparameters_selected_within_model_family: true
+      final_model_family_selected: false
+      primary_task_metric: macro_f1
+      regression_metric: mae
+      polarization_metric: balanced_accuracy
+      tie_break: primary_metric_then_lower_fold_sd_then_config_id
+    calibration_performed: false
+    class_weighting_used: false
+    outputs:
+      output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    next_stage: Phase_2B_frozen_family_validation_checkpoint_on_2015_2018_only
+
+phase2b:
+  validation_checkpoint_v01:
+    version: frozen_family_validation_checkpoint_2015_2018_v0.1
+    experimental_design_source: Phase_1C_v0.1.1_frozen_design
+    phase2a_status: closed_frozen_within_family_hyperparameters
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    input_phase2a_selected_configs: reports/phase2a/phase2a_v01_selected_hyperparameters_within_family.csv
+    input_phase2a_compliance: reports/phase2a/phase2a_v01_design_compliance.json
+    input_phase2a_summary: reports/phase2a/phase2a_v01_summary.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_validation_rows: 2297
+    expected_test_rows: 1881
+    expected_core_predictor_features: 37
+    fit_period: 1970-2014
+    validation_period: 2015-2018
+    final_test_period_reserved: 2019-2023
+    frozen_family_config_count: 9
+    validation_evaluations_per_family: 1
+    selection_policy:
+      primary_gap_direction_t10: maximize_macro_f1
+      secondary_score_gap_regression: minimize_mae
+      secondary_polarization_binary: maximize_balanced_accuracy
+      secondary_metrics_used_for_family_selection: false
+      exact_tie_precision_decimals: 12
+      exact_tie_break: simpler_family_dummy_then_regularized_linear_then_hist_gradient_boosting
+    prohibited_changes:
+      hyperparameter_search: true
+      new_model_families: true
+      feature_selection: true
+      secondary_predictors: true
+      target_encoding: true
+      class_weight_changes: true
+      classification_threshold_tuning: true
+      probability_calibration: true
+      final_test_evaluation: true
+      final_test_prediction_generation: true
+    outputs:
+      final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+      output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    next_stage: Phase_2C_one_time_final_evaluation_on_2019_2023
+
+phase2c:
+  final_evaluation_v01:
+    version: one_time_final_evaluation_2019_2023_v0.1
+    experimental_design_source: Phase_1C_v0.1.1_frozen_design
+    final_model_specification_source: Phase_2B_v0.1_frozen_final_model_specifications
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    input_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    input_phase2b_compliance: reports/phase2b/phase2b_v01_design_compliance.json
+    input_phase2b_summary: reports/phase2b/phase2b_v01_summary.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_validation_rows: 2297
+    expected_development_rows: 11299
+    expected_test_rows: 1881
+    expected_core_predictor_features: 37
+    refit_period: 1970-2018
+    final_test_period: 2019-2023
+    frozen_final_specification_count: 3
+    final_test_evaluations_per_specification: 1
+    preprocessing_policy: refit_on_1970_2018_only_using_phase2a_frozen_rules
+    prohibited_changes_before_or_from_primary_test:
+      hyperparameter_search: true
+      model_family_selection: true
+      feature_selection: true
+      secondary_predictors: true
+      target_encoding: true
+      class_weight_changes: true
+      classification_threshold_tuning: true
+      probability_calibration: true
+      scope_reclassification: true
+    post_primary_policy:
+      primary_model_specifications_remain_locked: true
+      deterministic_rebuild_for_reproducibility_allowed: true
+      later_model_changes_must_be_labeled_sensitivity_or_exploratory: true
+    outputs:
+      primary_test_consumption: reports/phase2c/phase2c_v01_primary_test_consumption.json
+      output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    next_stage: Phase_3_interpretation_error_analysis_and_predeclared_sensitivity_work_after_primary_test

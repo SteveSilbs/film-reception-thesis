@@ -1,0 +1,1791 @@
+project:
+  title: Predicting Critic-Audience Reception Gaps
+  start_year: 1970
+  country_scope: United States
+  title_type: theatrical feature film
+schema:
+  film_id_column: film_id
+  title_column: title
+  critic_score_column: critic_score
+  audience_score_column: audience_score
+  theatrical_release_date_column: release_date_theaters
+  streaming_release_date_column: release_date_streaming
+  runtime_minutes_column: runtime_minutes
+source:
+  raw_movies_filename: rotten_tomatoes_movies.csv
+  raw_reviews_filename: rotten_tomatoes_movie_reviews.csv
+  raw_schema_name: massive_rotten_tomatoes_movies_16_column
+  raw_reviews_schema_name: massive_rotten_tomatoes_reviews_11_column
+  raw_movies_sha256: 7a2e0e33d77def8b5da502227d9465a07c4131055c5a4c55d0653e2a490512bf
+  raw_reviews_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+target:
+  gap_definition: audience_minus_critic
+  primary_gap_threshold_points: 10
+  sensitivity_gap_thresholds_points:
+  - 5
+  - 10
+  - 15
+  positive_score_threshold_points: 60
+  gap_direction_labels:
+  - critic_higher
+  - similar_reception
+  - audience_higher
+  polarity_labels:
+  - both_positive
+  - both_negative
+  - audience_positive_critics_negative
+  - critics_positive_audience_negative
+modeling:
+  random_seed: 750
+  primary_metric: macro_f1
+  secondary_metrics:
+  - balanced_accuracy
+  - log_loss
+  - brier_score
+  probability_calibration: true
+  temporal_validation: true
+critic_review_reliability:
+  count_semantics: distinct_reviewId_rows_after_deduplication
+  count_role: measurement_support_diagnostic_not_model_predictor
+  primary_model_weighting: none
+  primary_cohort_filter: none
+  sensitivity_min_review_counts:
+  - 5
+  - 10
+  - 20
+  - 40
+  support_band_edges:
+  - 5
+  - 10
+  - 20
+  - 40
+  - 80
+  - 160
+  reconstruction_agreement_tolerances_pp:
+  - 0
+  - 1
+  - 2
+  - 5
+  audience_count_status: unavailable_in_2023_massive_source
+  audience_count_strategy: acquire_separate_count_source_before_claiming_symmetric_score_reliability
+rt_policy:
+  critic_criteria_refresh_date: '2018-08-28'
+  verified_audience_launch_date: '2019-05-23'
+  indicator_semantics: release_date_proxy_only_not_score_provenance
+  critic_criteria_breakpoint_basis: official_2018_08_28_announcement_date_used_as_operational_release_proxy
+  verified_audience_breakpoint_basis: official_2019_05_23_launch_date
+  feb_2019_audience_update_modeled_as_score_regime: false
+data_snapshot:
+  source_snapshot_date: '2023-04-12'
+  source_snapshot_date_status: provisional_pending_exact_dataset_version_confirmation
+  study_release_start_date: '1970-01-01'
+  study_release_end_date: '2023-04-12'
+  thesis_reference_date: '2026-08-27'
+  score_semantics: point_in_time_snapshot_values_not_guaranteed_release_time_values
+  staleness_disclosure: Source snapshot predates the Fall 2026 thesis by more than
+    three years.
+  snapshot_staleness_days_at_thesis_reference: 1233
+  snapshot_staleness_years_at_thesis_reference: 3.376
+reproducibility:
+  hash_algorithm: sha256
+  source_hash_assertion_required: true
+  canonical_parquet_required: true
+  parquet_engine: pyarrow
+  pyarrow_version: 18.1.0
+  parquet_compression: NONE
+  deterministic_gzip_mtime: 0
+  environment_lock_file: requirements-lock.txt
+  python_version: 3.13.7
+  output_hash_manifest: phase0_output_hashes.json
+  rebuild_review_support_from_raw: true
+  resolved_environment_freeze_file: phase0_resolved_environment.txt
+phase0b:
+  input_parquet: data/processed/phase0_rt_candidate_cohort.parquet
+  expected_phase0_rows: 16492
+  market_scope_definition: at_least_one_documented_us_theatrical_release
+  feature_length_minutes_boundary: 40
+  feature_length_rule: runtime_strictly_greater_than_40_minutes
+  feature_length_boundary_basis: Academy_current_feature_length_definition
+  runtime_screening_role: diagnostic_only_until_external_title_type_and_runtime_evidence
+  external_id_primary: imdb_id
+  imdb_noncommercial_datasets:
+  - title.basics.tsv.gz
+  - title.akas.tsv.gz
+  - title.crew.tsv.gz
+  - name.basics.tsv.gz
+  imdb_dataset_semantics: daily_dynamic_snapshot_retain_raw_files_and_sha256_manifest
+  us_release_evidence_source: TMDB_movie_release_dates_endpoint
+  tmdb_us_country_code: US
+  tmdb_theatrical_release_types:
+  - 2
+  - 3
+  tmdb_release_type_2: theatrical_limited
+  tmdb_release_type_3: theatrical
+  tmdb_semantics: dynamic_api_snapshot_cache_raw_json_and_hashes
+  matching_target_scores_prohibited: true
+  ambiguous_matches_require_manual_review: true
+  match_resolution:
+    scoring_version: imdb_basics_identity_v0.2
+    target_blind_required: true
+    accepted_id_semantics: accepted_imdb_id_only_populated_for_high_confidence_rule_based_auto_match
+    proposed_id_semantics: top_ranked_candidate_only_not_an_accepted_link_unless_auto_accept_rule_passes
+    singleton_min_score: 70
+    singleton_exact_year_max_runtime_diff: 10
+    singleton_offset_year_max_runtime_diff: 5
+    multi_min_score: 85
+    multi_min_margin: 15
+    multi_max_runtime_diff: 5
+    manual_medium_min_score: 60
+    severe_runtime_conflict_minutes: 20
+    preexisting_phase0_manual_review_overrides_auto_acceptance: true
+    no_candidate_action: second_pass_candidate_search
+  second_pass:
+    version: imdb_aka_identity_v0.3
+    scope: only_v0.2_unresolved_rows
+    freeze_v02_accepted_ids: true
+    candidate_year_tolerance: 2
+    year_difference_2_auto_acceptance: false
+    article_stripped_only_auto_acceptance: false
+    aka_us_region_semantics: identity_evidence_only_not_us_theatrical_release_evidence
+    aka_chunksize: 1000000
+    basics_chunksize: 500000
+    resolution:
+      singleton_min_score: 80
+      singleton_exact_year_max_runtime_diff: 10
+      singleton_offset_year_max_runtime_diff: 5
+      multi_min_score: 100
+      multi_min_margin: 20
+      multi_max_runtime_diff: 5
+      manual_medium_min_score: 65
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  crew_residual_v04:
+    version: imdb_crew_identity_v0.4
+    scope: only_v0.3_unresolved_rows
+    freeze_v03_accepted_ids: true
+    identity_sources:
+    - title.crew.tsv.gz
+    - name.basics.tsv.gz
+    crew_role: identity_disambiguation_only_not_model_predictor
+    residual_recovery_method: exact_rt_director_name_to_imdb_nconst_then_title_crew_candidate_retrieval
+    exact_director_recovery_is_auto_acceptance_by_itself: false
+    residual_year_tolerance: 3
+    year_difference_gt1_auto_acceptance: false
+    names_chunksize: 500000
+    crew_chunksize: 500000
+    basics_chunksize: 500000
+    resolution:
+      existing_singleton_min_score: 125
+      existing_multi_min_score: 145
+      residual_singleton_min_score: 100
+      residual_multi_min_score: 125
+      multi_min_margin: 20
+      title_similarity_min: 0.9
+      residual_missing_runtime_title_similarity_min: 0.95
+      max_auto_year_diff: 1
+      max_auto_runtime_diff: 10
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  cast_triage_v05:
+    version: imdb_principals_manual_triage_v0.5
+    scope: only_v0.4_unresolved_rows
+    freeze_v04_accepted_ids: true
+    identity_sources:
+    - title.principals.tsv.gz
+    - name.basics.tsv.gz
+    - title.crew.tsv.gz
+    - title.basics.tsv.gz
+    rt_cast_field_available: false
+    cast_role: manual_review_context_only_not_automatic_cross_source_match_evidence
+    residual_writer_recovery_method: exact_rt_writer_name_to_imdb_nconst_then_title_crew_candidate_retrieval
+    exact_writer_recovery_is_auto_acceptance_by_itself: false
+    residual_year_tolerance: 3
+    top_cast_n: 6
+    max_principal_ordering: 10
+    manual_candidate_top_n: 3
+    principals_chunksize: 500000
+    names_chunksize: 500000
+    crew_chunksize: 500000
+    basics_chunksize: 500000
+    resolution:
+      writer_residual_singleton_min_score: 100
+      writer_residual_multi_min_score: 120
+      multi_min_margin: 25
+      title_similarity_min: 0.98
+      max_auto_year_diff: 0
+      max_auto_runtime_diff: 5
+      severe_runtime_conflict_minutes: 20
+      preexisting_phase0_manual_review_overrides_auto_acceptance: true
+  manual_adjudication_v06:
+    version: structured_manual_adjudication_identity_freeze_v0.6
+    scope: only_v0.5_unresolved_rows
+    freeze_v05_accepted_ids: true
+    expected_seed_rows: 16492
+    expected_v05_accepted_rows: 14903
+    expected_v05_unresolved_rows: 1589
+    manual_candidate_top_n: 3
+    review_batch_size: 100
+    target_blind_required: true
+    allowed_manual_decisions:
+    - accept_candidate
+    - accept_external
+    - unresolved
+    allowed_manual_confidence:
+    - high
+    - medium
+    - low
+    reviewer_required_for_completed_rows: true
+    review_date_format: YYYY-MM-DD
+    accept_candidate_requires_known_v05_candidate: true
+    accept_external_requires_evidence_url_and_notes: true
+    unresolved_requires_notes_and_blank_imdb_id: true
+    non_editable_context_hash_required: true
+    final_id_column: final_imdb_id
+    preserve_auto_accepted_id_column: accepted_imdb_id
+    duplicate_imdb_identity_policy: report_and_preserve_not_silently_deduplicate
+    downstream_mutation_policy: explicit_new_identity_freeze_version_required
+
+  provisional_scope_v07:
+    version: provisional_identity_feature_us_theatrical_scope_v0.7
+    scope_semantics: current_corpus_as_is_with_later_identity_corrections_allowed
+    uses_incomplete_v06_manual_adjudication: true
+    frozen_v05_auto_ids_preserved: true
+    completed_v06_manual_accepts_may_be_incorporated: true
+    pending_or_unresolved_identity_rows_are_not_dropped: true
+    working_identity_column: phase0b_v07_working_imdb_id
+    feature_length_minutes_boundary: 40
+    imdb_basics_chunksize: 500000
+    manual_candidate_top_n: 3
+    review_batch_size: 100
+    expected_v05_unresolved_rows: 1589
+    feature_scope_semantics: imdb_title_type_movie_plus_runtime_gt40_with_rt_runtime_fallback_only_when_imdb_runtime_missing
+    us_release_evidence_source: TMDB_movie_release_dates_endpoint
+    tmdb_auth_environment_variable: TMDB_API_READ_TOKEN
+    tmdb_find_external_id_endpoint: /3/find/{imdb_id}?external_source=imdb_id
+    tmdb_release_dates_endpoint: /3/movie/{movie_id}/release_dates
+    tmdb_us_country_code: US
+    tmdb_qualifying_release_types:
+    - 2
+    - 3
+    tmdb_type_2_semantics: theatrical_limited
+    tmdb_type_3_semantics: theatrical
+    tmdb_non_documentation_semantics: review_not_final_exclusion_due_to_possible_database_incompleteness
+    raw_api_cache: data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl
+    scope_is_final: false
+    final_exclusions_made: false
+    rerun_policy: rerun_after_new_or_corrected_v06_identity_decisions; cached_tmdb_evidence_reused_by_imdb_id
+    target_scores_used: false
+
+  provisional_scope_audit_v08:
+    version: provisional_scope_audit_selection_diagnostics_v0.8
+    input_artifact: data/processed/phase0b_provisional_scope_v07.parquet
+    expected_seed_rows: 16492
+    expected_provisional_in_scope_rows_from_current_v07_run: 13181
+    expected_retained_pending_review_rows_from_current_v07_run: 3311
+    reclassification_allowed: false
+    v07_scope_flag_is_immutable_input: true
+    scope_is_final: false
+    final_exclusions_made: false
+    diagnostics:
+    - scope_status_counts
+    - release_decade
+    - original_language
+    - primary_genre
+    - identity_state
+    - identity_source
+    - feature_status
+    - tmdb_release_status
+    - tmdb_theatrical_type_2_3_pattern
+    - duplicate_working_imdb_ids
+    - post_scope_target_selection_diagnostics
+    target_policy:
+      target_scores_used_to_define_scope: false
+      target_scores_may_be_used_after_scope_for_selection_diagnostics: true
+      target_diagnostics_semantics: descriptive_only_not_inclusion_evidence
+    duplicate_imdb_policy: flag_and_preserve_not_silently_deduplicate
+    output_hash_manifest: reports/phase0b/phase0b_v08_output_hashes.json
+    next_stage: Phase_1A_provisional_metadata_enrichment
+
+  audit_corrections_v082:
+    version: audit_corrections_genre_repair_identity_override_v0.8.2
+    input_scope_artifact: data/processed/phase0b_provisional_scope_v07.parquet
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    identity_override_ledger: config/phase0b_identity_overrides_v082.csv
+    identity_override_policy: preserve_historical_v07_identity_and_add_effective_corrected_identity_layer
+    non_override_scope_mutation_allowed: false
+    corrected_identity_feature_rule: same_as_v07
+    corrected_identity_us_release_rule: same_tmdb_us_type_2_or_3_rule_as_v07
+    corrected_identity_tmdb_cache: data/raw/tmdb/phase0b_tmdb_identity_override_cache_v082.jsonl
+    genre_repair_source: canonical_phase0_genres_raw
+    genre_repair_join_key: film_id
+    genre_repair_affects_scope: false
+    target_policy:
+      target_scores_used_to_define_scope: false
+      target_scores_used_to_apply_identity_override: false
+      target_scores_used_post_hoc_for_selection_diagnostics: true
+    scope_is_final: false
+    final_exclusions_made: false
+    phase1a_handoff_artifact: data/processed/phase0b_provisional_in_scope_v082.parquet
+    output_hash_manifest: reports/phase0b/phase0b_v082_output_hashes.json
+
+phase1a:
+  metadata_baseline_v01:
+    version: provisional_metadata_enrichment_baseline_v0.1
+    input_scope_artifact: data/processed/phase0b_provisional_in_scope_v082.parquet
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    expected_film_rows: 13180
+    corpus_semantics: provisional_phase0b_v0.8.2_scope_current_as_is_rebuildable_after_later_identity_or_scope_corrections
+    target_policy:
+      critic_score_in_backbone: false
+      audience_score_in_backbone: false
+      score_derived_labels_in_backbone: false
+      target_scores_used_to_construct_or_clean_predictors: false
+    leakage_quarantine:
+    - box_office_raw
+    - release_date_streaming
+    - critic_review_support_counts
+    - award_outcomes
+    imdb_sources:
+      title_crew: data/raw/imdb/title.crew.tsv.gz
+      title_crew_sha256: 0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6
+      title_principals: data/raw/imdb/title.principals.tsv.gz
+      title_principals_sha256: b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46
+      name_basics: data/raw/imdb/name.basics.tsv.gz
+      name_basics_sha256: 3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b
+      chunksize: 500000
+      principal_ordering_max: 10
+      principal_cast_categories:
+      - actor
+      - actress
+      - self
+    outputs:
+      metadata_backbone_parquet: data/processed/phase1a_metadata_backbone_v01.parquet
+      metadata_backbone_csv_gz: data/processed/phase1a_metadata_backbone_v01.csv.gz
+      imdb_person_links_parquet: data/processed/phase1a_imdb_person_links_v01.parquet
+      imdb_person_links_csv_gz: data/processed/phase1a_imdb_person_links_v01.csv.gz
+      output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    predictor_semantics: target_free_metadata_backbone_not_yet_final_model_matrix
+    final_thesis_population_claimed: false
+    rebuild_policy: rerun_after_any_later_phase0b_identity_or_scope_correction
+
+phase1b:
+  feature_engineering_v01:
+    version: feature_engineering_predictor_eligibility_review_v0.1.1
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    input_person_links: data/processed/phase1a_imdb_person_links_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    expected_film_rows: 13180
+    phase1a_status: closed_validated_input
+    phase0b_scope_semantics: provisional_v0.8.2_scope_preserved_without_reclassification
+    canonical_analysis_release_timing_source: Rotten_Tomatoes_releaseDateTheaters_used_in_Phase0_cohort; TMDB_US_type_2_or_3_dates_are_scope_evidence_only
+    target_policy:
+      critic_score_used: false
+      audience_score_used: false
+      score_derived_labels_used: false
+      target_aware_encoding_allowed: false
+    prohibited_post_release_fields:
+    - box_office_raw
+    - release_date_streaming
+    - critic_review_support_counts
+    - award_outcomes
+    primary_predictor_policy:
+      sound_mix: sensitivity_only
+      distributor: secondary_fold_aware_encoding
+      language_base: secondary_fold_aware_encoding
+      language_english: core
+      mpa_rating_group: core_with_unrated_or_missing_level
+      runtime_minutes: core_continuous
+      multi_label_rt_genres: core_binary_indicators
+      tmdb_release_pattern: core_categorical
+      structured_person_counts: core
+    career_history_policy:
+      status: secondary_predictor
+      scope: current_provisional_thesis_corpus_only
+      role_specific: true
+      prior_definition: strictly_earlier_canonical_RT_analysis_release_date
+      same_date_ties_count_as_prior: false
+      future_credits_allowed_to_change_earlier_features: false
+      industry_wide_experience_claimed: false
+    age_feature_policy:
+      status: secondary_predictor
+      age_definition: canonical_RT_analysis_release_year_minus_imdb_birth_year
+      birth_year_missingness_retained: true
+      death_year_used: false
+    preprocessing_policy:
+      static_global_target_encoding: prohibited
+      categorical_encoding_fit_scope: training_fold_only
+      rare_distributor_grouping_fit_scope: training_fold_only
+      rare_language_grouping_fit_scope: training_fold_only
+      numeric_scaling_fit_scope: training_fold_only_when_used
+    outputs:
+      feature_candidates_parquet: data/processed/phase1b_feature_candidates_v01.parquet
+      feature_candidates_csv_gz: data/processed/phase1b_feature_candidates_v01.csv.gz
+      core_predictor_matrix_parquet: data/processed/phase1b_core_predictor_matrix_v01.parquet
+      core_predictor_matrix_csv_gz: data/processed/phase1b_core_predictor_matrix_v01.csv.gz
+      output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    final_model_matrix_claimed: false
+    final_thesis_population_claimed: false
+    next_stage: Phase_1C_modeling_design_and_temporal_split_preflight
+
+phase1c:
+  modeling_design_v01:
+    version: modeling_design_temporal_split_preflight_v0.1.1
+    phase1b_status: closed_validated_input
+    input_feature_candidates: data/processed/phase1b_feature_candidates_v01.parquet
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    canonical_phase0_artifact: data/processed/phase0_rt_candidate_cohort.parquet
+    phase0_output_hash_manifest: reports/phase0/phase0_output_hashes.json
+    expected_film_rows: 13180
+    model_fitting_performed: false
+    outcomes_attached_after_feature_engineering: true
+    primary_task: primary_gap_direction_t10
+    primary_gap_threshold_points: 10
+    positive_score_threshold_points: 60
+    sensitivity_gap_thresholds_points: [5, 15]
+    preferred_temporal_split:
+      split_id: preferred_2015_2018_validation_2019_2023_test
+      train_years: 1970-2014
+      validation_years: 2015-2018
+      test_years: 2019-2023
+      selection_rule: predeclared_before_model_fitting_use_if_adequacy_passes_otherwise_stop_and_version_revised_design
+    preferred_split_adequacy:
+      min_train_rows: 7000
+      min_validation_rows: 800
+      min_test_rows: 800
+      min_train_rows_per_primary_class: 500
+      min_validation_rows_per_primary_class: 100
+      min_test_rows_per_primary_class: 100
+      min_validation_polarized_rows: 100
+      min_validation_not_polarized_rows: 100
+      min_test_polarized_rows: 100
+      min_test_not_polarized_rows: 100
+    validation_protocol:
+      inner_cv: expanding_window_year_blocks_inside_training_period_only
+      random_kfold_allowed: false
+      validation_period_used_for_model_family_selection: true
+      test_period_used_for_selection: false
+      test_evaluations_per_frozen_final_specification: 1
+    predictor_sets:
+      primary: phase1b_core_predictor_matrix_v01
+      secondary_sensitivity: phase1b_feature_candidates_v01_core_plus_secondary_only
+    preprocessing:
+      fit_scope: training_fold_only
+      target_encoding_allowed: false
+      global_top_n_distributor_grouping_allowed: false
+      global_rare_language_grouping_allowed: false
+      high_cardinality_min_training_count: 20
+    outputs:
+      split_assignments_parquet: data/processed/phase1c_temporal_split_assignments_v01.parquet
+      split_assignments_csv_gz: data/processed/phase1c_temporal_split_assignments_v01.csv.gz
+      outcomes_parquet: data/processed/phase1c_outcomes_v01.parquet
+      outcomes_csv_gz: data/processed/phase1c_outcomes_v01.csv.gz
+      design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+      output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    next_stage: Phase_2_model_fitting_under_frozen_design
+
+phase2a:
+  inner_validation_v01:
+    version: baseline_model_training_inner_temporal_validation_v0.1
+    phase1c_status: frozen_design_required
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_core_predictor_features: 37
+    training_period: 1970-2014
+    validation_period_used_for_performance: false
+    test_period_used_for_performance: false
+    inner_validation:
+      protocol: expanding_window_temporal_folds_from_phase1c
+      fold_count: 4
+      random_cross_validation_allowed: false
+    predictor_policy:
+      core_predictors_only: true
+      secondary_predictors_used: false
+      identifiers_used_as_predictors: false
+      target_encoding_allowed: false
+    preprocessing:
+      numeric_imputation: median_training_fold_only
+      numeric_scaling: linear_models_training_fold_only
+      binary_encoding: deterministic_0_1
+      categorical_encoding: one_hot_training_fold_only
+      unseen_categorical_levels: ignored_using_frozen_training_schema
+      global_frequency_grouping: false
+    model_grids:
+      logistic_l2_C: [0.01, 0.1, 1.0, 10.0]
+      ridge_alpha: [0.1, 1.0, 10.0, 100.0]
+      hist_gradient_boosting_learning_rate: [0.05, 0.1]
+      hist_gradient_boosting_max_leaf_nodes: [15, 31]
+      hist_gradient_boosting_l2_regularization: [0.0, 1.0]
+      hist_gradient_boosting_max_iter: 150
+      hist_gradient_boosting_early_stopping: false
+    selection_policy:
+      hyperparameters_selected_within_model_family: true
+      final_model_family_selected: false
+      primary_task_metric: macro_f1
+      regression_metric: mae
+      polarization_metric: balanced_accuracy
+      tie_break: primary_metric_then_lower_fold_sd_then_config_id
+    calibration_performed: false
+    class_weighting_used: false
+    outputs:
+      output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    next_stage: Phase_2B_frozen_family_validation_checkpoint_on_2015_2018_only
+
+phase2b:
+  validation_checkpoint_v01:
+    version: frozen_family_validation_checkpoint_2015_2018_v0.1
+    experimental_design_source: Phase_1C_v0.1.1_frozen_design
+    phase2a_status: closed_frozen_within_family_hyperparameters
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    input_phase2a_selected_configs: reports/phase2a/phase2a_v01_selected_hyperparameters_within_family.csv
+    input_phase2a_compliance: reports/phase2a/phase2a_v01_design_compliance.json
+    input_phase2a_summary: reports/phase2a/phase2a_v01_summary.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_validation_rows: 2297
+    expected_test_rows: 1881
+    expected_core_predictor_features: 37
+    fit_period: 1970-2014
+    validation_period: 2015-2018
+    final_test_period_reserved: 2019-2023
+    frozen_family_config_count: 9
+    validation_evaluations_per_family: 1
+    selection_policy:
+      primary_gap_direction_t10: maximize_macro_f1
+      secondary_score_gap_regression: minimize_mae
+      secondary_polarization_binary: maximize_balanced_accuracy
+      secondary_metrics_used_for_family_selection: false
+      exact_tie_precision_decimals: 12
+      exact_tie_break: simpler_family_dummy_then_regularized_linear_then_hist_gradient_boosting
+    prohibited_changes:
+      hyperparameter_search: true
+      new_model_families: true
+      feature_selection: true
+      secondary_predictors: true
+      target_encoding: true
+      class_weight_changes: true
+      classification_threshold_tuning: true
+      probability_calibration: true
+      final_test_evaluation: true
+      final_test_prediction_generation: true
+    outputs:
+      final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+      output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    next_stage: Phase_2C_one_time_final_evaluation_on_2019_2023
+
+phase2c:
+  final_evaluation_v01:
+    version: one_time_final_evaluation_2019_2023_v0.1
+    experimental_design_source: Phase_1C_v0.1.1_frozen_design
+    final_model_specification_source: Phase_2B_v0.1_frozen_final_model_specifications
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    input_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    input_phase2b_compliance: reports/phase2b/phase2b_v01_design_compliance.json
+    input_phase2b_summary: reports/phase2b/phase2b_v01_summary.json
+    expected_film_rows: 13180
+    expected_train_rows: 9002
+    expected_validation_rows: 2297
+    expected_development_rows: 11299
+    expected_test_rows: 1881
+    expected_core_predictor_features: 37
+    refit_period: 1970-2018
+    final_test_period: 2019-2023
+    frozen_final_specification_count: 3
+    final_test_evaluations_per_specification: 1
+    preprocessing_policy: refit_on_1970_2018_only_using_phase2a_frozen_rules
+    prohibited_changes_before_or_from_primary_test:
+      hyperparameter_search: true
+      model_family_selection: true
+      feature_selection: true
+      secondary_predictors: true
+      target_encoding: true
+      class_weight_changes: true
+      classification_threshold_tuning: true
+      probability_calibration: true
+      scope_reclassification: true
+    post_primary_policy:
+      primary_model_specifications_remain_locked: true
+      deterministic_rebuild_for_reproducibility_allowed: true
+      later_model_changes_must_be_labeled_sensitivity_or_exploratory: true
+    outputs:
+      primary_test_consumption: reports/phase2c/phase2c_v01_primary_test_consumption.json
+      output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    next_stage: Phase_3_interpretation_error_analysis_and_predeclared_sensitivity_work_after_primary_test
+
+phase3a:
+  interpretive_diagnostics_v01:
+    version: final_results_error_analysis_interpretive_diagnostics_v0.1
+    analysis_status: post_primary_interpretation_only
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    input_phase2a_selected_summary: reports/phase2a/phase2a_v01_selected_family_inner_validation_summary.csv
+    input_phase2b_validation_scores: reports/phase2b/phase2b_v01_validation_scores.csv
+    input_phase2b_validation_predictions: reports/phase2b/phase2b_v01_validation_predictions.csv.gz
+    input_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    input_phase2c_final_scores: reports/phase2c/phase2c_v01_final_test_scores.csv
+    input_phase2c_final_predictions: reports/phase2c/phase2c_v01_final_test_predictions.csv.gz
+    input_primary_test_consumption: reports/phase2c/phase2c_v01_primary_test_consumption.json
+    input_phase2c_compliance: reports/phase2c/phase2c_v01_design_compliance.json
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    phase2c_output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    expected_film_rows: 13180
+    expected_validation_rows: 2297
+    expected_final_test_rows: 1881
+    expected_core_predictor_features: 37
+    bootstrap_replicates: 2000
+    bootstrap_seed: 750
+    minimum_subgroup_rows: 50
+    top_error_rows: 25
+    descriptive_subgroups:
+      - release_year
+      - language_group
+      - mpa_rating_group
+      - tmdb_release_pattern
+      - runtime_band_minutes
+      - genre_count_band
+      - all_core_genre_indicators
+    runtime_bands_minutes:
+      - "<=90"
+      - "91-120"
+      - ">120"
+    prohibited_actions:
+      model_refit: true
+      hyperparameter_search: true
+      feature_selection: true
+      model_family_selection: true
+      classification_threshold_tuning: true
+      probability_calibration_fitting: true
+      class_weight_changes: true
+      redefine_primary_results_from_subgroups: true
+    interpretation_policy:
+      primary_phase2c_metrics_remain_authoritative: true
+      subgroup_results_are_post_primary_exploratory: true
+      predictor_shift_results_are_post_primary_descriptive: true
+      probability_bin_results_are_diagnostic_not_calibration: true
+      deterministic_bootstrap_uses_frozen_predictions_only: true
+      later_model_changes_must_be_labeled_sensitivity_or_exploratory: true
+    outputs:
+      summary: reports/phase3a/phase3a_v01_summary.json
+      compliance: reports/phase3a/phase3a_v01_design_compliance.json
+      output_hash_manifest: reports/phase3a/phase3a_v01_output_hashes.json
+    next_stage: Phase_3B_interpretive_figures_tables_and_post_primary_sensitivity_plan
+
+phase3b:
+  interpretive_sensitivity_v01:
+    version: interpretive_figures_tables_post_primary_sensitivity_v0.1
+    analysis_status: post_primary_interpretation_and_sensitivity_only
+    input_phase0_candidate_cohort: data/processed/phase0_rt_candidate_cohort.parquet
+    input_core_predictor_matrix: data/processed/phase1b_core_predictor_matrix_v01.parquet
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    input_phase2b_validation_scores: reports/phase2b/phase2b_v01_validation_scores.csv
+    input_phase2b_validation_predictions: reports/phase2b/phase2b_v01_validation_predictions.csv.gz
+    input_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    input_phase2c_final_scores: reports/phase2c/phase2c_v01_final_test_scores.csv
+    input_phase2c_final_predictions: reports/phase2c/phase2c_v01_final_test_predictions.csv.gz
+    input_primary_test_consumption: reports/phase2c/phase2c_v01_primary_test_consumption.json
+    input_phase2c_compliance: reports/phase2c/phase2c_v01_design_compliance.json
+    input_phase3a_compliance: reports/phase3a/phase3a_v01_design_compliance.json
+    phase0_output_hash_manifest: reports/phase0/phase0_output_hashes.json
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    phase2a_output_hash_manifest: reports/phase2a/phase2a_v01_output_hashes.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    phase2c_output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    phase3a_output_hash_manifest: reports/phase3a/phase3a_v01_output_hashes.json
+    expected_film_rows: 13180
+    expected_validation_rows: 2297
+    expected_final_test_rows: 1881
+    expected_core_predictor_features: 37
+    gap_threshold_sensitivity_points: [5, 15]
+    gap_threshold_sensitivity_policy:
+      primary_T10_result_remains_authoritative: true
+      T5_T15_predeclared_in_phase1c: true
+      same_frozen_primary_HGB_hyperparameters: true
+      hyperparameter_retuning_allowed: false
+      validation_and_final_test_reported: true
+      status: post_primary_target_definition_sensitivity_only
+    critic_review_support_min_counts: [5, 10, 20, 40]
+    critic_review_support_policy:
+      role: post_primary_measurement_reliability_filter_only
+      allowed_as_predictor: false
+      source: canonical_phase0_archived_critic_review_support
+      audience_rating_count_available: false
+      symmetric_critic_audience_reliability_claim_allowed: false
+    permutation_repeats: 20
+    random_seed: 750
+    permutation_importance_policy:
+      exact_frozen_specification_refits: true
+      validation_refit_period: 1970-2014
+      validation_evaluation_period: 2015-2018
+      final_test_refit_period: 1970-2018
+      final_test_evaluation_period: 2019-2023
+      refit_metrics_must_reproduce_locked_results: true
+      result_role: post_primary_interpretive_association_not_causal_effect
+      model_selection_allowed: false
+    model_fit_accounting:
+      gap_threshold_sensitivity_fits: 4
+      permutation_importance_exact_refits: 6
+      total_post_primary_fits: 10
+    publication_figures:
+      format: [png_300dpi, svg]
+      source: locked_or_explicitly_post_primary_results_only
+    prohibited_actions:
+      redefine_phase2c_primary_result: true
+      hyperparameter_search: true
+      model_family_selection: true
+      feature_selection: true
+      class_weight_changes: true
+      probability_calibration_fitting: true
+      classification_threshold_tuning: true
+      critic_review_support_as_predictor: true
+      claim_permutation_importance_is_causal: true
+    outputs:
+      summary: reports/phase3b/phase3b_v01_summary.json
+      compliance: reports/phase3b/phase3b_v01_design_compliance.json
+      output_hash_manifest: reports/phase3b/phase3b_v01_output_hashes.json
+      figures_dir: reports/figures/phase3b
+    next_stage: Phase_3C_optional_post_primary_calibration_expanded_predictor_or_scope_sensitivities_then_final_reporting
+
+phase3c:
+  closeout_v01:
+    version: post_primary_calibration_threshold_closeout_v0.1
+    analysis_status: narrow_post_primary_probability_and_decision_closeout_only
+    input_phase2b_validation_scores: reports/phase2b/phase2b_v01_validation_scores.csv
+    input_phase2b_validation_predictions: reports/phase2b/phase2b_v01_validation_predictions.csv.gz
+    input_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    input_phase2c_final_scores: reports/phase2c/phase2c_v01_final_test_scores.csv
+    input_phase2c_final_predictions: reports/phase2c/phase2c_v01_final_test_predictions.csv.gz
+    input_primary_test_consumption: reports/phase2c/phase2c_v01_primary_test_consumption.json
+    input_phase3b_compliance: reports/phase3b/phase3b_v01_design_compliance.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    phase2c_output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    phase3a_output_hash_manifest: reports/phase3a/phase3a_v01_output_hashes.json
+    phase3b_output_hash_manifest: reports/phase3b/phase3b_v01_output_hashes.json
+    expected_validation_rows: 2297
+    expected_final_test_rows: 1881
+    calibration_bins: 10
+    probability_calibration_policy:
+      fit_period: 2015-2018_validation_only
+      final_test_role: transport_evaluation_only
+      method_search_allowed: false
+      primary_multiclass_method: single_temperature_scaling
+      primary_multiclass_objective: multiclass_log_loss
+      primary_argmax_predictions_may_change: false
+      polarization_method: monotonic_logistic_recalibration
+      polarization_objective: binary_log_loss
+      transformations_fitted: 2
+      estimator_model_refits: 0
+    polarization_threshold_grid: [0.05, 0.06, 0.07, 0.08, 0.09, 0.10, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.17, 0.18, 0.19, 0.20, 0.21, 0.22, 0.23, 0.24, 0.25, 0.26, 0.27, 0.28, 0.29, 0.30, 0.31, 0.32, 0.33, 0.34, 0.35, 0.36, 0.37, 0.38, 0.39, 0.40, 0.41, 0.42, 0.43, 0.44, 0.45, 0.46, 0.47, 0.48, 0.49, 0.50, 0.51, 0.52, 0.53, 0.54, 0.55, 0.56, 0.57, 0.58, 0.59, 0.60, 0.61, 0.62, 0.63, 0.64, 0.65, 0.66, 0.67, 0.68, 0.69, 0.70, 0.71, 0.72, 0.73, 0.74, 0.75, 0.76, 0.77, 0.78, 0.79, 0.80, 0.81, 0.82, 0.83, 0.84, 0.85, 0.86, 0.87, 0.88, 0.89, 0.90, 0.91, 0.92, 0.93, 0.94, 0.95]
+    polarization_threshold_policy:
+      selection_period: 2015-2018_validation_only
+      selection_metric: balanced_accuracy
+      tie_break_1: closest_to_locked_default_0.50
+      tie_break_2: lower_threshold
+      default_threshold: 0.50
+      final_test_threshold_curve_allowed: false
+      final_test_role: evaluate_exactly_default_and_validation_selected_threshold
+      calibrated_probabilities_used_for_threshold_selection: false
+    prohibited_actions:
+      redefine_phase2c_results: true
+      estimator_refit: true
+      hyperparameter_search: true
+      model_family_selection: true
+      feature_selection: true
+      expanded_predictor_modeling: true
+      class_weight_changes: true
+      calibration_method_search: true
+      final_test_calibration_parameter_selection: true
+      final_test_threshold_selection: true
+      final_test_threshold_curve: true
+      post_test_model_rescue: true
+    outputs:
+      summary: reports/phase3c/phase3c_v01_summary.json
+      compliance: reports/phase3c/phase3c_v01_design_compliance.json
+      output_hash_manifest: reports/phase3c/phase3c_v01_output_hashes.json
+      figures_dir: reports/figures/phase3c
+    next_stage: final_reporting_and_separate_versioned_population_reproducibility_analysis_only_if_scope_adjudication_is_completed
+
+phase4a:
+  definitive_package_v01:
+    version: definitive_analysis_package_reporting_freeze_v0.1.1
+    analysis_status: reporting_consolidation_only
+    input_phase3a_summary: reports/phase3a/phase3a_v01_summary.json
+    input_phase3b_compliance: reports/phase3b/phase3b_v01_design_compliance.json
+    input_phase3c_compliance: reports/phase3c/phase3c_v01_design_compliance.json
+    input_phase3c_summary: reports/phase3c/phase3c_v01_summary.json
+    input_primary_results_table: reports/phase3b/phase3b_v01_primary_results_table.csv
+    input_final_test_metrics: reports/phase3a/phase3a_v01_final_test_metrics.csv
+    input_final_test_per_class_metrics: reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv
+    input_key_drift_table: reports/phase3b/phase3b_v01_key_drift_table.csv
+    input_gap_threshold_sensitivity_scores: reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv
+    input_review_support_sensitivity: reports/phase3b/phase3b_v01_review_support_sensitivity.csv
+    input_permutation_importance_stability: reports/phase3b/phase3b_v01_permutation_importance_stability.csv
+    input_probability_calibration_metrics: reports/phase3c/phase3c_v01_probability_calibration_metrics.csv
+    input_polarization_threshold_transport: reports/phase3c/phase3c_v01_polarization_threshold_transport.csv
+    input_phase3b_figure_registry: reports/phase3b/phase3b_v01_figure_registry.csv
+    input_phase3c_figure_registry: reports/phase3c/phase3c_v01_figure_registry.csv
+    phase3a_output_hash_manifest: reports/phase3a/phase3a_v01_output_hashes.json
+    phase3b_output_hash_manifest: reports/phase3b/phase3b_v01_output_hashes.json
+    phase3c_output_hash_manifest: reports/phase3c/phase3c_v01_output_hashes.json
+    stable_feature_rows: 10
+    reporting_policy:
+      locked_phase2c_primary_results_remain_authoritative: true
+      phase3a_phase3b_phase3c_remain_post_primary: true
+      new_modeling_allowed: false
+      new_probability_transformations_allowed: false
+      new_threshold_search_allowed: false
+      new_feature_selection_allowed: false
+      final_test_parameter_selection_allowed: false
+      interpretation_guide_is_submission_ready_thesis_prose: false
+    outputs:
+      report_dir: reports/phase4a
+      summary: reports/phase4a/phase4a_v01_summary.json
+      compliance: reports/phase4a/phase4a_v01_design_compliance.json
+      output_hash_manifest: reports/phase4a/phase4a_v01_output_hashes.json
+    next_stage: final_thesis_preparation_and_defense_materials_outside_model_development
+
+phase5a:
+  v2_design_freeze_v01:
+    version: diagnostic_driven_model_v2_experimental_design_freeze_v0.1
+    analysis_status: new_separately_versioned_post_primary_model_v2_design_freeze
+    input_phase4a_compliance: reports/phase4a/phase4a_v01_design_compliance.json
+    input_phase4a_summary: reports/phase4a/phase4a_v01_summary.json
+    phase4a_output_hash_manifest: reports/phase4a/phase4a_v01_output_hashes.json
+    input_phase1b_summary: reports/phase1b/phase1b_v01_summary.json
+    input_predictor_registry: reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv
+    input_phase1c_design_freeze: reports/phase1c/phase1c_v01_design_freeze.json
+    existing_population_rows: 13180
+    v2_development_period: 1970-2018
+    v2_development_rows_from_existing_freeze: 11299
+    historical_benchmark_period: 2019-2023
+    historical_benchmark_rows_from_existing_freeze: 1881
+    historical_benchmark_status: previously_exposed_post_primary_historical_benchmark
+    historical_benchmark_independent_test: false
+    new_independent_v2_test_requires_future_data: true
+    temporal_validation:
+      protocol: five_expanding_window_year_blocks_through_2018_only
+      random_kfold_allowed: false
+      folds:
+        - {fold_id: v2_fold_1, fit_years: 1970-1999, evaluation_years: 2000-2004}
+        - {fold_id: v2_fold_2, fit_years: 1970-2004, evaluation_years: 2005-2008}
+        - {fold_id: v2_fold_3, fit_years: 1970-2008, evaluation_years: 2009-2011}
+        - {fold_id: v2_fold_4, fit_years: 1970-2011, evaluation_years: 2012-2014}
+        - {fold_id: v2_fold_5, fit_years: 1970-2014, evaluation_years: 2015-2018}
+    predictor_sets:
+      P0: core37_exact_phase1b
+      P1: core37_plus_secondary27_expanded64
+      P2: expanded64_plus_all_predeclared_interaction_families
+      P3: P2_plus_training_fold_only_target_blind_redundancy_control
+    interaction_families:
+      - mpa_x_genre
+      - release_pattern_x_genre
+      - release_pattern_x_language
+      - mpa_x_release_pattern
+      - runtime_x_genre
+      - release_year_x_release_pattern
+      - documentary_x_language
+    preprocessing:
+      fit_scope: training_fold_only
+      target_encoding_allowed: false
+      global_future_frequency_grouping_allowed: false
+      high_cardinality_min_training_count: 20
+      redundancy_absolute_association_threshold: 0.90
+    hgb_grid:
+      learning_rate: [0.05, 0.1]
+      max_leaf_nodes: [15, 31]
+      l2_regularization: [0.0, 1.0]
+      max_iter: 150
+      early_stopping: false
+    selection_policy:
+      primary_gap_direction_t10: maximize_mean_temporal_macro_f1
+      secondary_score_gap_regression: minimize_mean_temporal_mae
+      secondary_polarization_binary: maximize_mean_temporal_balanced_accuracy
+      exact_tie_precision_decimals: 12
+      exact_tie_break: lower_temporal_fold_sd_then_candidate_order_M1_M3_M2_M4_then_config_id
+      secondary_metrics_override_primary_metric: false
+      access_2019_2023_for_selection: false
+    reception_atlas:
+      execution_phase: Phase_5E_R_after_v2_freeze
+      entity_types: [actor, genre, writer, director, production_company]
+      ranking_families: [divisiveness, highest_joint_reception, lowest_joint_reception]
+      may_influence_v2_selection: false
+      production_company_may_be_substituted_with_distributor: false
+    outputs:
+      report_dir: reports/phase5a
+      design_freeze: reports/phase5a/phase5a_v01_design_freeze.json
+      compliance: reports/phase5a/phase5a_v01_design_compliance.json
+      summary: reports/phase5a/phase5a_v01_summary.json
+      output_hash_manifest: reports/phase5a/phase5a_v01_output_hashes.json
+      reports_complete: reports/phase5a/phase5a_reports_complete.txt
+    next_stage: Phase_5B_development_only_diagnostics_under_frozen_design
+
+phase5b:
+  development_diagnostics_v01:
+    version: development_only_statistical_structural_diagnostics_v0.1
+    analysis_status: development_only_diagnostics_before_model_v2_candidate_competition
+    input_phase5a_design_freeze: reports/phase5a/phase5a_v01_design_freeze.json
+    input_phase5a_compliance: reports/phase5a/phase5a_v01_design_compliance.json
+    input_phase5a_summary: reports/phase5a/phase5a_v01_summary.json
+    phase5a_output_hash_manifest: reports/phase5a/phase5a_v01_output_hashes.json
+    input_predictor_registry: reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv
+    input_feature_candidates: data/processed/phase1b_feature_candidates_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    input_phase2b_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    input_interaction_registry: reports/phase5a/phase5a_v01_interaction_registry.csv
+    development_period: 1970-2018
+    development_rows: 11299
+    historical_benchmark_period: 2019-2023
+    historical_benchmark_access_allowed: false
+    historical_benchmark_rows_materialized_expected: 0
+    crossfit_reference:
+      candidate_id: M0_v1_exact_reference
+      specification_source: frozen_phase2b_selected_HGB_specifications
+      model_v2_selection_eligible: false
+      temporal_folds: 5
+      tasks: 3
+      expected_predictive_estimator_fits: 15
+      hyperparameter_retuning_allowed: false
+    diagnostics:
+      predictor_redundancy:
+        absolute_association_threshold: 0.90
+        pruning_target_aware: false
+        fold_local_stability: true
+      interactions:
+        families: 7
+        outcome: score_gap
+        formal_test: core37_adjusted_nested_OLS_partial_F
+        temporal_utility: held_out_MAE_delta_reduced_minus_full
+        fold_local_p_adjustment: benjamini_hochberg_FDR
+        full_development_followup_p_adjustment: holm
+      rarity:
+        nearest_neighbors: 5
+        category_encoding: fold_local_target_free_frequency_rarity
+        numeric_encoding: training_fold_median_imputation_and_standardization
+        rare_category_min_training_rows: 20
+      influence:
+        model: core37_OLS_companion
+        diagnostics: [standardized_residual, leverage, cooks_d]
+        cooks_d_hgb_interpretation_allowed: false
+      subgroup_errors:
+        minimum_rows_per_level: 50
+        language_min_rows: 100
+        dimensions: [tmdb_release_pattern, mpa_rating_group, language_base_grouped, fold_id]
+        omnibus_p_adjustment: benjamini_hochberg_FDR
+        pairwise_p_adjustment: holm
+      robust_regression:
+        bootstrap_replicates: 1000
+        trim_fraction_each_tail: 0.10
+        measures: [mae, median_absolute_error, trimmed_mean_absolute_error, rmse, q90_absolute_error, q95_absolute_error]
+      covariate_adjusted:
+        model: core37_OLS_main_effects_HC3
+        causal_claim_allowed: false
+      mixed_effects:
+        grouping_factor: distributor
+        minimum_group_rows: 5
+        minimum_eligible_groups: 20
+        minimum_total_eligible_rows: 500
+        model: one_way_random_intercept_method_of_moments_exploratory
+        outcomes: [raw_score_gap, core37_OLS_residual_score_gap]
+        predictive_primary_claim_allowed: false
+    reception_atlas:
+      execute_in_phase5b: false
+      reserved_phase: Phase_5E_R_after_v2_freeze
+      may_influence_v2_selection: false
+    outputs:
+      report_dir: reports/phase5b
+      figures_dir: reports/figures/phase5b
+      summary: reports/phase5b/phase5b_v01_summary.json
+      compliance: reports/phase5b/phase5b_v01_design_compliance.json
+      protocol: reports/phase5b/phase5b_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5b/phase5b_v01_output_hashes.json
+      reports_complete: reports/phase5b/phase5b_reports_complete.txt
+    next_stage: Phase_5C_candidate_model_competition_under_frozen_Phase5A_design
+
+phase5c:
+  candidate_model_competition_v01:
+    version: frozen_temporal_candidate_model_competition_v0.1
+    analysis_status: selection_eligible_model_v2_competition_before_exposed_historical_benchmark
+    input_phase5a_summary: reports/phase5a/phase5a_v01_summary.json
+    input_phase5a_compliance: reports/phase5a/phase5a_v01_design_compliance.json
+    phase5a_output_hash_manifest: reports/phase5a/phase5a_v01_output_hashes.json
+    input_phase5b_summary: reports/phase5b/phase5b_v01_summary.json
+    input_phase5b_compliance: reports/phase5b/phase5b_v01_design_compliance.json
+    input_phase5b_redundancy_fold_detail: reports/phase5b/phase5b_v01_redundancy_fold_detail.csv
+    phase5b_output_hash_manifest: reports/phase5b/phase5b_v01_output_hashes.json
+    input_predictor_registry: reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv
+    input_feature_candidates: data/processed/phase1b_feature_candidates_v01.parquet
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    input_phase2b_final_model_specifications: reports/phase2b/phase2b_v01_final_model_specifications.json
+    phase2b_output_hash_manifest: reports/phase2b/phase2b_v01_output_hashes.json
+    development_period: 1970-2018
+    development_rows: 11299
+    historical_benchmark_period: 2019-2023
+    historical_benchmark_access_allowed: false
+    historical_benchmark_rows_materialized_expected: 0
+    temporal_folds: 5
+    candidates:
+      reference: M0_v1_exact_reference
+      selection_eligible: [M1_expanded_hgb, M2_interaction_hgb, M3_redundancy_controlled_hgb, M4_release_regime_experts_hgb]
+      hgb_grid_configs_per_task_candidate: 8
+      base_selection_eligible_pooled_fits: 480
+    preprocessing:
+      fit_scope: training_fold_only
+      high_cardinality_min_training_count: 20
+      redundancy_absolute_association_threshold: 0.90
+      P3_base_redundancy_source: phase5b_frozen_fold_local_target_blind_selection
+      interaction_vocabulary_fit_scope: training_fold_only
+      target_encoding_allowed: false
+    m4_release_regime_experts:
+      minimum_training_rows: 500
+      classification_min_rows_per_class: 50
+      unsupported_regime_prediction: pooled_fallback
+    selection:
+      exact_tie_precision_decimals: 12
+      tie_break: lower_temporal_fold_sd_then_candidate_order_M1_M3_M2_M4_then_config_id
+      primary_gap_direction_t10: maximize_mean_temporal_macro_f1
+      secondary_score_gap_regression: minimize_mean_temporal_mae
+      secondary_polarization_binary: maximize_mean_temporal_balanced_accuracy
+      secondary_metrics_override_primary_metric: false
+    paired_development_comparison:
+      bootstrap_replicates: 1000
+      improvement_sign: positive_always_means_selected_v2_better_than_M0
+    nonselection_companions:
+      AIC_BIC_and_robust_models_may_compete_for_primary_selection: false
+      phase5b_diagnostics_remain_interpretive: true
+    reception_atlas:
+      execute_in_phase5c: false
+      reserved_phase: Phase_5E_R_after_v2_freeze
+      may_influence_v2_selection: false
+    outputs:
+      report_dir: reports/phase5c
+      figures_dir: reports/figures/phase5c
+      summary: reports/phase5c/phase5c_v01_summary.json
+      compliance: reports/phase5c/phase5c_v01_design_compliance.json
+      protocol: reports/phase5c/phase5c_v01_competition_protocol.json
+      frozen_v2_specifications: reports/phase5c/phase5c_v01_frozen_v2_specifications.json
+      output_hash_manifest: reports/phase5c/phase5c_v01_output_hashes.json
+      reports_complete: reports/phase5c/phase5c_reports_complete.txt
+    next_stage: Phase_5D_previously_exposed_2019_2023_historical_benchmark_after_v2_freeze
+
+phase5d:
+  historical_benchmark_v01:
+    version: paired_previously_exposed_historical_benchmark_v0.1
+    analysis_status: one_time_paired_historical_benchmark_after_model_v2_freeze
+    input_phase5c_summary: reports/phase5c/phase5c_v01_summary.json
+    input_phase5c_compliance: reports/phase5c/phase5c_v01_design_compliance.json
+    input_frozen_v2_specifications: reports/phase5c/phase5c_v01_frozen_v2_specifications.json
+    input_phase5c_paired_development_comparison: reports/phase5c/phase5c_v01_paired_development_comparison.csv
+    phase5c_output_hash_manifest: reports/phase5c/phase5c_v01_output_hashes.json
+    input_phase5b_redundancy_development_selection: reports/phase5b/phase5b_v01_redundancy_development_selection.csv
+    phase5b_output_hash_manifest: reports/phase5b/phase5b_v01_output_hashes.json
+    input_phase2c_summary: reports/phase2c/phase2c_v01_summary.json
+    input_phase2c_compliance: reports/phase2c/phase2c_v01_design_compliance.json
+    input_phase2c_final_test_scores: reports/phase2c/phase2c_v01_final_test_scores.csv
+    input_phase2c_final_test_predictions: reports/phase2c/phase2c_v01_final_test_predictions.csv.gz
+    input_phase2c_final_test_per_class_metrics: reports/phase2c/phase2c_v01_final_test_per_class_metrics.csv
+    phase2c_output_hash_manifest: reports/phase2c/phase2c_v01_output_hashes.json
+    input_feature_candidates: data/processed/phase1b_feature_candidates_v01.parquet
+    input_predictor_registry: reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv
+    phase1b_output_hash_manifest: reports/phase1b/phase1b_v01_output_hashes.json
+    input_split_assignments: data/processed/phase1c_temporal_split_assignments_v01.parquet
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    development_period: 1970-2018
+    development_rows: 11299
+    historical_benchmark_period: 2019-2023
+    historical_benchmark_rows: 1881
+    historical_benchmark_status: previously_exposed_post_primary_historical_benchmark
+    v1_reference:
+      source: canonical_Phase2C_final_test_predictions
+      estimator_refits_in_phase5d: 0
+      exact_metric_replay_required: true
+    v2_refit:
+      source: frozen_Phase5C_task_specific_specifications
+      pooled_estimator_fits: 3
+      training_period: 1970-2018
+      evaluation_period: 2019-2023
+      hyperparameter_search_allowed: false
+      candidate_reselection_allowed: false
+      feature_family_selection_allowed: false
+      threshold_tuning_allowed: false
+      probability_calibration_allowed: false
+    P3_final_realization:
+      base_redundancy_source: phase5b_full_development_target_blind_selection
+      interaction_redundancy_scope: full_1970_2018_training_only
+      target_aware_pruning_allowed: false
+    M4_final_realization:
+      expert_support_rules_source: frozen_Phase5C_rules
+      minimum_training_rows: 500
+      classification_min_rows_per_class: 50
+      unsupported_regime_prediction: pooled_fallback
+    paired_comparison:
+      bootstrap_replicates: 1000
+      bootstrap_unit: film
+      improvement_sign: positive_always_means_Model_V2_better_than_Model_V1
+      annual_breakout: [2019, 2020, 2021, 2022, 2023]
+    post_benchmark_lock:
+      retuning_allowed: false
+      candidate_reselection_allowed: false
+      benchmark_may_reopen_phase5c: false
+      2019_2023_is_new_independent_test: false
+      prospective_future_data_required_for_new_independent_test: true
+    reception_atlas:
+      execute_in_phase5d: false
+      reserved_phase: Phase_5E_R
+      may_influence_model_selection: false
+    outputs:
+      report_dir: reports/phase5d
+      figures_dir: reports/figures/phase5d
+      summary: reports/phase5d/phase5d_v01_summary.json
+      compliance: reports/phase5d/phase5d_v01_design_compliance.json
+      protocol: reports/phase5d/phase5d_v01_benchmark_protocol.json
+      consumption: reports/phase5d/phase5d_v01_historical_benchmark_consumption.json
+      post_benchmark_lock: reports/phase5d/phase5d_v01_post_benchmark_v2_lock.json
+      output_hash_manifest: reports/phase5d/phase5d_v01_output_hashes.json
+      reports_complete: reports/phase5d/phase5d_reports_complete.txt
+    next_stage: Phase_5E_definitive_analysis_package_and_Phase_5E_R_reception_atlas
+
+phase5er:
+  reception_atlas_v01:
+    version: post_freeze_reception_divisiveness_atlas_v0.1
+    analysis_status: post_model_v2_freeze_target_derived_descriptive_atlas
+    input_phase5d_summary: reports/phase5d/phase5d_v01_summary.json
+    input_phase5d_compliance: reports/phase5d/phase5d_v01_design_compliance.json
+    input_phase5d_post_benchmark_lock: reports/phase5d/phase5d_v01_post_benchmark_v2_lock.json
+    phase5d_output_hash_manifest: reports/phase5d/phase5d_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    input_person_links: data/processed/phase1a_imdb_person_links_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    production_company_raw_cache: data/raw/tmdb/phase5er_tmdb_production_company_cache_v01.jsonl
+    production_company_links_parquet: data/processed/phase5er_production_company_links_v01.parquet
+    production_company_links_csv_gz: data/processed/phase5er_production_company_links_v01.csv.gz
+    input_production_company_links: data/processed/phase5er_production_company_links_v01.parquet
+    input_production_company_source_snapshot: reports/phase5er/phase5er_v01_production_company_source_snapshot.json
+    production_company_output_hash_manifest: reports/phase5er/phase5er_v01_production_company_output_hashes.json
+    entity_types: [actor, genre, writer, director, production_company]
+    principal_support_thresholds:
+      actor: 5
+      genre: 25
+      writer: 4
+      director: 4
+      production_company: 5
+    support_threshold_sensitivity:
+      actor: [3, 5, 10, 20]
+      genre: [10, 25, 50, 100]
+      writer: [3, 4, 8, 15]
+      director: [3, 4, 8, 15]
+      production_company: [3, 5, 10, 20]
+    ranking:
+      top_n: 15
+      divisiveness: reliability_adjusted_mean_absolute_audience_minus_critic_gap
+      highest_joint_reception: adjusted_min_of_mean_critic_and_mean_audience
+      lowest_joint_reception: adjusted_joint_mean_with_joint_max_secondary
+      shrinkage_prior_strength_films: 10.0
+      raw_statistics_also_reported: true
+      era_adjusted_descriptive_statistics_reported: true
+    bootstrap_replicates: 1000
+    random_seed: 853
+    bootstrap_unit: film_within_entity
+    actor_scope: IMDb_principal_cast_only
+    genres_overlap: true
+    production_company_source: TMDb_movie_details_post_freeze_enrichment
+    production_company_may_be_substituted_with_distributor: false
+    may_influence_model_v2_selection: false
+    causal_claim_allowed: false
+    top_n: 15
+    shrinkage_prior_strength_films: 10.0
+    outputs:
+      report_dir: reports/phase5er
+      figures_dir: reports/figures/phase5er
+      summary: reports/phase5er/phase5er_v01_summary.json
+      compliance: reports/phase5er/phase5er_v01_design_compliance.json
+      protocol: reports/phase5er/phase5er_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5er/phase5er_v01_output_hashes.json
+      reports_complete: reports/phase5er/phase5er_reports_complete.txt
+    next_stage: Phase_5E_definitive_Model_V2_analysis_package
+
+phase5e:
+  definitive_analysis_package_v01:
+    version: definitive_model_v2_analysis_package_v0.1
+    analysis_status: final_reporting_synthesis_after_frozen_v2_historical_benchmark_and_post_freeze_atlas
+    phase4a_output_hash_manifest: reports/phase4a/phase4a_v01_output_hashes.json
+    input_phase4a_final_figure_selection: reports/phase4a/phase4a_v01_final_figure_selection.csv
+    input_phase4a_limitations_registry: reports/phase4a/phase4a_v01_limitations_registry.csv
+    phase5b_output_hash_manifest: reports/phase5b/phase5b_v01_output_hashes.json
+    input_phase5b_summary: reports/phase5b/phase5b_v01_summary.json
+    input_phase5b_figure_registry: reports/phase5b/phase5b_v01_figure_registry.csv
+    phase5c_output_hash_manifest: reports/phase5c/phase5c_v01_output_hashes.json
+    input_phase5c_paired_development_comparison: reports/phase5c/phase5c_v01_paired_development_comparison.csv
+    input_phase5c_frozen_v2_specifications: reports/phase5c/phase5c_v01_frozen_v2_specifications.json
+    input_phase5c_figure_registry: reports/phase5c/phase5c_v01_figure_registry.csv
+    phase5d_output_hash_manifest: reports/phase5d/phase5d_v01_output_hashes.json
+    input_phase5d_summary: reports/phase5d/phase5d_v01_summary.json
+    input_phase5d_compliance: reports/phase5d/phase5d_v01_design_compliance.json
+    input_phase5d_paired_historical_benchmark: reports/phase5d/phase5d_v01_paired_historical_benchmark_comparison.csv
+    input_phase5d_development_to_historical_transport: reports/phase5d/phase5d_v01_development_to_historical_transport.csv
+    input_phase5d_figure_registry: reports/phase5d/phase5d_v01_figure_registry.csv
+    phase5er_output_hash_manifest: reports/phase5er/phase5er_v01_output_hashes.json
+    input_phase5er_summary: reports/phase5er/phase5er_v01_summary.json
+    input_phase5er_compliance: reports/phase5er/phase5er_v01_design_compliance.json
+    input_phase5er_rankings: reports/phase5er/phase5er_v01_all_entity_reception_rankings.csv
+    input_phase5er_source_audit: reports/phase5er/phase5er_v01_source_audit.csv
+    input_phase5er_support_audit: reports/phase5er/phase5er_v01_support_audit.csv
+    input_phase5er_support_sensitivity: reports/phase5er/phase5er_v01_support_threshold_sensitivity.csv
+    input_phase5er_figure_registry: reports/phase5er/phase5er_v01_figure_registry.csv
+    model_v2_selection_reopen_allowed: false
+    post_historical_benchmark_retuning_allowed: false
+    2019_2023_status: previously_exposed_post_primary_historical_benchmark
+    new_independent_v2_test_requires_prospective_data: true
+    reception_atlas_is_post_freeze_descriptive: true
+    production_company_may_be_substituted_with_distributor: false
+    outputs:
+      report_dir: reports/phase5e
+      summary: reports/phase5e/phase5e_v01_summary.json
+      compliance: reports/phase5e/phase5e_v01_design_compliance.json
+      protocol: reports/phase5e/phase5e_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5e/phase5e_v01_output_hashes.json
+      reports_complete: reports/phase5e/phase5e_reports_complete.txt
+    next_stage: prospective_future_cohort_confirmation_only_no_retrospective_retuning
+
+phase6a:
+  review_language_analysis_v01:
+    version: post_outcome_critic_review_language_analysis_v0.1
+    analysis_status: post_outcome_explanatory_descriptive_critical_discourse_analysis
+    input_phase5e_summary: reports/phase5e/phase5e_v01_summary.json
+    input_phase5e_compliance: reports/phase5e/phase5e_v01_design_compliance.json
+    phase5e_output_hash_manifest: reports/phase5e/phase5e_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.parquet
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    raw_review_csv: data/raw/rotten_tomatoes_movie_reviews.csv
+    raw_review_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+    expected_film_rows: 13180
+    review_csv_chunksize: 100000
+    text_policy:
+      language_source_field: reviewText
+      movie_synopsis_allowed: false
+      critics_consensus_allowed: false
+      review_state_as_language_feature_allowed: false
+      original_score_as_language_feature_allowed: false
+      score_sentiment_as_language_feature_allowed: false
+      raw_review_text_export_allowed: false
+      statistical_unit: film
+    principal_min_nonempty_reviews: 5
+    top_critic_min_nonempty_reviews: 3
+    support_sensitivity_thresholds: [1, 5, 10, 20, 40]
+    legacy_theme_status: prespecified_in_earlier_exploratory_notebook_not_independent_preregistration
+    ngram:
+      discovery_end_year: 2014
+      replication_start_year: 2015
+      min_df: 25
+      max_df: 0.80
+      max_features: 25000
+      discovery_fdr_q: 0.01
+      replication_fdr_q: 0.05
+      minimum_prevalence_difference: 0.03
+      vocabulary_fit_scope: discovery_period_only
+      replication_vocabulary_update_allowed: false
+    tfidf_top_terms_per_group: 50
+    close_reading:
+      films_per_group: 6
+      median_gap_slots_per_group: 3
+      raw_review_quotes_exported_in_phase6a: false
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      pre_release_prediction_claim_allowed: false
+      causal_claim_allowed: false
+      phase5_model_development_reopen_allowed: false
+    outputs:
+      report_dir: reports/phase6a
+      figures_dir: reports/figures/phase6a
+      summary: reports/phase6a/phase6a_v01_summary.json
+      compliance: reports/phase6a/phase6a_v01_design_compliance.json
+      protocol: reports/phase6a/phase6a_v01_analysis_protocol.json
+      source_audit: reports/phase6a/phase6a_v01_source_audit.json
+      output_hash_manifest: reports/phase6a/phase6a_v01_output_hashes.json
+      reports_complete: reports/phase6a/phase6a_reports_complete.txt
+    next_stage: Phase_6B_optional_structured_close_reading_or_final_thesis_integration
+  robustness_extension_v01:
+    version: review_language_robustness_extension_v0.1
+    analysis_status: post_outcome_descriptive_robustness_extension_no_model_reopening
+    input_phase6a_summary: reports/phase6a/phase6a_v01_summary.json
+    input_phase6a_compliance: reports/phase6a/phase6a_v01_design_compliance.json
+    input_phase6a_film_features: reports/phase6a/phase6a_v01_film_level_review_language_features.csv
+    input_phase6a_ngram_discovery: reports/phase6a/phase6a_v01_ngram_discovery_terms.csv
+    input_phase6a_ngram_replication: reports/phase6a/phase6a_v01_ngram_temporal_replication.csv
+    phase6a_output_hash_manifest: reports/phase6a/phase6a_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    raw_review_csv: data/raw/rotten_tomatoes_movie_reviews.csv
+    raw_review_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+    expected_film_rows: 13180
+    review_csv_chunksize: 100000
+    principal_min_nonempty_reviews: 5
+    cleaned_ngram:
+      discovery_end_year: 2014
+      replication_start_year: 2015
+      min_df: 25
+      max_df: 0.80
+      max_features: 25000
+      discovery_fdr_q: 0.01
+      replication_fdr_q: 0.05
+      minimum_prevalence_difference: 0.03
+      tfidf_top_terms_per_group: 50
+      cleaning_policy: outcome_blind_mechanical_html_archive_boilerplate_and_numeric_token_normalization
+      artifact_sentinel_terms: ["review spanish", "content review", "44", "46", "8217"]
+    conditioning:
+      pair: audience_higher_vs_critic_higher
+      critic_score_bin_widths: [10, 5]
+      primary_critic_score_bin_width: 10
+      bootstrap_replicates: 1000
+      random_seed: 6601
+      tiers:
+        - critic_score_era_support
+        - plus_primary_genre
+        - plus_genre_mpa_release_pattern
+      matched_stratum_weight: minimum_group_count
+      causal_claim_allowed: false
+      pre_release_prediction_claim_allowed: false
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase6a_v01_results_replacement_allowed: false
+      phase5_model_development_reopen_allowed: false
+    outputs:
+      report_dir: reports/phase6ar
+      figures_dir: reports/figures/phase6ar
+      summary: reports/phase6ar/phase6ar_v01_summary.json
+      compliance: reports/phase6ar/phase6ar_v01_design_compliance.json
+      protocol: reports/phase6ar/phase6ar_v01_analysis_protocol.json
+      cleaning_source_audit: reports/phase6ar/phase6ar_v01_cleaning_source_audit.json
+      output_hash_manifest: reports/phase6ar/phase6ar_v01_output_hashes.json
+      reports_complete: reports/phase6ar/phase6ar_reports_complete.txt
+    next_stage: Phase_6B_structured_close_reading_after_robustness_interpretation
+
+phase6b:
+  matched_structured_close_reading_v01:
+    version: matched_structured_close_reading_design_freeze_v0.1
+    analysis_status: post_outcome_qualitative_design_freeze_no_review_quotation_examination
+    input_phase6ar_summary: reports/phase6ar/phase6ar_v01_summary.json
+    input_phase6ar_compliance: reports/phase6ar/phase6ar_v01_design_compliance.json
+    phase6ar_output_hash_manifest: reports/phase6ar/phase6ar_v01_output_hashes.json
+    input_phase6a_film_features: reports/phase6a/phase6a_v01_film_level_review_language_features.csv
+    phase6a_output_hash_manifest: reports/phase6a/phase6a_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.parquet
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    raw_review_csv: data/raw/rotten_tomatoes_movie_reviews.csv
+    raw_review_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+    expected_film_rows: 13180
+    review_csv_chunksize: 100000
+    pair_sampling:
+      pair_groups: [critic_higher, audience_higher]
+      critic_score_bin_width: 10
+      strict_matching_keys: [critic_score_bin, release_era, review_support_bin, genre_primary_rt, mpa_rating, tmdb_us_theatrical_pattern]
+      min_nonempty_reviews_per_film: 10
+      pairs_per_era: 2
+      expected_pairs: 10
+      expected_films: 20
+      max_pairs_per_genre_soft_cap: 3
+      selection_language_features_allowed: false
+      review_wording_allowed_in_pair_selection: false
+    review_sampling:
+      reviews_per_film: 6
+      expected_selected_reviews: 120
+      target_top_critic_reviews_per_film: 3
+      prefer_distinct_publications: true
+      stable_hash_seed: 6610
+      review_text_column_read_during_design_freeze: false
+      review_text_exported_during_design_freeze: false
+      reliability_recode_fraction: 0.20
+      reliability_seed: 6611
+    coding:
+      coding_blind_to_reception_group_and_scores: true
+      primary_codes: [acting_performance, emotion_heart, humor_fun, fan_ip_nostalgia, uncertainty_hedging]
+      secondary_codes: [audience_orientation, family_accessibility, writing_story, blockbuster_spectacle]
+      contextual_codes: [prestige_awards, evaluative_valence, emergent_other]
+      emergent_codes_confirmatory_status_allowed: false
+      future_quote_pool_limited_to_frozen_review_ids: true
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase6a_or_phase6ar_results_replacement_allowed: false
+      pre_release_prediction_claim_allowed: false
+      causal_claim_allowed: false
+      phase5_model_development_reopen_allowed: false
+    outputs:
+      report_dir: reports/phase6b
+      summary: reports/phase6b/phase6b_v01_summary.json
+      compliance: reports/phase6b/phase6b_v01_design_compliance.json
+      protocol: reports/phase6b/phase6b_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase6b/phase6b_v01_output_hashes.json
+      reports_complete: reports/phase6b/phase6b_reports_complete.txt
+    next_stage: Phase_6B_v0_2_execute_blinded_structured_close_reading_on_frozen_review_ids
+  blinded_close_reading_v02:
+    version: blinded_structured_close_reading_packet_v0.2.1
+    analysis_status: post_outcome_blinded_close_reading_text_exposure_frozen_sample_no_outcome_unblinding
+    input_phase6b_v01_summary: reports/phase6b/phase6b_v01_summary.json
+    input_phase6b_v01_compliance: reports/phase6b/phase6b_v01_design_compliance.json
+    input_phase6b_v01_selected_review_ids: reports/phase6b/phase6b_v01_selected_review_ids.csv
+    input_phase6b_v01_recode_subset: reports/phase6b/phase6b_v01_reliability_recode_subset.csv
+    input_phase6b_v01_codebook: reports/phase6b/phase6b_v01_coding_codebook.csv
+    input_phase6b_v01_hypotheses: reports/phase6b/phase6b_v01_hypothesis_registry.csv
+    phase6b_v01_output_hash_manifest: reports/phase6b/phase6b_v01_output_hashes.json
+    raw_review_csv: data/raw/rotten_tomatoes_movie_reviews.csv
+    raw_review_sha256: fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f
+    review_csv_chunksize: 100000
+    packet:
+      primary_random_seed: 6620
+      recode_random_seed: 6621
+      primary_reviews: 120
+      allow_unavailable_frozen_review_text: true
+      substitute_unavailable_frozen_reviews: false
+      reliability_recode_reviews: 24
+      coding_text_cleanup: same_outcome_blind_mechanical_cleanup_as_phase6ar_v0_1
+      expose_pair_film_review_identity_in_primary_packet: false
+      expose_scores_or_reception_group_in_primary_packet: false
+      expose_critic_or_publication_in_primary_packet: false
+      sealed_key_open_before_coding_lock_allowed: false
+      quote_selection_during_coding_allowed: false
+    private_output_dir: data/interim/phase6b_v02
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      causal_claim_allowed: false
+      pre_release_prediction_claim_allowed: false
+    outputs:
+      report_dir: reports/phase6b
+      summary: reports/phase6b/phase6b_v02_summary.json
+      compliance: reports/phase6b/phase6b_v02_design_compliance.json
+      protocol: reports/phase6b/phase6b_v02_analysis_protocol.json
+      review_text_exposure_audit: reports/phase6b/phase6b_v02_review_text_exposure_audit.json
+      private_packet_manifest: reports/phase6b/phase6b_v02_private_packet_manifest.csv
+      unavailable_frozen_review_texts: reports/phase6b/phase6b_v02_unavailable_frozen_review_texts.csv
+      output_hash_manifest: reports/phase6b/phase6b_v02_output_hashes.json
+      reports_complete: reports/phase6b/phase6b_v02_reports_complete.txt
+    next_stage: complete_blinded_primary_coding_then_reliability_recode_then_unblind_analysis
+  pre_coding_availability_closeout_v022:
+    version: pre_coding_availability_closeout_v0.2.2
+    analysis_status: post_outcome_pre_coding_availability_closeout_no_review_prose_inspection_no_substitution
+    input_phase6b_v01_summary: reports/phase6b/phase6b_v01_summary.json
+    input_phase6b_v01_compliance: reports/phase6b/phase6b_v01_design_compliance.json
+    input_phase6b_v01_selected_review_ids: reports/phase6b/phase6b_v01_selected_review_ids.csv
+    input_phase6b_v01_recode_subset: reports/phase6b/phase6b_v01_reliability_recode_subset.csv
+    phase6b_v01_output_hash_manifest: reports/phase6b/phase6b_v01_output_hashes.json
+    input_phase6b_v02_summary: reports/phase6b/phase6b_v02_summary.json
+    input_phase6b_v02_compliance: reports/phase6b/phase6b_v02_design_compliance.json
+    input_phase6b_v02_exposure_audit: reports/phase6b/phase6b_v02_review_text_exposure_audit.json
+    input_phase6b_v02_unavailable_reviews: reports/phase6b/phase6b_v02_unavailable_frozen_review_texts.csv
+    phase6b_v02_output_hash_manifest: reports/phase6b/phase6b_v02_output_hashes.json
+    coverage_policy:
+      frozen_reviews_per_film: 6
+      primary_min_codable_reviews_per_film: 4
+      expected_primary_pairs: 9
+      expected_contextual_pairs: 1
+      contextual_pair_reviews_still_coded: true
+      post_freeze_review_substitution_allowed: false
+      reliability_pair_balance_required: false
+    outputs:
+      report_dir: reports/phase6b
+      film_coverage: reports/phase6b/phase6b_v022_codable_coverage_by_blind_film.csv
+      pair_coverage: reports/phase6b/phase6b_v022_codable_coverage_by_pair.csv
+      decision: reports/phase6b/phase6b_v022_coding_coverage_decision.json
+      protocol: reports/phase6b/phase6b_v022_analysis_protocol.json
+      compliance: reports/phase6b/phase6b_v022_design_compliance.json
+      summary: reports/phase6b/phase6b_v022_summary.json
+      output_hash_manifest: reports/phase6b/phase6b_v022_output_hashes.json
+      reports_complete: reports/phase6b/phase6b_v022_reports_complete.txt
+    next_stage: complete_blinded_primary_coding_using_v022_pair_hierarchy_then_reliability_recode_before_unblinding
+
+phase5f:
+  tier1_entity_reception_synthesis_v01:
+    version: tier1_entity_reception_synthesis_v0.1
+    analysis_status: post_model_v2_freeze_descriptive_synthesis_of_frozen_phase5er_rankings
+    phase5er_output_hash_manifest: reports/phase5er/phase5er_v01_output_hashes.json
+    input_phase5er_rankings: reports/phase5er/phase5er_v01_all_entity_reception_rankings.csv
+    input_phase5er_summary: reports/phase5er/phase5er_v01_summary.json
+    input_phase5er_compliance: reports/phase5er/phase5er_v01_design_compliance.json
+    entity_types: [actor, writer, director, genre, production_company]
+    top_n: 10
+    xy_map:
+      x: mean_critic_score
+      y: mean_audience_score
+      point_size: film_count
+      reference_line: audience_equals_critic
+      label_rule: union_of_phase5er_top5_divisive_highest_joint_lowest_joint
+    ranking_reuse:
+      divisiveness: phase5er_divisiveness_rank
+      highest_joint_reception: phase5er_highest_joint_rank
+      lowest_joint_reception: phase5er_lowest_joint_rank
+    new_estimator_fits_allowed: false
+    new_bootstrap_allowed: false
+    model_v2_selection_reopen_allowed: false
+    causal_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5f
+      figures_dir: reports/figures/phase5f
+      summary: reports/phase5f/phase5f_v01_summary.json
+      compliance: reports/phase5f/phase5f_v01_design_compliance.json
+      protocol: reports/phase5f/phase5f_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5f/phase5f_v01_output_hashes.json
+      reports_complete: reports/phase5f/phase5f_reports_complete.txt
+    next_stage: Tier_2_temporal_score_and_genre_composition_signal_hunting_if_requested
+
+phase5g:
+  tier2_temporal_genre_signal_hunt_v01:
+    version: tier2_temporal_score_and_genre_evolution_signal_hunt_v0.1
+    analysis_status: post_model_v2_freeze_descriptive_longitudinal_signal_hunt
+    phase5f_output_hash_manifest: reports/phase5f/phase5f_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.csv.gz
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    expected_film_rows: 13180
+    score_trends:
+      rolling_years: 5
+      annual_statistics: [mean, median]
+      gap_definition: audience_score_minus_critic_score
+      rolling_aggregation: direct_film_weighted_within_window
+    genre_composition:
+      membership_basis: one_RT_primary_genre_per_film
+      chart_top_n_genres: 10
+      multi_genre_fractional_counting: false
+      complete_decades_for_change: [1970, 1980, 1990, 2000, 2010]
+      partial_2020s_used_for_complete_decade_change: false
+    genre_focus:
+      requested_concepts: [Western, Musical, Gangster]
+      available_rt_primary_genres: [Western, Musical, Crime]
+      gangster_standalone_rt_primary_genre_available: false
+      crime_may_be_relabelled_as_gangster: false
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      phase6_work_modification_allowed: false
+      causal_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5g
+      figures_dir: reports/figures/phase5g
+      summary: reports/phase5g/phase5g_v01_summary.json
+      compliance: reports/phase5g/phase5g_v01_design_compliance.json
+      protocol: reports/phase5g/phase5g_v01_analysis_protocol.json
+      taxonomy_limitations: reports/phase5g/phase5g_v01_genre_taxonomy_limitations.json
+      output_hash_manifest: reports/phase5g/phase5g_v01_output_hashes.json
+      reports_complete: reports/phase5g/phase5g_reports_complete.txt
+    next_stage: review_real_phase5g_longitudinal_findings_before_tier3_runtime_signal_hunt
+
+phase5h:
+  tier3_runtime_reception_signal_hunt_v01:
+    version: tier3_runtime_reception_time_signal_hunt_v0.1
+    analysis_status: post_model_v2_freeze_descriptive_runtime_signal_hunt
+    phase5g_output_hash_manifest: reports/phase5g/phase5g_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.csv.gz
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    expected_film_rows: 13180
+    runtime:
+      measure: runtime_minutes_primary
+      provenance: IMDb_when_available_otherwise_RT
+      imputation_allowed: false
+      rolling_years: 5
+      fixed_bands: ["<80", "80–89", "90–99", "100–109", "110–119", "120–134", "135–149", "150–179", "180+"]
+      within_decade_quartiles: true
+    genre_stratification:
+      basis: genre_primary_rt
+      min_runtime_complete_films: 100
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      phase6_work_modification_allowed: false
+      causal_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5h
+      figures_dir: reports/figures/phase5h
+      summary: reports/phase5h/phase5h_v01_summary.json
+      compliance: reports/phase5h/phase5h_v01_design_compliance.json
+      protocol: reports/phase5h/phase5h_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5h/phase5h_v01_output_hashes.json
+      reports_complete: reports/phase5h/phase5h_reports_complete.txt
+    next_stage: review_real_phase5h_runtime_findings_before_tier4_director_case_studies
+
+phase5i:
+  tier4_director_career_case_studies_v01:
+    version: tier4_director_career_case_studies_v0.1
+    analysis_status: post_model_v2_freeze_descriptive_director_career_case_studies
+    phase5h_output_hash_manifest: reports/phase5h/phase5h_v01_output_hashes.json
+    input_entity_film_bridge: reports/phase5er/phase5er_v01_entity_film_bridge.csv.gz
+    phase5er_output_hash_manifest: reports/phase5er/phase5er_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.csv.gz
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    expected_film_rows: 13180
+    case_studies: 21
+    underlying_director_identities: 22
+    coen_policy: union_Joel_and_Ethan_directing_credits_then_deduplicate_by_film_id
+    career_stages:
+      method: ordered_directing_films_split_into_approximately_equal_thirds
+      minimum_films_per_stage_for_emphasis: 3
+    rolling_window_films: 5
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      phase6_work_modification_allowed: false
+      causal_claim_allowed: false
+      film_score_as_intrinsic_directing_quality_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5i
+      figures_dir: reports/figures/phase5i
+      summary: reports/phase5i/phase5i_v01_summary.json
+      compliance: reports/phase5i/phase5i_v01_design_compliance.json
+      protocol: reports/phase5i/phase5i_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5i/phase5i_v01_output_hashes.json
+      reports_complete: reports/phase5i/phase5i_reports_complete.txt
+    next_stage: review_real_phase5i_director_trajectory_findings_before_tier5_actor_to_director_transition_analysis
+
+phase5j:
+  tier5_actor_to_director_role_transition_v01:
+    version: tier5_actor_to_director_role_transition_case_studies_v0.1
+    analysis_status: post_model_v2_freeze_descriptive_actor_to_director_role_transition_case_studies
+    phase5i_output_hash_manifest: reports/phase5i/phase5i_v01_output_hashes.json
+    input_entity_film_bridge: reports/phase5er/phase5er_v01_entity_film_bridge.csv.gz
+    phase5er_output_hash_manifest: reports/phase5er/phase5er_v01_output_hashes.json
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    input_outcomes: data/processed/phase1c_outcomes_v01.csv.gz
+    phase1c_output_hash_manifest: reports/phase1c/phase1c_v01_output_hashes.json
+    expected_film_rows: 13180
+    case_studies: 14
+    expected_pure_role_supported_cases: 4
+    pure_role_min_films_each: 3
+    actor_only_prepost_min_films_each: 3
+    role_groups:
+      - actor_only
+      - director_only
+      - actor_and_director
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      phase6_work_modification_allowed: false
+      causal_claim_allowed: false
+      film_score_as_acting_quality_claim_allowed: false
+      film_score_as_directing_quality_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5j
+      figures_dir: reports/figures/phase5j
+      summary: reports/phase5j/phase5j_v01_summary.json
+      compliance: reports/phase5j/phase5j_v01_design_compliance.json
+      protocol: reports/phase5j/phase5j_v01_analysis_protocol.json
+      output_hash_manifest: reports/phase5j/phase5j_v01_output_hashes.json
+      reports_complete: reports/phase5j/phase5j_reports_complete.txt
+    next_stage: review_real_phase5j_role_transition_findings_before_tier6_oscar_event_study
+
+phase5k:
+  oscar_acting_event_design_freeze_v01:
+    version: oscar_acting_event_study_enrichment_design_freeze_v0.1
+    analysis_status: external_academy_enrichment_and_event_design_freeze_outcome_blind
+    upstream_phase: Phase_5J_v0.1.1
+    official_source: Academy_Awards_Database
+    academy_raw_html_dir: data/raw/academy/phase5k_v01
+    academy_source_manifest: reports/phase5k/phase5k_v01_academy_source_manifest.csv
+    academy_expected_html_pages: 190
+    academy_show_numbers: [1, 95]
+    academy_last_award_year_in_snapshot: 2022
+    acting_categories:
+      - actor_leading
+      - actor_supporting
+      - actress_leading
+      - actress_supporting
+    input_person_links: data/processed/phase1a_imdb_person_links_v01.csv.gz
+    input_metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+    phase1a_output_hash_manifest: reports/phase1a/phase1a_v01_output_hashes.json
+    expected_film_rows: 13180
+    identity_policy:
+      person_resolution: exact_outcome_blind_normalized_Academy_nominee_to_frozen_Phase1A_IMDb_person_name
+      event_film_resolution: exact_normalized_Academy_title_to_RT_or_IMDb_title_variant_within_plus_or_minus_2_years_for_resolved_person
+      fuzzy_matching_allowed: false
+      critic_audience_scores_allowed_for_identity_resolution: false
+      unresolved_or_ambiguous_cases: deterministic_manual_review_queue
+    primary_event:
+      definition: first_competitive_acting_Oscar_win
+      award_year_min: 1974
+      award_year_max: 2016
+      award_year_semantics: eligible_film_year_not_ceremony_year
+      event_film_excluded: true
+      pre_window_offsets: [-4, 0]
+      washout_year_offset: 1
+      post_window_offsets: [2, 6]
+      minimum_pre_acting_films: 3
+      minimum_post_acting_films: 3
+    control_policy:
+      source: same_award_year_same_acting_category_nonwinning_nominees
+      exclude_prior_or_same_year_acting_winner: true
+      exclude_any_acting_win_through_post_horizon: true
+      event_nominated_film_excluded: true
+      minimum_pre_acting_films: 3
+      minimum_post_acting_films: 3
+    v01_outcome_blind_policy:
+      phase1c_outcomes_loaded: false
+      critic_scores_read: false
+      audience_scores_read: false
+      score_gaps_read: false
+      reception_comparisons_allowed: false
+    model_policy:
+      estimator_model_fits: 0
+      model_v1_or_v2_modification_allowed: false
+      phase5_model_development_reopen_allowed: false
+      phase6_work_modification_allowed: false
+      causal_oscar_effect_claim_allowed: false
+      actor_performance_quality_claim_allowed: false
+    outputs:
+      report_dir: reports/phase5k
+      academy_records: reports/phase5k/phase5k_v01_academy_acting_records.csv
+      crosswalk_primary: reports/phase5k/phase5k_v01_academy_imdb_crosswalk_1974_2016.csv
+      manual_review_queue: reports/phase5k/phase5k_v01_identity_manual_review_queue.csv
+      first_win_events: reports/phase5k/phase5k_v01_first_win_event_registry.csv
+      candidate_controls: reports/phase5k/phase5k_v01_candidate_controls.csv
+      protocol: reports/phase5k/phase5k_v01_analysis_protocol.json
+      compliance: reports/phase5k/phase5k_v01_design_compliance.json
+      summary: reports/phase5k/phase5k_v01_summary.json
+      output_hash_manifest: reports/phase5k/phase5k_v01_output_hashes.json
+      reports_complete: reports/phase5k/phase5k_reports_complete.txt
+    next_stage: resolve_and_freeze_manual_identity_queue_before_phase5k_v02_reception_analysis

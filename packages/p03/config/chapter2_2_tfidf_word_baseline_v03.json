@@ -1,0 +1,46 @@
+{
+  "phase": "chapter2_2_tfidf_word_baseline",
+  "version": "v0.3",
+  "study_type": "RETROSPECTIVE_TEXT_AS_OBSERVED_IN_CACHE_NOT_HISTORICALLY_PRERELEASE",
+  "master_n": 13180,
+  "split_n": {"train": 9002, "validation": 2297, "test": 1881},
+  "source_n": {"usable_text": 13169, "missing_or_held": 11},
+  "inputs": {
+    "corpus": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+    "targets": "data/processed/chapter2_2_four_targets_v02.parquet",
+    "corpus_sha256": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets_sha256": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "corpus_report": "reports/chapter2/tfidf_plot_corpus_v02/report.json"
+  },
+  "target_names": [
+    "critic_score", "audience_score", "signed_gap_audience_minus_critic", "absolute_gap"
+  ],
+  "preprocessing": {
+    "missing_text": "retain_film_zero_tfidf_vector",
+    "description_normalization": "original_cached_normalized_text_no_additional_postoutcome_data",
+    "tfidf": {
+      "analyzer": "word", "ngram_range": [1, 2], "min_df": 3,
+      "max_df": 0.95, "max_features": 25000, "sublinear_tf": true,
+      "strip_accents": "unicode", "lowercase": true, "norm": "l2",
+      "token_pattern": "(?u)\\b\\w\\w+\\b"
+    }
+  },
+  "estimators": {
+    "dummy": {"strategy": "mean"},
+    "ridge": {"alpha": 10.0, "fit_intercept": true, "solver": "lsqr", "tol": 0.00001}
+  },
+  "evaluation": {
+    "fit_split": "train", "score_split": "validation",
+    "test_split_policy": "LOCKED_NOT_SCORED_NOT_TRANSFORMED",
+    "metrics": ["mae", "rmse", "r2"],
+    "derived_gap_comparison": true,
+    "hyperparameter_selection": "none_fixed_proof_of_baseline",
+    "clipping": "none"
+  },
+  "governance": {
+    "never_modify_upstream": true,
+    "no_review_text_or_sentiment_features": true,
+    "no_predicted_target_as_model_input": true,
+    "test_set_previously_used_elsewhere_not_pristine": true
+  }
+}

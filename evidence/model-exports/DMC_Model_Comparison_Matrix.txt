@@ -1,0 +1,91 @@
+DMC THESIS — COMPREHENSIVE MODEL COMPARISON MATRIX
+===========================================================
+
+IMPORTANT COMPARABILITY NOTE
+----------------------------
+The project contains results from different evaluation regimes.
+Do NOT rank models across sections as if every number came from the same holdout.
+
+SECTION A uses the single RF v0.1 validation period (n=2,642) and is appropriate
+for comparing Original RF vs Forward-selected RF vs Backward-eliminated RF.
+
+SECTION B uses the later, stricter pooled BT2-BT5 nested temporal protocol (n=5,875)
+and is appropriate for model-family comparisons among RF, HGBT, XGBoost, OLS,
+Ridge, Log-feature OLS, and the median dummy baseline.
+
+SECTION C shows the separate five-fold historical temporal stress test of the
+19-feature Forward RF models for Critic and Audience.
+
+
+SECTION A — RF v0.1 DEVELOPMENT / FEATURE-SELECTION COMPARISON
+==============================================================
+          Target                   Model Family Features             Evaluation    N       MAE      RMSE       R2                                                         Note
+    Critic Score        Original RF v0.1     RF       63 Single v0.1 validation 2642 20.681342 24.683929 0.237051                                    Baseline full feature set
+    Critic Score    RF Forward Selection     RF       19 Single v0.1 validation 2642 19.884232 24.130481 0.270881 Best validation MAE among RF v0.1/feature-selection variants
+    Critic Score RF Backward Elimination     RF       58 Single v0.1 validation 2642 20.387902 24.414990 0.253586                                   Modest gain vs original RF
+  Audience Score        Original RF v0.1     RF       63 Single v0.1 validation 2642 14.734741 18.037280 0.279016                                    Baseline full feature set
+  Audience Score    RF Forward Selection     RF       19 Single v0.1 validation 2642 14.169842 17.449950 0.325205 Best validation MAE among RF v0.1/feature-selection variants
+  Audience Score RF Backward Elimination     RF       56 Single v0.1 validation 2642 14.278075 17.536607 0.318486                                      Improved vs original RF
+Signed Score Gap        Original RF v0.1     RF       63 Single v0.1 validation 2642 17.099612 22.201134 0.123580                                    Baseline full feature set
+Signed Score Gap    RF Forward Selection     RF       17 Single v0.1 validation 2642 16.893339 22.093440 0.132062      Lowest MAE; near-tie with backward on secondary metrics
+Signed Score Gap RF Backward Elimination     RF       56 Single v0.1 validation 2642 16.958107 22.091173 0.132240              Slightly better RMSE/R2 than forward; worse MAE
+
+
+SECTION B — FINAL MODEL-FAMILY CHALLENGE (BT2-BT5 NESTED TEMPORAL)
+=================================================================
+          Target                   Model               Family Features                     Evaluation    N       MAE      RMSE        R2                                                         Note
+    Critic Score            RF incumbent        Random Forest       63 BT2-BT5 pooled nested temporal 5875 18.851400 22.691828  0.328660                            Historical nonlinear RF benchmark
+    Critic Score    HGBT nested-selected HistGradientBoosting       63 BT2-BT5 pooled nested temporal 5875 18.379372 22.905734  0.315943                                      FROZEN WINNER; best MAE
+    Critic Score XGBoost nested-selected              XGBoost       63 BT2-BT5 pooled nested temporal 5875 18.429248 22.684486  0.329094                      Near-tie with HGBT; no MAE displacement
+    Critic Score                     OLS               Linear       63 BT2-BT5 pooled nested temporal 5875 19.100127 23.247547  0.295375                                             Linear benchmark
+    Critic Score   Ridge nested-selected                Ridge       63 BT2-BT5 pooled nested temporal 5875 19.066901 23.175493  0.299736                            Best linear-family MAE for Critic
+    Critic Score         Log-feature OLS Linear/log-predictor       63 BT2-BT5 pooled nested temporal 5875 19.083070 23.248782  0.295301                          Signed-log numeric predictors + OLS
+    Critic Score            Median dummy             Baseline        - BT2-BT5 pooled nested temporal 5875 24.513872 29.364668 -0.124226                                           No-skill reference
+  Audience Score            RF incumbent        Random Forest       62 BT2-BT5 pooled nested temporal 5875 13.083968 16.287881  0.326465                         FROZEN WINNER; release_year excluded
+  Audience Score    HGBT nested-selected HistGradientBoosting       62 BT2-BT5 pooled nested temporal 5875 13.255453 16.732908  0.289157                                                Worse than RF
+  Audience Score XGBoost nested-selected              XGBoost       62 BT2-BT5 pooled nested temporal 5875 13.051755 16.411384  0.316212 Numerically lowest MAE, but paired CI crossed 0; RF retained
+  Audience Score                     OLS               Linear       62 BT2-BT5 pooled nested temporal 5875 13.377493 16.725095  0.289820                                             Linear benchmark
+  Audience Score   Ridge nested-selected                Ridge       62 BT2-BT5 pooled nested temporal 5875 13.362862 16.674714  0.294092                                 Regularized linear benchmark
+  Audience Score         Log-feature OLS Linear/log-predictor       62 BT2-BT5 pooled nested temporal 5875 13.329011 16.648105  0.296344                          Best linear-family MAE for Audience
+  Audience Score            Median dummy             Baseline        - BT2-BT5 pooled nested temporal 5875 17.195915 20.869100 -0.105703                                           No-skill reference
+Signed Score Gap            RF incumbent        Random Forest       61 BT2-BT5 pooled nested temporal 5875 15.243301 19.240025  0.139917                        US theatrical timing sin/cos excluded
+Signed Score Gap    HGBT nested-selected HistGradientBoosting       61 BT2-BT5 pooled nested temporal 5875 14.849193 19.060578  0.155886                                      FROZEN WINNER; best MAE
+Signed Score Gap XGBoost nested-selected              XGBoost       61 BT2-BT5 pooled nested temporal 5875 14.945783 19.075771  0.154540                  Significantly worse than HGBT on paired MAE
+Signed Score Gap                     OLS               Linear       61 BT2-BT5 pooled nested temporal 5875 15.889496 19.843106  0.085154                                             Linear benchmark
+Signed Score Gap   Ridge nested-selected                Ridge       61 BT2-BT5 pooled nested temporal 5875 15.829736 19.765992  0.092250                        Best linear-family MAE for Signed Gap
+Signed Score Gap         Log-feature OLS Linear/log-predictor       61 BT2-BT5 pooled nested temporal 5875 15.885693 19.844992  0.084980                          Signed-log numeric predictors + OLS
+Signed Score Gap            Median dummy             Baseline        - BT2-BT5 pooled nested temporal 5875 16.713191 21.092808 -0.033708                                           No-skill reference
+
+
+SECTION C — FORWARD RF-19 HISTORICAL TEMPORAL STRESS TEST
+=========================================================
+        Target          Model        Family  Features    N       MAE      RMSE       R2                            Note
+  Critic Score  RF-19 Forward Random Forest        19 6955 20.249616 24.890517 0.189698     Lost to RF63 in all 5 folds
+  Critic Score      RF63 full Random Forest        63 6955 18.909519 22.883596 0.315099 Historical comparison reference
+Audience Score  RF-19 Forward Random Forest        19 6955 13.388729 16.701077 0.300757     Lost to RF62 in all 5 folds
+Audience Score RF62 incumbent Random Forest        62 6955 13.202315 16.401527 0.325615 Historical comparison reference
+
+
+FINAL TARGET-SPECIFIC FREEZE
+============================
+Critic Score     : HGBT (final-development specification H05_lr005_i300_leaf31_min30_l21)
+Audience Score   : Random Forest RF-62 (release_year excluded)
+Signed Score Gap : HGBT (final-development specification H02_lr003_i500_leaf31_min20_l21)
+
+WHY XGBOOST DID NOT DISPLACE THE FROZEN WINNERS
+-----------------------------------------------
+Critic: XGBoost MAE 18.429248 vs HGBT 18.379372; paired difference inconclusive.
+Audience: XGBoost MAE 13.051755 vs RF 13.083968, but the ~0.032-point advantage
+          was trivial and its paired bootstrap interval crossed zero; RF also had
+          better RMSE and R2, so the incumbent was retained.
+Signed Gap: XGBoost MAE 14.945783 vs HGBT 14.849193; XGBoost was significantly
+            worse on paired MAE.
+
+OTHER MODEL / TARGET NOTES
+--------------------------
+* XGBoost is the major recent model family that was easy to omit from a summary.
+* Median dummy is included as the no-skill baseline.
+* Absolute Gap was modeled in RF v0.1, but it was not carried into the final
+  three-target model-family challenge because its predictive signal remained weak.
+* The original RF v0.1 final-test results are intentionally not mixed into the
+  BT2-BT5 family rankings because that later period had already become exposed.

@@ -1,0 +1,10 @@
+task_id,model_id,model_family,specification,hyperparameter_search,selection_scope
+primary_gap_direction_t10,dummy_prior,baseline,DummyClassifier(strategy='prior'),none,none
+primary_gap_direction_t10,multinomial_logistic_l2,linear,multinomial logistic regression with L2 regularization,"C in [0.01,0.1,1,10]",inner_expanding_temporal_folds
+primary_gap_direction_t10,hist_gradient_boosting,nonlinear,histogram gradient boosting classifier,small predeclared grid,inner_expanding_temporal_folds
+secondary_score_gap_regression,dummy_median,baseline,DummyRegressor(strategy='median'),none,none
+secondary_score_gap_regression,ridge,linear,ridge regression,"alpha in [0.1,1,10,100]",inner_expanding_temporal_folds
+secondary_score_gap_regression,hist_gradient_boosting,nonlinear,histogram gradient boosting regressor,small predeclared grid,inner_expanding_temporal_folds
+secondary_polarization_binary,dummy_prior,baseline,DummyClassifier(strategy='prior'),none,none
+secondary_polarization_binary,logistic_l2,linear,binary logistic regression with L2 regularization,"C in [0.01,0.1,1,10]",inner_expanding_temporal_folds
+secondary_polarization_binary,hist_gradient_boosting,nonlinear,histogram gradient boosting classifier,small predeclared grid,inner_expanding_temporal_folds

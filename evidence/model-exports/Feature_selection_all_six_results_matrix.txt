@@ -1,0 +1,16 @@
+FORWARD / BACKWARD RANDOM FOREST FEATURE-SELECTION RESULTS
+=========================================================
+
+          Target   Method  Start Features  Selected Features  Removed  Full MAE  Selected MAE  MAE Improvement  MAE Improvement %  Full RMSE  Selected RMSE  RMSE Improvement  Full R2  Selected R2  R2 Change
+    Critic Score  Forward              63                 19       44 20.681342     19.884232         0.797110           3.854246  24.683929      24.130481          0.553448 0.237051     0.270881   0.033829
+  Audience Score  Forward              63                 19       44 14.734741     14.169842         0.564900           3.833795  18.037280      17.449950          0.587330 0.279016     0.325205   0.046189
+Signed Score Gap  Forward              63                 17       46 17.099612     16.893339         0.206273           1.206302  22.201134      22.093440          0.107695 0.123580     0.132062   0.008482
+    Critic Score Backward              63                 58        5 20.681342     20.387902         0.293440           1.418864  24.683929      24.414990          0.268939 0.237051     0.253586   0.016535
+  Audience Score Backward              63                 56        7 14.734741     14.278075         0.456667           3.099250  18.037280      17.536607          0.500673 0.279016     0.318486   0.039470
+Signed Score Gap Backward              63                 56        7 17.099612     16.958107         0.141504           0.827530  22.201134      22.091173          0.109961 0.123580     0.132240   0.008660
+
+Definitions:
+- Full MAE/RMSE/R2 are the verified 63-feature validation baseline for the same target.
+- Improvement is full-model error minus selected-model error; positive MAE/RMSE values indicate improvement.
+- R2 Change is selected R2 minus full-model R2; positive values indicate improvement.
+- The quarantined final-test partition was not used during forward selection or backward elimination.

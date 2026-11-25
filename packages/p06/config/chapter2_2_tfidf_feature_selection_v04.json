@@ -1,0 +1,35 @@
+{
+  "phase": "chapter2_2_retrospective_plot_tfidf_feature_selection",
+  "version": "v0.4",
+  "study_type": "RETROSPECTIVE_CACHE_PLOT_TEXT_NOT_CERTIFIED_PRERELEASE",
+  "master_n": 13180,
+  "split_n": {"train": 9002, "validation": 2297, "test": 1881},
+  "target_names": ["critic_score", "audience_score", "signed_gap_audience_minus_critic", "absolute_gap"],
+  "inputs": {
+    "corpus": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+    "targets": "data/processed/chapter2_2_four_targets_v02.parquet",
+    "corpus_sha256": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets_sha256": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v03_spec": "config/chapter2_2_tfidf_word_baseline_v03.json",
+    "v03_spec_sha256": "42135f1b33026235f596a5b06582c0efa09328d2bfc390b671a459efb0596b35",
+    "v03_builder": "scripts/build_chapter2_2_tfidf_baseline_v03.py",
+    "v03_report": "reports/chapter2/tfidf_word_baseline_v03/report.json",
+    "v03_validation_metrics": "reports/chapter2/tfidf_word_baseline_v03/validation_metrics.csv",
+    "v03_validation_metrics_sha256": "8c244e7719facf90c92958ce41d258473e19efcc1e94cff5c9322fdf35765d0f"
+  },
+  "selection": {
+    "folds": 3,
+    "grouping": "identical_nonempty_normalized_plot_text_grouped_within_train; missing_text_unique_film_group",
+    "selection_metric": "minimum_pooled_out_of_fold_MAE_per_target",
+    "tie_break": "MAE,RMSE,representation_name,alpha",
+    "alphas": [1.0, 10.0, 100.0],
+    "ridge": {"fit_intercept": true, "solver": "lsqr", "tol": 0.00001},
+    "representations": [
+      {"name": "word_unigram", "params": {"analyzer":"word","ngram_range":[1,1],"min_df":3,"max_df":0.95,"max_features":25000,"sublinear_tf":true,"strip_accents":"unicode","lowercase":true,"norm":"l2","token_pattern":"(?u)\\b\\w\\w+\\b"}},
+      {"name": "word_unigram_bigram", "params": {"analyzer":"word","ngram_range":[1,2],"min_df":3,"max_df":0.95,"max_features":25000,"sublinear_tf":true,"strip_accents":"unicode","lowercase":true,"norm":"l2","token_pattern":"(?u)\\b\\w\\w+\\b"}},
+      {"name": "char_wb_3to5", "params": {"analyzer":"char_wb","ngram_range":[3,5],"min_df":3,"max_df":0.95,"max_features":25000,"sublinear_tf":true,"strip_accents":"unicode","lowercase":true,"norm":"l2"}}
+    ]
+  },
+  "evaluation": {"fit_split":"train", "evaluate_split":"validation", "test_policy":"NO_TRANSFORM_NO_PREDICT_NO_METRIC", "do_not_tune_on_validation":true, "no_score_clipping":true},
+  "output_dir": "reports/chapter2/tfidf_feature_selection_v04"
+}

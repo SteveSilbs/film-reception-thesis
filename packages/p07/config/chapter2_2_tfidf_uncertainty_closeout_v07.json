@@ -1,0 +1,55 @@
+{
+  "phase": "chapter2_2_retrospective_tfidf_uncertainty_closeout",
+  "version": "v0.7",
+  "targets": [
+    "critic_score",
+    "audience_score",
+    "signed_gap_audience_minus_critic",
+    "absolute_gap"
+  ],
+  "inputs": {
+    "corpus": {
+      "path": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+      "sha256": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec"
+    },
+    "targets": {
+      "path": "data/processed/chapter2_2_four_targets_v02.parquet",
+      "sha256": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2"
+    },
+    "v04_oof": {
+      "path": "reports/chapter2/tfidf_feature_selection_v04/selected_train_oof_predictions.csv",
+      "sha256": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73"
+    },
+    "v06_oof": {
+      "path": "reports/chapter2/tfidf_alternative_models_v06/train_oof_predictions.csv",
+      "sha256": "7f29cc4b0dd4d8a18a4d8eaea9f850f6d40bb1cb76a3cdadb4a8aa4156cf4e4f"
+    },
+    "v06_cv": {
+      "path": "reports/chapter2/tfidf_alternative_models_v06/cv_results.csv",
+      "sha256": "406566c6033fc852e918457645613e35ca66c28e55ff60106b15a2e6f7684c52"
+    },
+    "v06_selected": {
+      "path": "reports/chapter2/tfidf_alternative_models_v06/selected_train_only.csv",
+      "sha256": "60f5385f1842fcf71761b44f13ec90d1c7b4d90c8844e5ffdf84a7b899355910"
+    },
+    "v06_report": {
+      "path": "reports/chapter2/tfidf_alternative_models_v06/report.json",
+      "sha256": "fe80a399ebb1948b3160bc1aaa5b2cc86f822b772b7608bbec7bc2860f378dd7"
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 5307,
+    "batch_size": 50,
+    "ci_quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "decision": {
+    "model_change_threshold_fraction": 0.01,
+    "no_promotion": true
+  },
+  "no_validation_or_test_access": true,
+  "output_dir": "reports/chapter2/tfidf_uncertainty_closeout_v07"
+}

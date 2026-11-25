@@ -1,0 +1,92 @@
+{
+  "phase": "6S",
+  "version": "v0.4",
+  "classification": "POST_OUTCOME_COMPUTATIONAL_FILM_LEVEL_OBSERVATIONAL",
+  "frozen_upstream": {
+    "design_v01_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+    "v02_spec_sha256": "c1ae4cdf40bbba5ec5dd7c185068d272e18366ccedb923e6a58648871b3d04ce",
+    "v02_review_parquet_sha256": "87db6650f05f34d8e6195c4048d82f7cccc78f85e547d6721c1eeef581ae344e",
+    "v02_film_parquet_sha256": "3ebbcfbae1179e16fd181e7535fef604bff9d660d5331201b1616221e9db9cf8",
+    "v03_spec_sha256": "21861d78ccb8e113a4b44d62944db4ad05963f66d0d03f74978dfbb726e1746d",
+    "v03_sample_registry_sha256": "d6d5d00d997292ef7a53b665848af3013ab4b54c29b9eda9546b1341f5826030",
+    "v03_required_status": "PASS_V03_VALIDATION_AND_BLIND_SAMPLE"
+  },
+  "inputs": {
+    "canonical_master": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "v02_review_scores": "data/processed/phase6s_v02_review_sentiment.parquet",
+    "v02_film_scores": "data/processed/phase6s_v02_film_sentiment.parquet",
+    "v02_report": "reports/phase6s/v02_dual_scoring/report.json",
+    "v03_report": "reports/phase6s/v03_validation/report.json",
+    "v03_sample_registry": "data/processed/phase6s_v03_blind_sample_registry.parquet",
+    "design_v01": "config/phase6s_design_freeze_v01.json",
+    "v02_spec": "config/phase6s_v02_scoring_spec.json",
+    "v03_spec": "config/phase6s_v03_validation_spec.json",
+    "optional_deferral_status": "reports/phase6s/v031a_annotation_status/status.json"
+  },
+  "expected": {
+    "films": 13180,
+    "films_with_reviews": 13079,
+    "eligible_review_rows": 949675,
+    "top_critic_review_rows": 290878,
+    "principal_ge5_films": 12647,
+    "top_ge3_films": 11196
+  },
+  "frozen_estimands": {
+    "inference_unit": "film, each film equally weighted (not each review)",
+    "discover_year_range": [1970, 2014],
+    "replicate_year_range": [2015, 2023],
+    "primary_min_reviews": 5,
+    "paired_top_other_min_each": 3,
+    "genre_indicators": ["genre_action", "genre_comedy", "genre_drama", "genre_horror", "genre_documentary", "genre_animation", "genre_romance", "genre_mystery_thriller"],
+    "era_cutpoints": [1970,1990,2005,2015,2024],
+    "base_covariates": ["critic_score_centered", "critic_score_centered_squared", "log1p_review_count", "era_dummies_drop_first", "eight_frozen_genre_indicators"],
+    "S3": {
+      "outcome": "absolute(audience_score - critic_score)",
+      "estimators": ["textblob", "vader"],
+      "main_predictor": "sd_[method]_score",
+      "additional_covariate": "mean_[method]_score",
+      "interpretation": "algorithmic score dispersion association with absolute reception gap, controlling for mean score and fixed covariates"
+    },
+    "S4": {
+      "outcome": "audience_score",
+      "estimators": ["textblob", "vader"],
+      "main_predictor": "mean_[method]_score",
+      "incremental_explained_variance": "within-period in-sample R2 increase over the same base controls; explanatory, not predictive",
+      "interpretation": "conditional post-outcome association, not pre-release prediction"
+    },
+    "S5": {
+      "outcomes": ["top_minus_other_textblob_mean", "top_minus_other_vader_mean", "top_minus_other_textblob_subjectivity_mean"],
+      "estimator": "unweighted paired film mean contrast",
+      "interpretation": "model-based within-film Top Critic vs other critic lexical-sentiment differences"
+    }
+  },
+  "inference": {
+    "method": "film resampling bootstrap; percentile 95% CI; two-sided sign-based p with +1 correction",
+    "bootstrap_repetitions": 499,
+    "seed": 6202601,
+    "minimum_sample_n": 100,
+    "numerical_controls": "unstandardized coefficients; report predictor 1-SD scaled point effects",
+    "multiple_tests": "Benjamini-Hochberg separately within (question, period) families; two tests for S3, two for S4, three for S5",
+    "fixed_effects": "genre and release-era dummies; drop only constant/linearly dependent columns based on design matrix, independent of outcomes",
+    "no_outcome_based_model_selection": true
+  },
+  "sensitivities": {
+    "min_reviews": [10,20],
+    "long_review_only": "at least 5 excerpts with >=10 words, recomputed means and sample SD",
+    "within_period_time": "discovery and replication estimated separately",
+    "min_genre_support": "none; frozen genre indicators are controls rather than genre-specific hypothesis tests",
+    "top_other": "at least 3 Top Critic and 3 other-critic excerpts per film"
+  },
+  "outputs": {
+    "directory": "reports/phase6s/v04_film_level",
+    "primary_results": "primary_results.csv",
+    "sensitivity_results": "sensitivity_results.csv",
+    "period_summary": "period_summary.csv",
+    "analysis_frame": "data/processed/phase6s_v04_film_analysis_features.parquet",
+    "report": "report.json",
+    "summary": "summary.txt",
+    "figure_svg": "figure_primary_effects.svg"
+  },
+  "privacy": "No review text, critic names, review URLs, raw review IDs, private annotation content, or individual human labels in outputs; film IDs retained for canonical join.",
+  "immutability": "Refuse to overwrite any existing v0.4 output; do not write to v0.1-v0.3.1a, original master, Phase 6A/6A-R, V1/V2. Human evidence may be added later as separately versioned supplement."
+}

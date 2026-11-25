@@ -1,0 +1,6 @@
+task_id,role,target,target_definition,problem_type,primary_metric,secondary_metrics,predictor_set,test_set_used_for_selection
+primary_gap_direction_t10,primary,gap_direction_class,critic_higher if audience-minus-critic < -10; audience_higher if > +10; otherwise similar_reception,multiclass_classification,macro_f1,balanced_accuracy|multiclass_log_loss|accuracy|per_class_precision_recall_f1,core_primary,False
+secondary_score_gap_regression,secondary,score_gap,audience_score_minus_critic_score,regression,mae,rmse|r2,core_primary,False
+secondary_polarization_binary,secondary,is_polarized,critic and audience scores fall on opposite sides of the 60-point positivity threshold,binary_classification,balanced_accuracy,macro_f1|roc_auc|average_precision|log_loss|brier_score,core_primary,False
+sensitivity_gap_direction_t5,sensitivity,gap_direction_t5,same directional classification with plus/minus 5-point threshold,multiclass_classification,macro_f1,balanced_accuracy,core_primary,False
+sensitivity_gap_direction_t15,sensitivity,gap_direction_t15,same directional classification with plus/minus 15-point threshold,multiclass_classification,macro_f1,balanced_accuracy,core_primary,False
