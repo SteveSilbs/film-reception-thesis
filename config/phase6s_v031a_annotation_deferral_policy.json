@@ -1,0 +1,35 @@
+{
+  "phase": "6S",
+  "version": "v0.3.1a",
+  "artifact_type": "REVERSIBLE_HUMAN_VALIDATION_DEFERRAL_ADDENDUM",
+  "amends": "The timing and claim-status of Phase 6S v0.1 manual validation; does not change the v0.3.1 annotation-codebook or any prior datasets or specifications",
+  "original_design_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+  "original_v03_spec_sha256": "21861d78ccb8e113a4b44d62944db4ad05963f66d0d03f74978dfbb726e1746d",
+  "optional_existing_annotation_codebook_sha256": "004585fbc8a2949354e6ce36d374ed0fac65b7350f94fc27c31f9799bf068cfc",
+  "expected_v03_status": "PASS_V03_VALIDATION_AND_BLIND_SAMPLE",
+  "expected_review_count": 949675,
+  "expected_canonical_films_with_text": 13079,
+  "frozen_annotation_sample": {
+    "unique_reviews": 400,
+    "double_coded_assignments": 80,
+    "strata": 8,
+    "per_stratum": 50,
+    "seed": 6202601
+  },
+  "authorized_without_human_annotation": [
+    "Reproducible descriptions of TextBlob and VADER numeric scores",
+    "TextBlob/VADER classification agreement and differences",
+    "Fresh/Rotten verdict concordance with an explicit imperfect-reference qualifier",
+    "Prespecified S3/S4/S5 post-outcome film-level associations with film-clustered uncertainty and model-specific robustness"
+  ],
+  "not_authorized_without_independent_human_validation": [
+    "Human-ground-truth sentiment accuracy or F1",
+    "Claim that one model correctly captures intended critic sentiment better than another",
+    "Claim that lexical model agreement establishes true sentiment validity",
+    "Claims of inter-annotator reliability",
+    "Causal inference or pre-release prediction from post-outcome criticism"
+  ],
+  "human_reinstatement": "Resume coding original 400/80 sample and validate with frozen v0.3.1 codebook; subsequently perform independent inter-coder reliability/adjudication and design-weighted evaluation as a separately versioned supplement without replacing earlier computational outputs",
+  "ledger_directory": "reports/phase6s/v031a_annotation_status",
+  "privacy": "Only frozen sample metadata, hashes, coarse QA statuses and event timestamps are written; never review text, annotation IDs, individual labels or private notes"
+}

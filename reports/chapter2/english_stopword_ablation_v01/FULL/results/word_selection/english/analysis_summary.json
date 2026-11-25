@@ -1,0 +1,172 @@
+{
+  "version": "0.2",
+  "quick_smoke_test_not_reportable": false,
+  "generated_utc": "2026-11-19T23:06:18.365187+00:00",
+  "source_type": "TMDb/OMDb retrospective film plot descriptions",
+  "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "corpus": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet",
+  "splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+  "sha256_input_files": {
+    "dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "chapter2_2_plot_corpus_v02.parquet": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "phase1c_temporal_split_assignments_v01.parquet": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "columns": {
+    "text_column": "description_text",
+    "split_column": "split"
+  },
+  "train_films": 8995,
+  "validation_films": 2293,
+  "heldout_test_films_not_evaluated": 1881,
+  "selection_is_train_only": true,
+  "text_vectorizer_fit_inside_each_cv_fold": true,
+  "test_ids_or_scores_exported": false,
+  "validation_used_for_model_selection": false,
+  "cv_design": {
+    "method": "KFold shuffled within the canonical TRAIN population",
+    "folds": 3,
+    "seed": 42,
+    "selection_metric": "mean_fold_MAE",
+    "alpha_fixed": 10.0,
+    "vectorizer_max_features": 20000,
+    "svd_components": [
+      50,
+      100,
+      200
+    ],
+    "feature_selection_k": [
+      500,
+      2000,
+      5000
+    ],
+    "nested_svd_prefixes": true,
+    "svd_n_iter": 5,
+    "min_relative_cv_mae_improvement_pct": 1.0
+  },
+  "decisions": {
+    "baseline": {
+      "model": "tfidf_ridge_direct",
+      "family": "direct",
+      "size": 20000,
+      "cv_mean_mae": 22.92411307910397,
+      "cv_sd_mae": 0.10969698567062694,
+      "cv_mean_rmse": 26.6681482974758,
+      "cv_mean_r2": 0.07675012103176104,
+      "complete_folds": 3
+    },
+    "best_by_family": {
+      "svd": {
+        "model": "tfidf_svd200_ridge",
+        "family": "svd",
+        "size": 200,
+        "cv_mean_mae": 22.571968091925118,
+        "cv_sd_mae": 0.10953390241694802,
+        "cv_mean_rmse": 26.61393085870724,
+        "cv_mean_r2": 0.08039179990223659,
+        "complete_folds": 3
+      },
+      "kbest": {
+        "model": "tfidf_kbest5000_ridge",
+        "family": "kbest",
+        "size": 5000,
+        "cv_mean_mae": 22.93875347704592,
+        "cv_sd_mae": 0.12242739179183025,
+        "cv_mean_rmse": 26.682379052942093,
+        "cv_mean_r2": 0.07576491248631338,
+        "complete_folds": 3
+      }
+    },
+    "raw_best": {
+      "model": "tfidf_svd200_ridge",
+      "family": "svd",
+      "size": 200,
+      "cv_mean_mae": 22.571968091925118,
+      "cv_sd_mae": 0.10953390241694802,
+      "cv_mean_rmse": 26.61393085870724,
+      "cv_mean_r2": 0.08039179990223659,
+      "complete_folds": 3
+    },
+    "retained": {
+      "model": "tfidf_svd200_ridge",
+      "family": "svd",
+      "size": 200,
+      "cv_mean_mae": 22.571968091925118,
+      "cv_sd_mae": 0.10953390241694802,
+      "cv_mean_rmse": 26.61393085870724,
+      "cv_mean_r2": 0.08039179990223659,
+      "complete_folds": 3
+    },
+    "relative_cv_mae_improvement_of_raw_best_pct": 1.5361335287594802,
+    "decision_threshold_pct": 1.0
+  },
+  "final_fit_details": {
+    "vocabulary": 15626,
+    "train_nnz": 227281,
+    "final_selected_terms": 5000,
+    "final_svd_variance_retained": 0.15215156972408295,
+    "final_svd_full_rank_fitted": 200
+  },
+  "validation_metrics": [
+    {
+      "model": "tfidf_svd200_ridge",
+      "n": 2293,
+      "mae": 23.920703477023526,
+      "rmse": 27.833056709416535,
+      "r2": 0.06433887070303512
+    },
+    {
+      "model": "tfidf_ridge_direct",
+      "n": 2293,
+      "mae": 24.131658702971787,
+      "rmse": 27.68716818112315,
+      "r2": 0.07412180504044175
+    },
+    {
+      "model": "tfidf_kbest5000_ridge",
+      "n": 2293,
+      "mae": 24.18761009718724,
+      "rmse": 27.751738046767315,
+      "r2": 0.06979824678661517
+    },
+    {
+      "model": "train_mean_only",
+      "n": 2293,
+      "mae": 25.40714109961269,
+      "rmse": 28.96652923974359,
+      "r2": -0.013420537753568107
+    }
+  ],
+  "paired_bootstrap_vs_direct": [
+    {
+      "n": 2293,
+      "paired_mae_improvement": -0.05595139421545362,
+      "ci95_lower": -0.1030343230405958,
+      "ci95_upper": -0.008816028275554317,
+      "bootstrap_reps": 2000,
+      "positive_ci": false,
+      "nonpositive_ci": true,
+      "challenger": "tfidf_kbest5000_ridge",
+      "baseline": "tfidf_ridge_direct"
+    },
+    {
+      "n": 2293,
+      "paired_mae_improvement": 0.21095522594826221,
+      "ci95_lower": 0.0056839389568117595,
+      "ci95_upper": 0.40540168949780975,
+      "bootstrap_reps": 2000,
+      "positive_ci": true,
+      "nonpositive_ci": false,
+      "challenger": "tfidf_svd200_ridge",
+      "baseline": "tfidf_ridge_direct"
+    }
+  ],
+  "warnings": [
+    "Retrospective plot descriptions: availability before the theatrical release has NOT been established. No prerelease predictive claim permitted.",
+    "The final test cohort remains untouched; validation examined once after CV choices.",
+    "Randomized KFold within training is not a rolling chronological backtest.",
+    "SVD is not mean-centered PCA; its nested prefixes share a fold-specific high-rank fit.",
+    "Selection F statistics are univariate; p-values are unadjusted and selected terms are noncausal.",
+    "Film-level percentile bootstrap assumes exchangeability among validation film errors.",
+    "Selection and bootstrap examine descriptive retrospective performance, not prerelease prediction."
+  ]
+}

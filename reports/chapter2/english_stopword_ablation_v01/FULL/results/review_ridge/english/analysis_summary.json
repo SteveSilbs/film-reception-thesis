@@ -1,0 +1,115 @@
+{
+  "version": "0.1.1",
+  "status": "PASS_COMPLETE",
+  "created_utc": "2026-11-19T23:19:35.417510+00:00",
+  "canonical_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "official_split": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+  "split_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+  "n_master_films": 13180,
+  "official_split_population": {
+    "train": 9002,
+    "validation": 2297,
+    "test": 1881
+  },
+  "quick_smoke_test_only": false,
+  "plot_scope": "development_only",
+  "final_test_not_used_to_train_or_validate_review_model": true,
+  "review_tfidf": {
+    "input_review_archive": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv",
+    "archive_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "mapping": {
+      "method": "CANONICAL_MASTER_IDENTIFIER",
+      "raw_review_movie_key_col": "id",
+      "master_or_explicit_map_key_col": "film_id",
+      "master_films_with_archive_id": 13087,
+      "distinct_archive_movie_ids": 69263,
+      "candidate_columns": [
+        {
+          "column": "film_id",
+          "matched_unique_films": 13087,
+          "ambiguous_movie_keys": 0
+        }
+      ]
+    },
+    "review_extraction": {
+      "raw_review_rows_read": 1444963,
+      "duplicate_review_ids_ignored": 8314,
+      "unmapped_raw_review_rows": 449236,
+      "nonempty_review_rows_missing_text": 37738,
+      "test_review_text_excluded_before_assembly": 175165,
+      "unique_development_review_excerpts_included": 774510,
+      "unique_development_excerpts_excluded_by_cap": 0,
+      "development_films_with_review_text": 11209,
+      "max_reviews_per_film": "ALL",
+      "max_chars_per_film": "ALL"
+    },
+    "train_films_scored": 8927,
+    "validation_films_scored": 2282,
+    "final_test_films_scored": 0,
+    "final_test_text_vectorized": false,
+    "vocabulary_terms": 20000,
+    "training_tfidf_shape": [
+      8927,
+      20000
+    ],
+    "training_tfidf_nonzero": 4068569,
+    "validation_tfidf_shape": [
+      2282,
+      20000
+    ],
+    "ridge_alpha": 10.0,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "metrics": [
+      {
+        "model": "training_mean_only",
+        "group": "all_validation",
+        "n": 2282,
+        "mae": 25.387849071252493,
+        "rmse": 28.95661042499754,
+        "r2": -0.01280648556142383,
+        "pearson_r": 1.4803901087072245e-16
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "all_validation",
+        "n": 2282,
+        "mae": 12.612298438400158,
+        "rmse": 16.141347422517462,
+        "r2": 0.6852899603433092,
+        "pearson_r": 0.8530106027155774
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_5",
+        "n": 2282,
+        "mae": 12.612298438400158,
+        "rmse": 16.141347422517462,
+        "r2": 0.6852899603433092,
+        "pearson_r": 0.8530106027155774
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_20",
+        "n": 1613,
+        "mae": 9.749720353481974,
+        "rmse": 12.266529214231738,
+        "r2": 0.7931676916845131,
+        "pearson_r": 0.9045545829743062
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_50",
+        "n": 1111,
+        "mae": 7.894547874847344,
+        "rmse": 9.88452724836839,
+        "r2": 0.8569359695546379,
+        "pearson_r": 0.9321565601305032
+      }
+    ],
+    "interpretation": "RETROSPECTIVE_OUTCOME_OVERLAP_REVIEWS_MAY_BE_THE_REVIEWS_USED_IN_RT_SCORE"
+  }
+}

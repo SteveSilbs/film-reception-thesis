@@ -1,0 +1,118 @@
+{
+  "critic_review_reliability": {
+    "audience_count_status": "unavailable_in_2023_massive_source",
+    "audience_count_strategy": "acquire_separate_count_source_before_claiming_symmetric_score_reliability",
+    "count_role": "measurement_support_diagnostic_not_model_predictor",
+    "count_semantics": "distinct_reviewId_rows_after_deduplication",
+    "primary_cohort_filter": "none",
+    "primary_model_weighting": "none",
+    "reconstruction_agreement_tolerances_pp": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "sensitivity_min_review_counts": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "support_band_edges": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160
+    ]
+  },
+  "data_snapshot": {
+    "score_semantics": "point_in_time_snapshot_values_not_guaranteed_release_time_values",
+    "snapshot_staleness_days_at_thesis_reference": 1233,
+    "snapshot_staleness_years_at_thesis_reference": 3.376,
+    "source_snapshot_date": "2023-04-12",
+    "source_snapshot_date_status": "provisional_pending_exact_dataset_version_confirmation",
+    "staleness_disclosure": "Source snapshot predates the Fall 2026 thesis by more than three years.",
+    "study_release_end_date": "2023-04-12",
+    "study_release_start_date": "1970-01-01",
+    "thesis_reference_date": "2026-08-27"
+  },
+  "modeling": {
+    "primary_metric": "macro_f1",
+    "probability_calibration": true,
+    "random_seed": 750,
+    "secondary_metrics": [
+      "balanced_accuracy",
+      "log_loss",
+      "brier_score"
+    ],
+    "temporal_validation": true
+  },
+  "project": {
+    "country_scope": "United States",
+    "start_year": 1970,
+    "title": "Predicting Critic-Audience Reception Gaps",
+    "title_type": "theatrical feature film"
+  },
+  "reproducibility": {
+    "canonical_parquet_required": true,
+    "deterministic_gzip_mtime": 0,
+    "environment_lock_file": "requirements-lock.txt",
+    "hash_algorithm": "sha256",
+    "output_hash_manifest": "phase0_output_hashes.json",
+    "parquet_compression": "NONE",
+    "parquet_engine": "pyarrow",
+    "pyarrow_version": "18.1.0",
+    "python_version": "3.13.7",
+    "rebuild_review_support_from_raw": true,
+    "resolved_environment_freeze_file": "phase0_resolved_environment.txt",
+    "source_hash_assertion_required": true
+  },
+  "rt_policy": {
+    "critic_criteria_breakpoint_basis": "official_2018_08_28_announcement_date_used_as_operational_release_proxy",
+    "critic_criteria_refresh_date": "2018-08-28",
+    "feb_2019_audience_update_modeled_as_score_regime": false,
+    "indicator_semantics": "release_date_proxy_only_not_score_provenance",
+    "verified_audience_breakpoint_basis": "official_2019_05_23_launch_date",
+    "verified_audience_launch_date": "2019-05-23"
+  },
+  "schema": {
+    "audience_score_column": "audience_score",
+    "critic_score_column": "critic_score",
+    "film_id_column": "film_id",
+    "runtime_minutes_column": "runtime_minutes",
+    "streaming_release_date_column": "release_date_streaming",
+    "theatrical_release_date_column": "release_date_theaters",
+    "title_column": "title"
+  },
+  "source": {
+    "raw_movies_filename": "rotten_tomatoes_movies.csv",
+    "raw_movies_sha256": "7a2e0e33d77def8b5da502227d9465a07c4131055c5a4c55d0653e2a490512bf",
+    "raw_reviews_filename": "rotten_tomatoes_movie_reviews.csv",
+    "raw_reviews_schema_name": "massive_rotten_tomatoes_reviews_11_column",
+    "raw_reviews_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "raw_schema_name": "massive_rotten_tomatoes_movies_16_column"
+  },
+  "target": {
+    "gap_definition": "audience_minus_critic",
+    "gap_direction_labels": [
+      "critic_higher",
+      "similar_reception",
+      "audience_higher"
+    ],
+    "polarity_labels": [
+      "both_positive",
+      "both_negative",
+      "audience_positive_critics_negative",
+      "critics_positive_audience_negative"
+    ],
+    "positive_score_threshold_points": 60,
+    "primary_gap_threshold_points": 10,
+    "sensitivity_gap_thresholds_points": [
+      5,
+      10,
+      15
+    ]
+  }
+}

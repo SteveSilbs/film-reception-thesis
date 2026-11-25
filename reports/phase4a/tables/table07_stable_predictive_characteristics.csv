@@ -1,0 +1,11 @@
+task_id,feature,validation_importance,validation_rank,final_test_importance,final_test_rank,test_minus_validation_importance,absolute_rank_change,post_primary_interpretive_not_causal,worst_rank,mean_importance,reporting_status
+primary_gap_direction_t10,mpa_rating_group,0.039751968821,1,0.030031106996,1,-0.009720861825,0,True,1,0.0348915379085,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,tmdb_release_pattern,0.019741722834,3,0.01523654232,3,-0.004505180514,0,True,3,0.017489132577,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,genre_documentary,0.013341618888,4,0.014124167961,4,0.000782549073,0,True,4,0.0137328934245,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,language_english,0.012692509474,5,0.013706682112,5,0.001014172637,0,True,5,0.013199595793,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,genre_action,0.008013379615,7,0.019757368717,2,0.011743989102,5,True,7,0.013885374166,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,runtime_minutes,0.022656391792,2,0.003634187219,9,-0.019022204573,7,True,9,0.0131452895055,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,principal_cast_count,0.006188825316,9,0.003308003392,11,-0.002880821925,2,True,11,0.004748414354,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,genre_horror,0.00213702327,17,0.006554481859,8,0.004417458589,9,True,17,0.0043457525645,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,genre_drama,0.0019228893,18,0.001566431445,17,-0.000356457855,1,True,18,0.0017446603725,post_primary_predictive_association_not_causal_effect
+primary_gap_direction_t10,genre_adventure,0.002266568674,16,0.001264004012,19,-0.001002564663,3,True,19,0.001765286343,post_primary_predictive_association_not_causal_effect

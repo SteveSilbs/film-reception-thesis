@@ -1,0 +1,74 @@
+{
+  "phase": "chapter2_2_tfidf_plot_corpus",
+  "version": "v0.2",
+  "status": "PASS_V02_RETROSPECTIVE_CORPUS_NOT_PRERELEASE_CERTIFIED",
+  "interpretation": "Retrospective text-as-observed-in-cache; NOT certified historical pre-release text",
+  "counts": {
+    "canonical_films": 13180,
+    "selected_text_films": 13169,
+    "missing_or_held_films": 11,
+    "v011_usable_films": 13169,
+    "usable_held_due_same_rank_conflict": 0,
+    "omdb_selected": 8,
+    "tmdb_selected": 13161,
+    "source_conflict_flags": 23,
+    "selected_keyword_leakage_hints": 0,
+    "selected_with_cache_retrieval_timestamp": 13169
+  },
+  "split_coverage": [
+    {
+      "split": "test",
+      "canonical_films": 1881,
+      "films_with_text": 1881,
+      "conflict_flags": 3,
+      "missing_text": 0
+    },
+    {
+      "split": "train",
+      "canonical_films": 9002,
+      "films_with_text": 8995,
+      "conflict_flags": 19,
+      "missing_text": 7
+    },
+    {
+      "split": "validation",
+      "canonical_films": 2297,
+      "films_with_text": 2293,
+      "conflict_flags": 1,
+      "missing_text": 4
+    }
+  ],
+  "scan_counts": {
+    "files_scanned": 18732,
+    "json_objects_scanned": 46812,
+    "eligible_nodes": 38708
+  },
+  "source_priority": "TMDb direct movie-details payload > other verified TMDb overview > verified OMDb plot; same priority conflict HOLD",
+  "upstream_sha256": {
+    "canonical_master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "frozen_splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "v011_audit_report": "730af697ccc94b4794704fcacf7d42de2842fe4cd221f802ab2b4eb0ced09870",
+    "v011_coverage_csv": "6d9dd645679fca56127782ab138528e697e527a5d8f6a149b2f565b233c1d920"
+  },
+  "outputs": {
+    "corpus_parquet": "data/processed/chapter2_2_plot_corpus_v02.parquet",
+    "targets_parquet": "data/processed/chapter2_2_four_targets_v02.parquet",
+    "source_decisions": "reports/chapter2/tfidf_plot_corpus_v02/source_decisions.csv",
+    "missing_films": "reports/chapter2/tfidf_plot_corpus_v02/missing_films.csv",
+    "split_summary": "reports/chapter2/tfidf_plot_corpus_v02/split_corpus_coverage.csv"
+  },
+  "limitations": [
+    "No human or historical verification that any cached description existed before release.",
+    "Cache retrieval date, if present, is not proof of pre-release text availability.",
+    "Keyword filters are advisory, not a complete leakage check.",
+    "No TF-IDF or regression fitted; outputs do not change frozen predictive models.",
+    "Text Parquet contains third-party description content: keep local and observe source licensing."
+  ],
+  "output_sha256": {
+    "chapter2_2_plot_corpus_v02.parquet": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "chapter2_2_four_targets_v02.parquet": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "source_decisions.csv": "3707ea91f3b2997b21ae92c326d4afca5e5139df7f94202c4489e2c3aa0f0436",
+    "missing_films.csv": "49c0b393aff9467f88f1e5e0850c294559ea2fd9aa53927931b6524442ef4ed8",
+    "split_corpus_coverage.csv": "f2f06feaeff50537647611c0da2093d83f0989b84ffe292ad085c4e681bf20b4"
+  }
+}

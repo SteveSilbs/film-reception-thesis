@@ -1,0 +1,3 @@
+experiment,model,target,n_matched_film_predictions,mae_none,mae_english,mean_paired_MAE_gain_positive_english,paired_bootstrap_CI95_low,paired_bootstrap_CI95_high,repetitions,interpretation
+word_svd,predicted_word_tfidf,critic_score,2293,24.108699542956824,24.131658503706934,-0.022958960750109125,-0.12738155551679037,0.08550571238552102,1500,descriptive fixed-prediction film bootstrap; no model-selection or multiple-testing adjustment
+word_svd,predicted_svd,critic_score,2293,23.832786418665503,23.987468918011338,-0.1546824993458352,-0.3672132916703009,0.07032356664849526,1500,descriptive fixed-prediction film bootstrap; no model-selection or multiple-testing adjustment

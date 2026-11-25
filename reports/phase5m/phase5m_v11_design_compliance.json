@@ -1,0 +1,27 @@
+{
+  "causal_claims_allowed": false,
+  "lagged_current_year_within_5y_required": true,
+  "one_step_weights_not_cumulative": true,
+  "positivity_diagnostics_frozen": true,
+  "primary_1_99_truncation_frozen": true,
+  "prior_continuation_equals_one_required": true,
+  "prior_risk_year_max_2018": true,
+  "reception_columns_loaded": false,
+  "roles_ready_for_v12": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "same_year_films_never_ordered": true,
+  "selection_model_unit_creator_role_year": true,
+  "selection_weight_models_fit": 0,
+  "sensitivity_5_95_truncation_frozen": true,
+  "target_model_unit_person_film_role": true,
+  "v09_hash_manifest_verified": true,
+  "v10_hash_manifest_verified": true,
+  "v10_ipcw_gate_respected": true,
+  "v10_primary_fdr_signal_required_and_present": true,
+  "version": "phase5m_lagged_ipcw_survivorship_design_freeze_v1.1",
+  "weighted_model_specification_frozen_before_weight_fitting": true,
+  "weighted_reception_models_fit": 0
+}

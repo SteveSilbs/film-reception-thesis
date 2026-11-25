@@ -1,0 +1,30 @@
+DMC CHAPTER 3.3 v0.4 — HISTORICAL-PARITY AND RESULTS CLOSEOUT
+===============================================================================
+READ-ONLY CONSOLIDATION: NO NEW MODEL FITS; NO NEW HYPOTHESIS TESTS
+Status: CLOSEOUT_WITH_OPEN_HISTORICAL_SOURCE_REVIEW
+Reconstructed estimates: 48 primary + 96 sensitivity = 144; all from existing files.
+Adjusted q<0.05 contrasts: primary=3, stayer=5, composition=3.
+Multiplicity families: BH across 24 contrasts per dimension and model variant. Recomputed and verified.
+All previous confidence intervals are descriptive of their original exploratory modeling.
+Age=calendar year-birth year; tenure=calendar year-first observed role-specific film year.
+No causal age/experience separation. The observed first film is not a professional debut.
+
+CONSISTENT CONTRASTS (q<0.05 in v0.2, stayer and composition-adjusted):
+ - actor/age_stage/critic_score/young_lt35 vs mid_35_54: primary +1.661 (q=0.01191), stayer +1.631 (q=0.04767), composition +1.393 (q=0.03684).
+ - actor/age_stage/audience_score/young_lt35 vs mid_35_54: primary +1.384 (q=0.006678), stayer +1.361 (q=0.03987), composition +1.102 (q=0.03684).
+ - actor/observed_career_stage/audience_score/early_0_9 vs middle_10_19: primary +1.609 (q=0.0001785), stayer +1.799 (q=0.0002931), composition +1.336 (q=0.001347).
+
+HISTORICAL WRITER PARITY:
+ - critic_score: old rounded +2.781 vs new v0.2 +2.335; raw +2.780545; ORIGINAL_MATCHES_DOSSIER; V02_ESTIMAND_DIFF_REQUIRES_REVIEW.
+ - audience_score: old rounded +1.272 vs new v0.2 +0.920; raw +1.272139; ORIGINAL_MATCHES_DOSSIER; V02_ESTIMAND_DIFF_REQUIRES_REVIEW.
+
+CAVEATS:
+1. No statistical proof of absence for nonsignificant Signed Gap or Absolute Gap contrasts.
+2. Multiple previous analytic looks and correlated derived outcomes limit confirmatory claims.
+3. Many creator-film rows share the same film; prior models used person+film clustered errors.
+4. Stayer analysis changes the population; composition controls change the conditional estimand.
+5. Historical rounded agreement does not prove identity of original raw source coefficients.
+6. Do not publish writer early-career coefficient as exactly replicated while source review is open.
+7. Chapter 3.4 may proceed as a new exploratory phase; it does not resolve this historical source audit.
+
+OUTPUTS: registry, robustness matrix, RQ evidence matrix, original source search inventory, provenance hashes.

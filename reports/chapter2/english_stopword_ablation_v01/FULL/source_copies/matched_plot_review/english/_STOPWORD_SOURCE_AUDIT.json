@@ -1,0 +1,20 @@
+{
+  "experiment": "matched_plot_review",
+  "arm": "english",
+  "replacement_files": [
+    {
+      "file": "cross_corpus_analysis.py",
+      "replacements": 1,
+      "sha256_before": "17f9e204447bd1d3c76e08b40764b3122f4a605289b8f92b62cab21f74e05bd8",
+      "sha256_after": "e9bc35a2a97f21290f0ef599b689870bf58547998c7a202407e3aa63870d6e6d"
+    },
+    {
+      "file": "matched_tfidf.py",
+      "replacements": 1,
+      "sha256_before": "dfe61110e67fc8ddb43d403cf427677caeebae70b0f8b5b5acd337f5f99068a9",
+      "sha256_after": "6e0348743cb6204e17000e4b63dd22ff1f9c3055b615f7d5785e94945f9635a2"
+    }
+  ],
+  "source_original": "C:\\Users\\steph\\Downloads\\DMC_TFIDF_English_Stopword_Ablation_v01\\sources\\DMC_Chapter2_Matched_Corpus_TFIDF_v01",
+  "source_copy": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\english_stopword_ablation_v01\\FULL\\source_copies\\matched_plot_review\\english"
+}

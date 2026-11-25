@@ -1,0 +1,177 @@
+{
+  "fold": "BT3",
+  "target": "absolute_gap",
+  "population": "historical_training_outer_folds",
+  "train_films": 4491,
+  "eval_films": 1346,
+  "training_end": "2004-12-31",
+  "eval_start": "2005-01-07",
+  "eval_end": "2008-12-26",
+  "metadata_spec": {
+    "algorithm": "EXPLORATORY_RF_absolute_gap",
+    "features": 63,
+    "max_features": 11,
+    "trees_per_seed": 600,
+    "seeds": [
+      163,
+      271,
+      397,
+      503,
+      617,
+      733,
+      859,
+      977,
+      1091,
+      1213
+    ],
+    "parity_frozen": false
+  },
+  "review_spec": {
+    "algorithm": "TFIDF_word_1_2_Ridge",
+    "terms": 20000,
+    "train_nonzeros": 1505758,
+    "ridge_alpha": 10.0,
+    "max_features": 20000,
+    "min_df": 3
+  },
+  "inner_windows": [
+    {
+      "inner_fold": "inner_1_1990_1994",
+      "train_films": 1482,
+      "eval_films": 542,
+      "training_end": "1989-12-23",
+      "eval_start": "1990-01-12",
+      "eval_end": "1994-12-28"
+    },
+    {
+      "inner_fold": "inner_2_1995_1999",
+      "train_films": 2024,
+      "eval_films": 937,
+      "training_end": "1994-12-28",
+      "eval_start": "1995-01-04",
+      "eval_end": "1999-12-29"
+    },
+    {
+      "inner_fold": "inner_3_2000_2004",
+      "train_films": 2961,
+      "eval_films": 1530,
+      "training_end": "1999-12-29",
+      "eval_start": "2000-01-01",
+      "eval_end": "2004-12-31"
+    }
+  ],
+  "chronological_meta_selection": {
+    "calibration_n": 2467,
+    "calibration_scores": {
+      "metadata": 9.932035966267266,
+      "review": 9.609767901087277,
+      "equal_blend": 9.686673668330858,
+      "convex": 9.610816079045867,
+      "ridge_stack": 9.482424454699922
+    },
+    "best_single": "review",
+    "best_fusion": "ridge_stack",
+    "best_fusion_gain_vs_best_single_points": 0.12734344638735529,
+    "guardrail_min_gain_pct": 0.01,
+    "selected_model": "ridge_stack",
+    "calibration_windows": [
+      {
+        "calibration_fold": "inner_2_1995_1999",
+        "trained_on_inner_folds": [
+          "inner_1_1990_1994"
+        ],
+        "previous_max_date": "1994-12-28",
+        "calibration_start_date": "1995-01-04",
+        "train_n": 542,
+        "eval_n": 937,
+        "convex_review_weight": 1.0,
+        "ridge_coefficients": {
+          "intercept": -27.978786617787904,
+          "coef_metadata": 0.23664488328220545,
+          "coef_review": 2.9346878400583614,
+          "alpha": 10.0
+        }
+      },
+      {
+        "calibration_fold": "inner_3_2000_2004",
+        "trained_on_inner_folds": [
+          "inner_1_1990_1994",
+          "inner_2_1995_1999"
+        ],
+        "previous_max_date": "1999-12-29",
+        "calibration_start_date": "2000-01-01",
+        "train_n": 1479,
+        "eval_n": 1530,
+        "convex_review_weight": 0.9,
+        "ridge_coefficients": {
+          "intercept": -19.638561216659504,
+          "coef_metadata": 0.5398570895393578,
+          "coef_review": 1.9653969206664512,
+          "alpha": 10.0
+        }
+      }
+    ]
+  },
+  "final_convex_review_weight": 0.95,
+  "final_convex_grid": {
+    "0.0": 9.830335227332101,
+    "0.05": 9.800099444668591,
+    "0.1": 9.771178058547891,
+    "0.15": 9.743922849199251,
+    "0.2": 9.717935985798643,
+    "0.25": 9.693616260186598,
+    "0.3": 9.670962613118856,
+    "0.35": 9.64916571288363,
+    "0.4": 9.628476422940931,
+    "0.45": 9.609068743466725,
+    "0.5": 9.591195427889598,
+    "0.55": 9.57473853373037,
+    "0.6": 9.559501175292631,
+    "0.65": 9.545668399638508,
+    "0.7": 9.533311788677393,
+    "0.75": 9.52303987419233,
+    "0.8": 9.51508270389839,
+    "0.85": 9.509619410862092,
+    "0.9": 9.506073012369095,
+    "0.95": 9.505227198176035,
+    "1.0": 9.50591055323365
+  },
+  "final_ridge_stack": {
+    "intercept": -17.276200569770808,
+    "coef_metadata": 0.44310969762130437,
+    "coef_review": 1.9630687100867195,
+    "alpha": 10.0
+  },
+  "metrics": {
+    "metadata": {
+      "mae": 10.542186189107973,
+      "rmse": 13.407610430875183,
+      "r2": 0.0701850830289874
+    },
+    "review": {
+      "mae": 9.704134398548442,
+      "rmse": 12.750181994830822,
+      "r2": 0.1591345434418815
+    },
+    "equal_blend": {
+      "mae": 10.011712133850367,
+      "rmse": 12.949374458508426,
+      "r2": 0.13265611074095374
+    },
+    "convex": {
+      "mae": 9.725646669785641,
+      "rmse": 12.75797481849336,
+      "r2": 0.15810636694728553
+    },
+    "ridge_stack": {
+      "mae": 10.249117350925454,
+      "rmse": 12.634090534272788,
+      "r2": 0.17437713248689124
+    },
+    "selected": {
+      "mae": 10.249117350925454,
+      "rmse": 12.634090534272788,
+      "r2": 0.17437713248689124
+    }
+  }
+}

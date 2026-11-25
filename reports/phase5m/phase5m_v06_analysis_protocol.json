@@ -1,0 +1,42 @@
+{
+  "cv_design": {
+    "creator_minimum_distinct_folds": 3,
+    "creator_minimum_films": 8,
+    "deterministic_hash_salt": "phase5m-v06-clock-comparison",
+    "folds": 5,
+    "group": "film_key",
+    "same_film_never_crosses_train_test_within_fold": true
+  },
+  "formal_primary_comparisons": [
+    "accumulated_experience minus chronological_age held-out loss",
+    "accumulated_experience minus true_career_year held-out loss"
+  ],
+  "future_models": {
+    "baseline": "creator intercept estimated from training fold only",
+    "clock_complexity_equal": true,
+    "clock_models": "creator intercept + four-parameter role-specific continuous piecewise-linear basis for exactly one clock",
+    "outcome_scale": "release-year-standardized reception",
+    "release_year_fixed_effect": false
+  },
+  "future_outcomes": [
+    "critic_score_year_z",
+    "audience_score_year_z"
+  ],
+  "interpretive_boundary": "Lower out-of-fold prediction error means one clock organizes reception variation better under this frozen representation. It does not establish a causal aging or experience mechanism.",
+  "multiplicity": {
+    "primary": "BH across 12 accumulated-experience superiority tests",
+    "secondary": "BH across 6 true-career-year vs chronological-age tests"
+  },
+  "new_reception_models_fit_in_v06": 0,
+  "outcomes_loaded_in_v06": false,
+  "paired_loss_inference": "two-way creator+film clustered intercept test on out-of-fold row-level absolute-error differences",
+  "phase": "Phase 5M v0.6",
+  "primary_metric": "MAE",
+  "question": "Which professional/biological clock most consistently organizes held-out within-creator reception: chronological age, reconstructed elapsed career years, or accumulated prior-film experience?",
+  "secondary_metrics": [
+    "RMSE",
+    "R2"
+  ],
+  "status": "CLOCK_COMPARISON_DESIGN_FREEZE_BEFORE_V07_MODEL_FITTING",
+  "version": "phase5m_cross_validated_clock_comparison_design_freeze_v0.6"
+}

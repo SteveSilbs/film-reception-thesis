@@ -1,0 +1,21 @@
+{
+  "api_token_persisted": false,
+  "cached_imdb_ids": 14902,
+  "evidence_csv_sha256": "9ccaca5c87fe7c1e297a45127aa3554439b3dceef147abad1fd6061df9095f0d",
+  "fetched_new_this_run": 9377,
+  "phase": "0B_tmdb_us_release_evidence_capture_v0.7",
+  "qualifying_release_types": [
+    2,
+    3
+  ],
+  "raw_cache_sha256": "e4de2800c206409561e30188bc3d9117729fd933f0670a6d0b351cb17bdac7a5",
+  "remaining_not_fetched": 0,
+  "scope_is_final": false,
+  "target_scores_used": false,
+  "tmdb_find_by_external_id_endpoint": "/3/find/{imdb_id}?external_source=imdb_id",
+  "tmdb_release_dates_endpoint": "/3/movie/{movie_id}/release_dates",
+  "type_2_semantics": "theatrical_limited",
+  "type_3_semantics": "theatrical",
+  "us_country_code": "US",
+  "working_imdb_ids": 14902
+}

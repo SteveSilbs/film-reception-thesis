@@ -1,0 +1,32 @@
+DMC Chapter 2 — TF-IDF language associated with critic/audience disagreement
+Status: PASS_DESCRIPTIVE_TFIDF_DISAGREEMENT_ANALYSIS
+Eligible films: 12,647; review excerpts: 948,358
+Selected film: Doobious Sources (doobious_sources); selection: AUTO_MAX_OBSERVED_ABSOLUTE_GAP_DESCRIPTIVE_ONLY
+Actual: Critic 0.0, Audience 100.0; signed gap +100.0; absolute gap 100.0
+Film explanation uses OUT-OF-FOLD trained model (1/5)
+GLOBAL TOP 10 terms for ABSOLUTE GAP (association, not causal):
+   1. faith based: coefficient +12.0041, support 128 films
+   2. christian: coefficient +11.0918, support 381 films
+   3. faith: coefficient +8.6546, support 1046 films
+   4. poorly: coefficient +7.4837, support 1184 films
+   5. cliches: coefficient +7.4135, support 2071 films
+   6. awful: coefficient +7.1555, support 1792 films
+   7. worst: coefficient +7.1520, support 2849 films
+   8. perry: coefficient +6.6094, support 129 films
+   9. mess: coefficient +6.5367, support 2333 films
+  10. unfunny: coefficient +6.5292, support 914 films
+LOCAL TOP 10 terms for the selected film (absolute-gap score point contributions):
+   1. lame: +0.5683 (tfidf=0.1134; coef=+5.0108)
+   2. annoying: +0.3502 (tfidf=0.1140; coef=+3.0725)
+   3. stoner: +0.2340 (tfidf=0.1823; coef=+1.2838)
+   4. dubious: +0.2320 (tfidf=0.1380; coef=+1.6814)
+   5. bummer: +0.2128 (tfidf=0.1776; coef=+1.1984)
+   6. moronic: +0.1967 (tfidf=0.1598; coef=+1.2307)
+   7. smoking: +0.1800 (tfidf=0.2799; coef=+0.6430)
+   8. comedy: +0.1791 (tfidf=0.0619; coef=+2.8927)
+   9. lowbrow: +0.1594 (tfidf=0.1576; coef=+1.0116)
+  10. wouldn: +0.1554 (tfidf=0.0974; coef=+1.5953)
+signed_gap OOF MAE: 12.6753 vs median baseline 16.9289
+absolute_gap OOF MAE: 9.9279 vs median baseline 10.4540
+WARNING: Review language is post-release, correlated with Tomatometer construction, and not a causal or prerelease explanation.
+The positive absolute-gap coefficient represents a larger predicted disagreement, not which side favors the film.

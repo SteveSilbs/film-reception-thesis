@@ -1,0 +1,39 @@
+{
+  "purpose": "retrospective critic-written excerpt TF-IDF, not pre-release forecasting",
+  "corpus_films": 13180,
+  "min_words": 5,
+  "films_with_text": 13138,
+  "films_with_andrea_text": 13076,
+  "films_with_incremental_stefano_text": 3193,
+  "total_deduplicated_review_excerpts": 950531,
+  "counts": {
+    "andrea_rows_read": 1444963,
+    "andrea_outside_or_unmatched": 449236,
+    "andrea_accepted_unique": 928525,
+    "andrea_short_or_empty": 58732,
+    "andrea_duplicate_within_film": 8470,
+    "stefano_incremental_rows_read": 1130017,
+    "stefano_incremental_outside_or_unmatched": 254496,
+    "stefano_incremental_no_critic_name": 18529,
+    "stefano_incremental_duplicate_within_film": 780714,
+    "stefano_incremental_short_or_empty": 54272,
+    "stefano_incremental_accepted_unique": 22006
+  },
+  "hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "source_sha256": {
+    "andrea_reviews": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "stefano_movies": "c21dbd4849691e9b938a1bba362e374bb1aa82d5178ce7b8e06a17c14c3e9251",
+    "stefano_reviews": "ceaf1851d3948ca24b7a124ac3e15dbf0436666ec8673c25dd3f2ee0a5580c1f"
+  },
+  "matching": {
+    "AUTO_EXACT_RT_SLUG_AND_TITLE": 9083,
+    "UNMATCHED": 7988,
+    "HOLD_SLUG_TITLE_CONFLICT": 587,
+    "MANUAL_REVIEW_EXACT_TITLE_YEAR": 54
+  },
+  "output": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\critic_review_tfidf_merged_v01\\critic_review_film_corpus.parquet",
+  "utc_created": "2026-10-30T20:01:36.107626+00:00"
+}

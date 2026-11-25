@@ -1,0 +1,18 @@
+PASS — Phase 5C v0.1 frozen temporal Model V2 candidate competition complete.
+Development rows analyzed: 11,299 (1970-2018 only)
+2019-2023 rows materialized for Phase 5C selection: 0
+Model V2 candidate selection performed: YES
+M0/V1 reference estimator fits: 15
+Selection-eligible pooled M1/M2/M3/M4 estimator fits: 480
+M4 release-regime expert estimator fits: 264
+Total selection-eligible estimator fits: 744
+Frozen HGB grid configurations per task/candidate: 8
+Selected primary_gap_direction_t10: M2_interaction_hgb / M2_interaction_hgb__hgb_lr_0.05_leaves_31_l2_0 | mean macro_f1=0.447728 | paired development improvement vs M0=+0.008064
+Selected secondary_polarization_binary: M3_redundancy_controlled_hgb / M3_redundancy_controlled_hgb__hgb_lr_0.1_leaves_31_l2_0 | mean balanced_accuracy=0.516127 | paired development improvement vs M0=+0.007549
+Selected secondary_score_gap_regression: M1_expanded_hgb / M1_expanded_hgb__hgb_lr_0.05_leaves_31_l2_0 | mean mae=15.116530 | paired development improvement vs M0=+0.297118
+Model V2 task-specific specifications frozen before 2019-2023 historical benchmark: YES
+Retuning after viewing 2019-2023 historical benchmark permitted: NO
+Reception & Divisiveness Atlas executed: NO (reserved for Phase 5E-R)
+Original Phase 2C Model V1 results changed: NO
+A new independent V2 test claim still requires genuinely new prospective data: YES
+Next stage: Phase 5D paired evaluation on the previously exposed 2019-2023 historical benchmark.

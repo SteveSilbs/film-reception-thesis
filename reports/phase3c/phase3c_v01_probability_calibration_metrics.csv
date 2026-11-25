@@ -1,0 +1,9 @@
+period,task_id,probability_state,log_loss,brier_score,ece_10_bin,roc_auc,average_precision,argmax_prediction_changes_vs_frozen,selection_period,final_test_used_for_parameter_selection,post_primary_sensitivity
+validation_2015_2018,primary_gap_direction_t10,uncalibrated_frozen,1.01109790422,0.608671133505,0.053703270452,,,0,none,False,True
+validation_2015_2018,primary_gap_direction_t10,validation_fitted_calibrated,1.00104896822,0.603745991295,0.017449532797,,,0,validation_2015_2018,False,True
+final_test_2019_2023,primary_gap_direction_t10,uncalibrated_frozen,1.06596163349,0.64877289761,0.099827907803,,,0,none,False,True
+final_test_2019_2023,primary_gap_direction_t10,validation_fitted_calibrated,1.04291821482,0.633157864762,0.050344061342,,,0,validation_2015_2018,False,True
+validation_2015_2018,secondary_polarization_binary,uncalibrated_frozen,0.599856885993,0.20053702189,0.055736961874,0.587677709355,0.345021984066,,none,False,True
+validation_2015_2018,secondary_polarization_binary,validation_fitted_calibrated,0.578474627541,0.195561591392,0.005751623009,0.587677709355,0.345021984066,,validation_2015_2018,False,True
+final_test_2019_2023,secondary_polarization_binary,uncalibrated_frozen,0.635820633817,0.218819982847,0.082396736988,0.56265128608,0.36326152359,,none,False,True
+final_test_2019_2023,secondary_polarization_binary,validation_fitted_calibrated,0.611705082797,0.210957452379,0.01586175124,0.56265128608,0.36326152359,,validation_2015_2018,False,True

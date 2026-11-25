@@ -1,0 +1,58 @@
+{
+  "status": "EVIDENCE_SYNTHESIS_COMPLETE_WITH_OPEN_ISSUES",
+  "sample_films": 13180,
+  "four_targets": [
+    "critic_score",
+    "audience_score",
+    "signed_gap_audience_minus_critic",
+    "absolute_gap"
+  ],
+  "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "read_only": true,
+  "new_models_fitted": 0,
+  "new_hypothesis_tests": 0,
+  "new_cross_quantile_inference": false,
+  "career_experience_measured_as_true_debut": false,
+  "historical_writer_discrepancies_open": 2,
+  "permutation_repeats_original": 2,
+  "skipped_through_2014_models": 4,
+  "sources": {
+    "ch31_summary": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_1_full_corpus_profile_v01\\chapter3_1_summary.txt",
+      "sha256": "292be6c2cb89bca7dc71b2dbec2867d51e092995652b46f3da1d073054269046"
+    },
+    "ch32_summary": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_2_full_corpus_inference_v01\\chapter3_2_summary.txt",
+      "sha256": "5e45a3c841d1ea63e238ad7c9ba3c1e902e1da7e9cbcd79bc7969de97f6deef3"
+    },
+    "ch33_robustness": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_closeout_v04\\phase33_v04_robustness_matrix.csv",
+      "sha256": "e52bde714af1080835c317d2042aada3a979ba296ac4bcf8dea3c5fc60e11fe6"
+    },
+    "ch33_reconciliation": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_closeout_v04\\phase33_v04_historical_source_reconciliation.csv",
+      "sha256": "b7c803f5c11929e66aa3f5b68a82c6530307c5acc2538833007c4c519f6f131b"
+    },
+    "ch34_splines": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_4_nonlinear_distributional_v01\\chapter34_spline_model_comparisons.csv",
+      "sha256": "297e7656bae9b08c2943cc3d59d762d6c40f3306e6fc4a7acf761cb7f97bde4e"
+    },
+    "ch35_summary": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_5_robustness_v01\\chapter35_summary.txt",
+      "sha256": "aa95b3fb5ee88aafb03bb1a30f6dc034733b2b3e12edfffb81f21ed39aa78f48"
+    },
+    "ch35_audit": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_5_robustness_v01\\chapter35_run_audit.json",
+      "sha256": "98e493801d462b3523e98f4f4ae1b97ada2a1820c77a3fa538aedc69578d97f5"
+    },
+    "ch35_subsets": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_5_robustness_v01\\chapter35_subset_spline_comparisons.csv",
+      "sha256": "c744529b6cca30f09831527fdfe16920265c53684c0cad70210fe668334f98f2"
+    },
+    "ch35_quantiles": {
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_5_robustness_v01\\chapter35_quantile_coefficient_heterogeneity.csv",
+      "sha256": "cc10cff0f69df9722907bcb4e54aa05aa7a8732ba321ca0f1b8c11851bf5bb11"
+    }
+  },
+  "generated_utc": "2026-11-02T04:29:09.093061+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "actor_boundary": "Actor experience remains based on IMDb principal movie credits, and Rotten Tomatoes film reception is not individual acting quality.",
+  "causal_claim_allowed": false,
+  "cohort_significance_boundary": "Cohort-stratum coefficients retain cluster-robust CIs and raw p-values but are descriptive only; no cohort-specific formal significance family is claimed.",
+  "phase": "Phase 5M v1.6",
+  "primary_model": "raw reception ~ novice + veteran + 5-year chronological age-band indicators + creator FE + release-year FE; established reference; two-way creator/film clustered SE.",
+  "primary_multiplicity": "BH across six role x raw outcome novice coefficients.",
+  "primary_question": "Does the novice-versus-established reception association persist among creators whose reconstructed role-specific debut is observed within the DMC era and who have at least 15 calendar years of administrative follow-up to the 2023 source boundary?",
+  "primary_sample": "Reconstructed role-specific debut 1970-2008, Phase 5L primary support, >=8 unique films, >=2 novice films, >=2 established films.",
+  "sensitivities": [
+    "same mature-window model using release-year-standardized outcomes, BH across six",
+    "same raw-score model on broader post-1970 left-truncation-clean sample, BH across six",
+    "descriptive raw-score replication within v1.5-supported debut cohorts"
+  ],
+  "status": "COMPLETE_WINDOW_DEBUT_COHORT_REPLICATION",
+  "version": "phase5m_complete_window_debut_cohort_replication_v1.6",
+  "window_boundary": "The 1970-2008 mature-window restriction reduces obvious left and right administrative truncation but does not create complete lifetime observation."
+}

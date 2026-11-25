@@ -1,0 +1,13 @@
+stage,purpose,estimator_fits,target_or_model_use,final_test_policy,status
+Phase 0,candidate-corpus and target audit,0,targets_defined_and_audited,none,closed
+Phase 0B,identity and provisional US-theatrical scope,0,target_free_identity_and_scope,none,provisional_scope_closed_for_primary_experiment
+Phase 1A,metadata backbone,0,target_free,none,closed
+Phase 1B,feature engineering,0,target_free,none,closed
+Phase 1C,temporal design freeze,0,outcomes_attached_after_feature_freeze,none,closed
+Phase 2A,inner temporal model development,156,training_era_only,no_2015_2023_model_selection,closed
+Phase 2B,frozen-family validation,9,2015_2018_validation,2019_2023_unused,closed
+Phase 2C,one-time locked final test,3,1970_2018_refit_then_2019_2023_test,primary_final_test_consumed_once,closed
+Phase 3A,final-results diagnostics,0,frozen_predictions_only,post_primary_descriptive_test_reuse,closed
+Phase 3B,interpretability and robustness,10,explicit_post_primary_refits_and_sensitivities,post_primary_interpretive_test_reuse,closed
+Phase 3C,probability and decision closeout,0,two_validation_fitted_probability_transformations,transport_only_no_final_test_selection,closed
+Phase 4A,definitive reporting freeze,0,consolidation_only,no_new_model_or_parameter_selection,reporting_freeze_closed

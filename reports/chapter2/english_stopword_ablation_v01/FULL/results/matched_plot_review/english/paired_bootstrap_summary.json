@@ -1,0 +1,16 @@
+{
+  "n_common_validation_films": 2278,
+  "definition": "MAE(plot TF-IDF) minus MAE(review TF-IDF); positive favors review text",
+  "point_improvement_points": 11.520367421073805,
+  "bootstrap_2p5": 11.066774359008196,
+  "bootstrap_97p5": 11.980371003318451,
+  "bootstrap_median": 11.524942559561126,
+  "bootstrap_repetitions": 5000,
+  "randomization_p_two_sided": 9.999000099990002e-05,
+  "randomization_repetitions": 10000,
+  "random_seed": 20261112,
+  "films_review_smaller_abs_error": 1914,
+  "films_plot_smaller_abs_error": 364,
+  "films_tied_abs_error": 0,
+  "interpretation": "Retrospective paired validation comparison, film-level bootstrap. Not prerelease prediction."
+}

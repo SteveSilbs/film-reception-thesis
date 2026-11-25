@@ -1,0 +1,27 @@
+DMC CHAPTER 3.4 — NONLINEAR & DISTRIBUTIONAL DESCRIPTIVE ANALYSIS v0.1
+STATUS: PASS_CH34_DESCRIPTIVE_NONLINEAR
+Canonical films: 13,180; 4 targets; spline models: 4
+No prospective model evaluation, no statistical or causal interpretation of tree importance.
+Spline results (fitted in-sample):
+                          target     n  linear_r2  spline_r2  linear_aic  spline_aic  delta_aic_linear_minus_spline  spline_params  baseline_terms                                                 interpretation
+                    critic_score 13180     0.2135     0.2326 122139.1391 121823.4186                       315.7205              5              27 in-sample adjusted descriptive trend; not a causal time effect
+                  audience_score 13180     0.1944     0.2346 114401.5622 113733.9531                       667.6091              5              27 in-sample adjusted descriptive trend; not a causal time effect
+signed_gap_audience_minus_critic 13180     0.1021     0.1282 117404.4026 117022.7383                       381.6643              5              27 in-sample adjusted descriptive trend; not a causal time effect
+                    absolute_gap 13180     0.0441     0.0488 106245.1967 106187.7830                        57.4137              5              27 in-sample adjusted descriptive trend; not a causal time effect
+
+Unconditional 90th percentiles:
+                          target  quantile  value     n
+                    critic_score       0.9   93.0 13180
+                  audience_score       0.9   88.0 13180
+signed_gap_audience_minus_critic       0.9   32.0 13180
+                    absolute_gap       0.9   36.0 13180
+
+Conditional quantile fit warnings: 0 (check audit CSV)
+Limitations:
+- Observed April-2023-like Rotten Tomatoes snapshot; historical sample selection and retroactive updates can confound temporal patterns.
+- Film-genre flags are overlapping, and adjusted coefficients are noncausal.
+- A standardized year curve holds the *observed mix* of other film characteristics fixed; it is not a causal time effect.
+- Quantile regression estimates conditional quantiles; raw and adjusted quantiles need not coincide.
+- K-fold here checks stability of descriptive fitted relationships, not prospective predictive accuracy.
+- Tree permutation importance is *in-sample fitted-model reliance*, not an unbiased estimate of explanatory importance or statistical significance.
+- Signed Gap and Absolute Gap are derived from critic/audience scores and are not independent outcomes.

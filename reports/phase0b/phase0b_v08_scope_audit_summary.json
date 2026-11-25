@@ -1,0 +1,31 @@
+{
+  "duplicate_rt_rows_involved": 2,
+  "duplicate_working_imdb_ids": 1,
+  "final_thesis_exclusions_made": 0,
+  "input_hashes": {
+    "phase0_rt_candidate_cohort_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "phase0b_provisional_scope_v07_parquet_sha256": "0d0db89dcf890ddfd7d6ddca1afa783d3137330f79331835813157c739805bdd"
+  },
+  "next_stage": "Phase_1A_provisional_metadata_enrichment_after_review_of_v0.8_diagnostics",
+  "phase": "0B_provisional_scope_audit_and_selection_diagnostics_v0.8",
+  "provisional_in_scope_rate": 0.7992359932088285,
+  "provisional_in_scope_rows": 13181,
+  "retained_pending_review_rows": 3311,
+  "scope_assignment_copied_from_v07_without_reclassification": true,
+  "scope_is_final": false,
+  "seed_rows": 16492,
+  "selection_diagnostic_semantics": "descriptive_association_only; differences may reflect external-database coverage, identity resolution, release documentation, historical era, or other selection mechanisms",
+  "target_attachment": {
+    "columns_attached": [
+      "critic_score",
+      "audience_score"
+    ],
+    "join_key": "film_id",
+    "join_semantics": "strict_one_to_one_left_join_after_v07_scope_construction",
+    "source": "canonical_phase0_rt_candidate_cohort_parquet",
+    "used_post_hoc_for_selection_diagnostics": true,
+    "used_to_define_scope": false
+  },
+  "target_scores_used_post_hoc_for_selection_diagnostics": true,
+  "target_scores_used_to_define_scope": false
+}

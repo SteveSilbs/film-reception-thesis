@@ -1,0 +1,26 @@
+{
+  "combined_v04_candidate_rows": 4308,
+  "exact_rt_name_to_imdb_person_links": 30172,
+  "existing_v03_candidate_rows_entering_crew_pass": 3421,
+  "films_with_v04_candidates": 2043,
+  "input_hashes": {
+    "name_basics_sha256": "3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b",
+    "phase0_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+    "title_crew_sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6",
+    "v03_ranked_candidates_sha256": "ecb96509e01fb902e7a53915f34ea2489259d3cddbb47978ffc9e6fe6b0be078",
+    "v03_resolution_sha256": "c6831832a22154c078c1f8ae50da8278b54a46bdabeae860c4834656fa7abecd"
+  },
+  "output_hashes": {
+    "name_matches_sha256": "1dab66d44f4c8586c022c87d1aa09c96347fb97f723231b64c4dd3789d9b34e9",
+    "rt_person_lookup_sha256": "d85f1f268531242e553ee4fde3b20f801dce0fb04907294b54067836b5a2f48f",
+    "v04_candidates_sha256": "6889c521bd9eb6f3fb506b488df2761dac54a0175e33d8ee91988688623fc3cb"
+  },
+  "phase": "0B_v0.4_crew_candidate_build",
+  "residual_director_recovered_title_links_before_basics_filter": 18639,
+  "rt_person_identity_rows": 5334,
+  "target_scores_used": false,
+  "v03_manual_review_films": 1725,
+  "v03_unmatched_films": 417,
+  "v03_unresolved_films": 2142
+}

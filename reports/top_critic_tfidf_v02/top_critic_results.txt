@@ -1,0 +1,83 @@
+DMC — ALL CRITICS vs TOP CRITICS, TF-IDF v0.2
+Retrospective text associations only, NOT pre-release prediction.
+Original 13,180-film canonical sample and frozen split unchanged.
+Final test is NEVER vectorized/scored; these are exploratory validation results.
+Critic text is partly incorporated into Tomatometer, so critic_score is circular.
+Top Critic is a source designation, not independent evidence of review quality.
+Missing Top Critic flags are UNKNOWN: included in All, excluded from Top and Non-top.
+Primary comparison: All vs Top on all films (including films with no Top review).
+Support sensitivity: All vs Top where >= 3 Top Critic excerpts.
+Volume-controlled: Top vs randomly hash-selected confirmed non-Top, same review count per film; >= 3 Top and enough non-Top.
+Each variant refits its own train-only TF-IDF vocabulary; 1-2 grams, max_features 50000, alpha=10.
+Bootstrap confidence intervals use paired validation films; positive MAE delta favors candidate.
+Multiple exploratory comparisons; unadjusted 95% intervals are descriptive.
+Review content is curated excerpt text, not independent complete critic reviews.
+
+FILM SUPPORT
+     protocol  films  train_films  validation_films  test_films_not_scored  median_top_reviews
+    all_films  13180         9002              2297                   1881                15.0
+top_supported  11241         7555              2112                   1574                20.0
+count_matched   9810         6396              1859                   1555                23.0
+
+RESULTS
+     protocol               variant                           target  train_films  validation_films  train_films_with_text  validation_films_with_text  vocabulary_size     mae    rmse      r2
+    all_films           all_critics                     critic_score         9002              2297                   8975                        2292            50000 13.4166 17.0296  0.6496
+    all_films           all_critics                   audience_score         9002              2297                   8975                        2292            50000 13.3755 16.6671  0.3635
+    all_films           all_critics signed_gap_audience_minus_critic         9002              2297                   8975                        2292            50000 14.4359 19.2492  0.2997
+    all_films           all_critics                     absolute_gap         9002              2297                   8975                        2292            50000 10.5668 14.0990  0.0133
+    all_films           top_critics                     critic_score         9002              2297                   8596                        2273            50000 17.3261 20.7819  0.4782
+    all_films           top_critics                   audience_score         9002              2297                   8596                        2273            50000 14.5880 17.9764  0.2595
+    all_films           top_critics signed_gap_audience_minus_critic         9002              2297                   8596                        2273            50000 15.9785 20.7916  0.1829
+    all_films           top_critics                     absolute_gap         9002              2297                   8596                        2273            50000 10.5773 14.1490  0.0063
+    all_films    train_median_dummy                     critic_score         9002              2297                      0                           0                0 24.7928 28.7885 -0.0013
+    all_films    train_median_dummy                   audience_score         9002              2297                      0                           0                0 17.8485 21.4784 -0.0571
+    all_films    train_median_dummy signed_gap_audience_minus_critic         9002              2297                      0                           0                0 18.5760 23.3411 -0.0297
+    all_films    train_median_dummy                     absolute_gap         9002              2297                      0                           0                0 10.9216 15.1657 -0.1416
+top_supported           all_critics                     critic_score         7555              2112                   7555                        2112            50000 13.1073 16.5381  0.6629
+top_supported           all_critics                   audience_score         7555              2112                   7555                        2112            50000 13.0386 16.2580  0.3703
+top_supported           all_critics signed_gap_audience_minus_critic         7555              2112                   7555                        2112            50000 13.9534 18.5035  0.3060
+top_supported           all_critics                     absolute_gap         7555              2112                   7555                        2112            50000 10.3062 13.6305  0.0105
+top_supported           top_critics                     critic_score         7555              2112                   7555                        2112            50000 17.0213 20.2916  0.4926
+top_supported           top_critics                   audience_score         7555              2112                   7555                        2112            50000 14.1942 17.5032  0.2701
+top_supported           top_critics signed_gap_audience_minus_critic         7555              2112                   7555                        2112            50000 15.4647 20.0188  0.1877
+top_supported           top_critics                     absolute_gap         7555              2112                   7555                        2112            50000 10.2965 13.6483  0.0080
+top_supported    train_median_dummy                     critic_score         7555              2112                      0                           0                0 24.4688 28.5021 -0.0011
+top_supported    train_median_dummy                   audience_score         7555              2112                      0                           0                0 17.5705 21.2427 -0.0751
+top_supported    train_median_dummy signed_gap_audience_minus_critic         7555              2112                      0                           0                0 18.1245 22.6937 -0.0439
+top_supported    train_median_dummy                     absolute_gap         7555              2112                      0                           0                0 10.5658 14.5387 -0.1257
+count_matched           top_critics                     critic_score         6396              1859                   6396                        1859            50000 17.0674 20.2460  0.4752
+count_matched           top_critics                   audience_score         6396              1859                   6396                        1859            50000 14.3585 17.7410  0.2419
+count_matched           top_critics signed_gap_audience_minus_critic         6396              1859                   6396                        1859            50000 15.1241 19.4587  0.1653
+count_matched           top_critics                     absolute_gap         6396              1859                   6396                        1859            50000  9.9338 13.1714 -0.0039
+count_matched non_top_count_matched                     critic_score         6396              1859                   6396                        1859            50000 16.1596 19.5539  0.5105
+count_matched non_top_count_matched                   audience_score         6396              1859                   6396                        1859            50000 14.1420 17.6206  0.2522
+count_matched non_top_count_matched signed_gap_audience_minus_critic         6396              1859                   6396                        1859            50000 14.8435 19.1832  0.1887
+count_matched non_top_count_matched                     absolute_gap         6396              1859                   6396                        1859            50000  9.9145 13.2118 -0.0101
+count_matched    train_median_dummy                     critic_score         6396              1859                      0                           0                0 23.8462 28.0544 -0.0077
+count_matched    train_median_dummy                   audience_score         6396              1859                      0                           0                0 17.7563 21.6970 -0.1338
+count_matched    train_median_dummy signed_gap_audience_minus_critic         6396              1859                      0                           0                0 17.5153 21.8788 -0.0553
+count_matched    train_median_dummy                     absolute_gap         6396              1859                      0                           0                0 10.2335 14.1475 -0.1583
+
+PAIRED MAE DIFFERENCES (+ favors candidate)
+     protocol                           target             reference   candidate  validation_films  mae_improvement  ci95_low  ci95_high  bootstrap_replicates  ci_excludes_zero
+    all_films                     critic_score           top_critics all_critics              2297           3.9094    3.6793     4.1291                  5000              True
+    all_films                   audience_score           top_critics all_critics              2297           1.2125    1.0519     1.3693                  5000              True
+    all_films signed_gap_audience_minus_critic           top_critics all_critics              2297           1.5426    1.4105     1.6739                  5000              True
+    all_films                     absolute_gap           top_critics all_critics              2297           0.0105   -0.0596     0.0814                  5000             False
+top_supported                     critic_score           top_critics all_critics              2112           3.9141    3.6856     4.1339                  5000              True
+top_supported                   audience_score           top_critics all_critics              2112           1.1556    0.9970     1.3112                  5000              True
+top_supported signed_gap_audience_minus_critic           top_critics all_critics              2112           1.5113    1.3857     1.6414                  5000              True
+top_supported                     absolute_gap           top_critics all_critics              2112          -0.0096   -0.0825     0.0598                  5000             False
+count_matched                     critic_score non_top_count_matched top_critics              1859          -0.9078   -1.1543    -0.6631                  5000              True
+count_matched                   audience_score non_top_count_matched top_critics              1859          -0.2164   -0.3695    -0.0703                  5000              True
+count_matched signed_gap_audience_minus_critic non_top_count_matched top_critics              1859          -0.2806   -0.4118    -0.1500                  5000              True
+count_matched                     absolute_gap non_top_count_matched top_critics              1859          -0.0193   -0.0823     0.0462                  5000             False
+
+TOP FLAG STATUS ACROSS ACCEPTED MERGED EXCERPTS
+{
+  "top_false": 661179,
+  "top_true": 289352
+}
+
+v0.1.1 merged all-critic TF-IDF validation parity: PASS
+Keep review-level text private; do not publish without licensing review.

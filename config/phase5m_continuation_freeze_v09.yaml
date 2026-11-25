@@ -1,0 +1,106 @@
+version: phase5m_selective_continuation_design_freeze_v0.9
+analysis_status: reception_blind_survivorship_and_continuation_design_freeze
+
+inputs:
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_credit_year_counts: reports/phase5m/phase5m_v03_person_role_credit_year_counts.csv.gz
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+
+continuation_definition:
+  source: full_frozen_IMDb_qualifying_role_specific_movie_credit_year_history
+  actor_source_limitation: title_principals_is_principal_credit_not_exhaustive_acting_filmography
+  same_calendar_year_rule: do_not_order_within_year_and_do_not_count_same_year_credit_as_future_continuation
+  primary_horizon_years: 5
+  sensitivity_horizon_years: 3
+  source_upper_year: 2023
+  primary_last_fully_observed_index_year: 2018
+  sensitivity_last_fully_observed_index_year: 2020
+  continuation_event: at_least_one_qualifying_same_role_movie_credit_in_years_1_through_horizon_after_index_film_year
+
+scope:
+  roles: [actor, director, writer]
+  primary_support_only: true
+  require_valid_experience_stage: true
+  require_valid_age_band: true
+  require_valid_true_career_stage: true
+
+future_v10_primary_model:
+  outcome: continue_within_5y
+  predictors:
+    focal: current_film_release_year_standardized_reception
+    nuisance: [experience_stage]
+  fixed_effects: [creator, release_year]
+  estimator: linear_probability_model
+  covariance: two_way_cluster_creator_and_film
+  interpretation: percentage_point_change_in_5y_continuation_per_1SD_higher_current_film_reception
+  focal_multiplicity: benjamini_hochberg_across_6_role_outcome_models
+
+future_v10_sensitivities:
+  three_year_horizon:
+    outcome: continue_within_3y
+    same_model_as_primary: true
+    multiplicity: benjamini_hochberg_across_6_role_outcome_models
+
+  chronological_age_adjusted:
+    outcome: continue_within_5y
+    nuisance: [experience_stage, chronological_age_band]
+    fixed_effects: [creator, release_year]
+    focal_multiplicity: benjamini_hochberg_across_6_role_outcome_models
+
+  true_career_stage_adjusted:
+    outcome: continue_within_5y
+    nuisance: [experience_stage, true_career_stage]
+    fixed_effects: [creator, release_year]
+    focal_multiplicity: benjamini_hochberg_across_6_role_outcome_models
+
+  stage_interaction:
+    outcome: continue_within_5y
+    predictors:
+      - reception
+      - reception_x_novice
+      - reception_x_veteran
+      - experience_stage
+    fixed_effects: [creator, release_year]
+    interpretation: whether_reception_selection_strength_differs_by_professional_experience_stage
+    interaction_multiplicity: benjamini_hochberg_across_12_role_outcome_interaction_terms
+
+support:
+  minimum_creator_clusters_per_role: 100
+  minimum_film_clusters_per_role: 100
+  minimum_events_per_role: 100
+  minimum_nonevents_per_role: 100
+  minimum_within_creator_outcome_switchers_per_role: 50
+  minimum_stage_interaction_creators_per_role: 100
+
+future_selection_bias_followup:
+  authorize_ipcw_only_if_any_primary_reception_continuation_test_survives_fdr: true
+  candidate_followup: inverse_probability_of_continuation_weighted_reception_trajectory_sensitivity
+  note: IPCW_model_must_be_frozen_separately_before_execution
+
+reception_blind_guardrails:
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - score_gap
+    - reception
+    - tomatometer
+  reception_columns_loaded_in_v09: false
+  reception_models_fit_in_v09: 0
+
+interpretation:
+  causal_claim_allowed: false
+  continuation_is_observed_future_qualifying_movie_credit_not_retirement_or_industry_exit: true
+  no_future_credit_within_horizon_does_not_prove_permanent_exit: true
+  actor_continuation_is_principal_movie_acting_credit_continuation: true
+
+outputs:
+  report_dir: reports/phase5m
+  continuation_bridge: reports/phase5m/phase5m_v09_continuation_bridge.csv.gz
+  support_audit: reports/phase5m/phase5m_v09_continuation_support_audit.csv
+  stage_event_rates: reports/phase5m/phase5m_v09_continuation_event_rates_by_stage.csv
+  censoring_audit: reports/phase5m/phase5m_v09_right_censoring_audit.csv
+  protocol: reports/phase5m/phase5m_v09_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v09_design_compliance.json
+  summary: reports/phase5m/phase5m_v09_summary.json
+  hashes: reports/phase5m/phase5m_v09_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v09_reports_complete.txt

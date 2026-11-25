@@ -1,0 +1,106 @@
+{
+  "diagnostics": {
+    "text_node_paths_top_30": {
+      "$.find_payload.movie_results[*]": 14891,
+      "$.movie_details_payload": 13180,
+      "$.response": 6243,
+      "$.response.movie_results[*]": 6243,
+      "$.find_payload.tv_results[*]": 8,
+      "$.find_payload.tv_episode_results[*]": 5,
+      "$.response.tv_episode_results[*]": 4,
+      "$.response.tv_results[*]": 4
+    },
+    "top_level_keysets_top_15": {
+      "http_status|request|response|retrieved_at_utc|source": 18729,
+      "find_payload|imdb_id|release_dates_payload|retrieved_at_utc|tmdb_movie_id": 14903,
+      "movie_details_payload|retrieved_at_utc|status|tmdb_movie_id": 13180
+    },
+    "source_matched_verified_ids": 38846,
+    "source_matched_filename_only_provisional": 0,
+    "no_verified_usable_reason": null
+  },
+  "phase": "chapter2_2_tfidf_text_cache_audit",
+  "version": "v0.1.1",
+  "status": "AUDIT_COMPLETE_PROVENANCE_NOT_ESTABLISHED",
+  "purpose": "Candidate cached plot/synopsis coverage ONLY, not pre-release certification or vectorization",
+  "counts": {
+    "master_films": 13180,
+    "master_unique_film_ids": 13180,
+    "omdb_usable_films": 6159,
+    "tmdb_usable_films": 13161,
+    "either_usable_films": 13169,
+    "films_without_verified_usable_text": 11,
+    "both_sources_usable_films": 6151,
+    "films_with_same_source_text_conflicts": 23,
+    "films_with_keyword_leakage_hints": 0,
+    "films_with_retrieval_metadata": 0,
+    "files_scanned": 18732
+  },
+  "raw_scan": {
+    "json_like_files_seen": 18732,
+    "objects_examined": 46812,
+    "nested_dictionary_nodes_examined": 841951,
+    "text_bearing_dictionary_nodes": 40578,
+    "omdb_plot_matched_objects": 6243,
+    "verified_id_matched_objects": 38846,
+    "tmdb_overview_matched_objects": 32603,
+    "rejection_overview_without_movie_title": 21,
+    "rejection_tmdb_not_in_canonical": 1711
+  },
+  "split_info": {
+    "available": true,
+    "column": "split",
+    "split_counts": {
+      "train": 9002,
+      "validation": 2297,
+      "test": 1881
+    }
+  },
+  "ambiguous_external_imdb_id_count": 0,
+  "ambiguous_external_tmdb_id_count": 0,
+  "candidate_source_directories_top_30": {
+    "data/raw/tmdb": 26360,
+    "data/raw/mpa_enrichment_v01/omdb": 6243,
+    "data/raw/mpa_enrichment_v01/tmdb_find": 6243
+  },
+  "rejection_example_paths": {
+    "overview_without_movie_title": [
+      "data/raw/mpa_enrichment_v01/tmdb_find/tt0076591.json",
+      "data/raw/mpa_enrichment_v01/tmdb_find/tt0094631.json",
+      "data/raw/mpa_enrichment_v01/tmdb_find/tt0117128.json",
+      "data/raw/mpa_enrichment_v01/tmdb_find/tt0312848.json",
+      "data/raw/mpa_enrichment_v01/tmdb_find/tt0439774.json"
+    ],
+    "tmdb_not_in_canonical": [
+      "data/raw/tmdb/phase0b_tmdb_identity_override_cache_v082.jsonl",
+      "data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl",
+      "data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl",
+      "data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl",
+      "data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl"
+    ]
+  },
+  "parameters": {
+    "min_words": 10,
+    "max_json_bytes": 8388608,
+    "expected_films": 13180
+  },
+  "input": {
+    "canonical_master_path": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "frozen_split_path": "data/processed/phase1c_temporal_split_assignments_v01.parquet",
+    "split_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "outputs": {
+    "film_coverage": "reports/chapter2/tfidf_text_cache_audit_v011/film_text_coverage.csv",
+    "split_coverage": "reports/chapter2/tfidf_text_cache_audit_v011/split_text_coverage.csv"
+  },
+  "limitations": [
+    "Raw JSON count and keys do not establish valid, canonical, usable text coverage.",
+    "Nested payloads through depth eight are scanned; deeper or nonstandard schemas require separate mapping.",
+    "Only verified payload IDs count toward usable coverage; filename-only IMDb joins are provisional and excluded.",
+    "Large JSON objects and overlong JSONL lines are skipped and reported; ordinary JSONL is streamed.",
+    "Cache retrieval metadata or file modification times do NOT establish historical pre-release availability.",
+    "Keyword leakage checks are advisory and cannot prove that descriptions are reception-free.",
+    "Text has not been exported; no TF-IDF vectors, score models, or target-based selection produced."
+  ]
+}

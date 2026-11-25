@@ -1,0 +1,1014 @@
+{
+  "folds": [
+    {
+      "fold": "BT2",
+      "target": "audience_score",
+      "n_outer": 1604,
+      "training_end": "1999-12-29",
+      "outer_eval_start": "2000-01-01",
+      "outer_eval_end": "2004-12-31",
+      "residual_train_count": 2264,
+      "residual_training_max_date": "1999-12-29",
+      "selection": {
+        "baseline_mae": 13.661654927033949,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.13661654927033948,
+        "unrestricted_bias_weight": 1.0,
+        "unrestricted_text_weight": 1.0,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 13.60284912779603,
+        "best_text_mae": 13.492148867105463,
+        "bias_grid_mae": {
+          "0.0": 13.661654927033949,
+          "0.25": 13.639747138221663,
+          "0.5": 13.622846561986226,
+          "0.75": 13.61080263754063,
+          "1.0": 13.60284912779603
+        },
+        "text_grid_mae": {
+          "0.0": 13.661654927033949,
+          "0.25": 13.607227553543046,
+          "0.5": 13.559924652533452,
+          "0.75": 13.5219833547671,
+          "1.0": 13.492148867105463
+        },
+        "calibration_films": 1698,
+        "text_improvement_vs_baseline": 0.16950605992848544,
+        "text_improvement_vs_best_bias": 0.11070026069056738
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 2264,
+        "nonzero_features": 986821,
+        "residual_train_mean": -0.027856244262094643,
+        "fitted_intercept": 0.24264420261760317
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.1664415471444,
+          "rmse": 16.452522926994224,
+          "r2": 0.3002600089464831
+        },
+        "bias_control": {
+          "mae": 13.1664415471444,
+          "rmse": 16.452522926994224,
+          "r2": 0.3002600089464831
+        },
+        "text_unrestricted": {
+          "mae": 13.02798062336603,
+          "rmse": 16.319171992000577,
+          "r2": 0.3115571006495095
+        },
+        "text_guarded": {
+          "mae": 13.1664415471444,
+          "rmse": 16.452522926994224,
+          "r2": 0.3002600089464831
+        },
+        "text_unit": {
+          "mae": 13.02798062336603,
+          "rmse": 16.319171992000577,
+          "r2": 0.3115571006495095
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1990_1994",
+          "corrector_train_end": "1989-12-23",
+          "calibration_eval_start": "1990-01-01",
+          "n_train": 566,
+          "n_eval": 618,
+          "tfidf_features": 15581,
+          "train_documents": 566,
+          "nonzero_features": 227842,
+          "residual_train_mean": 1.5512294449008417,
+          "fitted_intercept": 1.5467288860292145
+        },
+        {
+          "calibration_eval_window": "inner_3_1995_1999",
+          "corrector_train_end": "1994-12-28",
+          "calibration_eval_start": "1995-01-04",
+          "n_train": 1184,
+          "n_eval": 1080,
+          "tfidf_features": 24406,
+          "train_documents": 1184,
+          "nonzero_features": 507714,
+          "residual_train_mean": 1.1424616406487853,
+          "fitted_intercept": 1.3278099538857955
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT2_audience_score.csv"
+    },
+    {
+      "fold": "BT2",
+      "target": "critic_score",
+      "n_outer": 1604,
+      "training_end": "1999-12-29",
+      "outer_eval_start": "2000-01-01",
+      "outer_eval_end": "2004-12-31",
+      "residual_train_count": 2264,
+      "residual_training_max_date": "1999-12-29",
+      "selection": {
+        "baseline_mae": 19.41439898364314,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.19414398983643139,
+        "unrestricted_bias_weight": 0.5,
+        "unrestricted_text_weight": 0.5,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 19.300462831888517,
+        "best_text_mae": 19.2477892668524,
+        "bias_grid_mae": {
+          "0.0": 19.41439898364314,
+          "0.25": 19.31321667770176,
+          "0.5": 19.300462831888517,
+          "0.75": 19.34382873864196,
+          "1.0": 19.438568553754163
+        },
+        "text_grid_mae": {
+          "0.0": 19.41439898364314,
+          "0.25": 19.287049310281432,
+          "0.5": 19.2477892668524,
+          "0.75": 19.26623775784059,
+          "1.0": 19.343801995944258
+        },
+        "calibration_films": 1698,
+        "text_improvement_vs_baseline": 0.1666097167907381,
+        "text_improvement_vs_best_bias": 0.05267356503611609
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 2264,
+        "nonzero_features": 986821,
+        "residual_train_mean": -5.195393314621569,
+        "fitted_intercept": -3.9497123899008493
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.833554154302558,
+          "rmse": 23.691027691396076,
+          "r2": 0.2233895560629784
+        },
+        "bias_control": {
+          "mae": 18.833554154302558,
+          "rmse": 23.691027691396076,
+          "r2": 0.2233895560629784
+        },
+        "text_unrestricted": {
+          "mae": 18.543456475510254,
+          "rmse": 23.179952505742886,
+          "r2": 0.25653503180603043
+        },
+        "text_guarded": {
+          "mae": 18.833554154302558,
+          "rmse": 23.691027691396076,
+          "r2": 0.2233895560629784
+        },
+        "text_unit": {
+          "mae": 18.48895095028607,
+          "rmse": 22.98203064663534,
+          "r2": 0.269176969507114
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1990_1994",
+          "corrector_train_end": "1989-12-23",
+          "calibration_eval_start": "1990-01-01",
+          "n_train": 566,
+          "n_eval": 618,
+          "tfidf_features": 15581,
+          "train_documents": 566,
+          "nonzero_features": 227842,
+          "residual_train_mean": -6.31903566804007,
+          "fitted_intercept": -6.428225637094122
+        },
+        {
+          "calibration_eval_window": "inner_3_1995_1999",
+          "corrector_train_end": "1994-12-28",
+          "calibration_eval_start": "1995-01-04",
+          "n_train": 1184,
+          "n_eval": 1080,
+          "tfidf_features": 24406,
+          "train_documents": 1184,
+          "nonzero_features": 507714,
+          "residual_train_mean": -5.357453151680503,
+          "fitted_intercept": -5.4086592380192995
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT2_critic_score.csv"
+    },
+    {
+      "fold": "BT3",
+      "target": "audience_score",
+      "n_outer": 1361,
+      "training_end": "2004-12-31",
+      "outer_eval_start": "2005-01-07",
+      "outer_eval_end": "2008-12-31",
+      "residual_train_count": 3302,
+      "residual_training_max_date": "2004-12-31",
+      "selection": {
+        "baseline_mae": 13.444456532600823,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.13444456532600824,
+        "unrestricted_bias_weight": 1.0,
+        "unrestricted_text_weight": 1.0,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 13.434523364568424,
+        "best_text_mae": 13.314966846149776,
+        "bias_grid_mae": {
+          "0.0": 13.444456532600823,
+          "0.25": 13.440364499721182,
+          "0.5": 13.437563128832206,
+          "0.75": 13.435457656332746,
+          "1.0": 13.434523364568424
+        },
+        "text_grid_mae": {
+          "0.0": 13.444456532600823,
+          "0.25": 13.403945657121714,
+          "0.5": 13.368705977122753,
+          "0.75": 13.339238339269976,
+          "1.0": 13.314966846149776
+        },
+        "calibration_films": 2684,
+        "text_improvement_vs_baseline": 0.12948968645104664,
+        "text_improvement_vs_best_bias": 0.11955651841864778
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 3302,
+        "nonzero_features": 1480118,
+        "residual_train_mean": -1.226201052455082,
+        "fitted_intercept": -0.9072354837195392
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 12.43031767952894,
+          "rmse": 15.380392201475878,
+          "r2": 0.3302469176773313
+        },
+        "bias_control": {
+          "mae": 12.43031767952894,
+          "rmse": 15.380392201475878,
+          "r2": 0.3302469176773313
+        },
+        "text_unrestricted": {
+          "mae": 12.400287233179675,
+          "rmse": 15.31074510241833,
+          "r2": 0.3362988758068657
+        },
+        "text_guarded": {
+          "mae": 12.43031767952894,
+          "rmse": 15.380392201475878,
+          "r2": 0.3302469176773313
+        },
+        "text_unit": {
+          "mae": 12.400287233179675,
+          "rmse": 15.31074510241833,
+          "r2": 0.3362988758068657
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1995_1999",
+          "corrector_train_end": "1994-12-28",
+          "calibration_eval_start": "1995-01-04",
+          "n_train": 618,
+          "n_eval": 1080,
+          "tfidf_features": 16741,
+          "train_documents": 618,
+          "nonzero_features": 256660,
+          "residual_train_mean": 0.7680885383726296,
+          "fitted_intercept": 0.9476331238192721
+        },
+        {
+          "calibration_eval_window": "inner_3_2000_2004",
+          "corrector_train_end": "1999-12-29",
+          "calibration_eval_start": "2000-01-01",
+          "n_train": 1698,
+          "n_eval": 1604,
+          "tfidf_features": 25000,
+          "train_documents": 1698,
+          "nonzero_features": 750160,
+          "residual_train_mean": -0.5542181406497402,
+          "fitted_intercept": -0.3510767701282069
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT3_audience_score.csv"
+    },
+    {
+      "fold": "BT3",
+      "target": "critic_score",
+      "n_outer": 1361,
+      "training_end": "2004-12-31",
+      "outer_eval_start": "2005-01-07",
+      "outer_eval_end": "2008-12-31",
+      "residual_train_count": 3302,
+      "residual_training_max_date": "2004-12-31",
+      "selection": {
+        "baseline_mae": 18.82930419532442,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.1882930419532442,
+        "unrestricted_bias_weight": 1.0,
+        "unrestricted_text_weight": 0.75,
+        "selected_bias_weight": 1.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 18.580119773419423,
+        "best_text_mae": 18.559709464829314,
+        "bias_grid_mae": {
+          "0.0": 18.82930419532442,
+          "0.25": 18.703399986930688,
+          "0.5": 18.62265248945528,
+          "0.75": 18.58167729165815,
+          "1.0": 18.580119773419423
+        },
+        "text_grid_mae": {
+          "0.0": 18.82930419532442,
+          "0.25": 18.690023442712416,
+          "0.5": 18.602603620244363,
+          "0.75": 18.559709464829314,
+          "1.0": 18.56315782806769
+        },
+        "calibration_films": 2684,
+        "text_improvement_vs_baseline": 0.2695947304951041,
+        "text_improvement_vs_best_bias": 0.020410308590108173
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 3302,
+        "nonzero_features": 1480118,
+        "residual_train_mean": -4.939275082101717,
+        "fitted_intercept": -3.8050648305053105
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.10809249364413,
+          "rmse": 22.122897634540376,
+          "r2": 0.3641250419695432
+        },
+        "bias_control": {
+          "mae": 18.632325203778052,
+          "rmse": 22.67958744234323,
+          "r2": 0.33172070973294954
+        },
+        "text_unrestricted": {
+          "mae": 18.32931133326821,
+          "rmse": 22.35570623603506,
+          "r2": 0.350671461795661
+        },
+        "text_guarded": {
+          "mae": 18.10809249364413,
+          "rmse": 22.122897634540376,
+          "r2": 0.3641250419695432
+        },
+        "text_unit": {
+          "mae": 18.527259335628237,
+          "rmse": 22.594652881362727,
+          "r2": 0.33671671998032726
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1995_1999",
+          "corrector_train_end": "1994-12-28",
+          "calibration_eval_start": "1995-01-04",
+          "n_train": 618,
+          "n_eval": 1080,
+          "tfidf_features": 16741,
+          "train_documents": 618,
+          "nonzero_features": 256660,
+          "residual_train_mean": -4.693662335006775,
+          "fitted_intercept": -4.5969122363217405
+        },
+        {
+          "calibration_eval_window": "inner_3_2000_2004",
+          "corrector_train_end": "1999-12-29",
+          "calibration_eval_start": "2000-01-01",
+          "n_train": 1698,
+          "n_eval": 1604,
+          "tfidf_features": 25000,
+          "train_documents": 1698,
+          "nonzero_features": 750160,
+          "residual_train_mean": -4.4637846702689625,
+          "fitted_intercept": -3.0847491716018545
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT3_critic_score.csv"
+    },
+    {
+      "fold": "BT4",
+      "target": "audience_score",
+      "n_outer": 1197,
+      "training_end": "2008-12-31",
+      "outer_eval_start": "2009-01-09",
+      "outer_eval_end": "2011-12-30",
+      "residual_train_count": 4194,
+      "residual_training_max_date": "2008-12-31",
+      "selection": {
+        "baseline_mae": 12.962234029106579,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.12962234029106579,
+        "unrestricted_bias_weight": 0.0,
+        "unrestricted_text_weight": 0.75,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 12.962234029106579,
+        "best_text_mae": 12.929076963145487,
+        "bias_grid_mae": {
+          "0.0": 12.962234029106579,
+          "0.25": 12.981030773553348,
+          "0.5": 13.004519395240761,
+          "0.75": 13.03394610965736,
+          "1.0": 13.06989247321919
+        },
+        "text_grid_mae": {
+          "0.0": 12.962234029106579,
+          "0.25": 12.94032528729581,
+          "0.5": 12.929648209729384,
+          "0.75": 12.929076963145487,
+          "1.0": 12.941975170475512
+        },
+        "calibration_films": 3231,
+        "text_improvement_vs_baseline": 0.0331570659610918,
+        "text_improvement_vs_best_bias": 0.0331570659610918
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 4194,
+        "nonzero_features": 1866592,
+        "residual_train_mean": -1.2627434662580554,
+        "fitted_intercept": -1.8373672856322814
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.314367722901316,
+          "rmse": 16.463831964593712,
+          "r2": 0.3060889013031629
+        },
+        "bias_control": {
+          "mae": 13.314367722901316,
+          "rmse": 16.463831964593712,
+          "r2": 0.3060889013031629
+        },
+        "text_unrestricted": {
+          "mae": 13.102499640834978,
+          "rmse": 16.195213678631266,
+          "r2": 0.32854741686395483
+        },
+        "text_guarded": {
+          "mae": 13.314367722901316,
+          "rmse": 16.463831964593712,
+          "r2": 0.3060889013031629
+        },
+        "text_unit": {
+          "mae": 13.06576175962695,
+          "rmse": 16.14605265530947,
+          "r2": 0.33261765593990134
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1999_2003",
+          "corrector_train_end": "1998-12-25",
+          "calibration_eval_start": "1999-01-12",
+          "n_train": 963,
+          "n_eval": 1531,
+          "tfidf_features": 21779,
+          "train_documents": 963,
+          "nonzero_features": 417251,
+          "residual_train_mean": -1.5189579345461537,
+          "fitted_intercept": -1.1869590040759308
+        },
+        {
+          "calibration_eval_window": "inner_3_2004_2008",
+          "corrector_train_end": "2003-12-26",
+          "calibration_eval_start": "2004-01-01",
+          "n_train": 2494,
+          "n_eval": 1700,
+          "tfidf_features": 25000,
+          "train_documents": 2494,
+          "nonzero_features": 1125620,
+          "residual_train_mean": -1.624400777029047,
+          "fitted_intercept": -1.3276603865766492
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT4_audience_score.csv"
+    },
+    {
+      "fold": "BT4",
+      "target": "critic_score",
+      "n_outer": 1197,
+      "training_end": "2008-12-31",
+      "outer_eval_start": "2009-01-09",
+      "outer_eval_end": "2011-12-30",
+      "residual_train_count": 4194,
+      "residual_training_max_date": "2008-12-31",
+      "selection": {
+        "baseline_mae": 18.454327031105116,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.18454327031105117,
+        "unrestricted_bias_weight": 0.5,
+        "unrestricted_text_weight": 0.5,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 18.34304870668415,
+        "best_text_mae": 18.312732238152265,
+        "bias_grid_mae": {
+          "0.0": 18.454327031105116,
+          "0.25": 18.351112203542414,
+          "0.5": 18.34304870668415,
+          "0.75": 18.407539531624703,
+          "1.0": 18.569108821630202
+        },
+        "text_grid_mae": {
+          "0.0": 18.454327031105116,
+          "0.25": 18.33451685162717,
+          "0.5": 18.312732238152265,
+          "0.75": 18.379697501318198,
+          "1.0": 18.538125686902823
+        },
+        "calibration_films": 3231,
+        "text_improvement_vs_baseline": 0.14159479295285138,
+        "text_improvement_vs_best_bias": 0.030316468531886187
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 4194,
+        "nonzero_features": 1866592,
+        "residual_train_mean": -4.442123243937038,
+        "fitted_intercept": -3.7374641555818426
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.169289094898147,
+          "rmse": 22.86766496217568,
+          "r2": 0.3138913523425947
+        },
+        "bias_control": {
+          "mae": 18.169289094898147,
+          "rmse": 22.86766496217568,
+          "r2": 0.3138913523425947
+        },
+        "text_unrestricted": {
+          "mae": 18.481735153120386,
+          "rmse": 23.122455584188863,
+          "r2": 0.2985169855220463
+        },
+        "text_guarded": {
+          "mae": 18.169289094898147,
+          "rmse": 22.86766496217568,
+          "r2": 0.3138913523425947
+        },
+        "text_unit": {
+          "mae": 19.014785880265677,
+          "rmse": 23.653787444754368,
+          "r2": 0.26590776275555783
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_1999_2003",
+          "corrector_train_end": "1998-12-25",
+          "calibration_eval_start": "1999-01-12",
+          "n_train": 963,
+          "n_eval": 1531,
+          "tfidf_features": 21779,
+          "train_documents": 963,
+          "nonzero_features": 417251,
+          "residual_train_mean": -7.338546306993191,
+          "fitted_intercept": -6.293993759536658
+        },
+        {
+          "calibration_eval_window": "inner_3_2004_2008",
+          "corrector_train_end": "2003-12-26",
+          "calibration_eval_start": "2004-01-01",
+          "n_train": 2494,
+          "n_eval": 1700,
+          "tfidf_features": 25000,
+          "train_documents": 2494,
+          "nonzero_features": 1125620,
+          "residual_train_mean": -5.831357592236551,
+          "fitted_intercept": -4.83981669809364
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT4_critic_score.csv"
+    },
+    {
+      "fold": "BT5",
+      "target": "audience_score",
+      "n_outer": 1484,
+      "training_end": "2011-12-30",
+      "outer_eval_start": "2012-01-06",
+      "outer_eval_end": "2014-12-31",
+      "residual_train_count": 4889,
+      "residual_training_max_date": "2011-12-30",
+      "selection": {
+        "baseline_mae": 13.018905851014186,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.13018905851014187,
+        "unrestricted_bias_weight": 0.0,
+        "unrestricted_text_weight": 0.75,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 13.018905851014186,
+        "best_text_mae": 12.96465149065302,
+        "bias_grid_mae": {
+          "0.0": 13.018905851014186,
+          "0.25": 13.024922512345379,
+          "0.5": 13.038037077718839,
+          "0.75": 13.057099360302235,
+          "1.0": 13.082423460584149
+        },
+        "text_grid_mae": {
+          "0.0": 13.018905851014186,
+          "0.25": 12.989431971988315,
+          "0.5": 12.971458305894135,
+          "0.75": 12.96465149065302,
+          "1.0": 12.972384526074995
+        },
+        "calibration_films": 3612,
+        "text_improvement_vs_baseline": 0.054254360361165155,
+        "text_improvement_vs_best_bias": 0.054254360361165155
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 4889,
+        "nonzero_features": 2202623,
+        "residual_train_mean": -2.0283647216304495,
+        "fitted_intercept": -3.035705454135517
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.096561183042901,
+          "rmse": 16.418353136431126,
+          "r2": 0.32922477001417083
+        },
+        "bias_control": {
+          "mae": 13.096561183042901,
+          "rmse": 16.418353136431126,
+          "r2": 0.32922477001417083
+        },
+        "text_unrestricted": {
+          "mae": 12.81548802525711,
+          "rmse": 16.041137709366925,
+          "r2": 0.3596931231798781
+        },
+        "text_guarded": {
+          "mae": 13.096561183042901,
+          "rmse": 16.418353136431126,
+          "r2": 0.32922477001417083
+        },
+        "text_unit": {
+          "mae": 12.769839245846343,
+          "rmse": 15.976174735717676,
+          "r2": 0.364868817304156
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_2002_2006",
+          "corrector_train_end": "2001-12-28",
+          "calibration_eval_start": "2002-01-01",
+          "n_train": 1277,
+          "n_eval": 1671,
+          "tfidf_features": 25000,
+          "train_documents": 1277,
+          "nonzero_features": 582344,
+          "residual_train_mean": -2.004441998053222,
+          "fitted_intercept": -1.7162159762763574
+        },
+        {
+          "calibration_eval_window": "inner_3_2007_2011",
+          "corrector_train_end": "2006-12-29",
+          "calibration_eval_start": "2007-01-05",
+          "n_train": 2948,
+          "n_eval": 1941,
+          "tfidf_features": 25000,
+          "train_documents": 2948,
+          "nonzero_features": 1325932,
+          "residual_train_mean": -1.1071811867353354,
+          "fitted_intercept": -1.322032367423637
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT5_audience_score.csv"
+    },
+    {
+      "fold": "BT5",
+      "target": "critic_score",
+      "n_outer": 1484,
+      "training_end": "2011-12-30",
+      "outer_eval_start": "2012-01-06",
+      "outer_eval_end": "2014-12-31",
+      "residual_train_count": 4889,
+      "residual_training_max_date": "2011-12-30",
+      "selection": {
+        "baseline_mae": 18.234616511043026,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.18234616511043025,
+        "unrestricted_bias_weight": 0.0,
+        "unrestricted_text_weight": 0.0,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 18.234616511043026,
+        "best_text_mae": 18.234616511043026,
+        "bias_grid_mae": {
+          "0.0": 18.234616511043026,
+          "0.25": 18.3109356354368,
+          "0.5": 18.455152299869948,
+          "0.75": 18.68081615709058,
+          "1.0": 18.974007955093292
+        },
+        "text_grid_mae": {
+          "0.0": 18.234616511043026,
+          "0.25": 18.29037794227228,
+          "0.5": 18.420532783167335,
+          "0.75": 18.62708703987153,
+          "1.0": 18.914741890467344
+        },
+        "calibration_films": 3612,
+        "text_improvement_vs_baseline": 0.0,
+        "text_improvement_vs_best_bias": 0.0
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 4889,
+        "nonzero_features": 2202623,
+        "residual_train_mean": -1.652892854545234,
+        "fitted_intercept": -1.6744381810245594
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "bias_control": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "text_unrestricted": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "text_guarded": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "text_unit": {
+          "mae": 18.523695223548962,
+          "rmse": 22.85698466944848,
+          "r2": 0.3358301928906847
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_2002_2006",
+          "corrector_train_end": "2001-12-28",
+          "calibration_eval_start": "2002-01-01",
+          "n_train": 1277,
+          "n_eval": 1671,
+          "tfidf_features": 25000,
+          "train_documents": 1277,
+          "nonzero_features": 582344,
+          "residual_train_mean": -7.198170682243643,
+          "fitted_intercept": -6.6506114968166266
+        },
+        {
+          "calibration_eval_window": "inner_3_2007_2011",
+          "corrector_train_end": "2006-12-29",
+          "calibration_eval_start": "2007-01-05",
+          "n_train": 2948,
+          "n_eval": 1941,
+          "tfidf_features": 25000,
+          "train_documents": 2948,
+          "nonzero_features": 1325932,
+          "residual_train_mean": -4.3402339849802924,
+          "fitted_intercept": -3.9667662918989817
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_BT5_critic_score.csv"
+    },
+    {
+      "fold": "PHASE1C_VALIDATION_EXPOSED",
+      "target": "audience_score",
+      "n_outer": 2293,
+      "training_end": "2014-12-31",
+      "outer_eval_start": "2015-01-01",
+      "outer_eval_end": "2018-12-28",
+      "residual_train_count": 5646,
+      "residual_training_max_date": "2014-12-31",
+      "selection": {
+        "baseline_mae": 13.037358462985909,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.1303735846298591,
+        "unrestricted_bias_weight": 0.75,
+        "unrestricted_text_weight": 1.0,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 1.0,
+        "best_bias_mae": 12.984020594839645,
+        "best_text_mae": 12.844905113549963,
+        "bias_grid_mae": {
+          "0.0": 13.037358462985909,
+          "0.25": 13.009129783704477,
+          "0.5": 12.991534468197766,
+          "0.75": 12.984020594839645,
+          "1.0": 12.987125181721193
+        },
+        "text_grid_mae": {
+          "0.0": 13.037358462985909,
+          "0.25": 12.963027133019258,
+          "0.5": 12.906583471194077,
+          "0.75": 12.866117690284215,
+          "1.0": 12.844905113549963
+        },
+        "calibration_films": 4042,
+        "text_improvement_vs_baseline": 0.1924533494359455,
+        "text_improvement_vs_best_bias": 0.1391154812896822
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 5646,
+        "nonzero_features": 2529435,
+        "residual_train_mean": -2.397136553157101,
+        "fitted_intercept": -4.055119140047357
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.774128486185479,
+          "rmse": 16.99274994003512,
+          "r2": 0.3387952769135236
+        },
+        "bias_control": {
+          "mae": 13.774128486185479,
+          "rmse": 16.99274994003512,
+          "r2": 0.3387952769135236
+        },
+        "text_unrestricted": {
+          "mae": 13.651251941245016,
+          "rmse": 16.974813730796917,
+          "r2": 0.34019037156550813
+        },
+        "text_guarded": {
+          "mae": 13.651251941245016,
+          "rmse": 16.974813730796917,
+          "r2": 0.34019037156550813
+        },
+        "text_unit": {
+          "mae": 13.651251941245016,
+          "rmse": 16.974813730796917,
+          "r2": 0.34019037156550813
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_2005_2009",
+          "corrector_train_end": "2004-12-31",
+          "calibration_eval_start": "2005-01-07",
+          "n_train": 1604,
+          "n_eval": 1749,
+          "tfidf_features": 25000,
+          "train_documents": 1604,
+          "nonzero_features": 737842,
+          "residual_train_mean": -1.9375645089672207,
+          "fitted_intercept": -1.929225926317762
+        },
+        {
+          "calibration_eval_window": "inner_3_2010_2014",
+          "corrector_train_end": "2009-12-30",
+          "calibration_eval_start": "2010-01-06",
+          "n_train": 3353,
+          "n_eval": 2293,
+          "tfidf_features": 25000,
+          "train_documents": 3353,
+          "nonzero_features": 1501721,
+          "residual_train_mean": -1.8593067996990336,
+          "fitted_intercept": -2.375269719996385
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_PHASE1C_VALIDATION_EXPOSED_audience_score.csv"
+    },
+    {
+      "fold": "PHASE1C_VALIDATION_EXPOSED",
+      "target": "critic_score",
+      "n_outer": 2293,
+      "training_end": "2014-12-31",
+      "outer_eval_start": "2015-01-01",
+      "outer_eval_end": "2018-12-28",
+      "residual_train_count": 5646,
+      "residual_training_max_date": "2014-12-31",
+      "selection": {
+        "baseline_mae": 18.426889512182992,
+        "min_gain_pct": 0.01,
+        "threshold_points": 0.18426889512182992,
+        "unrestricted_bias_weight": 0.0,
+        "unrestricted_text_weight": 0.0,
+        "selected_bias_weight": 0.0,
+        "selected_text_weight": 0.0,
+        "best_bias_mae": 18.426889512182992,
+        "best_text_mae": 18.426889512182992,
+        "bias_grid_mae": {
+          "0.0": 18.426889512182992,
+          "0.25": 18.497706125810602,
+          "0.5": 18.60330554241267,
+          "0.75": 18.74064776138607,
+          "1.0": 18.9074587187718
+        },
+        "text_grid_mae": {
+          "0.0": 18.426889512182992,
+          "0.25": 18.47178907572155,
+          "0.5": 18.558076691104155,
+          "0.75": 18.685142456109414,
+          "1.0": 18.84528083809878
+        },
+        "calibration_films": 4042,
+        "text_improvement_vs_baseline": 0.0,
+        "text_improvement_vs_best_bias": 0.0
+      },
+      "correction_fit": {
+        "tfidf_features": 25000,
+        "train_documents": 5646,
+        "nonzero_features": 2529435,
+        "residual_train_mean": -0.9776167381838434,
+        "fitted_intercept": -0.9048361534735052
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "bias_control": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "text_unrestricted": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "text_guarded": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "text_unit": {
+          "mae": 19.561882619535695,
+          "rmse": 24.221716620749095,
+          "r2": 0.2913910775413884
+        }
+      },
+      "metadata_baseline_reused_exactly": true,
+      "plot_text_provenance_certified_prerelease": false,
+      "calibration_windows": [
+        {
+          "calibration_eval_window": "inner_2_2005_2009",
+          "corrector_train_end": "2004-12-31",
+          "calibration_eval_start": "2005-01-07",
+          "n_train": 1604,
+          "n_eval": 1749,
+          "tfidf_features": 25000,
+          "train_documents": 1604,
+          "nonzero_features": 737842,
+          "residual_train_mean": -5.442630892134145,
+          "fitted_intercept": -5.617777179352659
+        },
+        {
+          "calibration_eval_window": "inner_3_2010_2014",
+          "corrector_train_end": "2009-12-30",
+          "calibration_eval_start": "2010-01-06",
+          "n_train": 3353,
+          "n_eval": 2293,
+          "tfidf_features": 25000,
+          "train_documents": 3353,
+          "nonzero_features": 1501721,
+          "residual_train_mean": -2.3260608753296133,
+          "fitted_intercept": -2.181095136170833
+        }
+      ],
+      "prior_inner_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01\\model_details\\inner_oof_PHASE1C_VALIDATION_EXPOSED_critic_score.csv"
+    }
+  ]
+}

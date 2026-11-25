@@ -1,0 +1,20 @@
+DMC CHAPTER 2.2 v0.4 — RETROSPECTIVE TF-IDF FEATURE SELECTION
+STATUS: PASS_V04_TFIDF_TRAIN_CV_VALIDATION_ONLY
+Train: 9,002; validation: 2,297; final test: 1,881 NOT SCORED
+GroupKFold: 3 folds; 9 candidates per target
+Selections (TRAIN CV MAE only):
+                          target representation    alpha   cv_mae  cv_rmse   cv_r2
+                    absolute_gap   char_wb_3to5 10.00000 10.09039 12.92242 0.01392
+                  audience_score   char_wb_3to5 10.00000 16.05139 19.06311 0.08445
+                    critic_score   char_wb_3to5 10.00000 22.67528 26.48888 0.08968
+signed_gap_audience_minus_critic   char_wb_3to5 10.00000 15.70357 19.85268 0.03919
+Validation comparisons (not selection):
+                  model                           target      mae     rmse       r2  delta_mae_vs_v03_ridge
+derived_selected_scores                     absolute_gap 15.08049 20.26417 -1.03820                 4.39075
+         selected_ridge                     absolute_gap 10.72672 14.42962 -0.03347                 0.03698
+         selected_ridge                   audience_score 16.57846 20.02409  0.08121                -0.19988
+         selected_ridge                     critic_score 23.83207 27.51839  0.08513                -0.29160
+derived_selected_scores signed_gap_audience_minus_critic 18.85889 23.51067 -0.04474                -0.10203
+         selected_ridge signed_gap_audience_minus_critic 18.85889 23.51066 -0.04474                -0.10203
+Train-validation identical nonempty text rows: 0
+Not a pre-release forecast. Earlier results unchanged.

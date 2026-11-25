@@ -1,0 +1,446 @@
+{
+  "status": "PASS_COMPLETE",
+  "version": "v0.2",
+  "utc_started": "2026-11-19T23:51:45.798531+00:00",
+  "purpose": "RETROSPECTIVE_EXPLORATORY_FEATURE_ABLATIONS_NOT_PRERELEASE_PREDICTION",
+  "quick_smoke_test": false,
+  "input_files": {
+    "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "official_splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+    "plots": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet",
+    "review_archive": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv"
+  },
+  "manual_evaluative_lexicon": [
+    "amazing",
+    "atrocious",
+    "awful",
+    "bad",
+    "beautiful",
+    "best",
+    "bland",
+    "boring",
+    "brilliant",
+    "charming",
+    "classic",
+    "compelling",
+    "delightful",
+    "disappointing",
+    "disastrous",
+    "dreadful",
+    "dull",
+    "engaging",
+    "entertaining",
+    "excellent",
+    "exceptional",
+    "exquisite",
+    "failed",
+    "fails",
+    "failure",
+    "fascinating",
+    "flawless",
+    "forgettable",
+    "funny",
+    "good",
+    "great",
+    "hilarious",
+    "horrible",
+    "impressive",
+    "incoherent",
+    "inept",
+    "insipid",
+    "lame",
+    "lifeless",
+    "magnificent",
+    "masterpiece",
+    "mediocre",
+    "memorable",
+    "mess",
+    "moving",
+    "outstanding",
+    "perfect",
+    "poorly",
+    "powerful",
+    "predictable",
+    "remarkable",
+    "ridiculous",
+    "stupid",
+    "superb",
+    "tedious",
+    "terrible",
+    "terrific",
+    "unfunny",
+    "unwatchable",
+    "weak",
+    "witty",
+    "wonderful",
+    "worst"
+  ],
+  "vader_lexicon_size_all": 7209,
+  "model_alpha": 10.0,
+  "max_features": 20000,
+  "min_df": 3,
+  "seed": 20261112,
+  "mapping_audit": {
+    "method": "CANONICAL_MASTER_IDENTIFIER",
+    "raw_review_movie_key_col": "id",
+    "master_or_explicit_map_key_col": "film_id",
+    "master_films_with_archive_id": 13087,
+    "distinct_archive_movie_ids": 69263,
+    "candidate_columns": [
+      {
+        "column": "film_id",
+        "matched_unique_films": 13087,
+        "ambiguous_movie_keys": 0
+      }
+    ]
+  },
+  "review_aggregation_audit": {
+    "raw_review_rows_read": 1444963,
+    "duplicate_review_ids_ignored": 8314,
+    "unmapped_raw_review_rows": 449236,
+    "nonempty_review_rows_missing_text": 37738,
+    "test_review_text_excluded_before_assembly": 175417,
+    "unique_development_review_excerpts_included": 774258,
+    "unique_development_excerpts_excluded_by_cap": 0,
+    "development_films_with_review_text": 11198,
+    "max_reviews_per_film": "ALL",
+    "max_chars_per_film": "ALL"
+  },
+  "cap_selection_audit": {
+    "review_ids_for_allowed_films": 774258,
+    "review_counts_identical_to_original_aggregator": true,
+    "number_of_films": 11198,
+    "method": "nested salted-SHA256 review-ID samples",
+    "max_stored_excerpts_per_film": 50,
+    "salt_seed": 20261112
+  },
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "official_splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "plots": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "review_archive": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "matched_training_films": 8920,
+  "matched_validation_films": 2278,
+  "cv_folds": 3,
+  "final_test_evaluated": false,
+  "validation_uses_prior_explored_cohort": true,
+  "conditions": [
+    "baseline_full",
+    "without_manual_eval",
+    "without_vader_lexicon",
+    "without_genre",
+    "without_numeric",
+    "without_stopwords",
+    "unigrams_only",
+    "bigrams_only",
+    "cap_5",
+    "cap_10",
+    "cap_20",
+    "cap_50",
+    "review_count_only",
+    "baseline_plus_log_count"
+  ],
+  "parameters": {
+    "min_df": 3,
+    "max_features": 20000,
+    "alpha": 10.0
+  },
+  "baseline_parity_audit": {
+    "prior_summary_found": true,
+    "prior_predictions_found": true,
+    "baseline_parity_check_skipped": true
+  },
+  "validation_results": [
+    {
+      "condition": "baseline_full",
+      "n": 2278,
+      "mae": 12.60650107519339,
+      "rmse": 16.1417848758786,
+      "r2": 0.68535716425841,
+      "pearson_r": 0.8530398914530741,
+      "delta_mae_vs_baseline": 0.0
+    },
+    {
+      "condition": "without_manual_eval",
+      "n": 2278,
+      "mae": 13.225645835524144,
+      "rmse": 16.835566956784074,
+      "r2": 0.6577289004829852,
+      "pearson_r": 0.8406792351857556,
+      "delta_mae_vs_baseline": 0.6191447603307549
+    },
+    {
+      "condition": "without_vader_lexicon",
+      "n": 2278,
+      "mae": 14.235917178024955,
+      "rmse": 17.921427014738672,
+      "r2": 0.6121534673924446,
+      "pearson_r": 0.8208808818258457,
+      "delta_mae_vs_baseline": 1.6294161028315648
+    },
+    {
+      "condition": "without_genre",
+      "n": 2278,
+      "mae": 12.83706774388701,
+      "rmse": 16.37575965319194,
+      "r2": 0.6761695760103739,
+      "pearson_r": 0.8467134804611373,
+      "delta_mae_vs_baseline": 0.23056666869361778
+    },
+    {
+      "condition": "without_numeric",
+      "n": 2278,
+      "mae": 12.590732323024021,
+      "rmse": 16.145037540921663,
+      "r2": 0.685230346700859,
+      "pearson_r": 0.8538694085915949,
+      "delta_mae_vs_baseline": -0.015768752169370032
+    },
+    {
+      "condition": "without_stopwords",
+      "n": 2278,
+      "mae": 12.60650107519339,
+      "rmse": 16.1417848758786,
+      "r2": 0.68535716425841,
+      "pearson_r": 0.8530398914530741,
+      "delta_mae_vs_baseline": 0.0
+    },
+    {
+      "condition": "unigrams_only",
+      "n": 2278,
+      "mae": 12.556329848666579,
+      "rmse": 16.07751944669533,
+      "r2": 0.6878575574546502,
+      "pearson_r": 0.8545116173771781,
+      "delta_mae_vs_baseline": -0.050171226526811635
+    },
+    {
+      "condition": "bigrams_only",
+      "n": 2278,
+      "mae": 17.698421453073188,
+      "rmse": 21.426303061373087,
+      "r2": 0.4456178681350922,
+      "pearson_r": 0.7443519497015635,
+      "delta_mae_vs_baseline": 5.091920377879799
+    },
+    {
+      "condition": "cap_5",
+      "n": 2278,
+      "mae": 20.24935657570343,
+      "rmse": 23.45778317696162,
+      "r2": 0.335509658458361,
+      "pearson_r": 0.6825225327653709,
+      "delta_mae_vs_baseline": 7.642855500510037
+    },
+    {
+      "condition": "cap_10",
+      "n": 2278,
+      "mae": 18.0766896705762,
+      "rmse": 21.11562067551493,
+      "r2": 0.4615784416783181,
+      "pearson_r": 0.7754229692410832,
+      "delta_mae_vs_baseline": 5.470188595382811
+    },
+    {
+      "condition": "cap_20",
+      "n": 2278,
+      "mae": 15.902647967975186,
+      "rmse": 18.869697393981355,
+      "r2": 0.5700236105752055,
+      "pearson_r": 0.8325377746967463,
+      "delta_mae_vs_baseline": 3.2961468927817976
+    },
+    {
+      "condition": "cap_50",
+      "n": 2278,
+      "mae": 13.646269962316884,
+      "rmse": 16.88075342506768,
+      "r2": 0.6558891314350646,
+      "pearson_r": 0.8605113226686161,
+      "delta_mae_vs_baseline": 1.0397688871234934
+    },
+    {
+      "condition": "review_count_only",
+      "n": 2278,
+      "mae": 24.606293994838463,
+      "rmse": 28.130141575861273,
+      "r2": 0.044438654742519845,
+      "pearson_r": 0.27339868461573336,
+      "delta_mae_vs_baseline": 11.999792919645072
+    },
+    {
+      "condition": "baseline_plus_log_count",
+      "n": 2278,
+      "mae": 12.572915338199506,
+      "rmse": 16.085437366190632,
+      "r2": 0.6875500314919628,
+      "pearson_r": 0.8523785464937129,
+      "delta_mae_vs_baseline": -0.033585736993884306
+    }
+  ],
+  "cv_results": [
+    {
+      "condition": "baseline_full",
+      "cv_mean_mae": 14.1711559715062,
+      "cv_sd_mae": 0.09912093276809207,
+      "cv_mean_rmse": 17.395893147956613
+    },
+    {
+      "condition": "baseline_plus_log_count",
+      "cv_mean_mae": 14.137018046789166,
+      "cv_sd_mae": 0.12270454458716859,
+      "cv_mean_rmse": 17.34982146977521
+    },
+    {
+      "condition": "bigrams_only",
+      "cv_mean_mae": 18.816849429357244,
+      "cv_sd_mae": 0.022390538586837257,
+      "cv_mean_rmse": 22.185057042117602
+    },
+    {
+      "condition": "cap_10",
+      "cv_mean_mae": 18.40644701059055,
+      "cv_sd_mae": 0.07205413272751582,
+      "cv_mean_rmse": 21.609615392737126
+    },
+    {
+      "condition": "cap_20",
+      "cv_mean_mae": 16.699079155680142,
+      "cv_sd_mae": 0.026523018643621055,
+      "cv_mean_rmse": 19.767835037917763
+    },
+    {
+      "condition": "cap_5",
+      "cv_mean_mae": 20.10874537757759,
+      "cv_sd_mae": 0.05252273219470553,
+      "cv_mean_rmse": 23.491825016218996
+    },
+    {
+      "condition": "cap_50",
+      "cv_mean_mae": 15.00209701539481,
+      "cv_sd_mae": 0.06062042912526495,
+      "cv_mean_rmse": 18.063356309223536
+    },
+    {
+      "condition": "review_count_only",
+      "cv_mean_mae": 23.76092421504822,
+      "cv_sd_mae": 0.12474315758535469,
+      "cv_mean_rmse": 27.563949617696725
+    },
+    {
+      "condition": "unigrams_only",
+      "cv_mean_mae": 14.176609714124615,
+      "cv_sd_mae": 0.10070344465861053,
+      "cv_mean_rmse": 17.399530533995257
+    },
+    {
+      "condition": "without_genre",
+      "cv_mean_mae": 14.297216867649494,
+      "cv_sd_mae": 0.09364675972487346,
+      "cv_mean_rmse": 17.54137015512922
+    },
+    {
+      "condition": "without_manual_eval",
+      "cv_mean_mae": 15.065770578037927,
+      "cv_sd_mae": 0.08306242732148698,
+      "cv_mean_rmse": 18.325074213349772
+    },
+    {
+      "condition": "without_numeric",
+      "cv_mean_mae": 14.227095321729829,
+      "cv_sd_mae": 0.09439279776591357,
+      "cv_mean_rmse": 17.456827840237743
+    },
+    {
+      "condition": "without_stopwords",
+      "cv_mean_mae": 14.1711559715062,
+      "cv_sd_mae": 0.09912093276809207,
+      "cv_mean_rmse": 17.395893147956613
+    },
+    {
+      "condition": "without_vader_lexicon",
+      "cv_mean_mae": 15.987723680303878,
+      "cv_sd_mae": 0.03547940579221465,
+      "cv_mean_rmse": 19.27999422739536
+    }
+  ],
+  "feature_group_audit": {
+    "baseline_full": {
+      "vocabulary_size": 20000,
+      "training_nnz": 4067223
+    },
+    "without_manual_eval": {
+      "vocabulary_size": 19293,
+      "removed_terms": 707,
+      "baseline_vocabulary_terms": 20000,
+      "method": "Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization"
+    },
+    "without_vader_lexicon": {
+      "vocabulary_size": 15550,
+      "removed_terms": 4450,
+      "baseline_vocabulary_terms": 20000,
+      "method": "Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization"
+    },
+    "without_genre": {
+      "vocabulary_size": 19586,
+      "removed_terms": 414,
+      "baseline_vocabulary_terms": 20000,
+      "method": "Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization"
+    },
+    "without_numeric": {
+      "vocabulary_size": 19762,
+      "removed_terms": 238,
+      "baseline_vocabulary_terms": 20000,
+      "method": "Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization"
+    },
+    "without_stopwords": {
+      "vocabulary_size": 20000,
+      "removed_terms": 0,
+      "baseline_vocabulary_terms": 20000,
+      "method": "Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization"
+    },
+    "unigrams_only": {
+      "vocabulary_size": 20000,
+      "ngram_range": [
+        1,
+        1
+      ]
+    },
+    "bigrams_only": {
+      "vocabulary_size": 20000,
+      "ngram_range": [
+        2,
+        2
+      ]
+    },
+    "cap_5": {
+      "vocabulary_size": 20000,
+      "max_excerpts_per_film": 5,
+      "selection": "Lowest salted SHA-256 hash of distinct review IDs"
+    },
+    "cap_10": {
+      "vocabulary_size": 20000,
+      "max_excerpts_per_film": 10,
+      "selection": "Lowest salted SHA-256 hash of distinct review IDs"
+    },
+    "cap_20": {
+      "vocabulary_size": 20000,
+      "max_excerpts_per_film": 20,
+      "selection": "Lowest salted SHA-256 hash of distinct review IDs"
+    },
+    "cap_50": {
+      "vocabulary_size": 20000,
+      "max_excerpts_per_film": 50,
+      "selection": "Lowest salted SHA-256 hash of distinct review IDs"
+    },
+    "review_count_only": {
+      "feature": "training-standardized log(1+number of reviews)"
+    },
+    "baseline_plus_log_count": {
+      "features": "Full TF-IDF plus standardized log(1+number of reviews)"
+    }
+  },
+  "output_directory": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\english_stopword_ablation_v01\\FULL\\results\\review_ablation\\english",
+  "interpretation": "Exploratory feature ablation, NOT independent validation, and NOT prerelease prediction."
+}

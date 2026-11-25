@@ -1,0 +1,55 @@
+{
+  "generated_utc": "2026-11-19T23:05:31.768165+00:00",
+  "source": "plot",
+  "corpus_source_file": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet",
+  "corpus_text_column": "description_text",
+  "master_source_file": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "split_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+  "split_train_film_count": 8995,
+  "split_validation_film_count": 2293,
+  "split_test_films_not_evaluated": 1881,
+  "vocabulary_size": 15626,
+  "train_matrix_shape": [
+    8995,
+    15626
+  ],
+  "train_matrix_nonzero": 227281,
+  "reducer": "TruncatedSVD/LSA",
+  "requested_components": 200,
+  "components_used": 200,
+  "train_cumulative_explained_variance": 0.15227589011192322,
+  "feature_extraction_train_only": true,
+  "test_ids_or_metrics_exported": false,
+  "provenance_warning": "Retrospective plot summaries: plot description availability at theatrical release has NOT been established; do not describe this experiment as prerelease prediction.",
+  "metrics": [
+    {
+      "model": "train_mean_only",
+      "n": 2293,
+      "mae": 25.40714109961269,
+      "rmse": 28.96652923974359,
+      "r2": -0.013420537753568107,
+      "pearson_r": -6.116921035699888e-17
+    },
+    {
+      "model": "word_tfidf_ridge_no_reduction",
+      "n": 2293,
+      "mae": 24.131658546590828,
+      "rmse": 27.687168051324228,
+      "r2": 0.07412181372157445,
+      "pearson_r": 0.31865305966763835
+    },
+    {
+      "model": "word_tfidf_svd_ridge",
+      "n": 2293,
+      "mae": 23.98746895987656,
+      "rmse": 27.880086399613322,
+      "r2": 0.06117421435265191,
+      "pearson_r": 0.26817590127895224
+    }
+  ],
+  "notes": [
+    "Unsupervised SVD/PCA components maximize representation variation, NOT correlation with critic score.",
+    "Word weights are approximate linear model associations; not causal or isolated keyword effects.",
+    "Compare validation MAE to the direct sparse Ridge baseline before claiming reduction improves prediction."
+  ]
+}

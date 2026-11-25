@@ -1,0 +1,116 @@
+version: phase5m_true_debut_late_starter_design_freeze_v0.1.1
+analysis_status: outcome_blind_true_debut_reconstruction_and_late_starter_falsification_freeze
+
+inputs:
+  phase5l_v01_bridge: reports/phase5l/phase5l_v01_person_film_age_bridge.csv.gz
+  phase5l_v01_creator_support: reports/phase5l/phase5l_v01_creator_support.csv.gz
+  phase5l_v01_hashes: reports/phase5l/phase5l_v01_output_hashes.json
+
+  title_basics_candidates:
+    - data/raw/imdb/title.basics.tsv.gz
+    - data/raw/imdb/title.basics.tsv
+    - data/external/imdb/title.basics.tsv.gz
+    - data/external/imdb/title.basics.tsv
+    - data/raw/title.basics.tsv.gz
+    - data/raw/title.basics.tsv
+
+  title_principals_candidates:
+    - data/raw/imdb/title.principals.tsv.gz
+    - data/raw/imdb/title.principals.tsv
+    - data/external/imdb/title.principals.tsv.gz
+    - data/external/imdb/title.principals.tsv
+    - data/raw/title.principals.tsv.gz
+    - data/raw/title.principals.tsv
+
+  title_crew_candidates:
+    - data/raw/imdb/title.crew.tsv.gz
+    - data/raw/imdb/title.crew.tsv
+    - data/external/imdb/title.crew.tsv.gz
+    - data/external/imdb/title.crew.tsv
+    - data/raw/title.crew.tsv.gz
+    - data/raw/title.crew.tsv
+
+imdb_reconstruction:
+  title_type: movie
+  minimum_year: 1888
+  maximum_year: 2023
+  actor_categories: [actor, actress]
+  actor_source_interpretation: earliest_observed_IMDb_principal_movie_acting_credit_not_guaranteed_first_ever_acting_credit
+  director_source_interpretation: earliest_observed_IMDb_title_crew_movie_directing_credit
+  writer_source_interpretation: earliest_observed_IMDb_title_crew_movie_writing_credit
+  pandas_chunk_size: 500000
+
+source_year_reconciliation:
+  enabled: true
+  maximum_auto_reconciled_positive_gap_years: 1
+  policy: >
+    Preserve raw IMDb debut year. If the raw reconstructed IMDb debut is exactly
+    one calendar year later than the first already-frozen DMC role-film year,
+    use the DMC year as the effective debut year and record the reconciliation.
+    Any positive gap greater than one year remains a hard stop.
+
+career_age:
+  early:
+    min_year: 0
+    max_year: 9
+  middle:
+    min_year: 10
+    max_year: 19
+  late:
+    min_year: 20
+    max_year: 200
+
+debut_age_groups:
+  early_entrant_max_age: 25
+  typical_entrant_min_age: 26
+  typical_entrant_max_age: 34
+  late_starter_min_age: 35
+  very_late_starter_min_age: 40
+
+late_starter_falsification_freeze:
+  primary_late_starter_definition: debut_age_approx_ge_35
+  primary_career_contrast: early_0_9_years_vs_middle_10_19_years
+  primary_roles: [actor, director, writer]
+  future_outcomes: [critic_score, audience_score]
+  future_fixed_effects: [creator, release_year]
+  future_covariance: two_way_cluster_creator_and_film
+  minimum_early_stage_films_per_creator: 1
+  minimum_middle_stage_films_per_creator: 1
+  strict_support_sensitivity_films_per_stage: 2
+  minimum_creator_clusters_for_role_specific_test: 50
+  very_late_starter_sensitivity_if_clusters_at_least: 50
+  planned_secondary_interaction: career_stage_x_late_starter
+  causal_claim_allowed: false
+
+outcome_blind:
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - score_gap
+    - absolute_score_gap
+    - tomatometer
+    - audience_rating
+    - reception
+  forbidden_input_fragments:
+    - phase1c
+    - v02_person_film_age_reception
+    - critic
+    - audience
+    - tomatometer
+    - reception
+
+outputs:
+  report_dir: reports/phase5m
+  person_role_debut: reports/phase5m/phase5m_v011_person_role_true_debut.csv.gz
+  true_career_bridge: reports/phase5m/phase5m_v011_true_career_age_bridge.csv.gz
+  debut_coverage: reports/phase5m/phase5m_v011_debut_coverage_by_role.csv
+  left_truncation_audit: reports/phase5m/phase5m_v011_left_truncation_audit.csv
+  stage_reclassification: reports/phase5m/phase5m_v011_career_stage_reclassification.csv
+  late_starter_support: reports/phase5m/phase5m_v011_late_starter_support.csv
+  debut_year_conflicts: reports/phase5m/phase5m_v011_debut_year_conflict_audit.csv
+  source_audit: reports/phase5m/phase5m_v011_source_audit.json
+  protocol: reports/phase5m/phase5m_v011_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v011_design_compliance.json
+  summary: reports/phase5m/phase5m_v011_summary.json
+  hashes: reports/phase5m/phase5m_v011_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v011_reports_complete.txt

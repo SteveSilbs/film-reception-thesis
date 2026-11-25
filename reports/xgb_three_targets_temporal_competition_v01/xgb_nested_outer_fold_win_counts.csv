@@ -1,0 +1,7 @@
+target,candidate,reference,outer_fold_wins,outer_fold_ties,outer_fold_losses
+critic_score,xgb_nested_selected,current_incumbent,2,0,2
+critic_score,xgb_nested_selected,median_dummy,4,0,0
+audience_score,xgb_nested_selected,current_incumbent,3,0,1
+audience_score,xgb_nested_selected,median_dummy,4,0,0
+score_gap,xgb_nested_selected,current_incumbent,0,0,4
+score_gap,xgb_nested_selected,median_dummy,4,0,0

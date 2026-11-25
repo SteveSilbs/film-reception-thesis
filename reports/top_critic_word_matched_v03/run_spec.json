@@ -1,0 +1,59 @@
+{
+  "version": "v0.3",
+  "timestamp_utc": "2026-10-31T02:54:02.464570+00:00",
+  "metadata_sha256": "3559e26a8624eac2220fa56578558a870ee8f6bcd88de15db508621125deb69a",
+  "reference_v02_metrics_sha256": "5e613a3adb7fac4b6358463a9a1d9903a7a19344826633d5ade22763e88f07c8",
+  "hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "accepted_reviews_expected": 950531,
+  "top_unknown": 0,
+  "count_matched_split_counts": {
+    "train": 6396,
+    "validation": 1859,
+    "test": 1555
+  },
+  "selection_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "bootstrap_validation_films": 5000,
+  "model": {
+    "tfidf_ngrams": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 5,
+    "max_df": 0.95,
+    "stop_words": "english",
+    "sublinear_tf": true,
+    "strip_accents": "unicode",
+    "tfidf_dtype": "float32",
+    "ridge_alpha": 10.0,
+    "ridge_solver": "lsqr"
+  },
+  "word_control": "Pair length-sorted excerpts and trim both members to their pairwise minimum; exactly equal words/reviews per film.",
+  "result_sign": "Positive non_top_mae_advantage favors non-Top",
+  "test_reviews_loaded_for_model": false,
+  "test_scored": false,
+  "reference_v02_seed_2026_count_only_parity": true,
+  "raw_text_written": false,
+  "output_files": [
+    "repeated_selection_summary.txt",
+    "seed_level_validation_metrics.csv",
+    "seed_level_paired_differences.csv",
+    "paired_seed_averaged_bootstrap.csv",
+    "word_matching_audit.csv",
+    "run_spec.json"
+  ]
+}

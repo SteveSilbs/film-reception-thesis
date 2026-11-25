@@ -1,0 +1,3 @@
+experiment,model,target,n_matched_film_predictions,mae_none,mae_english,mean_paired_MAE_gain_positive_english,paired_bootstrap_CI95_low,paired_bootstrap_CI95_high,repetitions,interpretation
+divisive,oof_signed_gap_pred,signed_gap,12647,12.703399122269667,12.675328958672669,0.028070163596997367,-0.0004030825505481544,0.054343234041369266,1500,descriptive fixed-prediction film bootstrap; no model-selection or multiple-testing adjustment
+divisive,oof_absolute_gap_pred,absolute_gap,12647,9.953860491130333,9.92785433440328,0.026006156727052504,0.011774169789086863,0.040702712045118376,1500,descriptive fixed-prediction film bootstrap; no model-selection or multiple-testing adjustment

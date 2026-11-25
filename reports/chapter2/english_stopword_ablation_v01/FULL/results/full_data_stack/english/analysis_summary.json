@@ -1,0 +1,2698 @@
+{
+  "version": "v0.1",
+  "status": "PASS_ALL_CANONICAL_NONCHRONOLOGICAL_OOF",
+  "created_utc": "2026-11-20T05:51:03.662828+00:00",
+  "study_type": "NONCHRONOLOGICAL_ALL_CANONICAL_FILMS_RETROSPECTIVE_RECONSTRUCTION",
+  "retrospective": true,
+  "prerelease_prediction": false,
+  "chronological_prediction": false,
+  "original_phase1c_test_reused_for_exploratory_CV": true,
+  "former_test_independence_preserved_for_this_study": false,
+  "input_paths": {
+    "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+    "reviews": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv"
+  },
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "reviews": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "code_sha256": {
+    "all_data_review_metadata_fusion_v01.py": "35e59ae13cd882bb61c247d114d86bc32ab08d2f0dba9a08d6cdd74fea9fe556",
+    "metadata_review_stacking_core_v01.py": "768b1c86b2aa90a28aed15afe4a523f1b06982565588e3ea33176deb0b727cf8",
+    "metadata_plot_fusion_reference_v01.py": "62c4a72cbb82a7be7be7bfdd3ddb039fd9acd516f9a7189d9ea1c418f526aadf",
+    "cross_corpus_analysis.py": "e9bc35a2a97f21290f0ef599b689870bf58547998c7a202407e3aa63870d6e6d"
+  },
+  "warnings": [
+    "ALL official Phase1C test films are intentionally included in shuffled CV; this is NOT an independent future holdout.",
+    "The original chronological final-test benchmark must be kept separate from this exploratory study.",
+    "Published critic-review excerpts can contribute to critic score and are not prerelease inputs.",
+    "The metadata incumbent configurations are reconstructed, not numerically parity-proven.",
+    "Review-only has training-median fallback for no/low review films; stack/blends have metadata fallback; dummy median always available.",
+    "Two-level stacking selection occurs within training folds; only outer-fold predictions are reported as out-of-fold.",
+    "Bootstrap intervals condition on fixed fitted predictions and are not a prospective confidence guarantee."
+  ],
+  "coverage": {
+    "canonical_films": 13180,
+    "review_eligible": 13079,
+    "below_min_review_support": 101,
+    "zero_review_films": 101,
+    "positive_below_threshold": 0,
+    "by_original_phase1c": {
+      "test": {
+        "total": 1881,
+        "review_eligible": 1870
+      },
+      "train": {
+        "total": 9002,
+        "review_eligible": 8927
+      },
+      "validation": {
+        "total": 2297,
+        "review_eligible": 2282
+      }
+    },
+    "min_reviews": 1,
+    "max_reviews": "ALL_AVAILABLE",
+    "total_review_excerpts_across_canonical": 949675
+  },
+  "review_key_matching": {
+    "method": "CANONICAL_MASTER_IDENTIFIER",
+    "raw_review_movie_key_col": "id",
+    "master_or_explicit_map_key_col": "film_id",
+    "master_films_with_archive_id": 13087,
+    "distinct_archive_movie_ids": 69263,
+    "candidate_columns": [
+      {
+        "column": "film_id",
+        "matched_unique_films": 13087,
+        "ambiguous_movie_keys": 0
+      }
+    ]
+  },
+  "review_extraction": {
+    "raw_review_rows_read": 1444963,
+    "duplicate_review_ids_ignored": 8314,
+    "unmapped_raw_review_rows": 449236,
+    "nonempty_review_rows_missing_text": 37738,
+    "test_review_text_excluded_before_assembly": 0,
+    "unique_development_review_excerpts_included": 949675,
+    "unique_development_excerpts_excluded_by_cap": 0,
+    "development_films_with_review_text": 13079,
+    "max_reviews_per_film": "ALL",
+    "max_chars_per_film": "ALL",
+    "full_all_data_mode": true,
+    "previous_development_only_counter_is_now_all_data": true
+  },
+  "actual_cv_films": 13180,
+  "finished_utc": "2026-11-20T08:07:08.681667+00:00",
+  "metric_rows": [
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 13180,
+      "mae": 10.5553110774,
+      "rmse": 14.2376826941,
+      "r2": -0.0488786084
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 13180,
+      "mae": 10.4170236569,
+      "rmse": 13.3731229998,
+      "r2": 0.0746366676
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 13180,
+      "mae": 10.0329082011,
+      "rmse": 12.9270658126,
+      "r2": 0.1353376914
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 13180,
+      "mae": 10.1322185807,
+      "rmse": 13.032406487,
+      "r2": 0.1211882738
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 13180,
+      "mae": 10.0336112104,
+      "rmse": 12.9236709221,
+      "r2": 0.1357917849
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 13180,
+      "mae": 9.8364207965,
+      "rmse": 12.6627243193,
+      "r2": 0.1703385479
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 13180,
+      "mae": 9.8364207965,
+      "rmse": 12.6627243193,
+      "r2": 0.1703385479
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 13079,
+      "mae": 10.5423197492,
+      "rmse": 14.2267230342,
+      "r2": -0.0489944995
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 13079,
+      "mae": 10.4031065346,
+      "rmse": 13.3591884886,
+      "r2": 0.0750385935
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 13079,
+      "mae": 10.0158827197,
+      "rmse": 12.9043456411,
+      "r2": 0.136951044
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 13079,
+      "mae": 10.1161021073,
+      "rmse": 13.0154385686,
+      "r2": 0.1220271811
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 13079,
+      "mae": 10.016733261,
+      "rmse": 12.9057156857,
+      "r2": 0.1367677757
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 13079,
+      "mae": 9.8180200831,
+      "rmse": 12.6423595534,
+      "r2": 0.1716388301
+    },
+    {
+      "population": "review_eligible",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 13079,
+      "mae": 9.8180200831,
+      "rmse": 12.6423595534,
+      "r2": 0.1716388301
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 12.2376237624,
+      "rmse": 15.5919501952,
+      "r2": -0.0366235875
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 101,
+      "mae": 12.2376237624,
+      "rmse": 15.5919501952,
+      "r2": -0.0366235875
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 9002,
+      "mae": 9.930237725,
+      "rmse": 13.1633474828,
+      "r2": -0.0231918866
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 9002,
+      "mae": 9.8171582743,
+      "rmse": 12.5004959068,
+      "r2": 0.0772609918
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 9002,
+      "mae": 9.4437353233,
+      "rmse": 11.9612274656,
+      "r2": 0.1551572241
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 9002,
+      "mae": 9.5441624816,
+      "rmse": 12.1128698213,
+      "r2": 0.1335998961
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 9002,
+      "mae": 9.4444859665,
+      "rmse": 11.9621857582,
+      "r2": 0.1550218468
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 9002,
+      "mae": 9.1447141151,
+      "rmse": 11.6682152898,
+      "r2": 0.1960421809
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 9002,
+      "mae": 9.1447141151,
+      "rmse": 11.6682152898,
+      "r2": 0.1960421809
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 2297,
+      "mae": 10.791467131,
+      "rmse": 14.8430770103,
+      "r2": -0.0935475316
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 2297,
+      "mae": 10.5943737834,
+      "rmse": 13.803501975,
+      "r2": 0.0542674284
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 2297,
+      "mae": 10.3519345289,
+      "rmse": 13.5727645303,
+      "r2": 0.0856206435
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 2297,
+      "mae": 10.3610477129,
+      "rmse": 13.5679865425,
+      "r2": 0.0862643037
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 2297,
+      "mae": 10.3344789833,
+      "rmse": 13.5497741436,
+      "r2": 0.0887156844
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 2297,
+      "mae": 10.4319090408,
+      "rmse": 13.4674487199,
+      "r2": 0.0997555672
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 2297,
+      "mae": 10.4319090408,
+      "rmse": 13.4674487199,
+      "r2": 0.0997555672
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 1881,
+      "mae": 13.2583732057,
+      "rmse": 17.9470098386,
+      "r2": -0.1647710964
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 1881,
+      "mae": 13.0712580715,
+      "rmse": 16.5109132108,
+      "r2": 0.0141778487
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 1881,
+      "mae": 12.4629617744,
+      "rmse": 16.1633577032,
+      "r2": 0.0552442328
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "equal_blend",
+      "n_films": 1881,
+      "mae": 12.6670726406,
+      "rmse": 16.220431174,
+      "r2": 0.0485605115
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "convex",
+      "n_films": 1881,
+      "mae": 12.485611301,
+      "rmse": 16.1644965706,
+      "r2": 0.0551110934
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 1881,
+      "mae": 12.4195718059,
+      "rmse": 15.826213394,
+      "r2": 0.094245672
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 1881,
+      "mae": 12.4195718059,
+      "rmse": 15.826213394,
+      "r2": 0.094245672
+    },
+    {
+      "population": "reviews_0",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 12.2376237624,
+      "rmse": 15.5919501952,
+      "r2": -0.0366235875
+    },
+    {
+      "population": "reviews_0",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "reviews_0",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 101,
+      "mae": 12.2376237624,
+      "rmse": 15.5919501952,
+      "r2": -0.0366235875
+    },
+    {
+      "population": "reviews_0",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "reviews_0",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 12.2192220971,
+      "rmse": 15.0690923477,
+      "r2": 0.0317346344
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 5140,
+      "mae": 10.7478599222,
+      "rmse": 14.6580743609,
+      "r2": -0.0604184802
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 5140,
+      "mae": 10.5493350988,
+      "rmse": 13.6624962519,
+      "r2": 0.0787371507
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 5140,
+      "mae": 10.5036620067,
+      "rmse": 13.4306475379,
+      "r2": 0.1097389957
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 5140,
+      "mae": 10.2842387915,
+      "rmse": 13.0981216744,
+      "r2": 0.1532767454
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 5140,
+      "mae": 10.2842387915,
+      "rmse": 13.0981216744,
+      "r2": 0.1532767454
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 432,
+      "mae": 13.1273148148,
+      "rmse": 17.498611056,
+      "r2": -0.2135356392
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 432,
+      "mae": 12.3118482622,
+      "rmse": 16.0704166656,
+      "r2": -0.0235278239
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 432,
+      "mae": 12.4675764467,
+      "rmse": 15.7458045438,
+      "r2": 0.0174037751
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 432,
+      "mae": 12.2780850513,
+      "rmse": 15.324627545,
+      "r2": 0.0692667372
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 432,
+      "mae": 12.2780850513,
+      "rmse": 15.324627545,
+      "r2": 0.0692667372
+    },
+    {
+      "population": "reviews_200+",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 1043,
+      "mae": 8.8331735379,
+      "rmse": 11.1438343107,
+      "r2": -0.0063185413
+    },
+    {
+      "population": "reviews_200+",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 1043,
+      "mae": 9.1045687865,
+      "rmse": 11.1383885596,
+      "r2": -0.0053352493
+    },
+    {
+      "population": "reviews_200+",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 1043,
+      "mae": 7.7468778822,
+      "rmse": 10.122475085,
+      "r2": 0.1696912493
+    },
+    {
+      "population": "reviews_200+",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 1043,
+      "mae": 7.7236937096,
+      "rmse": 10.2865561493,
+      "r2": 0.1425551739
+    },
+    {
+      "population": "reviews_200+",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 1043,
+      "mae": 7.7236937096,
+      "rmse": 10.2865561493,
+      "r2": 0.1425551739
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 4903,
+      "mae": 9.8225576178,
+      "rmse": 12.795206756,
+      "r2": -0.0289787574
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 4903,
+      "mae": 9.776814255,
+      "rmse": 12.1539816321,
+      "r2": 0.0715704718
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 4903,
+      "mae": 9.0300698663,
+      "rmse": 11.3785522056,
+      "r2": 0.186259735
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 4903,
+      "mae": 8.7455776037,
+      "rmse": 11.1332703443,
+      "r2": 0.2209644021
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 4903,
+      "mae": 8.7455776037,
+      "rmse": 11.1332703443,
+      "r2": 0.2209644021
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "absolute_gap",
+      "model": "dummy_median",
+      "n_films": 1561,
+      "mae": 12.5528507367,
+      "rmse": 17.5044425586,
+      "r2": -0.1358906852
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "absolute_gap",
+      "model": "metadata",
+      "n_films": 1561,
+      "mae": 12.2281511676,
+      "rmse": 16.1965888887,
+      "r2": 0.0275056519
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "absolute_gap",
+      "model": "review",
+      "n_films": 1561,
+      "mae": 12.3436823616,
+      "rmse": 16.0477171774,
+      "r2": 0.0453009466
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "absolute_gap",
+      "model": "ridge_stack",
+      "n_films": 1561,
+      "mae": 12.36988149,
+      "rmse": 15.7869186035,
+      "r2": 0.0760792776
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "absolute_gap",
+      "model": "selected",
+      "n_films": 1561,
+      "mae": 12.36988149,
+      "rmse": 15.7869186035,
+      "r2": 0.0760792776
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 13180,
+      "mae": 17.3620637329,
+      "rmse": 20.7575461168,
+      "r2": -0.0119662236
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 13180,
+      "mae": 13.7923061374,
+      "rmse": 16.9528482302,
+      "r2": 0.3250068859
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 13180,
+      "mae": 12.5487766112,
+      "rmse": 15.479929158,
+      "r2": 0.4372027948
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 13180,
+      "mae": 12.7416999001,
+      "rmse": 15.6000963508,
+      "r2": 0.4284311452
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 13180,
+      "mae": 12.494447076,
+      "rmse": 15.3635489868,
+      "r2": 0.445633353
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 13180,
+      "mae": 11.5349878789,
+      "rmse": 14.5802655505,
+      "r2": 0.5007192038
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 13180,
+      "mae": 11.5349878789,
+      "rmse": 14.5802655505,
+      "r2": 0.5007192038
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 13079,
+      "mae": 17.3669240768,
+      "rmse": 20.7638519727,
+      "r2": -0.0118737441
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 13079,
+      "mae": 13.7964247026,
+      "rmse": 16.9525278771,
+      "r2": 0.3255039459
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 13079,
+      "mae": 12.5164672938,
+      "rmse": 15.4406335185,
+      "r2": 0.4404476691
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 13079,
+      "mae": 12.7377053657,
+      "rmse": 15.58884488,
+      "r2": 0.4296540658
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 13079,
+      "mae": 12.4885431803,
+      "rmse": 15.3502819197,
+      "r2": 0.4469770036
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 13079,
+      "mae": 11.5216747488,
+      "rmse": 14.5600665643,
+      "r2": 0.5024494624
+    },
+    {
+      "population": "review_eligible",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 13079,
+      "mae": 11.5216747488,
+      "rmse": 14.5600665643,
+      "r2": 0.5024494624
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 16.7326732673,
+      "rmse": 19.9241134566,
+      "r2": -0.0279808188
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 101,
+      "mae": 16.7326732673,
+      "rmse": 19.9241134566,
+      "r2": -0.0279808188
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 9002,
+      "mae": 16.8363696956,
+      "rmse": 20.0863858654,
+      "r2": -0.0164793766
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 9002,
+      "mae": 13.0790340765,
+      "rmse": 16.0677872181,
+      "r2": 0.3495601925
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 9002,
+      "mae": 12.011912809,
+      "rmse": 14.685259583,
+      "r2": 0.456676832
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 9002,
+      "mae": 12.1424942933,
+      "rmse": 14.7762746098,
+      "r2": 0.4499212397
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 9002,
+      "mae": 11.9383222618,
+      "rmse": 14.5570120364,
+      "r2": 0.4661251639
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 9002,
+      "mae": 10.8596587959,
+      "rmse": 13.5280017194,
+      "r2": 0.5389348802
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 9002,
+      "mae": 10.8596587959,
+      "rmse": 13.5280017194,
+      "r2": 0.5389348802
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 2297,
+      "mae": 17.964736613,
+      "rmse": 21.7326034191,
+      "r2": -0.0822648424
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 2297,
+      "mae": 13.7341103375,
+      "rmse": 16.8967802833,
+      "r2": 0.3457888313
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 2297,
+      "mae": 12.434187928,
+      "rmse": 15.6454954465,
+      "r2": 0.4390958134
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 2297,
+      "mae": 12.5816599553,
+      "rmse": 15.5945450969,
+      "r2": 0.4427430908
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 2297,
+      "mae": 12.3346960572,
+      "rmse": 15.4504714787,
+      "r2": 0.4529922066
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 2297,
+      "mae": 11.4526088237,
+      "rmse": 14.6894331452,
+      "r2": 0.5055525806
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 2297,
+      "mae": 11.4526088237,
+      "rmse": 14.6894331452,
+      "r2": 0.5055525806
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 1881,
+      "mae": 19.1419457735,
+      "rmse": 22.6157839619,
+      "r2": -0.0281252773
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 1881,
+      "mae": 17.2769158368,
+      "rmse": 20.7263506401,
+      "r2": 0.1364879046
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 1881,
+      "mae": 15.2580047626,
+      "rmse": 18.6562633437,
+      "r2": 0.3003641261
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n_films": 1881,
+      "mae": 15.8047836991,
+      "rmse": 19.0613892186,
+      "r2": 0.2696486409
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "convex",
+      "n_films": 1881,
+      "mae": 15.3510040492,
+      "rmse": 18.6616666594,
+      "r2": 0.2999588037
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 1881,
+      "mae": 14.867543485,
+      "rmse": 18.7144827246,
+      "r2": 0.295990697
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 1881,
+      "mae": 14.867543485,
+      "rmse": 18.7144827246,
+      "r2": 0.295990697
+    },
+    {
+      "population": "reviews_0",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 16.7326732673,
+      "rmse": 19.9241134566,
+      "r2": -0.0279808188
+    },
+    {
+      "population": "reviews_0",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "reviews_0",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 101,
+      "mae": 16.7326732673,
+      "rmse": 19.9241134566,
+      "r2": -0.0279808188
+    },
+    {
+      "population": "reviews_0",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "reviews_0",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 13.2589723301,
+      "rmse": 16.994281345,
+      "r2": 0.2521188165
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 5140,
+      "mae": 17.9280155642,
+      "rmse": 21.4637510003,
+      "r2": -0.0188444963
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 5140,
+      "mae": 13.982491768,
+      "rmse": 17.2047139189,
+      "r2": 0.3453765299
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 5140,
+      "mae": 13.6640715619,
+      "rmse": 16.4392926788,
+      "r2": 0.4023279922
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 5140,
+      "mae": 12.1017827415,
+      "rmse": 15.1087022153,
+      "r2": 0.4951632247
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 5140,
+      "mae": 12.1017827415,
+      "rmse": 15.1087022153,
+      "r2": 0.4951632247
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 432,
+      "mae": 17.2986111111,
+      "rmse": 20.8629234307,
+      "r2": -0.1796270012
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 432,
+      "mae": 14.279423729,
+      "rmse": 17.6797060966,
+      "r2": 0.1528809295
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 432,
+      "mae": 14.6440739425,
+      "rmse": 17.6609341989,
+      "r2": 0.1546788769
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 432,
+      "mae": 13.2789679725,
+      "rmse": 16.2869059911,
+      "r2": 0.2810949146
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 432,
+      "mae": 13.2789679725,
+      "rmse": 16.2869059911,
+      "r2": 0.2810949146
+    },
+    {
+      "population": "reviews_200+",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 1043,
+      "mae": 15.9606903164,
+      "rmse": 18.3285504671,
+      "r2": -0.2549932761
+    },
+    {
+      "population": "reviews_200+",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 1043,
+      "mae": 14.6395837275,
+      "rmse": 17.4323662688,
+      "r2": -0.135266556
+    },
+    {
+      "population": "reviews_200+",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 1043,
+      "mae": 9.4639498225,
+      "rmse": 12.1159493879,
+      "r2": 0.4515966986
+    },
+    {
+      "population": "reviews_200+",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 1043,
+      "mae": 10.0534361621,
+      "rmse": 13.0197366701,
+      "r2": 0.3667290579
+    },
+    {
+      "population": "reviews_200+",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 1043,
+      "mae": 10.0534361621,
+      "rmse": 13.0197366701,
+      "r2": 0.3667290579
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 4903,
+      "mae": 16.3293901693,
+      "rmse": 19.431786588,
+      "r2": -0.0077386928
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 4903,
+      "mae": 12.7800582465,
+      "rmse": 15.6629182698,
+      "r2": 0.3452615693
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 4903,
+      "mae": 10.5599880681,
+      "rmse": 13.098771438,
+      "r2": 0.5420863413
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 4903,
+      "mae": 10.095361635,
+      "rmse": 12.8541436583,
+      "r2": 0.5590302807
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 4903,
+      "mae": 10.095361635,
+      "rmse": 12.8541436583,
+      "r2": 0.5590302807
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "audience_score",
+      "model": "dummy_median",
+      "n_films": 1561,
+      "mae": 19.7367072389,
+      "rmse": 23.7584605113,
+      "r2": -0.09966318
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "audience_score",
+      "model": "metadata",
+      "n_films": 1561,
+      "mae": 15.6790573582,
+      "rmse": 19.3168909564,
+      "r2": 0.2730617046
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "audience_score",
+      "model": "review",
+      "n_films": 1561,
+      "mae": 16.3336238314,
+      "rmse": 19.6056574883,
+      "r2": 0.2511653803
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "audience_score",
+      "model": "ridge_stack",
+      "n_films": 1561,
+      "mae": 14.5861720498,
+      "rmse": 17.8586668538,
+      "r2": 0.3786716597
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "audience_score",
+      "model": "selected",
+      "n_films": 1561,
+      "mae": 14.5861720498,
+      "rmse": 17.8586668538,
+      "r2": 0.3786716597
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 13180,
+      "mae": 23.890060698,
+      "rmse": 28.4775142242,
+      "r2": -0.0337250559
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 13180,
+      "mae": 17.9051291457,
+      "rmse": 22.632948628,
+      "r2": 0.3470451329
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 13180,
+      "mae": 12.3489450029,
+      "rmse": 15.7508311663,
+      "r2": 0.6837665248
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 13180,
+      "mae": 14.2128873253,
+      "rmse": 17.7625689855,
+      "r2": 0.5978274328
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 13180,
+      "mae": 12.2963087557,
+      "rmse": 15.6752892032,
+      "r2": 0.6867926014
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 13180,
+      "mae": 11.2293883465,
+      "rmse": 14.3430127883,
+      "r2": 0.7377704321
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 13180,
+      "mae": 11.2293883465,
+      "rmse": 14.3430127883,
+      "r2": 0.7377704321
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 13079,
+      "mae": 23.8841654561,
+      "rmse": 28.4766870712,
+      "r2": -0.0336445534
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 13079,
+      "mae": 17.9060591696,
+      "rmse": 22.6337973588,
+      "r2": 0.3470090812
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 13079,
+      "mae": 12.2539257695,
+      "rmse": 15.6107284163,
+      "r2": 0.6893734083
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 13079,
+      "mae": 14.1853047394,
+      "rmse": 17.7208345947,
+      "r2": 0.5997229976
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 13079,
+      "mae": 12.2539257695,
+      "rmse": 15.6107284163,
+      "r2": 0.6893734083
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 13079,
+      "mae": 11.1787662777,
+      "rmse": 14.2616033591,
+      "r2": 0.7407438888
+    },
+    {
+      "population": "review_eligible",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 13079,
+      "mae": 11.1787662777,
+      "rmse": 14.2616033591,
+      "r2": 0.7407438888
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 24.6534653465,
+      "rmse": 28.5844242015,
+      "r2": -0.0451970656
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 101,
+      "mae": 24.6534653465,
+      "rmse": 28.5844242015,
+      "r2": -0.0451970656
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 9002,
+      "mae": 23.8758053766,
+      "rmse": 28.6340476873,
+      "r2": -0.0637282593
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 9002,
+      "mae": 17.8199561828,
+      "rmse": 22.4424935346,
+      "r2": 0.3465574263
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 9002,
+      "mae": 12.7315528415,
+      "rmse": 16.0771682401,
+      "r2": 0.6646608014
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 9002,
+      "mae": 14.4345788365,
+      "rmse": 17.858492062,
+      "r2": 0.5862340206
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 9002,
+      "mae": 12.6794147453,
+      "rmse": 15.997368693,
+      "r2": 0.6679814738
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 9002,
+      "mae": 11.2491359389,
+      "rmse": 14.3860754122,
+      "r2": 0.7314965476
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 9002,
+      "mae": 11.2491359389,
+      "rmse": 14.3860754122,
+      "r2": 0.7314965476
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 2297,
+      "mae": 24.6003482804,
+      "rmse": 28.9971926043,
+      "r2": -0.0158401
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 2297,
+      "mae": 18.6106367953,
+      "rmse": 23.581091536,
+      "r2": 0.328198059
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 2297,
+      "mae": 11.8340648084,
+      "rmse": 15.3790029874,
+      "r2": 0.7142608104
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 2297,
+      "mae": 14.2309901228,
+      "rmse": 18.0398037686,
+      "r2": 0.606832995
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 2297,
+      "mae": 11.7573319254,
+      "rmse": 15.2700279551,
+      "r2": 0.7182959373
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 2297,
+      "mae": 11.2307703168,
+      "rmse": 14.3065495149,
+      "r2": 0.7527232691
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 2297,
+      "mae": 11.2307703168,
+      "rmse": 14.3065495149,
+      "r2": 0.7527232691
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 1881,
+      "mae": 23.0909090909,
+      "rmse": 27.0501532737,
+      "r2": -0.0075535571
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 1881,
+      "mae": 17.4512088592,
+      "rmse": 22.3568147748,
+      "r2": 0.3117463274
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 1881,
+      "mae": 11.146629237,
+      "rmse": 14.5779138569,
+      "r2": 0.7073696012
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n_films": 1881,
+      "mae": 13.1298202816,
+      "rmse": 16.9421278179,
+      "r2": 0.6047566352
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "convex",
+      "n_films": 1881,
+      "mae": 11.121034785,
+      "rmse": 14.5674008742,
+      "r2": 0.7077915146
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 1881,
+      "mae": 11.1331936566,
+      "rmse": 14.180162723,
+      "r2": 0.7231203042
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 1881,
+      "mae": 11.1331936566,
+      "rmse": 14.180162723,
+      "r2": 0.7231203042
+    },
+    {
+      "population": "reviews_0",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 24.6534653465,
+      "rmse": 28.5844242015,
+      "r2": -0.0451970656
+    },
+    {
+      "population": "reviews_0",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "reviews_0",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 101,
+      "mae": 24.6534653465,
+      "rmse": 28.5844242015,
+      "r2": -0.0451970656
+    },
+    {
+      "population": "reviews_0",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "reviews_0",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 17.784695658,
+      "rmse": 22.5227719545,
+      "r2": 0.3510922451
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 5140,
+      "mae": 23.6869649805,
+      "rmse": 28.4250499214,
+      "r2": -0.0306724454
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 5140,
+      "mae": 17.562945067,
+      "rmse": 22.4241572385,
+      "r2": 0.3585682496
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 5140,
+      "mae": 14.4845639181,
+      "rmse": 17.2408837434,
+      "r2": 0.6208271437
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 5140,
+      "mae": 11.7707505529,
+      "rmse": 14.5871335341,
+      "r2": 0.7285698351
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 5140,
+      "mae": 11.7707505529,
+      "rmse": 14.5871335341,
+      "r2": 0.7285698351
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 432,
+      "mae": 28.6087962963,
+      "rmse": 34.1420982128,
+      "r2": -0.3280237875
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 432,
+      "mae": 24.06873619,
+      "rmse": 28.9697797891,
+      "r2": 0.0438724603
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 432,
+      "mae": 22.2767049573,
+      "rmse": 26.0505991468,
+      "r2": 0.2268551416
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 432,
+      "mae": 20.3148063719,
+      "rmse": 23.9786749636,
+      "r2": 0.3449479636
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 432,
+      "mae": 20.3148063719,
+      "rmse": 23.9786749636,
+      "r2": 0.3449479636
+    },
+    {
+      "population": "reviews_200+",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 1043,
+      "mae": 20.0862895494,
+      "rmse": 22.7900501409,
+      "r2": -0.1733104849
+    },
+    {
+      "population": "reviews_200+",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 1043,
+      "mae": 18.5647931886,
+      "rmse": 22.4340086546,
+      "r2": -0.1369363618
+    },
+    {
+      "population": "reviews_200+",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 1043,
+      "mae": 6.2064413304,
+      "rmse": 7.8245787378,
+      "r2": 0.8616929492
+    },
+    {
+      "population": "reviews_200+",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 1043,
+      "mae": 10.0891212423,
+      "rmse": 12.578555874,
+      "r2": 0.6425757976
+    },
+    {
+      "population": "reviews_200+",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 1043,
+      "mae": 10.0891212423,
+      "rmse": 12.578555874,
+      "r2": 0.6425757976
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 4903,
+      "mae": 23.5716908016,
+      "rmse": 27.7653845946,
+      "r2": -0.0242847096
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 4903,
+      "mae": 16.2165731802,
+      "rmse": 20.2788398166,
+      "r2": 0.453614064
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 4903,
+      "mae": 8.1413085776,
+      "rmse": 10.1214249633,
+      "r2": 0.8638879352
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 4903,
+      "mae": 8.1832359369,
+      "rmse": 10.2264487258,
+      "r2": 0.8610485788
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 4903,
+      "mae": 8.1832359369,
+      "rmse": 10.2264487258,
+      "r2": 0.8610485788
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "critic_score",
+      "model": "dummy_median",
+      "n_films": 1561,
+      "mae": 26.7450352338,
+      "rmse": 32.2934078354,
+      "r2": -0.2563711024
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "critic_score",
+      "model": "metadata",
+      "n_films": 1561,
+      "mae": 22.1967832176,
+      "rmse": 27.8628515123,
+      "r2": 0.0647207376
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "critic_score",
+      "model": "review",
+      "n_films": 1561,
+      "mae": 19.0933669407,
+      "rmse": 22.6400416584,
+      "r2": 0.382489101
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "critic_score",
+      "model": "ridge_stack",
+      "n_films": 1561,
+      "mae": 16.837969697,
+      "rmse": 20.2530231963,
+      "r2": 0.5058373648
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "critic_score",
+      "model": "selected",
+      "n_films": 1561,
+      "mae": 16.837969697,
+      "rmse": 20.2530231963,
+      "r2": 0.5058373648
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 13180,
+      "mae": 17.0735204856,
+      "rmse": 22.0174971805,
+      "r2": -0.0104442679
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 13180,
+      "mae": 15.0925110632,
+      "rmse": 19.8170245515,
+      "r2": 0.1814346431
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 13180,
+      "mae": 12.8906547069,
+      "rmse": 17.1315854785,
+      "r2": 0.3882533767
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 13180,
+      "mae": 13.4323756964,
+      "rmse": 17.8827895411,
+      "r2": 0.3334281076
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 13180,
+      "mae": 12.8676294468,
+      "rmse": 17.1203954286,
+      "r2": 0.38905228
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 13180,
+      "mae": 12.5527795279,
+      "rmse": 16.431211794,
+      "r2": 0.4372498065
+    },
+    {
+      "population": "all_canonical_films",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 13180,
+      "mae": 12.5527795279,
+      "rmse": 16.431211794,
+      "r2": 0.4372498065
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 13079,
+      "mae": 17.0746234422,
+      "rmse": 22.0111132084,
+      "r2": -0.0104619971
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 13079,
+      "mae": 15.099551305,
+      "rmse": 19.8192300128,
+      "r2": 0.1807630624
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 13079,
+      "mae": 12.8594563069,
+      "rmse": 17.080194071,
+      "r2": 0.3915546567
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 13079,
+      "mae": 13.4265958699,
+      "rmse": 17.8694841936,
+      "r2": 0.3340218158
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 13079,
+      "mae": 12.8574884787,
+      "rmse": 17.1004726284,
+      "r2": 0.3901090387
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 13079,
+      "mae": 12.5402071934,
+      "rmse": 16.4050108505,
+      "r2": 0.4387077916
+    },
+    {
+      "population": "review_eligible",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 13079,
+      "mae": 12.5402071934,
+      "rmse": 16.4050108505,
+      "r2": 0.4387077916
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 16.9306930693,
+      "rmse": 22.8291111704,
+      "r2": -0.0083644106
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 101,
+      "mae": 16.9306930693,
+      "rmse": 22.8291111704,
+      "r2": -0.0083644106
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "below_min_review_support",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 9002,
+      "mae": 15.9817818263,
+      "rmse": 20.6097939846,
+      "r2": -0.0354872011
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 9002,
+      "mae": 14.1520083815,
+      "rmse": 18.4215334442,
+      "r2": 0.1727267304
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 9002,
+      "mae": 12.1443939896,
+      "rmse": 15.9822896472,
+      "r2": 0.3773049286
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 9002,
+      "mae": 12.6388838391,
+      "rmse": 16.6494835737,
+      "r2": 0.3242299054
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 9002,
+      "mae": 12.1242500159,
+      "rmse": 15.9701308734,
+      "r2": 0.378252018
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 9002,
+      "mae": 11.8988734618,
+      "rmse": 15.444444722,
+      "r2": 0.4185102934
+    },
+    {
+      "population": "official_train_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 9002,
+      "mae": 11.8988734618,
+      "rmse": 15.444444722,
+      "r2": 0.4185102934
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 2297,
+      "mae": 18.3413147584,
+      "rmse": 23.1921053026,
+      "r2": -0.0166229014
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 2297,
+      "mae": 16.0154767989,
+      "rmse": 21.27624927,
+      "r2": 0.1444021591
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 2297,
+      "mae": 13.3749532048,
+      "rmse": 18.099366162,
+      "r2": 0.3808351796
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 2297,
+      "mae": 13.997585741,
+      "rmse": 18.9620710255,
+      "r2": 0.3204035865
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 2297,
+      "mae": 13.3211877099,
+      "rmse": 18.0521560094,
+      "r2": 0.3840610101
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 2297,
+      "mae": 13.0163534003,
+      "rmse": 17.3426347106,
+      "r2": 0.4315271949
+    },
+    {
+      "population": "official_validation_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 2297,
+      "mae": 13.0163534003,
+      "rmse": 17.3426347106,
+      "r2": 0.4315271949
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 1881,
+      "mae": 20.750132908,
+      "rmse": 26.5913309854,
+      "r2": -0.0015520554
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 1881,
+      "mae": 18.466436021,
+      "rmse": 23.9763161749,
+      "r2": 0.1857490217
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 1881,
+      "mae": 15.8706681721,
+      "rmse": 20.8324078644,
+      "r2": 0.3852871178
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "equal_blend",
+      "n_films": 1881,
+      "mae": 16.5396198362,
+      "rmse": 21.795717698,
+      "r2": 0.3271229384
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "convex",
+      "n_films": 1881,
+      "mae": 15.8713925018,
+      "rmse": 20.8625753314,
+      "r2": 0.3835054939
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 1881,
+      "mae": 15.1161145742,
+      "rmse": 19.5684699611,
+      "r2": 0.4576156937
+    },
+    {
+      "population": "official_test_EXPLORATORY",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 1881,
+      "mae": 15.1161145742,
+      "rmse": 19.5684699611,
+      "r2": 0.4576156937
+    },
+    {
+      "population": "reviews_0",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 101,
+      "mae": 16.9306930693,
+      "rmse": 22.8291111704,
+      "r2": -0.0083644106
+    },
+    {
+      "population": "reviews_0",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "reviews_0",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 101,
+      "mae": 16.9306930693,
+      "rmse": 22.8291111704,
+      "r2": -0.0083644106
+    },
+    {
+      "population": "reviews_0",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "reviews_0",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 101,
+      "mae": 14.1808346121,
+      "rmse": 19.5293239483,
+      "r2": 0.2620721145
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 5140,
+      "mae": 17.4988326848,
+      "rmse": 22.5571819859,
+      "r2": -0.0035707714
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 5140,
+      "mae": 15.5283445547,
+      "rmse": 20.418142637,
+      "r2": 0.1777369321
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 5140,
+      "mae": 13.9481913955,
+      "rmse": 18.2062194767,
+      "r2": 0.3462407222
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 5140,
+      "mae": 12.9751375373,
+      "rmse": 16.9394951161,
+      "r2": 0.4340484659
+    },
+    {
+      "population": "reviews_10–49",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 5140,
+      "mae": 12.9751375373,
+      "rmse": 16.9394951161,
+      "r2": 0.4340484659
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 432,
+      "mae": 21.3402777778,
+      "rmse": 26.6031796345,
+      "r2": -0.1035866796
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 432,
+      "mae": 20.2123457707,
+      "rmse": 24.7657262965,
+      "r2": 0.0435957579
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 432,
+      "mae": 18.9549598429,
+      "rmse": 23.70137128,
+      "r2": 0.1240359095
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 432,
+      "mae": 18.0392705024,
+      "rmse": 22.6770698239,
+      "r2": 0.1981128936
+    },
+    {
+      "population": "reviews_1–4",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 432,
+      "mae": 18.0392705024,
+      "rmse": 22.6770698239,
+      "r2": 0.1981128936
+    },
+    {
+      "population": "reviews_200+",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 1043,
+      "mae": 13.116970278,
+      "rmse": 17.1889560745,
+      "r2": -0.0040956084
+    },
+    {
+      "population": "reviews_200+",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 1043,
+      "mae": 12.4660738583,
+      "rmse": 16.023134468,
+      "r2": 0.1274887834
+    },
+    {
+      "population": "reviews_200+",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 1043,
+      "mae": 9.332282404,
+      "rmse": 12.2257333633,
+      "r2": 0.4920442233
+    },
+    {
+      "population": "reviews_200+",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 1043,
+      "mae": 10.7444324508,
+      "rmse": 13.4119472055,
+      "r2": 0.3886924854
+    },
+    {
+      "population": "reviews_200+",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 1043,
+      "mae": 10.7444324508,
+      "rmse": 13.4119472055,
+      "r2": 0.3886924854
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 4903,
+      "mae": 16.1472567816,
+      "rmse": 20.4900099027,
+      "r2": -0.0087527127
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 4903,
+      "mae": 13.1785474573,
+      "rmse": 16.9520832343,
+      "r2": 0.3095272696
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 4903,
+      "mae": 10.3696163312,
+      "rmse": 13.4325986147,
+      "r2": 0.5664687038
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 4903,
+      "mae": 10.4663187247,
+      "rmse": 13.1492360398,
+      "r2": 0.5845665887
+    },
+    {
+      "population": "reviews_50–199",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 4903,
+      "mae": 10.4663187247,
+      "rmse": 13.1492360398,
+      "r2": 0.5845665887
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "signed_gap",
+      "model": "dummy_median",
+      "n_films": 1561,
+      "mae": 20.0544522742,
+      "rmse": 25.9216159405,
+      "r2": -0.0743248049
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "signed_gap",
+      "model": "metadata",
+      "n_films": 1561,
+      "mae": 20.0660306957,
+      "rmse": 25.9706188009,
+      "r2": -0.0783905043
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "signed_gap",
+      "model": "review",
+      "n_films": 1561,
+      "mae": 17.7647554089,
+      "rmse": 23.0393033695,
+      "r2": 0.1513079257
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "signed_gap",
+      "model": "ridge_stack",
+      "n_films": 1561,
+      "mae": 17.3000604291,
+      "rmse": 22.4601764918,
+      "r2": 0.1934379407
+    },
+    {
+      "population": "reviews_5–9",
+      "target": "signed_gap",
+      "model": "selected",
+      "n_films": 1561,
+      "mae": 17.3000604291,
+      "rmse": 22.4601764918,
+      "r2": 0.1934379407
+    }
+  ],
+  "selected_method_film_counts": {
+    "absolute_gap/ridge_stack": 13180,
+    "audience_score/ridge_stack": 13180,
+    "critic_score/ridge_stack": 13180,
+    "signed_gap/ridge_stack": 13180
+  },
+  "folds_executed": [
+    "RANDOM1",
+    "RANDOM2",
+    "RANDOM3",
+    "RANDOM4",
+    "RANDOM5"
+  ],
+  "final_test_used_in_this_exploratory_study": true
+}

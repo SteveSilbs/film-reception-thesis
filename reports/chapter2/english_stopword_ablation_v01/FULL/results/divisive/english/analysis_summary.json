@@ -1,0 +1,138 @@
+{
+  "status": "PASS_DESCRIPTIVE_TFIDF_DISAGREEMENT_ANALYSIS",
+  "version": "v0.1",
+  "generated_utc": "2026-11-19T23:39:51.534413+00:00",
+  "study": "nonchronological_retropective_post_release_association",
+  "canonical_source_population": {
+    "source_files": {
+      "master": {
+        "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+        "sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2"
+      },
+      "reviews": {
+        "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv",
+        "sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+      }
+    },
+    "review_mapping_audit": {
+      "method": "CANONICAL_MASTER_IDENTIFIER",
+      "raw_review_movie_key_col": "id",
+      "master_or_explicit_map_key_col": "film_id",
+      "master_films_with_archive_id": 13087,
+      "distinct_archive_movie_ids": 69263,
+      "candidate_columns": [
+        {
+          "column": "film_id",
+          "matched_unique_films": 13087,
+          "ambiguous_movie_keys": 0
+        }
+      ]
+    },
+    "review_aggregation_audit": {
+      "raw_review_rows_read": 1444963,
+      "duplicate_review_ids_ignored": 8314,
+      "unmapped_raw_review_rows": 449236,
+      "nonempty_review_rows_missing_text": 37738,
+      "test_review_text_excluded_before_assembly": 0,
+      "unique_development_review_excerpts_included": 949675,
+      "unique_development_excerpts_excluded_by_cap": 0,
+      "development_films_with_review_text": 13079,
+      "max_reviews_per_film": "ALL",
+      "max_chars_per_film": "ALL"
+    },
+    "canonical_films": 13180
+  },
+  "eligible_films": 12647,
+  "eligible_review_excerpts_total": 948358,
+  "configuration": {
+    "min_reviews": 5,
+    "min_doc_freq_global_term": 25,
+    "tfidf_ngram_range": [
+      1,
+      2
+    ],
+    "tfidf_max_features": 20000,
+    "tfidf_min_df": 3,
+    "tfidf_max_df": 0.95,
+    "tfidf_sublinear_tf": true,
+    "ridge_alpha": 10.0,
+    "cv_folds": 5,
+    "cv_seed": 20261119,
+    "split_method": "decade_stratified_shuffled",
+    "signed_gap_definition": "audience_score - critic_score",
+    "absolute_gap_definition": "abs(signed_gap)"
+  },
+  "global_feature_count": 20000,
+  "global_ranking": "full-corpus Ridge coefficients, support filtered; exploratory, no coefficient p-values",
+  "cv_performance": {
+    "signed_gap": {
+      "tfidf_ridge_oof": {
+        "mae": 12.675328958672669,
+        "rmse": 16.827044709183326,
+        "r2": 0.4010094167720373
+      },
+      "training_fold_median_baseline_oof": {
+        "mae": 16.92891594844627,
+        "rmse": 21.837206873058715,
+        "r2": -0.008784671095102281
+      }
+    },
+    "absolute_gap": {
+      "tfidf_ridge_oof": {
+        "mae": 9.92785433440328,
+        "rmse": 12.800606594348091,
+        "r2": 0.1388507311942202
+      },
+      "training_fold_median_baseline_oof": {
+        "mae": 10.454020716375425,
+        "rmse": 14.101558689033892,
+        "r2": -0.04508490448628266
+      }
+    }
+  },
+  "selected_film": {
+    "film_id": "doobious_sources",
+    "film_title": "Doobious Sources",
+    "selection_reason": "AUTO_MAX_OBSERVED_ABSOLUTE_GAP_DESCRIPTIVE_ONLY",
+    "outer_fold": 1,
+    "was_excluded_from_local_training": true,
+    "observed_critic_score": 0.0,
+    "observed_audience_score": 100.0,
+    "observed_signed_gap": 100.0,
+    "observed_absolute_gap": 100.0,
+    "reviews_in_document": 5,
+    "no_positive_absolute_gap_term_present": false,
+    "local_predictions": {
+      "signed_gap": {
+        "predicted": 9.037842153819788,
+        "intercept": 5.239124200855276,
+        "all_term_contributions_sum": 3.7987179529645116,
+        "top10_contributions_sum": 3.8115184277737617
+      },
+      "absolute_gap": {
+        "predicted": 20.32258309074333,
+        "intercept": 20.29123853002314,
+        "all_term_contributions_sum": 0.031344560720189554,
+        "top10_contributions_sum": 2.467926243574009
+      }
+    }
+  },
+  "feature_tables": {
+    "global_top10_absolute_gap": 10,
+    "global_top10_audience_favored": 10,
+    "global_top10_critic_favored": 10,
+    "film_top10_absolute_gap": 10,
+    "film_top10_signed_gap": 10
+  },
+  "limitations": [
+    "Term coefficients are predictive associations, not causal effects or p-values.",
+    "Correlated n-grams make coefficient ranks unstable across changes in corpus/model.",
+    "Global term ranking uses the same retrospective corpus on which terms are selected.",
+    "Local film contributions come only from the outer training fold, not fitted to selected film.",
+    "Review excerpts can contain phrases related directly to the Rotten Tomatoes Critic Score.",
+    "The source is critic-review excerpts, not full external review articles.",
+    "Absolute Gap is disagreement magnitude; Signed Gap determines which group rated higher.",
+    "The selected illustration defaults to the largest observed gap if no film is requested.",
+    "Outer cross-validation is shuffled; test-period films are intentionally included and are not a fresh holdout."
+  ]
+}

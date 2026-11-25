@@ -1,0 +1,43 @@
+DMC Review TF-IDF Feature Ablation v0.2 — PASS_COMPLETE
+Train films=8,920; validation films=2,278; final-test films predicted=0
+Retrospective critical-reception reconstruction, NOT prerelease prediction.
+Baseline MAE=12.413
+
+Training-only CV (lower MAE is better):
+  baseline_plus_log_count      13.856
+  baseline_full                13.911
+  without_numeric              13.949
+  unigrams_only                14.010
+  without_genre                14.033
+  without_manual_eval          14.667
+  cap_50                       14.781
+  without_stopwords            15.441
+  without_vader_lexicon        15.449
+  bigrams_only                 16.050
+  cap_20                       16.544
+  cap_10                       18.310
+  cap_5                        20.049
+  review_count_only            23.761
+
+Validation MAE relative to identical-film baseline (positive means removal worsened):
+  review_count_only           MAE  24.606  delta +12.193
+  cap_5                       MAE  20.187  delta +7.774
+  cap_10                      MAE  17.995  delta +5.582
+  cap_20                      MAE  15.702  delta +3.290
+  bigrams_only                MAE  14.450  delta +2.037
+  without_vader_lexicon       MAE  13.809  delta +1.396
+  without_stopwords           MAE  13.747  delta +1.335
+  cap_50                      MAE  13.466  delta +1.053
+  without_manual_eval         MAE  12.946  delta +0.533
+  without_genre               MAE  12.606  delta +0.193
+  baseline_full               MAE  12.413  delta +0.000
+  unigrams_only               MAE  12.408  delta -0.005
+  without_numeric             MAE  12.398  delta -0.015
+  baseline_plus_log_count     MAE  12.394  delta -0.019
+
+NOTE: Manual evaluative lexicon was selected after looking at earlier term rankings.
+NOTE: Reusing the already-explored validation population yields EXPLORATORY comparisons only.
+NOTE: Positive evaluation differences are not causal estimates of feature importance.
+NOTE: Review language overlaps the underlying Tomatometer scoring process.
+NOTE: Full baseline is compared to previous matched run when available.
+Previous canonical inputs were never modified.

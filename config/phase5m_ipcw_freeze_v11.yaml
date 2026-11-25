@@ -1,0 +1,159 @@
+version: phase5m_lagged_ipcw_survivorship_design_freeze_v1.1
+analysis_status: ipcw_design_freeze_after_v10_gate_before_weighted_reception_reestimation
+
+inputs:
+  v09_continuation_bridge: reports/phase5m/phase5m_v09_continuation_bridge.csv.gz
+  v09_hashes: reports/phase5m/phase5m_v09_output_hashes.json
+  v10_summary: reports/phase5m/phase5m_v10_summary.json
+  v10_hashes: reports/phase5m/phase5m_v10_output_hashes.json
+
+authorization:
+  require_v10_ipcw_followup_authorized: true
+  require_at_least_one_v10_primary_fdr_signal: true
+
+lagged_target_design:
+  unit_for_selection_model: creator_role_calendar_year
+  unit_for_weighted_reception_model: person_film_role
+  prior_index_year_rule: immediately_preceding_distinct_DMC_release_year
+  same_year_rule: never_order_films_within_calendar_year
+  primary_horizon_years: 5
+  require_prior_index_year_fully_observed_for_5y: true
+  prior_index_year_max: 2018
+  require_current_DMC_year_within_5y_of_prior_DMC_year: true
+  require_prior_continue_within_5y_equals_1: true
+  first_observed_DMC_year_has_no_weight_and_is_excluded_from_primary_ipcw_target: true
+  all_current_films_in_same_creator_role_year_receive_same_lagged_weight: true
+  rationale: >
+    This is a one-step lagged continuation-weighted sensitivity. It avoids using
+    the same film's reception both to predict continuation and as the weighted
+    reception outcome, and it avoids multiplying overlapping 5-year continuation
+    windows into a pseudo-longitudinal cumulative weight.
+
+selection_weight_model_future_v12:
+  model_family: stabilized_inverse_probability_of_continuation
+  denominator:
+    outcome: prior_year_continue_within_5y
+    predictors:
+      - prior_year_mean_reception_z
+      - prior_experience_stage
+      - prior_age_band
+      - prior_true_career_stage
+    fixed_effects:
+      - creator
+      - prior_release_year
+    estimator: linear_probability_model
+  numerator:
+    outcome: prior_year_continue_within_5y
+    predictors:
+      - prior_experience_stage
+      - prior_age_band
+      - prior_true_career_stage
+    fixed_effects:
+      - creator
+      - prior_release_year
+    estimator: linear_probability_model
+  separate_models:
+    - actor_critic
+    - actor_audience
+    - director_critic
+    - director_audience
+    - writer_critic
+    - writer_audience
+  probability_clip:
+    lower: 0.01
+    upper: 0.99
+  stabilized_weight_for_continuers: clipped_numerator_probability_divided_by_clipped_denominator_probability
+  primary_weight_truncation:
+    lower_quantile: 0.01
+    upper_quantile: 0.99
+    applied_within_role_and_reception_source: true
+  sensitivity_weight_truncation:
+    lower_quantile: 0.05
+    upper_quantile: 0.95
+    applied_within_role_and_reception_source: true
+
+future_v12_weighted_reception_model:
+  outcome:
+    critic_weights: critic_score_year_z
+    audience_weights: audience_score_year_z
+  sample: lagged_ipcw_target_rows_from_v11_restricted_to_creators_with_novice_and_established_target_rows
+  predictors:
+    focal: [novice, veteran]
+    reference: established
+    nuisance: chronological_age_band
+  fixed_effects:
+    - creator
+    - release_year
+  estimator:
+    unweighted_reference: OLS
+    ipcw_primary: weighted_least_squares
+    ipcw_5_95_sensitivity: weighted_least_squares
+  covariance: two_way_cluster_creator_and_film
+  multiplicity:
+    weighted_novice_primary: benjamini_hochberg_across_6_role_outcome_tests
+    unweighted_novice_matched_sample: benjamini_hochberg_across_6_role_outcome_tests
+  required_comparison:
+    - original_v04_direction_context_only
+    - unweighted_same_ipcw_eligible_sample
+    - primary_1_99_ipcw_same_sample
+    - sensitivity_5_95_ipcw_same_sample
+  formal_claim_boundary: >
+    v1.2 is a survivorship sensitivity, not a replacement primary trajectory model.
+    Changes between weighted and unweighted matched-sample coefficients are
+    descriptive unless separately bootstrapped; weighted coefficients retain their
+    own cluster-robust inference.
+
+positivity_and_weight_diagnostics:
+  report:
+    - denominator_prediction_min_max_before_clip
+    - numerator_prediction_min_max_before_clip
+    - share_denominator_predictions_clipped
+    - share_numerator_predictions_clipped
+    - raw_weight_min_p01_p50_p99_max
+    - primary_truncated_weight_min_p50_max
+    - primary_weight_effective_sample_size
+    - primary_weight_ess_fraction_of_rows
+    - sensitivity_weight_effective_sample_size
+  interpretation_warning_if:
+    share_denominator_predictions_clipped_gt: 0.10
+    primary_weight_ess_fraction_below: 0.50
+    raw_weight_p99_above: 10.0
+
+support:
+  minimum_target_rows_per_role: 500
+  minimum_target_creators_per_role: 100
+  minimum_novice_rows_per_role: 100
+  minimum_established_rows_per_role: 100
+  minimum_creators_with_novice_and_established_target_rows_per_role: 30
+  minimum_unique_films_per_role: 100
+
+interpretation:
+  causal_claim_allowed: false
+  ipcw_identification_claim_allowed: false
+  one_step_lagged_weighting_is_not_full_marginal_structural_model: true
+  no_unmeasured_selection_assumption_is_not_asserted: true
+  reception_dependent_continuation_is_empirically_supported_by_v10: true
+  actor_performance_quality_claim_allowed: false
+  actor_continuation_is_principal_movie_acting_credit_continuation: true
+
+reception_blind_v11:
+  reception_columns_loaded: false
+  selection_weight_models_fit: 0
+  weighted_reception_models_fit: 0
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - score_gap
+    - reception
+
+outputs:
+  report_dir: reports/phase5m
+  lagged_target_bridge: reports/phase5m/phase5m_v11_lagged_ipcw_target_bridge.csv.gz
+  selection_year_bridge: reports/phase5m/phase5m_v11_selection_year_bridge.csv.gz
+  support_audit: reports/phase5m/phase5m_v11_ipcw_support_audit.csv
+  lag_structure_audit: reports/phase5m/phase5m_v11_lag_structure_audit.csv
+  protocol: reports/phase5m/phase5m_v11_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v11_design_compliance.json
+  summary: reports/phase5m/phase5m_v11_summary.json
+  hashes: reports/phase5m/phase5m_v11_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v11_reports_complete.txt

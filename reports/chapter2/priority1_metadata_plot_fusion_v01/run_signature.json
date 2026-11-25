@@ -1,0 +1,55 @@
+{
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "plots": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec"
+  },
+  "quick": false,
+  "rf_trees": 600,
+  "rf_seeds": [
+    163,
+    271,
+    397,
+    503,
+    617,
+    733,
+    859,
+    977,
+    1091,
+    1213
+  ],
+  "hgb_max_iter": 300,
+  "max_features": 25000,
+  "min_df": 3,
+  "min_gain_pct": 0.01,
+  "inner_min_train": 80,
+  "inner_min_eval": 15,
+  "tasks": [
+    [
+      "BT2",
+      3349,
+      1604
+    ],
+    [
+      "BT3",
+      4953,
+      1361
+    ],
+    [
+      "BT4",
+      6314,
+      1197
+    ],
+    [
+      "BT5",
+      7511,
+      1484
+    ],
+    [
+      "PHASE1C_VALIDATION_EXPOSED",
+      8995,
+      2293
+    ]
+  ],
+  "model_version": "priority1_v01"
+}

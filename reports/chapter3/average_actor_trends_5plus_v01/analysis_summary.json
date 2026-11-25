@@ -1,0 +1,76 @@
+{
+  "status": "PASS_ALL_ACTORS_5PLUS_MEAN_OLS_TREND",
+  "study_type": "RETROSPECTIVE_ACTOR_FILM_RECEPTION_TRENDS",
+  "canonical_master_film_period": "1970 through 2023-04-12",
+  "min_distinct_films_per_actor": 5,
+  "minimum_release_years_for_identifiable_slope": 2,
+  "input_actor_profiles": 52560,
+  "eligible_actor_profiles": 4428,
+  "equal_actor_weights": true,
+  "one_distinct_film_per_actor_counted_once": true,
+  "slope_regression": "OLS within person: movie Rotten Tomatoes score ~ canonical decimal release year",
+  "aggregation": "Unweighted arithmetic mean of actor-specific OLS slopes, points per decade",
+  "plot_normalization": "All individual fitted lines are shifted to zero at their own first observed career year; the averaged line visualizes score change only, not the raw RT score level.",
+  "not_prerelease_prediction": true,
+  "not_causal_actor_quality_measure": true,
+  "no_independent_person_assumption": true,
+  "actor_film_scores_shared_between_coactors": true,
+  "source": {
+    "input_mode": "panel",
+    "panel": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\actor_career_trajectories_v01\\actor_film_score_panel.csv.gz",
+    "panel_sha256": "5d909cd6f2472361d4b8c8ae522ba4b8c6a6cd4491554167338709c1210d8ea4"
+  },
+  "targets": [
+    {
+      "target": "critic_score",
+      "eligible_actors": 4428,
+      "actors_at_least_five_distinct_films": 4428,
+      "actors_excluded_due_to_fewer_than_two_distinct_release_years": 0,
+      "distinct_actor_film_credit_pairs": 52092,
+      "mean_slope_points_per_year": -0.12837246087381943,
+      "mean_slope_points_per_decade": -1.2837246087381942,
+      "median_slope_points_per_decade": -2.4172210290212894,
+      "trimmed_10pct_mean_slope_points_per_decade_EXPLORATORY": -1.6746137863760198,
+      "standard_deviation_slopes": 25.376590247483733,
+      "q25_slope_points_per_decade": -11.809001381559836,
+      "q75_slope_points_per_decade": 8.368522905836826,
+      "n_negative_slope": 2519,
+      "pct_negative_slope": 56.88798554652214,
+      "n_positive_slope": 1909,
+      "pct_positive_slope": 43.11201445347787,
+      "n_zero_slope": 0
+    },
+    {
+      "target": "audience_score",
+      "eligible_actors": 4428,
+      "actors_at_least_five_distinct_films": 4428,
+      "actors_excluded_due_to_fewer_than_two_distinct_release_years": 0,
+      "distinct_actor_film_credit_pairs": 52092,
+      "mean_slope_points_per_year": -0.11480216923958131,
+      "mean_slope_points_per_decade": -1.148021692395813,
+      "median_slope_points_per_decade": -2.3942700034308215,
+      "trimmed_10pct_mean_slope_points_per_decade_EXPLORATORY": -2.0118652923769607,
+      "standard_deviation_slopes": 20.181625918557597,
+      "q25_slope_points_per_decade": -9.34151369740913,
+      "q75_slope_points_per_decade": 5.322227911957375,
+      "n_negative_slope": 2651,
+      "pct_negative_slope": 59.869015356820235,
+      "n_positive_slope": 1777,
+      "pct_positive_slope": 40.130984643179765,
+      "n_zero_slope": 0
+    }
+  ],
+  "figure_files": [
+    "01_critic_mean_actor_ols_trend_5plus.png",
+    "01_critic_mean_actor_ols_trend_5plus.svg",
+    "02_audience_mean_actor_ols_trend_5plus.png",
+    "02_audience_mean_actor_ols_trend_5plus.svg"
+  ],
+  "limitations": [
+    "A film score is shared across multiple actors; slopes measure film reception, not acting talent.",
+    "Release-date and score values are retrospective snapshots, not scores necessarily published at premiere.",
+    "A five-film minimum alone permits some short careers with extreme fitted slopes; median and 10%-trimmed means are included as sensitivity only.",
+    "The common ten-year horizontal axis displays the per-decade slope; some included actors have fewer than ten observed career years.",
+    "No causal interpretation or independent-actor standard errors are claimed."
+  ]
+}

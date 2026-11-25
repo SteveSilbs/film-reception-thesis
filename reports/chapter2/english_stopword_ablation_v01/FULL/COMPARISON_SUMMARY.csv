@@ -1,0 +1,9 @@
+experiment,status,n_comparable_metrics,n_unmatched,none_better,english_better,term_overlap
+word_svd,COMPARABLE,9,0,4,2,
+word_selection,COMPARABLE,12,0,2,7,
+matched_plot_review,COMPARABLE,9,0,4,2,
+review_ridge,COMPARABLE,15,0,12,0,
+divisive,COMPARABLE,12,0,0,6,"{'terms_none': 10, 'terms_english': 10, 'overlap_count': 8, 'jaccard': 0.6667, 'removed': 'she, tyler perry', 'added': 'mess, unfunny'}"
+review_ablation,COMPARABLE,42,0,36,3,
+chronological_stack,COMPARABLE,144,0,51,69,
+full_data_stack,COMPARABLE,864,0,263,217,

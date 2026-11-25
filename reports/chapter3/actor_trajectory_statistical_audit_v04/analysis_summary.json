@@ -1,0 +1,68 @@
+{
+  "version": "0.4",
+  "status": "PASS_FIXED_COHORT_PERTURBATION_AND_COHORT_AUDIT",
+  "generated_utc": "2026-11-12T16:31:52.869639+00:00",
+  "source_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "source_bridge": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase5l\\phase5l_v02_person_film_age_reception_bridge.csv.gz",
+  "source_prior_actor_csv": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\actor_trajectory_statistical_audit_v02\\all_actors_year_adjusted_trajectory_audit.csv",
+  "source_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "source_bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "source_prior_actor_sha256": "e58df12a3d70409c3e799cf94347e1059d9866c6fbfdf3f5e37b294b15f65879",
+  "n_canonical_films": 13180,
+  "n_actors": 3773,
+  "n_actor_film_credits": 47781,
+  "n_linked_films": 10527,
+  "original_v02_parity": "AVAILABLE_REQUIRE_STRICT_PARITY",
+  "n_actors_min_replicate": 3773,
+  "n_actors_max_replicate": 3773,
+  "fixed_cohort_in_all_replicates": true,
+  "strengths": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "weight_formula": "w=(1-strength)+strength*Exp(1)",
+  "reestimated_annual_strengths": [
+    0.25,
+    1.0
+  ],
+  "n_reps_per_strength": 500,
+  "seed": 43,
+  "neutral_bands_pts_per_decade": [
+    0.0,
+    1.0
+  ],
+  "min_support_actors_per_entry_group_per_cell": 10,
+  "matched_cohort_comparison_status": [
+    "DESCRIPTIVE_COMMON_SUPPORT"
+  ],
+  "baseline": {
+    "critic": {
+      "raw_negative_pct": 58.65359130665253,
+      "centered_negative_pct": 64.29896633978267,
+      "adjustment_effect_pp": 5.645375033130136,
+      "negative_pct_raw_with_neutral_1": 55.52610654651471,
+      "negative_pct_adjusted_with_neutral_1": 60.7209117413199,
+      "neutral_pct_adjusted_with_band_1": 6.20196130400212
+    },
+    "audience": {
+      "raw_negative_pct": 62.496686986482906,
+      "centered_negative_pct": 59.97879671349059,
+      "adjustment_effect_pp": -2.517890272992318,
+      "negative_pct_raw_with_neutral_1": 57.75245163000265,
+      "negative_pct_adjusted_with_neutral_1": 54.57195865359131,
+      "neutral_pct_adjusted_with_band_1": 9.435462496686986
+    }
+  },
+  "interpretation_limits": [
+    "Resampling percentiles are sensitivity summaries; do not report as conventional frequentist confidence intervals.",
+    "Mixture strengths are perturbation tuning choices, not fitted uncertainty levels.",
+    "Negative/neutral classifications depend on an arbitrary descriptive slope threshold.",
+    "Stratification uses first OBSERVED film decade, film counts and observed span, not true professional debut.",
+    "Common-support direct standardization removes marginal cell-composition differences only within retained cells, and does not establish causal actor aging effects.",
+    "Shared films make credited actor observations statistically dependent; film weights are shared across actor credits.",
+    "Retrospective RT scores, unmeasured genres, production, career selection and censoring remain limitations.",
+    "The canonical master, Phase 5L bridge and v0.2 actor results are never overwritten."
+  ]
+}

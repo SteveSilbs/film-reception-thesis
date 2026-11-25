@@ -1,0 +1,29 @@
+{
+  "annotation_status": "ANNOTATION_DEFERRED_COMPUTATIONAL_ONLY",
+  "checks": {
+    "design_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+    "existing_v031_codebook_present": true,
+    "policy_sha256": "855ee4164eb1da13020623520c103bedbb16242274f38aee34510d5b4d52ce64",
+    "sample_registry_sha256": "d6d5d00d997292ef7a53b665848af3013ab4b54c29b9eda9546b1341f5826030",
+    "v03_report_sha256": "fcd7cbdcb63e50b97f3bc9b3548170dca0a9f38231e9fbb253f039a4f0ac1101",
+    "v03_spec_sha256": "21861d78ccb8e113a4b44d62944db4ad05963f66d0d03f74978dfbb726e1746d"
+  },
+  "claims_restriction": "Algorithm-estimated sentiment, model disagreement and descriptive RT-verdict concordance only; later film-level associations are observational and must be model-specific and sensitivity-tested.",
+  "computational_post_outcome_analysis_allowed": true,
+  "event_count": 1,
+  "frozen_earlier_artifacts_modified": false,
+  "frozen_sample": {
+    "additional_double_coder_assignments": 80,
+    "reviews": 400,
+    "seed": 6202601,
+    "strata": 8
+  },
+  "human_ground_truth_accuracy_established": false,
+  "inter_annotator_reliability_established": false,
+  "last_event_sha256": "aeda7bea3dd3d700c7202e6c5a1670fcedcab21d18dd98cdd570e8bfabf301c3",
+  "last_event_timestamp_utc": "2026-10-23T00:34:54+00:00",
+  "note": "Resume and subsequent annotation QA do not prove human-validation accuracy. Later reliability/adjudication and design-weighted comparison require separate preregistered outputs.",
+  "phase": "6S",
+  "v03_prerequisites": "VERIFIED",
+  "version": "v0.3.1a"
+}

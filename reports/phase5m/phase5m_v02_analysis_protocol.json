@@ -1,0 +1,25 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "causal_claim_allowed": false,
+  "covariance": "two-way cluster creator and film",
+  "fixed_effects": [
+    "creator",
+    "release_year"
+  ],
+  "interpretive_boundary": "A positive early-vs-middle effect among debut-age>=35 creators contradicts a simple under-35-only youth advantage. It does NOT by itself distinguish continuous biological aging from career progression because early career also occurs earlier in chronological time within person.",
+  "multiplicity": {
+    "all_stage_terms": "benjamini_hochberg_within_each_sample_family",
+    "interaction_focal": "benjamini_hochberg_across_6_role_outcome_interaction_tests",
+    "omnibus": "holm_across_6_role_outcome_models_within_each_sample_family",
+    "primary_focal": "benjamini_hochberg_across_6_role_outcome_early_vs_middle_tests"
+  },
+  "phase": "Phase 5M v0.2",
+  "primary_estimand": "early_true_career_0_9_minus_middle_true_career_10_19",
+  "primary_question": "Among creators whose reconstructed qualifying movie-role debut occurs at age >=35, is reception in true-career years 0-9 different from years 10-19?",
+  "primary_sample": "v0.1 primary-supported late starters age>=35 with >=1 film in early and middle stage",
+  "secondary_interaction": "early_x_late_starter tests whether the early-vs-middle contrast differs between debut age>=35 creators and debut age<=34 creators",
+  "status": "LATE_STARTER_FALSIFICATION_AFTER_OUTCOME_BLIND_FREEZE",
+  "strict_sensitivity": "same but >=2 films in each early and middle stage",
+  "version": "phase5m_late_starter_falsification_v0.2",
+  "very_late_sensitivity": "age>=40 only for roles whose v0.1.1 outcome-blind support audit pre-authorized it"
+}

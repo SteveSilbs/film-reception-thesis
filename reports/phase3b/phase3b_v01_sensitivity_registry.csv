@@ -1,0 +1,9 @@
+analysis,status,definition
+locked_primary_T10,reference_only,Official Phase 2C result; never replaced by Phase 3B.
+gap_threshold_T5_T15,executed_post_primary_sensitivity,"Predeclared target-definition robustness; same frozen primary HGB hyperparameters, no retuning."
+critic_review_support,executed_post_primary_reliability_sensitivity,Filters frozen predictions by archived critic-review support; support count is not a predictor; audience count unavailable.
+permutation_importance,executed_post_primary_interpretive_refit,"Exact frozen-specification refits for importance only; results are associations, not causal effects."
+probability_calibration,future_post_primary_sensitivity,May fit calibration using pre-test validation only in a separately versioned stage; cannot revise primary metrics.
+alternate_classification_threshold,future_post_primary_sensitivity,May examine validation-trained threshold for polarization only as secondary sensitivity; frozen 0.5 result remains official.
+expanded_secondary_predictors,future_post_primary_sensitivity,Any core-plus-secondary model must be explicitly post-primary and cannot replace Phase 2C.
+revised_population_after_phase0b_adjudication,future_reproducibility_sensitivity,Rebuild on a versioned corrected scope after pending identity/scope work; never silently replace primary corpus.

@@ -1,0 +1,89 @@
+version: phase5m_project_mix_sensitivity_v1.8
+analysis_status: executes_v17_outcome_blind_observed_project_mix_freeze
+
+inputs:
+  v17_project_mix_bridge: reports/phase5m/phase5m_v17_project_mix_bridge.csv.gz
+  v17_role_support: reports/phase5m/phase5m_v17_project_mix_role_support.csv
+  v17_feature_spec: reports/phase5m/phase5m_v17_frozen_project_mix_feature_spec.json
+  v17_hashes: reports/phase5m/phase5m_v17_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  experience_categories: [novice, established, veteran]
+  experience_reference: established
+  age_bands: ["<25", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70+"]
+  age_reference: "40-44"
+
+models:
+  base_core:
+    sample_flag: project_mix_core_ready_row
+    add_project_mix: none
+  core:
+    sample_flag: project_mix_core_ready_row
+    add_project_mix: core
+    multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+  base_extended:
+    sample_flag: project_mix_extended_ready_row
+    add_project_mix: none
+  extended:
+    sample_flag: project_mix_extended_ready_row
+    add_project_mix: extended
+    multiplicity: benjamini_hochberg_across_authorized_role_outcome_novice_tests
+
+inference:
+  alpha: 0.05
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 10000
+  covariance: two_way_cluster_creator_and_film
+  minimum_creator_clusters: 30
+  minimum_film_clusters: 50
+  fail_on_residualized_rank_deficiency: true
+  allow_drop_only_fully_absorbed_nuisance_terms: true
+  never_drop_focal_novice: true
+
+same_sample_guardrail:
+  require_base_core_and_core_identical_keys: true
+  require_base_extended_and_extended_identical_keys: true
+  key_columns: [person_id, role, film_key]
+  coefficient_change_formally_tested: false
+
+reporting:
+  attenuation_formula: 100_times_base_minus_adjusted_divided_by_abs_base
+  attenuation_formally_tested: false
+  effect_scale: raw_RT_score_points
+  actor_boundary: film_reception_not_individual_acting_quality
+
+interpretation:
+  causal_claim_allowed: false
+  mediation_claim_allowed: false
+  project_mix_controls_may_be_endogenous_to_career_stage: true
+  attenuation_interpretation: observed_project_composition_statistically_accounts_for_part_of_association
+  persistence_interpretation: observed_project_mix_does_not_explain_away_association_under_frozen_specification
+  budget_unmeasured: true
+  explicit_franchise_sequel_status_unmeasured: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  base_core_coefficients: reports/phase5m/phase5m_v18_base_core_coefficients.csv
+  core_coefficients: reports/phase5m/phase5m_v18_core_project_mix_coefficients.csv
+  base_extended_coefficients: reports/phase5m/phase5m_v18_base_extended_coefficients.csv
+  extended_coefficients: reports/phase5m/phase5m_v18_extended_project_mix_coefficients.csv
+  focal_comparison: reports/phase5m/phase5m_v18_novice_focal_comparison.csv
+
+  model_support: reports/phase5m/phase5m_v18_model_support.csv
+  model_diagnostics: reports/phase5m/phase5m_v18_model_diagnostics.csv
+  numeric_stage_balance: reports/phase5m/phase5m_v18_numeric_stage_balance.csv
+  categorical_stage_balance: reports/phase5m/phase5m_v18_categorical_stage_balance.csv
+  design_audit: reports/phase5m/phase5m_v18_design_matrix_audit.csv
+  outcome_join_audit: reports/phase5m/phase5m_v18_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v18_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v18_design_compliance.json
+  summary: reports/phase5m/phase5m_v18_summary.json
+  hashes: reports/phase5m/phase5m_v18_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v18_reports_complete.txt

@@ -1,0 +1,19 @@
+{
+  "M0_reuses_frozen_phase2b_hyperparameters_without_retuning": true,
+  "M1_M2_M3_M4_use_only_frozen_phase5a_HGB_grid": true,
+  "M4_expert_support_rules_are_performance_independent": true,
+  "P3_base_redundancy_uses_frozen_phase5b_fold_local_target_blind_selection": true,
+  "P3_interaction_redundancy_is_training_fold_only_and_target_blind": true,
+  "candidate_selection_uses_only_1970_2018": true,
+  "historical_2019_2023_influenced_predictors_interactions_hyperparameters_or_candidate_choice": false,
+  "historical_2019_2023_rows_materialized_for_selection": 0,
+  "new_independent_v2_test_claim_available_from_existing_2019_2023_rows": false,
+  "phase": "frozen_temporal_candidate_model_competition_v0.1",
+  "phase2c_model_v1_results_modified": false,
+  "prospective_future_data_required_for_new_independent_v2_test": true,
+  "random_kfold_used": false,
+  "reception_atlas_executed": false,
+  "retuning_after_phase5d_allowed": false,
+  "secondary_metrics_override_primary_selection_metric": false,
+  "v2_specification_frozen_before_phase5d": true
+}

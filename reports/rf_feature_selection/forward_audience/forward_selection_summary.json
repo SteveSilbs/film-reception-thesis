@@ -1,0 +1,57 @@
+{
+  "method": "greedy_forward_random_forest_wrapper_selection",
+  "data": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "target": "audience_score",
+  "metric": "mae",
+  "min_improvement": 0.0,
+  "candidate_feature_count": 63,
+  "selected_feature_count": 19,
+  "selected_features": [
+    "genre_documentary",
+    "runtime_minutes",
+    "genre_mystery_thriller",
+    "language_base",
+    "genre_drama",
+    "principal_cast_age_known_share",
+    "rating_content_thematic",
+    "genre_horror",
+    "tmdb_release_pattern",
+    "release_month_sin",
+    "rating_content_sexual",
+    "genre_action",
+    "genre_animation",
+    "principal_cast_prior_corpus_films_mean",
+    "genre_biography",
+    "release_month_cos",
+    "genre_comedy",
+    "rating_content_nudity",
+    "genre_count"
+  ],
+  "categorical_features": [
+    "language_base",
+    "mpa_rating_group",
+    "tmdb_release_pattern"
+  ],
+  "train_rows": 9226,
+  "validation_rows": 2642,
+  "quarantined_rows": 1312,
+  "dropped_rows_missing_target": 0,
+  "rf": {
+    "n_estimators": 600,
+    "criterion": "squared_error",
+    "max_depth": 12,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "max_samples": null,
+    "bootstrap": true,
+    "seeds": [
+      163
+    ]
+  },
+  "final_validation_metrics": {
+    "mae": 14.16984161387186,
+    "rmse": 17.449950152143057,
+    "r2": 0.3252049658810646
+  },
+  "test_set_used_for_selection": false
+}

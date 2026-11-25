@@ -1,0 +1,23 @@
+{
+  "status": "PASS_FOUR_TARGET_FE_STAGE_MODELS",
+  "version": "3.3_v0.2",
+  "model": "Creator and release-year FE; two-way creator/film clustered uncertainty",
+  "panel_sha256": "9b6ca471fbe316f011af15b9b54611de5e9d2069922572fc37e77ebb85cb28a7",
+  "bridge_audit_sha256": "01a923626ff2c8bac0877fd71b3ce963c46d9dad2cf9d506b18f952ac44a35ea",
+  "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "legacy_bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "input_row_count": 158529,
+  "primary_cohort_row_count": 55065,
+  "role_models": 24,
+  "estimates": 48,
+  "birth_year_not_equivalent_to_exact_age": true,
+  "observed_tenure_not_true_professional_debut": true,
+  "no_causal_age_vs_tenure_claim": true,
+  "frozen_support_crosscheck": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase5l\\phase5l_v01_creator_support.csv.gz",
+  "age_rows_outside_0_100": 0,
+  "frozen_primary_total": 4669,
+  "frozen_primary_in_panel": 4669,
+  "derived_primary_total": 4669,
+  "frozen_primary_not_reproduced_by_derived": 0,
+  "derived_primary_not_in_frozen": 0
+}

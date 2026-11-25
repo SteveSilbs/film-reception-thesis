@@ -1,0 +1,29 @@
+{
+  "files": {
+    "name.basics.tsv.gz": {
+      "bytes": 308959436,
+      "filename": "name.basics.tsv.gz",
+      "http_etag": "\"ca2e270cda68316d0986fbfa04c420a0-37\"",
+      "http_last_modified": "2026-08-31T00:43:20+00:00",
+      "retrieved_at_utc": "2026-08-31T12:45:52.761275+00:00",
+      "sha256": "3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b",
+      "url": "https://datasets.imdbws.com/name.basics.tsv.gz"
+    },
+    "title.crew.tsv.gz": {
+      "bytes": 82919569,
+      "filename": "title.crew.tsv.gz",
+      "http_etag": "\"28bc6b1f9187cf59bb1ef6a15370718c-10\"",
+      "http_last_modified": "2026-08-31T00:42:59+00:00",
+      "retrieved_at_utc": "2026-08-31T12:45:49.825979+00:00",
+      "sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6",
+      "url": "https://datasets.imdbws.com/title.crew.tsv.gz"
+    }
+  },
+  "license_note": "IMDb non-commercial dataset; retain and comply with IMDb licensing/attribution terms.",
+  "method_note": "Director/writer fields are used only for external-ID identity resolution and are not outcome variables or model predictors at this stage.",
+  "paired_title_akas_sha256": "00e9224c169402d28782c26254bf03a018baf3dd869ee4a2fc248afc903b9a28",
+  "paired_title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+  "phase": "0B_v0.4_crew_identity",
+  "snapshot_semantics": "IMDb public datasets are refreshed daily. Retained raw files and SHA-256 hashes define the exact crew/name evidence used by Phase 0B v0.4.",
+  "source": "IMDb Non-Commercial Datasets"
+}

@@ -1,0 +1,68 @@
+{
+  "comparison": {
+    "canonical_equals_predictive": true,
+    "canonical_equals_v02_films": true,
+    "canonical_equals_v04_frame": true,
+    "n_canonical_not_predictive": 0,
+    "n_predictive_films_with_text": 13079,
+    "n_predictive_films_without_text": 101,
+    "n_predictive_not_canonical": 0,
+    "n_reviews_not_predictive_unique_films": 0,
+    "predictive_within_canonical": true,
+    "reviews_within_canonical": true
+  },
+  "counts": {
+    "canonical_master_films": 13180,
+    "predictive_source_rows_sum": 13180,
+    "predictive_unique_films": 13180,
+    "v02_film_rows": 13180,
+    "v02_review_rows": 949675,
+    "v02_reviews_unique_films": 13079,
+    "v04_film_rows": 13180
+  },
+  "errors": [],
+  "identifiers_sha256": {
+    "canonical_master": "aa80da0b5c6f21fbf777a436ced8bf96a1a1b5b3d953820f5765b33e616009eb",
+    "predictive": "aa80da0b5c6f21fbf777a436ced8bf96a1a1b5b3d953820f5765b33e616009eb",
+    "v02_films": "aa80da0b5c6f21fbf777a436ced8bf96a1a1b5b3d953820f5765b33e616009eb",
+    "v04_frame": "aa80da0b5c6f21fbf777a436ced8bf96a1a1b5b3d953820f5765b33e616009eb"
+  },
+  "mismatch_ids_csv": "reports\\phase6s\\v051_predictive_alignment\\mismatch_film_ids_aa80da0b5c6f.csv",
+  "notes": [
+    "Repeated S3/S4/S5 n_films counts are model observations, not additional films.",
+    "Missing critic-review text is allowed: keep those films with review_count=0 rather than delete them.",
+    "If predictive cohort differs, original v0.4/v0.5 estimates MUST NOT be described as predictive-cohort-specific.",
+    "Filtered data exports are not reestimated statistical results. Refit S3-S5 and CV in a new version.",
+    "Do not pool test-only prediction files with the entire modeling cohort unintentionally."
+  ],
+  "phase": "6S",
+  "predictive_id_column": "film_id",
+  "predictive_sources": [
+    {
+      "id_set_sha256": "aa80da0b5c6f21fbf777a436ced8bf96a1a1b5b3d953820f5765b33e616009eb",
+      "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+      "rows": 13180,
+      "source_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+    }
+  ],
+  "predictive_split_overlap_rows": 0,
+  "reference_warning": null,
+  "review_count_reconciliation": {
+    "v02_films": {
+      "mismatched_film_review_counts": 0,
+      "sum": 949675
+    },
+    "v04_frame": {
+      "mismatched_film_review_counts": 0,
+      "sum": 949675
+    }
+  },
+  "source_sha256": {
+    "canonical_master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "v02_films": "3ebbcfbae1179e16fd181e7535fef604bff9d660d5331201b1616221e9db9cf8",
+    "v02_reviews": "87db6650f05f34d8e6195c4048d82f7cccc78f85e547d6721c1eeef581ae344e",
+    "v04_frame": "7e4f04a6766f0590336c92c2cd146dcc34aff5b1291c6caaecf6a765baa5514d"
+  },
+  "status": "PASS_EXACT_PREDICTIVE_ID_PARITY",
+  "version": "v0.5.1"
+}

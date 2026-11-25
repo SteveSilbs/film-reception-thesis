@@ -1,0 +1,26 @@
+{
+  "purpose": "retrospective critic-written excerpt TF-IDF, not pre-release forecasting",
+  "corpus_films": 13180,
+  "min_words": 5,
+  "films_with_text": 13076,
+  "films_with_andrea_text": 13076,
+  "films_with_incremental_stefano_text": 0,
+  "total_deduplicated_review_excerpts": 928525,
+  "counts": {
+    "andrea_rows_read": 1444963,
+    "andrea_outside_or_unmatched": 449236,
+    "andrea_accepted_unique": 928525,
+    "andrea_short_or_empty": 58732,
+    "andrea_duplicate_within_film": 8470
+  },
+  "hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "source_sha256": {
+    "andrea_reviews": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "matching": {},
+  "output": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\critic_review_tfidf_andrea_v01\\critic_review_film_corpus.parquet",
+  "utc_created": "2026-10-30T17:33:22.381837+00:00"
+}

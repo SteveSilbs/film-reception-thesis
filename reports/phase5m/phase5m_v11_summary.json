@@ -1,0 +1,39 @@
+{
+  "reception_columns_loaded": false,
+  "roles": {
+    "actor": {
+      "established_rows": 8202,
+      "novice_rows": 3679,
+      "target_creators": 1770,
+      "target_rows": 21614,
+      "target_unique_films": 7833,
+      "v12_ready": true
+    },
+    "director": {
+      "established_rows": 1238,
+      "novice_rows": 805,
+      "target_creators": 322,
+      "target_rows": 2345,
+      "target_unique_films": 2276,
+      "v12_ready": true
+    },
+    "writer": {
+      "established_rows": 1429,
+      "novice_rows": 987,
+      "target_creators": 403,
+      "target_rows": 2608,
+      "target_unique_films": 2091,
+      "v12_ready": true
+    }
+  },
+  "roles_ready_for_v12": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "selection_weight_models_fit": 0,
+  "v10_ipcw_gate_open": true,
+  "v10_primary_fdr_significant_count": 6,
+  "version": "phase5m_lagged_ipcw_survivorship_design_freeze_v1.1",
+  "weighted_reception_models_fit": 0
+}

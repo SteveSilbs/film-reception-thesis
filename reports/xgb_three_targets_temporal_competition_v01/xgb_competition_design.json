@@ -1,0 +1,471 @@
+{
+  "script": "build_xgb_three_targets_temporal_competition_v01.py",
+  "method": "sequential_nested_temporal_model_family_competition",
+  "input": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "rows": 13180,
+  "xgboost_version": "3.4.1",
+  "scikit_learn_version": "1.8.0",
+  "date_column": "release_date_theaters",
+  "targets": {
+    "critic_score": {
+      "feature_set_label": "all_63",
+      "feature_count": 63,
+      "features": [
+        "release_year",
+        "runtime_minutes",
+        "genre_count",
+        "language_english",
+        "language_missing",
+        "director_count",
+        "writer_count",
+        "principal_cast_count",
+        "release_month_sin",
+        "release_month_cos",
+        "genre_action",
+        "genre_adventure",
+        "genre_animation",
+        "genre_anime",
+        "genre_biography",
+        "genre_comedy",
+        "genre_crime",
+        "genre_documentary",
+        "genre_drama",
+        "genre_fantasy",
+        "genre_history",
+        "genre_holiday",
+        "genre_horror",
+        "genre_kids_family",
+        "genre_lgbtq",
+        "genre_music",
+        "genre_musical",
+        "genre_mystery_thriller",
+        "genre_romance",
+        "genre_sci_fi",
+        "genre_sports",
+        "genre_sports_fitness",
+        "genre_war",
+        "genre_western",
+        "rating_contents_count",
+        "rating_content_violence",
+        "rating_content_language",
+        "rating_content_sexual",
+        "rating_content_nudity",
+        "rating_content_substance",
+        "rating_content_frightening",
+        "rating_content_thematic",
+        "rating_content_peril",
+        "director_prior_corpus_films_mean",
+        "director_prior_corpus_films_max",
+        "director_share_with_prior_corpus_film",
+        "director_age_mean_years",
+        "director_age_known_share",
+        "writer_prior_corpus_films_mean",
+        "writer_prior_corpus_films_max",
+        "writer_share_with_prior_corpus_film",
+        "writer_age_mean_years",
+        "writer_age_known_share",
+        "principal_cast_prior_corpus_films_mean",
+        "principal_cast_prior_corpus_films_max",
+        "principal_cast_share_with_prior_corpus_film",
+        "principal_cast_age_mean_years",
+        "principal_cast_age_known_share",
+        "us_theatrical_release_day_of_year_sin",
+        "us_theatrical_release_day_of_year_cos",
+        "mpa_rating_group",
+        "tmdb_release_pattern",
+        "language_base"
+      ],
+      "current_incumbent_family": "HGBT",
+      "current_incumbent_label": "hgb_current_incumbent"
+    },
+    "audience_score": {
+      "feature_set_label": "all_62_minus_release_year",
+      "feature_count": 62,
+      "features": [
+        "runtime_minutes",
+        "genre_count",
+        "language_english",
+        "language_missing",
+        "director_count",
+        "writer_count",
+        "principal_cast_count",
+        "release_month_sin",
+        "release_month_cos",
+        "genre_action",
+        "genre_adventure",
+        "genre_animation",
+        "genre_anime",
+        "genre_biography",
+        "genre_comedy",
+        "genre_crime",
+        "genre_documentary",
+        "genre_drama",
+        "genre_fantasy",
+        "genre_history",
+        "genre_holiday",
+        "genre_horror",
+        "genre_kids_family",
+        "genre_lgbtq",
+        "genre_music",
+        "genre_musical",
+        "genre_mystery_thriller",
+        "genre_romance",
+        "genre_sci_fi",
+        "genre_sports",
+        "genre_sports_fitness",
+        "genre_war",
+        "genre_western",
+        "rating_contents_count",
+        "rating_content_violence",
+        "rating_content_language",
+        "rating_content_sexual",
+        "rating_content_nudity",
+        "rating_content_substance",
+        "rating_content_frightening",
+        "rating_content_thematic",
+        "rating_content_peril",
+        "director_prior_corpus_films_mean",
+        "director_prior_corpus_films_max",
+        "director_share_with_prior_corpus_film",
+        "director_age_mean_years",
+        "director_age_known_share",
+        "writer_prior_corpus_films_mean",
+        "writer_prior_corpus_films_max",
+        "writer_share_with_prior_corpus_film",
+        "writer_age_mean_years",
+        "writer_age_known_share",
+        "principal_cast_prior_corpus_films_mean",
+        "principal_cast_prior_corpus_films_max",
+        "principal_cast_share_with_prior_corpus_film",
+        "principal_cast_age_mean_years",
+        "principal_cast_age_known_share",
+        "us_theatrical_release_day_of_year_sin",
+        "us_theatrical_release_day_of_year_cos",
+        "mpa_rating_group",
+        "tmdb_release_pattern",
+        "language_base"
+      ],
+      "current_incumbent_family": "RF",
+      "current_incumbent_label": "rf62_all_minus_release_year"
+    },
+    "score_gap": {
+      "feature_set_label": "all_61_minus_us_timing",
+      "feature_count": 61,
+      "features": [
+        "release_year",
+        "runtime_minutes",
+        "genre_count",
+        "language_english",
+        "language_missing",
+        "director_count",
+        "writer_count",
+        "principal_cast_count",
+        "release_month_sin",
+        "release_month_cos",
+        "genre_action",
+        "genre_adventure",
+        "genre_animation",
+        "genre_anime",
+        "genre_biography",
+        "genre_comedy",
+        "genre_crime",
+        "genre_documentary",
+        "genre_drama",
+        "genre_fantasy",
+        "genre_history",
+        "genre_holiday",
+        "genre_horror",
+        "genre_kids_family",
+        "genre_lgbtq",
+        "genre_music",
+        "genre_musical",
+        "genre_mystery_thriller",
+        "genre_romance",
+        "genre_sci_fi",
+        "genre_sports",
+        "genre_sports_fitness",
+        "genre_war",
+        "genre_western",
+        "rating_contents_count",
+        "rating_content_violence",
+        "rating_content_language",
+        "rating_content_sexual",
+        "rating_content_nudity",
+        "rating_content_substance",
+        "rating_content_frightening",
+        "rating_content_thematic",
+        "rating_content_peril",
+        "director_prior_corpus_films_mean",
+        "director_prior_corpus_films_max",
+        "director_share_with_prior_corpus_film",
+        "director_age_mean_years",
+        "director_age_known_share",
+        "writer_prior_corpus_films_mean",
+        "writer_prior_corpus_films_max",
+        "writer_share_with_prior_corpus_film",
+        "writer_age_mean_years",
+        "writer_age_known_share",
+        "principal_cast_prior_corpus_films_mean",
+        "principal_cast_prior_corpus_films_max",
+        "principal_cast_share_with_prior_corpus_film",
+        "principal_cast_age_mean_years",
+        "principal_cast_age_known_share",
+        "mpa_rating_group",
+        "tmdb_release_pattern",
+        "language_base"
+      ],
+      "current_incumbent_family": "HGBT",
+      "current_incumbent_label": "hgb_current_incumbent"
+    }
+  },
+  "historical_folds": [
+    {
+      "fold": "BT1",
+      "train_start": "1970-01-01",
+      "train_end": "1994-12-31",
+      "eval_start": "1995-01-01",
+      "eval_end": "1999-12-31"
+    },
+    {
+      "fold": "BT2",
+      "train_start": "1970-01-01",
+      "train_end": "1999-12-31",
+      "eval_start": "2000-01-01",
+      "eval_end": "2004-12-31"
+    },
+    {
+      "fold": "BT3",
+      "train_start": "1970-01-01",
+      "train_end": "2004-12-31",
+      "eval_start": "2005-01-01",
+      "eval_end": "2008-12-31"
+    },
+    {
+      "fold": "BT4",
+      "train_start": "1970-01-01",
+      "train_end": "2008-12-31",
+      "eval_start": "2009-01-01",
+      "eval_end": "2011-12-31"
+    },
+    {
+      "fold": "BT5",
+      "train_start": "1970-01-01",
+      "train_end": "2011-12-31",
+      "eval_start": "2012-01-01",
+      "eval_end": "2015-06-11"
+    }
+  ],
+  "nested_outer_folds": [
+    "BT2",
+    "BT3",
+    "BT4",
+    "BT5"
+  ],
+  "xgb_grid": [
+    {
+      "config_id": "X01_lr003_n500_d3_mcw5_sub085_col080_l21_a0",
+      "learning_rate": 0.03,
+      "n_estimators": 500,
+      "max_depth": 3,
+      "min_child_weight": 5.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0",
+      "learning_rate": 0.03,
+      "n_estimators": 500,
+      "max_depth": 4,
+      "min_child_weight": 5.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X03_lr005_n300_d3_mcw5_sub085_col080_l21_a0",
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "min_child_weight": 5.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X04_lr005_n300_d4_mcw5_sub085_col080_l21_a0",
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "max_depth": 4,
+      "min_child_weight": 5.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X05_lr005_n300_d5_mcw10_sub085_col080_l22_a0",
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "max_depth": 5,
+      "min_child_weight": 10.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 2.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X06_lr005_n300_d4_mcw10_sub100_col085_l25_a0",
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "max_depth": 4,
+      "min_child_weight": 10.0,
+      "subsample": 1.0,
+      "colsample_bytree": 0.85,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X07_lr010_n150_d3_mcw5_sub085_col080_l21_a0",
+      "learning_rate": 0.1,
+      "n_estimators": 150,
+      "max_depth": 3,
+      "min_child_weight": 5.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    {
+      "config_id": "X08_lr010_n150_d4_mcw10_sub085_col080_l22_a005",
+      "learning_rate": 0.1,
+      "n_estimators": 150,
+      "max_depth": 4,
+      "min_child_weight": 10.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 2.0,
+      "reg_alpha": 0.05,
+      "gamma": 0.0
+    }
+  ],
+  "xgb_common": {
+    "objective": "reg:absoluteerror",
+    "eval_metric": "mae",
+    "booster": "gbtree",
+    "tree_method": "hist",
+    "categorical_preprocessing": "fold-local missing-value imputation + OneHotEncoder handle_unknown=ignore",
+    "numeric_preprocessing": "numeric passthrough; XGBoost handles missing values",
+    "early_stopping": false,
+    "random_state": 163
+  },
+  "nested_incumbent_path": {
+    "critic_score": {
+      "BT2": [
+        "HGBT",
+        "H06"
+      ],
+      "BT3": [
+        "HGBT",
+        "H05"
+      ],
+      "BT4": [
+        "HGBT",
+        "H05"
+      ],
+      "BT5": [
+        "HGBT",
+        "H05"
+      ]
+    },
+    "audience_score": {
+      "BT2": [
+        "RF",
+        "RF62"
+      ],
+      "BT3": [
+        "RF",
+        "RF62"
+      ],
+      "BT4": [
+        "RF",
+        "RF62"
+      ],
+      "BT5": [
+        "RF",
+        "RF62"
+      ]
+    },
+    "score_gap": {
+      "BT2": [
+        "HGBT",
+        "H06"
+      ],
+      "BT3": [
+        "HGBT",
+        "H06"
+      ],
+      "BT4": [
+        "HGBT",
+        "H06"
+      ],
+      "BT5": [
+        "HGBT",
+        "H06"
+      ]
+    }
+  },
+  "final_incumbent": {
+    "critic_score": [
+      "HGBT",
+      "H05"
+    ],
+    "audience_score": [
+      "RF",
+      "RF62"
+    ],
+    "score_gap": [
+      "HGBT",
+      "H02"
+    ]
+  },
+  "rf_seeds": [
+    163,
+    271,
+    397,
+    503,
+    617,
+    733,
+    859,
+    977,
+    1091,
+    1213
+  ],
+  "rf_n_estimators": 600,
+  "bootstrap_reps": 5000,
+  "score_gap_audit": {
+    "audited": true,
+    "comparable_rows": 13180,
+    "max_abs_difference": 0.0,
+    "consistent_with_audience_minus_critic": true
+  },
+  "methodological_status": {
+    "feature_selection_performed": false,
+    "xgb_grid_expansion_after_results_permitted": false,
+    "outer_fold_used_for_its_own_xgb_selection": false,
+    "nested_outer_status": "TEMPORALLY_NESTED_DEVELOPMENT_GENERALIZATION_ESTIMATE",
+    "final_xgb_selection_status": "DEVELOPMENT_SELECTED_NOT_INDEPENDENTLY_TESTED",
+    "exposed_2015_2020_status": "PREVIOUSLY_EXPOSED_NON_INDEPENDENT",
+    "2020_plus_evaluation_performed": false
+  }
+}

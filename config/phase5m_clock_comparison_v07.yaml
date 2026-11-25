@@ -1,0 +1,83 @@
+version: phase5m_cross_validated_clock_comparison_v0.7
+analysis_status: formal_clock_comparison_after_v06_outcome_blind_freeze
+
+inputs:
+  v06_cv_bridge: reports/phase5m/phase5m_v06_clock_comparison_cv_bridge.csv.gz
+  v06_basis_spec: reports/phase5m/phase5m_v06_clock_basis_spec.json
+  v06_hashes: reports/phase5m/phase5m_v06_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  outcomes: [critic_score_year_z, audience_score_year_z]
+  clocks:
+    chronological_age:
+      column: age_at_release
+    true_career_year:
+      column: true_career_age_years
+    accumulated_experience:
+      column: prior_qualifying_movie_credits
+  baseline_label: creator_intercept_only
+
+cross_validation:
+  n_folds: 5
+  fold_column: cv_fold
+  grouped_by: film_key
+  require_all_test_creators_seen_in_train: true
+
+model:
+  creator_fixed_effects: true
+  fit_clock_basis_on_within_creator_training_residuals: true
+  creator_intercepts_estimated_from_training_only: true
+  basis_parameters_per_clock: 4
+  no_release_year_fixed_effect: true
+  outcome_is_release_year_standardized: true
+  ridge_penalty: 0.0
+  rank_tolerance: 1.0e-10
+
+metrics:
+  primary: mae
+  secondary: [rmse, r2]
+  r2_reference: held_out_outcome_mean_within_role_outcome
+  report_baseline_and_all_clocks: true
+
+formal_tests:
+  primary_comparisons:
+    - accumulated_experience_minus_chronological_age
+    - accumulated_experience_minus_true_career_year
+  primary_multiplicity: benjamini_hochberg_across_12_role_outcome_comparisons
+  secondary_comparisons:
+    - true_career_year_minus_chronological_age
+  secondary_multiplicity: benjamini_hochberg_across_6_role_outcome_comparisons
+  loss: absolute_error
+  difference_direction: negative_favors_first_named_clock
+  covariance: two_way_cluster_creator_and_film
+  alpha: 0.05
+
+interpretation:
+  causal_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  superiority_claim_definition: lower_cross_validated_absolute_prediction_error_under_equal_complexity_clock_representation
+  superiority_does_not_establish_causal_mechanism: true
+  release_year_standardization_not_full_age_period_cohort_identification: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  predictions: reports/phase5m/phase5m_v07_out_of_fold_predictions.csv.gz
+  fold_metrics: reports/phase5m/phase5m_v07_fold_metrics.csv
+  aggregate_metrics: reports/phase5m/phase5m_v07_aggregate_metrics.csv
+  primary_tests: reports/phase5m/phase5m_v07_primary_clock_superiority_tests.csv
+  secondary_tests: reports/phase5m/phase5m_v07_secondary_clock_tests.csv
+  coefficient_audit: reports/phase5m/phase5m_v07_fold_clock_coefficients.csv
+  creator_intercept_audit: reports/phase5m/phase5m_v07_creator_intercept_audit.csv.gz
+  model_diagnostics: reports/phase5m/phase5m_v07_model_diagnostics.csv
+  join_audit: reports/phase5m/phase5m_v07_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v07_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v07_design_compliance.json
+  summary: reports/phase5m/phase5m_v07_summary.json
+  hashes: reports/phase5m/phase5m_v07_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v07_reports_complete.txt

@@ -1,0 +1,103 @@
+{
+  "causal_claims_made": 0,
+  "models": [
+    {
+      "dispersion_bh_p": 0.44985432999614755,
+      "dispersion_novice_minus_established_gmd_year_z": 0.01222587306925381,
+      "outcome": "critic_score",
+      "raw_quartile_asymmetry_bh_p": 3.762499189548967e-37,
+      "raw_quartile_asymmetry_ci95_pp": [
+        7.692138552358213,
+        10.468412648940015
+      ],
+      "raw_quartile_asymmetry_pp": 9.080275600649115,
+      "raw_quartile_lower_novice_excess_pp": -3.441725290880387,
+      "raw_quartile_upper_novice_excess_pp": 5.638550309768728,
+      "role": "actor",
+      "year_z_quartile_asymmetry_bh_p": 1.4584475893236694e-39,
+      "year_z_quartile_asymmetry_pp": 9.468850815331638
+    },
+    {
+      "dispersion_bh_p": 0.28707837479823806,
+      "dispersion_novice_minus_established_gmd_year_z": -0.02070040682666912,
+      "outcome": "audience_score",
+      "raw_quartile_asymmetry_bh_p": 5.499367587738613e-61,
+      "raw_quartile_asymmetry_ci95_pp": [
+        10.343139229235979,
+        13.115671889677424
+      ],
+      "raw_quartile_asymmetry_pp": 11.729405559456701,
+      "raw_quartile_lower_novice_excess_pp": -5.4008994661517615,
+      "raw_quartile_upper_novice_excess_pp": 6.328506093304941,
+      "role": "actor",
+      "year_z_quartile_asymmetry_bh_p": 6.932420126002893e-30,
+      "year_z_quartile_asymmetry_pp": 8.154087845326735
+    },
+    {
+      "dispersion_bh_p": 0.20622404618218163,
+      "dispersion_novice_minus_established_gmd_year_z": -0.06191348190311104,
+      "outcome": "critic_score",
+      "raw_quartile_asymmetry_bh_p": 3.198231567075742e-19,
+      "raw_quartile_asymmetry_ci95_pp": [
+        19.105970349611972,
+        29.73483033847935
+      ],
+      "raw_quartile_asymmetry_pp": 24.42040034404566,
+      "raw_quartile_lower_novice_excess_pp": -11.100233331875007,
+      "raw_quartile_upper_novice_excess_pp": 13.320167012170659,
+      "role": "director",
+      "year_z_quartile_asymmetry_bh_p": 3.9989373683090153e-16,
+      "year_z_quartile_asymmetry_pp": 22.5486746422707
+    },
+    {
+      "dispersion_bh_p": 0.024189545934406986,
+      "dispersion_novice_minus_established_gmd_year_z": -0.11399338530861394,
+      "outcome": "audience_score",
+      "raw_quartile_asymmetry_bh_p": 1.8247975163978817e-20,
+      "raw_quartile_asymmetry_ci95_pp": [
+        20.037230184142132,
+        30.67177755688532
+      ],
+      "raw_quartile_asymmetry_pp": 25.354503870513728,
+      "raw_quartile_lower_novice_excess_pp": -12.261973890167289,
+      "raw_quartile_upper_novice_excess_pp": 13.092529980346432,
+      "role": "director",
+      "year_z_quartile_asymmetry_bh_p": 4.3533044432187663e-13,
+      "year_z_quartile_asymmetry_pp": 19.932559230588787
+    },
+    {
+      "dispersion_bh_p": 0.20622404618218163,
+      "dispersion_novice_minus_established_gmd_year_z": -0.05318156260476291,
+      "outcome": "critic_score",
+      "raw_quartile_asymmetry_bh_p": 1.7893699986506738e-13,
+      "raw_quartile_asymmetry_ci95_pp": [
+        13.7353817650114,
+        23.654667798951206
+      ],
+      "raw_quartile_asymmetry_pp": 18.695024781981303,
+      "raw_quartile_lower_novice_excess_pp": -8.806778299339168,
+      "raw_quartile_upper_novice_excess_pp": 9.888246482642137,
+      "role": "writer",
+      "year_z_quartile_asymmetry_bh_p": 1.33270440098381e-13,
+      "year_z_quartile_asymmetry_pp": 18.96292113683418
+    },
+    {
+      "dispersion_bh_p": 0.20622404618218163,
+      "dispersion_novice_minus_established_gmd_year_z": -0.05241116296393973,
+      "outcome": "audience_score",
+      "raw_quartile_asymmetry_bh_p": 6.704746618401929e-13,
+      "raw_quartile_asymmetry_ci95_pp": [
+        13.189113141443729,
+        23.0832376961245
+      ],
+      "raw_quartile_asymmetry_pp": 18.136175418784113,
+      "raw_quartile_lower_novice_excess_pp": -8.328548799370537,
+      "raw_quartile_upper_novice_excess_pp": 9.807626619413577,
+      "role": "writer",
+      "year_z_quartile_asymmetry_bh_p": 2.4167443276762943e-07,
+      "year_z_quartile_asymmetry_pp": 13.139469226425751
+    }
+  ],
+  "primary_hypothesis": "novice upper-tail concentration exceeds novice lower-tail concentration",
+  "version": "phase5m_peak_vs_volatility_mechanism_v0.5"
+}

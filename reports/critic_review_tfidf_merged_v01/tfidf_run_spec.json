@@ -1,0 +1,13 @@
+{
+  "alpha": 10.0,
+  "max_features": 50000,
+  "vocabulary_size": 50000,
+  "fit_only": "train",
+  "scored": "validation",
+  "excluded": "test",
+  "stop_words": "english",
+  "ngram_range": [
+    1,
+    2
+  ]
+}

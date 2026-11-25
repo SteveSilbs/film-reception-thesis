@@ -1,0 +1,66 @@
+{
+  "phase": "chapter2_2_tfidf_text_cache_audit",
+  "version": "v0.1",
+  "status": "AUDIT_COMPLETE_PROVENANCE_NOT_ESTABLISHED",
+  "purpose": "Candidate cached plot/synopsis coverage ONLY, not pre-release certification or vectorization",
+  "counts": {
+    "master_films": 13180,
+    "master_unique_film_ids": 13180,
+    "omdb_usable_films": 0,
+    "tmdb_usable_films": 0,
+    "either_usable_films": 0,
+    "films_without_verified_usable_text": 13180,
+    "both_sources_usable_films": 0,
+    "films_with_same_source_text_conflicts": 0,
+    "films_with_keyword_leakage_hints": 0,
+    "films_with_retrieval_metadata": 0,
+    "files_scanned": 18732
+  },
+  "raw_scan": {
+    "json_like_files_seen": 18732,
+    "objects_examined": 18730,
+    "json_decompressed_exceeds_limit": 2
+  },
+  "split_info": {
+    "available": true,
+    "column": "split",
+    "split_counts": {
+      "train": 9002,
+      "validation": 2297,
+      "test": 1881
+    }
+  },
+  "ambiguous_external_imdb_id_count": 0,
+  "ambiguous_external_tmdb_id_count": 0,
+  "candidate_source_directories_top_30": {},
+  "rejection_example_paths": {
+    "json_decompressed_exceeds_limit": [
+      "data/raw/tmdb/phase0b_tmdb_us_release_cache_v07.jsonl",
+      "data/raw/tmdb/phase5er_tmdb_production_company_cache_v01.jsonl"
+    ]
+  },
+  "parameters": {
+    "min_words": 10,
+    "max_json_bytes": 8388608,
+    "expected_films": 13180
+  },
+  "input": {
+    "canonical_master_path": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "frozen_split_path": "data/processed/phase1c_temporal_split_assignments_v01.parquet",
+    "split_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "outputs": {
+    "film_coverage": "reports/chapter2/tfidf_text_cache_audit_v01/film_text_coverage.csv",
+    "split_coverage": "reports/chapter2/tfidf_text_cache_audit_v01/split_text_coverage.csv"
+  },
+  "limitations": [
+    "Raw JSON count and keys do not establish valid, canonical, usable text coverage.",
+    "Only recognized top-level OMDb Plot or TMDb movie overview records are linked; nested or other-source descriptions require separate mapping.",
+    "Only verified payload IDs count toward usable coverage; filename-only IMDb joins are provisional.",
+    "Files exceeding maximum decompressed bytes and unreadable JSON are skipped and reported.",
+    "Cache retrieval metadata or file modification times do NOT establish historical pre-release availability.",
+    "Keyword leakage checks are advisory and cannot prove that descriptions are reception-free.",
+    "Text has not been exported; no TF-IDF vectors, score models, or target-based selection produced."
+  ]
+}

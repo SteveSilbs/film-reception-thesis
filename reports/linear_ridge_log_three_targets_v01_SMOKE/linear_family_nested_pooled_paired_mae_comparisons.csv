@@ -1,0 +1,6 @@
+target,candidate,reference,pooled_outer_rows,mae_improvement_candidate_vs_reference,ci_low,ci_high,bootstrap_reps
+critic_score,ols,median_dummy,5875,5.4137449146171726,4.948972056164856,5.844658769544876,500
+critic_score,ridge_nested_selected,median_dummy,5875,5.475737503972383,5.013789518257147,5.907075674255442,500
+critic_score,ridge_nested_selected,ols,5875,0.061992589355209814,0.028069364229948532,0.09545547106577709,500
+critic_score,log_feature_ols,median_dummy,5875,5.430802778265913,4.993283880102474,5.924973034682027,500
+critic_score,log_feature_ols,ols,5875,0.01705786364874035,-0.039444637872123905,0.07420005641695408,500

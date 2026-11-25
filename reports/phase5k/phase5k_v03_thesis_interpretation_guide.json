@@ -1,0 +1,52 @@
+{
+  "exploratory_boundary": "Category-specific patterns remain exploratory and should not be promoted to principal findings.",
+  "frozen_phase5k_v02_commit": "9354a61abe0dc8a5d1955201233f7c6e3a681259",
+  "principal_interpretation": "Across the frozen matched sample, first-time acting Oscar winners do not show a distinct overall post-award shift in critic reception, audience reception, or critic-audience disagreement relative to eligible non-winning nominees from the same award year and acting category.",
+  "principal_matched_sample": {
+    "control_event_rows": 112,
+    "winner_events": 62,
+    "winner_units_total": 76
+  },
+  "principal_results": {
+    "absolute_score_gap": {
+      "ci_spans_zero": true,
+      "mean_bootstrap_ci": [
+        -2.79435483871,
+        2.99596774194
+      ],
+      "mean_contrast": 0.153225806452
+    },
+    "audience_score": {
+      "ci_spans_zero": true,
+      "mean_bootstrap_ci": [
+        -5.36713709677,
+        5.59274193548
+      ],
+      "mean_contrast": -0.0201612903226
+    },
+    "critic_score": {
+      "ci_spans_zero": true,
+      "mean_bootstrap_ci": [
+        -5.31461693548,
+        8.97641129032
+      ],
+      "mean_contrast": 1.71774193548
+    },
+    "score_gap": {
+      "ci_spans_zero": true,
+      "mean_bootstrap_ci": [
+        -5.07691532258,
+        4.56461693548
+      ],
+      "mean_contrast": -0.0927419354839
+    }
+  },
+  "prohibited_language": [
+    "winning an Oscar caused reception to change",
+    "the Oscar win had no causal effect",
+    "statistically significant Oscar effect"
+  ],
+  "robustness_interpretation": "Repeated control performers create cross-event dependence, but dependence-aware sensitivity analyses do not materially alter the overall matched conclusion.",
+  "secondary_interpretation": "Within winners, audience reception declines descriptively, but that decline is not winner-specific because the matched audience contrast is approximately null.",
+  "status": "analytical_scaffold_not_submission_ready_prose"
+}

@@ -1,0 +1,133 @@
+{
+  "design_frozen": true,
+  "historical_benchmark_policy": {
+    "access_before_phase5c_model_freeze": false,
+    "label": "previously_exposed_post_primary_historical_benchmark",
+    "may_be_called_new_independent_final_test": false,
+    "paired_v1_v2_evaluation_after_freeze": true,
+    "period": "2019-2023",
+    "retuning_after_benchmark": false
+  },
+  "model_v2_status": "design_frozen_no_fitting_yet",
+  "next_stage": "Phase_5B_development_only_diagnostics_under_frozen_design",
+  "phase": "diagnostic_driven_model_v2_experimental_design_freeze_v0.1",
+  "population": {
+    "development_1970_2018_rows_from_existing_freeze": 11299,
+    "existing_provisional_corpus_rows": 13180,
+    "previously_exposed_2019_2023_rows_from_existing_freeze": 1881,
+    "scope_status": "inherits_provisional_existing_population_unless_separately_versioned_scope_rebuild_occurs"
+  },
+  "predictor_counts": {
+    "core": 37,
+    "expanded_base": 64,
+    "predeclared_interaction_families": 7,
+    "secondary": 27
+  },
+  "preprocessing": {
+    "categorical_vocabulary": "training_fold_only",
+    "fit_scope": "training_fold_only",
+    "global_top_n_or_rare_level_grouping_allowed": false,
+    "high_cardinality_min_training_count": 20,
+    "linear_model_scaling": "training_fold_only",
+    "numeric_imputation": "median_training_fold_only",
+    "target_encoding_allowed": false,
+    "unseen_categories": "ignored_or_mapped_with_frozen_training_schema"
+  },
+  "reception_atlas_policy": {
+    "entity_types": [
+      "actor",
+      "genre",
+      "writer",
+      "director",
+      "production_company"
+    ],
+    "may_influence_predictors_hyperparameters_models_or_selection": false,
+    "phase": "5E_R_after_v2_freeze",
+    "production_company_must_not_be_relabelled_distributor": true,
+    "target_derived": true
+  },
+  "relationship_to_model_v1": "separate_post_primary_research_experiment_model_v1_results_not_redefined",
+  "selection_policy": {
+    "2019_2023_status": "previously_exposed_post_primary_historical_benchmark",
+    "candidate_complexity_tie_break": "if_mean_primary_metric_exactly_tied_to_12_decimals_choose_lower_temporal_fold_sd_then_simpler_candidate_order_M1_M3_M2_M4_then_config_id",
+    "candidate_selection_period": "1970-2018_only_via_five_expanding_temporal_evaluation_folds",
+    "paired_bootstrap_required": true,
+    "paired_v1_v2_comparisons": true,
+    "post_2019_2023_retuning_allowed": false,
+    "practical_equivalence_margin": "not_used_for_selection_in_v0.1_to_avoid_unjustified_arbitrary_threshold",
+    "primary_task": {
+      "direction": "maximize",
+      "metric": "macro_f1"
+    },
+    "secondary_metrics_may_override_primary_metric": false,
+    "secondary_polarization_binary": {
+      "direction": "maximize",
+      "metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "direction": "minimize",
+      "metric": "mae"
+    },
+    "test_period_access_for_selection": false
+  },
+  "source_hashes": {
+    "phase1b_predictor_eligibility_registry_sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f",
+    "phase1b_summary_sha256": "c04ea9558e02a9041a8613591592ad8589deeb7c338c9994b9e2c161a6159de4",
+    "phase1c_design_freeze_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase4a_design_compliance_sha256": "aeb8b640ab0bec9e54455fcbc7d651e25972ae3d613f7efd0bae3dae6efb6594",
+    "phase4a_output_hash_manifest_sha256": "3101d090f104bbd79380e7e968f1d75eb950230015cf78438f014ec7e5d075d3",
+    "phase4a_summary_sha256": "6c144dd76a032ab585816477e7c01f1c4b4ffefe9ad92fe2aff816110d43c538"
+  },
+  "temporal_folds": [
+    {
+      "evaluation_year_end": 2004,
+      "evaluation_year_start": 2000,
+      "fit_year_end": 1999,
+      "fit_year_start": 1970,
+      "fold_id": "v2_fold_1",
+      "future_rows_allowed_in_fit": false,
+      "random_kfold_allowed": false,
+      "selection_eligible": true
+    },
+    {
+      "evaluation_year_end": 2008,
+      "evaluation_year_start": 2005,
+      "fit_year_end": 2004,
+      "fit_year_start": 1970,
+      "fold_id": "v2_fold_2",
+      "future_rows_allowed_in_fit": false,
+      "random_kfold_allowed": false,
+      "selection_eligible": true
+    },
+    {
+      "evaluation_year_end": 2011,
+      "evaluation_year_start": 2009,
+      "fit_year_end": 2008,
+      "fit_year_start": 1970,
+      "fold_id": "v2_fold_3",
+      "future_rows_allowed_in_fit": false,
+      "random_kfold_allowed": false,
+      "selection_eligible": true
+    },
+    {
+      "evaluation_year_end": 2014,
+      "evaluation_year_start": 2012,
+      "fit_year_end": 2011,
+      "fit_year_start": 1970,
+      "fold_id": "v2_fold_4",
+      "future_rows_allowed_in_fit": false,
+      "random_kfold_allowed": false,
+      "selection_eligible": true
+    },
+    {
+      "evaluation_year_end": 2018,
+      "evaluation_year_start": 2015,
+      "fit_year_end": 2014,
+      "fit_year_start": 1970,
+      "fold_id": "v2_fold_5",
+      "future_rows_allowed_in_fit": false,
+      "random_kfold_allowed": false,
+      "selection_eligible": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "class_weighting_used": false,
+  "core_predictor_features": 37,
+  "core_predictor_set_only": true,
+  "experimental_design_source": "Phase_1C_v0.1.1_frozen_design",
+  "fit_count": 156,
+  "hyperparameters_selected_within_family": true,
+  "inner_expanding_temporal_folds": [
+    {
+      "fold_id": "inner_1",
+      "train_end_year": 1999,
+      "train_start_year": 1970,
+      "validation_end_year": 2004,
+      "validation_start_year": 2000
+    },
+    {
+      "fold_id": "inner_2",
+      "train_end_year": 2004,
+      "train_start_year": 1970,
+      "validation_end_year": 2008,
+      "validation_start_year": 2005
+    },
+    {
+      "fold_id": "inner_3",
+      "train_end_year": 2008,
+      "train_start_year": 1970,
+      "validation_end_year": 2011,
+      "validation_start_year": 2009
+    },
+    {
+      "fold_id": "inner_4",
+      "train_end_year": 2011,
+      "train_start_year": 1970,
+      "validation_end_year": 2014,
+      "validation_start_year": 2012
+    }
+  ],
+  "input_hashes": {
+    "phase1b_core_predictor_matrix_v01_parquet_sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995",
+    "phase1c_design_freeze_json_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase1c_outcomes_v01_parquet_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase1c_temporal_split_assignments_v01_parquet_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "maximum_inner_evaluation_year": 2014,
+  "model_config_count": 39,
+  "model_family_selected_as_final": false,
+  "phase": "baseline_model_training_inner_temporal_validation_v0.1",
+  "phase0b_scope_rows_reclassified": 0,
+  "probability_calibration_performed": false,
+  "random_cross_validation_used": false,
+  "secondary_predictor_set_used": false,
+  "selected_config_rows": 9,
+  "target_aware_encoding_used": false,
+  "test_2019_2023_model_performance_computed": false,
+  "training_era": "1970-2014",
+  "training_rows": 9002,
+  "validation_2015_2018_model_performance_computed": false
+}

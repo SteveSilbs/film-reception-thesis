@@ -1,0 +1,16 @@
+{
+  "broader_sensitivity_sample": "Role-specific debut >=1970, >=5 unique films, >=1 novice and >=1 established film.",
+  "causal_claim_allowed": false,
+  "cohort_strata": "1970s, 1980s, 1990s, and 2000-2008 descriptive cluster-robust replication where support thresholds are met; no formal cohort-specific significance family.",
+  "future_primary_model": "raw critic/audience reception ~ novice + veteran + chronological age-band controls + creator FE + release-year FE; established reference; two-way creator/film clustered SE.",
+  "future_primary_multiplicity": "BH across six role x outcome novice coefficients.",
+  "future_year_z_sensitivity": "Same mature-window model using pre-existing release-year-standardized critic/audience outcomes.",
+  "outcomes_loaded_in_v15": false,
+  "phase": "Phase 5M v1.5",
+  "primary_sample": "Role-specific debut 1970-2008, Phase 5L primary support, >=8 unique films, >=2 novice films, >=2 established films.",
+  "purpose": "Test whether the novice-versus-established reception pattern replicates among creators whose reconstructed role-specific debut occurs within the DMC observation era, with a primary mature-window restriction providing at least 15 calendar years between debut and the 2023 upper boundary.",
+  "reception_models_fit_in_v15": 0,
+  "status": "OUTCOME_BLIND_COMPLETE_WINDOW_DEBUT_COHORT_REPLICATION_FREEZE",
+  "timing_boundary": "Designed after Phase 5M v1.4 showed stable bounded-propensity weights and minimal one-step weighting shifts, and before reception outcomes are loaded for this cohort analysis.",
+  "version": "phase5m_complete_window_debut_cohort_design_freeze_v1.5"
+}

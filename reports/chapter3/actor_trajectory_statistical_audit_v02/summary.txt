@@ -1,0 +1,12 @@
+DMC CHAPTER 3 — TRAJECTORY STATISTICAL AUDIT v0.2
+Canonical films: 13,180 | actor-film rows: 115,932 | actor profiles: 52,560
+First/last eligible: 14,355 | corrected slope >=3 distinct years: 7,911 | robust: 3,773
+Prior actor CSV parity: PASS
+ROBUST (>=5 films, >=10 calendar years):
+ critic   raw                   N=3,773 negative=58.65% median slope/decade=-2.686
+ critic   year_centered_points  N=3,773 negative=64.30% median slope/decade=-3.813
+ audience raw                   N=3,773 negative=62.50% median slope/decade=-2.802
+ audience year_centered_points  N=3,773 negative=59.98% median slope/decade=-1.941
+Actor-bootstrap reps: 1000 | shared-film bootstrap reps: 200
+LIMITATION: Shared films, cohort selection, and historical score provenance preclude causal actor-age claims.
+All sources read-only. Run is descriptive. See CSV/JSON and figures for details.

@@ -1,0 +1,19 @@
+role,dimension,target,contrast,v02_estimate,historical_report_rounded,difference,rounded_dossier_status
+actor,age_stage,critic_score,young_lt35 vs mid_35_54,1.660942451631391,1.661,-5.7548368608939526e-05,MATCH_WITHIN_ROUNDING
+actor,age_stage,critic_score,older_55plus vs mid_35_54,0.0799152407643926,0.08,-8.47592356073984e-05,MATCH_WITHIN_ROUNDING
+actor,age_stage,audience_score,young_lt35 vs mid_35_54,1.3843479377321155,1.384,0.00034793773211561074,MATCH_WITHIN_ROUNDING
+actor,age_stage,audience_score,older_55plus vs mid_35_54,0.9266049655369926,0.927,-0.000395034463007482,MATCH_WITHIN_ROUNDING
+actor,observed_career_stage,critic_score,early_0_9 vs middle_10_19,1.2939469393479035,1.294,-5.30606520965371e-05,MATCH_WITHIN_ROUNDING
+actor,observed_career_stage,audience_score,early_0_9 vs middle_10_19,1.6085387961586637,1.609,-0.00046120384133629955,MATCH_WITHIN_ROUNDING
+director,age_stage,critic_score,young_lt35 vs mid_35_54,0.3892630638236695,0.389,0.0002630638236694738,MATCH_WITHIN_ROUNDING
+director,age_stage,critic_score,older_55plus vs mid_35_54,-2.4194033782313937,-2.419,-0.0004033782313936918,MATCH_WITHIN_ROUNDING
+director,age_stage,audience_score,young_lt35 vs mid_35_54,-0.035766560251113,-0.036,0.00023343974888699603,MATCH_WITHIN_ROUNDING
+director,age_stage,audience_score,older_55plus vs mid_35_54,-1.3200833574338249,-1.32,-8.335743382481553e-05,MATCH_WITHIN_ROUNDING
+director,observed_career_stage,critic_score,early_0_9 vs middle_10_19,3.0616984267532623,3.062,-0.00030157324673751873,MATCH_WITHIN_ROUNDING
+director,observed_career_stage,audience_score,early_0_9 vs middle_10_19,0.6332051411409123,0.633,0.00020514114091230162,MATCH_WITHIN_ROUNDING
+writer,age_stage,critic_score,young_lt35 vs mid_35_54,2.055743031077278,2.056,-0.00025696892272186744,MATCH_WITHIN_ROUNDING
+writer,age_stage,critic_score,older_55plus vs mid_35_54,-3.0992254316934966,-3.099,-0.0002254316934964251,MATCH_WITHIN_ROUNDING
+writer,age_stage,audience_score,young_lt35 vs mid_35_54,1.0433281692187812,1.043,0.00032816921878131566,MATCH_WITHIN_ROUNDING
+writer,age_stage,audience_score,older_55plus vs mid_35_54,-2.3182546556101022,-2.318,-0.0002546556101021835,MATCH_WITHIN_ROUNDING
+writer,observed_career_stage,critic_score,early_0_9 vs middle_10_19,2.3353903240353007,2.781,-0.44560967596469947,DIFFERENCE_REQUIRES_SOURCE_REVIEW
+writer,observed_career_stage,audience_score,early_0_9 vs middle_10_19,0.9200935080731169,1.272,-0.35190649192688317,DIFFERENCE_REQUIRES_SOURCE_REVIEW

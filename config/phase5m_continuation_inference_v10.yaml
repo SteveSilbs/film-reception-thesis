@@ -1,0 +1,108 @@
+version: phase5m_reception_dependent_continuation_v1.0
+analysis_status: reception_continuation_inference_after_v09_reception_blind_freeze
+
+inputs:
+  v09_continuation_bridge: reports/phase5m/phase5m_v09_continuation_bridge.csv.gz
+  v09_support_audit: reports/phase5m/phase5m_v09_continuation_support_audit.csv
+  v09_hashes: reports/phase5m/phase5m_v09_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  reception_predictors:
+    critic_score_year_z:
+      label: critic
+    audience_score_year_z:
+      label: audience
+
+primary:
+  continuation_outcome: continue_within_5y
+  nuisance_experience_categories: [novice, established, veteran]
+  nuisance_experience_reference: established
+  fixed_effects: [creator, release_year]
+  estimator: linear_probability_model
+  covariance: two_way_cluster_creator_and_film
+  focal_term: reception_z
+  focal_interpretation: percentage_point_change_in_5y_continuation_per_1SD_higher_current_film_reception
+  multiplicity: benjamini_hochberg_across_6_role_reception_models
+
+sensitivity_3y:
+  continuation_outcome: continue_within_3y
+  same_primary_specification: true
+  multiplicity: benjamini_hochberg_across_6_role_reception_models
+
+sensitivity_age_adjusted:
+  continuation_outcome: continue_within_5y
+  add_nuisance: chronological_age_band
+  chronological_age_band_reference: "40-44"
+  multiplicity: benjamini_hochberg_across_6_role_reception_models
+
+sensitivity_true_career_adjusted:
+  continuation_outcome: continue_within_5y
+  add_nuisance: true_career_stage
+  true_career_reference: middle
+  multiplicity: benjamini_hochberg_across_6_role_reception_models
+
+stage_interaction:
+  continuation_outcome: continue_within_5y
+  experience_reference: established
+  terms:
+    - reception_z
+    - novice
+    - veteran
+    - reception_x_novice
+    - reception_x_veteran
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+  interaction_multiplicity: benjamini_hochberg_across_12_role_reception_interaction_terms
+  report_stage_specific_reception_slopes: true
+
+inference:
+  alpha: 0.05
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 10000
+  minimum_creator_clusters: 50
+  minimum_film_clusters: 50
+
+ipcw_gate:
+  authorize_if_any_primary_focal_term_survives_fdr: true
+  requires_separate_design_freeze_before_execution: true
+
+interpretation:
+  causal_claim_allowed: false
+  positive_reception_coefficient_means_selective_continuation_association: true
+  no_future_credit_within_horizon_does_not_equal_retirement: true
+  actor_performance_quality_claim_allowed: false
+  actor_continuation_is_principal_movie_acting_credit_continuation: true
+  high_actor_event_rate_requires_lpm_predictions_not_be_interpreted_as_individual_probabilities: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  primary_coefficients: reports/phase5m/phase5m_v10_primary_continuation_coefficients.csv
+  primary_omnibus: reports/phase5m/phase5m_v10_primary_continuation_omnibus.csv
+
+  three_year_coefficients: reports/phase5m/phase5m_v10_3y_continuation_coefficients.csv
+  three_year_omnibus: reports/phase5m/phase5m_v10_3y_continuation_omnibus.csv
+
+  age_adjusted_coefficients: reports/phase5m/phase5m_v10_age_adjusted_continuation_coefficients.csv
+  age_adjusted_omnibus: reports/phase5m/phase5m_v10_age_adjusted_continuation_omnibus.csv
+
+  career_adjusted_coefficients: reports/phase5m/phase5m_v10_career_adjusted_continuation_coefficients.csv
+  career_adjusted_omnibus: reports/phase5m/phase5m_v10_career_adjusted_continuation_omnibus.csv
+
+  interaction_coefficients: reports/phase5m/phase5m_v10_reception_experience_interactions.csv
+  interaction_omnibus: reports/phase5m/phase5m_v10_interaction_omnibus.csv
+  stage_specific_slopes: reports/phase5m/phase5m_v10_stage_specific_reception_slopes.csv
+
+  support_audit: reports/phase5m/phase5m_v10_model_support_audit.csv
+  model_diagnostics: reports/phase5m/phase5m_v10_model_diagnostics.csv
+  join_audit: reports/phase5m/phase5m_v10_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v10_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v10_design_compliance.json
+  summary: reports/phase5m/phase5m_v10_summary.json
+  hashes: reports/phase5m/phase5m_v10_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v10_reports_complete.txt

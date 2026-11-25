@@ -1,0 +1,117 @@
+{
+  "status": "PASS_NEXT15_LINEAR_TRENDS",
+  "method": "Unweighted OLS, individual actor film RT scores vs canonical decimal release year; 15 actors ranked 16\u201330",
+  "scored_actor_film_rows_all": 115932,
+  "all_actors": 52560,
+  "selected_actors": [
+    {
+      "rank": 16,
+      "person_id": "nm0000160",
+      "name": "Ethan Hawke",
+      "film_count": 53
+    },
+    {
+      "rank": 17,
+      "person_id": "nm0000313",
+      "name": "Jeff Bridges",
+      "film_count": 53
+    },
+    {
+      "rank": 18,
+      "person_id": "nm0000131",
+      "name": "John Cusack",
+      "film_count": 52
+    },
+    {
+      "rank": 19,
+      "person_id": "nm0000206",
+      "name": "Keanu Reeves",
+      "film_count": 52
+    },
+    {
+      "rank": 20,
+      "person_id": "nm0000658",
+      "name": "Meryl Streep",
+      "film_count": 52
+    },
+    {
+      "rank": 21,
+      "person_id": "nm0420955",
+      "name": "Richard Jenkins",
+      "film_count": 52
+    },
+    {
+      "rank": 22,
+      "person_id": "nm0000661",
+      "name": "Donald Sutherland",
+      "film_count": 51
+    },
+    {
+      "rank": 23,
+      "person_id": "nm0000104",
+      "name": "Antonio Banderas",
+      "film_count": 50
+    },
+    {
+      "rank": 24,
+      "person_id": "nm0000418",
+      "name": "Danny Glover",
+      "film_count": 50
+    },
+    {
+      "rank": 25,
+      "person_id": "nm0000173",
+      "name": "Nicole Kidman",
+      "film_count": 50
+    },
+    {
+      "rank": 26,
+      "person_id": "nm0000195",
+      "name": "Bill Murray",
+      "film_count": 49
+    },
+    {
+      "rank": 27,
+      "person_id": "nm0000686",
+      "name": "Christopher Walken",
+      "film_count": 49
+    },
+    {
+      "rank": 28,
+      "person_id": "nm0000491",
+      "name": "John Leguizamo",
+      "film_count": 49
+    },
+    {
+      "rank": 29,
+      "person_id": "nm0000245",
+      "name": "Robin Williams",
+      "film_count": 49
+    },
+    {
+      "rank": 30,
+      "person_id": "nm0000114",
+      "name": "Steve Buscemi",
+      "film_count": 49
+    }
+  ],
+  "source": {
+    "mode": "previously_generated_film_panel",
+    "panel_path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\actor_career_trajectories_v01\\actor_film_score_panel.csv.gz",
+    "panel_sha256": "5d909cd6f2472361d4b8c8ae522ba4b8c6a6cd4491554167338709c1210d8ea4"
+  },
+  "parity": {
+    "top30_exact_rank_name_and_count_parity": true,
+    "rank_drift_override": false
+  },
+  "prior_slope_parity_checked": 30,
+  "prior_slope_parity_pass": true,
+  "output_dir": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\next15_actor_linear_trends_v01",
+  "figure_files": [
+    "01_next15_critic_score_linear_trends.png",
+    "02_next15_audience_score_linear_trends.png",
+    "01_next15_critic_score_linear_trends.svg",
+    "02_next15_audience_score_linear_trends.svg"
+  ],
+  "interpretation": "Retrospective, descriptive film-level RT trajectories. Film scores are shared by actors in the same film and do not measure acting quality. Lines span observed 1970\u20132023 film periods, not complete careers."
+}

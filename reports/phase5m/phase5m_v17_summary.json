@@ -1,0 +1,93 @@
+{
+  "core_roles_ready_for_v18": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "direct_film_key_imdb_matches": 10798,
+  "extended_roles_ready_for_v18": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "film_mapping_coverage": 1.0,
+  "reception_columns_loaded": false,
+  "reception_models_fit": 0,
+  "role_support": [
+    {
+      "creators": 3466,
+      "creators_with_novice_and_established": 2773,
+      "established_rows": 14459,
+      "novice_rows": 7581,
+      "role": "actor",
+      "rows": 45143,
+      "unique_films": 10425,
+      "v18_ready": true,
+      "variant": "core",
+      "veteran_rows": 23103
+    },
+    {
+      "creators": 3466,
+      "creators_with_novice_and_established": 2773,
+      "established_rows": 14459,
+      "novice_rows": 7581,
+      "role": "actor",
+      "rows": 45143,
+      "unique_films": 10425,
+      "v18_ready": true,
+      "variant": "extended",
+      "veteran_rows": 23103
+    },
+    {
+      "creators": 526,
+      "creators_with_novice_and_established": 432,
+      "established_rows": 2121,
+      "novice_rows": 1534,
+      "role": "director",
+      "rows": 4429,
+      "unique_films": 4291,
+      "v18_ready": true,
+      "variant": "core",
+      "veteran_rows": 774
+    },
+    {
+      "creators": 526,
+      "creators_with_novice_and_established": 432,
+      "established_rows": 2121,
+      "novice_rows": 1534,
+      "role": "director",
+      "rows": 4429,
+      "unique_films": 4291,
+      "v18_ready": true,
+      "variant": "extended",
+      "veteran_rows": 774
+    },
+    {
+      "creators": 677,
+      "creators_with_novice_and_established": 556,
+      "established_rows": 2510,
+      "novice_rows": 2191,
+      "role": "writer",
+      "rows": 5469,
+      "unique_films": 4143,
+      "v18_ready": true,
+      "variant": "core",
+      "veteran_rows": 768
+    },
+    {
+      "creators": 677,
+      "creators_with_novice_and_established": 556,
+      "established_rows": 2510,
+      "novice_rows": 2191,
+      "role": "writer",
+      "rows": 5469,
+      "unique_films": 4143,
+      "v18_ready": true,
+      "variant": "extended",
+      "veteran_rows": 768
+    }
+  ],
+  "unique_title_year_fallback_matches": 0,
+  "unmapped_film_keys": 0,
+  "version": "phase5m_project_mix_design_freeze_v1.7"
+}

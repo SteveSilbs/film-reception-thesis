@@ -1,0 +1,40 @@
+{
+  "actor_source_limitation": "earliest_observed_IMDb_principal_movie_acting_credit_not_guaranteed_first_ever_acting_credit",
+  "director_source_interpretation": "earliest_observed_IMDb_title_crew_movie_directing_credit",
+  "qualifying_movie_titles_loaded": 585210,
+  "qualifying_title_type": "movie",
+  "qualifying_year_range": [
+    1888,
+    2023
+  ],
+  "source_year_reconciliation_policy": {
+    "auto_reconciled_conflicts": 80,
+    "maximum_auto_reconciled_positive_gap_years": 1,
+    "raw_positive_conflicts": 80,
+    "unresolved_conflicts": 0
+  },
+  "sources": {
+    "title_basics": {
+      "bytes": 226184498,
+      "path": "data\\raw\\imdb\\title.basics.tsv.gz",
+      "sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239"
+    },
+    "title_crew": {
+      "bytes": 82919569,
+      "path": "data\\raw\\imdb\\title.crew.tsv.gz",
+      "sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6"
+    },
+    "title_principals": {
+      "bytes": 780863178,
+      "path": "data\\raw\\imdb\\title.principals.tsv.gz",
+      "sha256": "b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46"
+    }
+  },
+  "target_people": {
+    "actor": 52560,
+    "director": 7454,
+    "writer": 15924
+  },
+  "version": "phase5m_true_debut_late_starter_design_freeze_v0.1.1",
+  "writer_source_interpretation": "earliest_observed_IMDb_title_crew_movie_writing_credit"
+}

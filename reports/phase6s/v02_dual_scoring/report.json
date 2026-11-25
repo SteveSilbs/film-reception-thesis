@@ -1,0 +1,87 @@
+{
+  "agreement_proportion": 0.6056177113222945,
+  "counts": {
+    "canonical_missing_text_rows": 37457,
+    "canonical_review_rows": 987132,
+    "date_1800_01_01_rows": 12,
+    "distinct_review_rows": 1432569,
+    "duplicate_review_ids": 12394,
+    "films_ge5": 12647,
+    "films_top_ge3": 11196,
+    "films_with_text": 13079,
+    "raw_rows": 1444963,
+    "score_eligible_review_rows": 949675,
+    "top_critic_eligible_rows": 290878,
+    "unique_canonical_films": 13180,
+    "vader_zero_component_mass_rows": 0
+  },
+  "data_handling": "NUMERIC_SCORES_ONLY_NO_REVIEW_TEXT_NAMES_URLS_OR_RAW_REVIEW_IDS",
+  "design_v01_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+  "method_class_cross_tab": {
+    "negative|negative": 100934,
+    "negative|neutral": 23121,
+    "negative|positive": 54377,
+    "neutral|negative": 64227,
+    "neutral|neutral": 52364,
+    "neutral|positive": 93295,
+    "positive|negative": 86491,
+    "positive|neutral": 53024,
+    "positive|positive": 421842
+  },
+  "output_sha256": {
+    "film_parquet": "3ebbcfbae1179e16fd181e7535fef604bff9d660d5331201b1616221e9db9cf8",
+    "review_parquet": "87db6650f05f34d8e6195c4048d82f7cccc78f85e547d6721c1eeef581ae344e"
+  },
+  "outputs": {
+    "film_parquet": "data/processed/phase6s_v02_film_sentiment.parquet",
+    "review_parquet": "data/processed/phase6s_v02_review_sentiment.parquet"
+  },
+  "phase": "6S",
+  "post_outcome_no_predictive_model_changes": true,
+  "prior_preflight_sha256": "972dbe7dff9e2cf69c0d922cf66ae794d1350f272a584dfaaf11398d953c7960",
+  "qa_count_mismatches": {},
+  "reference_vs_textblob_cross_tab": {
+    "negative|negative": 99834,
+    "negative|neutral": 89111,
+    "negative|positive": 145518,
+    "positive|negative": 78598,
+    "positive|neutral": 120775,
+    "positive|positive": 415839
+  },
+  "reference_vs_vader_cross_tab": {
+    "negative|negative": 131639,
+    "negative|neutral": 55660,
+    "negative|positive": 147164,
+    "positive|negative": 120013,
+    "positive|neutral": 72849,
+    "positive|positive": 422350
+  },
+  "review_archive_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+  "status": "PASS_V02_DUAL_SCORING",
+  "textblob_classes": {
+    "negative": 178432,
+    "neutral": 209886,
+    "positive": 561357
+  },
+  "v02_spec_sha256": "c1ae4cdf40bbba5ec5dd7c185068d272e18366ccedb923e6a58648871b3d04ce",
+  "vader_classes": {
+    "negative": 251652,
+    "neutral": 128509,
+    "positive": 569514
+  },
+  "version": "v0.2",
+  "versions": {
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0",
+    "python_major_minor": "3.13",
+    "textblob": "0.20.1",
+    "vaderSentiment": "3.3.2"
+  },
+  "warnings": [
+    "Critic excerpts may contain mixed/ironic sentiment or film-topic negativity.",
+    "Fresh/Rotten and scoreSentiment are the same binary reference encoding, not independent annotation.",
+    "Reference-alignment tables are descriptive QA, not evidence of model validity.",
+    "All scoring uses post-outcome criticism. Do not change frozen predictive models.",
+    "Review identifiers are SHA256-pseudonymized, not guaranteed anonymous."
+  ]
+}

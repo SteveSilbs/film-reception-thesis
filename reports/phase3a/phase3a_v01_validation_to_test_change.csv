@@ -1,0 +1,4 @@
+task_id,model_id,config_id,primary_metric_name,selection_direction,validation_value,final_test_value,test_minus_validation,raw_percent_change_from_validation,change_positive_is_better,post_primary_model_change_permitted
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,macro_f1,maximize,0.468561149845,0.420170654119,-0.048390495726,-10.327466488,-0.048390495726,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,mae,minimize,16.485353084,19.2671729345,2.7818198505,16.8744935964,-2.7818198505,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,balanced_accuracy,maximize,0.509296955183,0.520039205416,0.010742250233,2.1092311909,0.010742250233,False

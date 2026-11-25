@@ -1,0 +1,32 @@
+{
+  "bootstrap_replicates_from_frozen_predictions": 2000,
+  "class_weight_changes_performed": false,
+  "classification_threshold_tuned": false,
+  "core_predictor_features_available_for_diagnostics": 37,
+  "feature_selection_performed": false,
+  "final_test_rows_analyzed": 1881,
+  "future_model_changes_must_remain_labeled_sensitivity_or_exploratory": true,
+  "hyperparameter_search_performed": false,
+  "input_hashes": {
+    "phase1a_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79"
+  },
+  "model_family_selection_performed": false,
+  "model_fits_performed": 0,
+  "phase": "final_results_error_analysis_interpretive_diagnostics_v0.1",
+  "predictor_shift_diagnostics_are_post_primary_descriptive": true,
+  "primary_conclusions_may_not_be_redefined_from_phase3a": true,
+  "primary_metrics_recomputed_only_from_frozen_predictions_for_integrity": true,
+  "primary_model_specifications_locked": true,
+  "primary_test_already_consumed_before_phase3a": true,
+  "probability_calibration_fitted": false,
+  "secondary_predictor_models_fitted": false,
+  "subgroup_diagnostics_are_post_primary_exploratory": true,
+  "validation_rows_analyzed": 2297
+}

@@ -1,0 +1,20 @@
+DMC — CRITIC-REVIEW TF-IDF v0.1
+Retrospective/post-outcome explanatory analysis; NOT prerelease forecasting
+Frozen splits: train 9,002; validation 2,297; test 1,881 (NOT scored)
+Features: word 1-2-gram TF-IDF, maximum 50,000; Ridge alpha 10.0
+Actual vocabulary features: 50,000
+
+VALIDATION METRICS (score points):
+                          target             method  train_films  validation_films     mae    rmse      r2
+                    critic_score        tfidf_ridge         9002              2297 13.5118 17.1404  0.6451
+                    critic_score train_median_dummy         9002              2297 24.7928 28.7885 -0.0013
+                  audience_score        tfidf_ridge         9002              2297 13.3788 16.6752  0.3628
+                  audience_score train_median_dummy         9002              2297 17.8485 21.4784 -0.0571
+signed_gap_audience_minus_critic        tfidf_ridge         9002              2297 14.4867 19.3028  0.2958
+signed_gap_audience_minus_critic train_median_dummy         9002              2297 18.5760 23.3411 -0.0297
+                    absolute_gap        tfidf_ridge         9002              2297 10.5716 14.1019  0.0129
+                    absolute_gap train_median_dummy         9002              2297 10.9216 15.1657 -0.1416
+
+IMPORTANT: critic-score target partially arises from critic reviews being modeled.
+No review-level random split; observations are films.
+Comparison to earlier plot-text TF-IDF is not apples-to-apples unless text provenance and splits are aligned.

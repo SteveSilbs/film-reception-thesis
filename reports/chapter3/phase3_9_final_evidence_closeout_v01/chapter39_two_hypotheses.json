@@ -1,0 +1,108 @@
+{
+  "D01": {
+    "target": "critic_score",
+    "feature": "genre_documentary",
+    "description": "Documentary–critic conditional-quantile association",
+    "units": "score points",
+    "full_delta": -33.68181818181818,
+    "ci95": [
+      -37.35921926910299,
+      -30.153707764326732
+    ],
+    "ci97p5": [
+      -37.54733452593916,
+      -29.679097255657197
+    ],
+    "p_holm": 0.006666666666666667,
+    "bootstrap_se": 1.7356204606628687,
+    "periods": [
+      {
+        "period": "full_corpus",
+        "display": "1970–2023 (full)",
+        "n": 13180,
+        "delta": -33.68181818181818,
+        "change": 0.0,
+        "ratio_to_full": 1.0
+      },
+      {
+        "period": "exclude_1970s",
+        "display": "1980–2023",
+        "n": 12533,
+        "delta": -33.3942652329749,
+        "change": 0.28755294884327753,
+        "ratio_to_full": 0.9914626654864344
+      },
+      {
+        "period": "exclude_2019_to_2023",
+        "display": "1970–2018",
+        "n": 11299,
+        "delta": -32.37921727395412,
+        "change": 1.3026009078640612,
+        "ratio_to_full": 0.961326288835345
+      },
+      {
+        "period": "years_1980_to_2018",
+        "display": "1980–2018",
+        "n": 10652,
+        "delta": -31.174912104470124,
+        "change": 2.506906077348056,
+        "ratio_to_full": 0.9255709396738769
+      }
+    ],
+    "min_restricted_ratio": 0.9255709396738769,
+    "all_same_sign": true
+  },
+  "G01": {
+    "target": "absolute_gap",
+    "feature": "release_year_per_decade",
+    "description": "Historical upper-tail disagreement association",
+    "units": "score points per decade",
+    "full_delta": 3.230346344145135,
+    "ci95": [
+      2.6066866686072645,
+      3.7395901106050746
+    ],
+    "ci97p5": [
+      2.4780148190176887,
+      3.8203402055172004
+    ],
+    "p_holm": 0.006666666666666667,
+    "bootstrap_se": 0.3048910997924195,
+    "periods": [
+      {
+        "period": "full_corpus",
+        "display": "1970–2023 (full)",
+        "n": 13180,
+        "delta": 3.230346344145135,
+        "change": 0.0,
+        "ratio_to_full": 1.0
+      },
+      {
+        "period": "exclude_1970s",
+        "display": "1980–2023",
+        "n": 12533,
+        "delta": 3.2002543810062183,
+        "change": -0.03009196313891671,
+        "ratio_to_full": 0.9906846016082897
+      },
+      {
+        "period": "exclude_2019_to_2023",
+        "display": "1970–2018",
+        "n": 11299,
+        "delta": 2.0805585392051555,
+        "change": -1.1497878049399795,
+        "ratio_to_full": 0.6440667091242644
+      },
+      {
+        "period": "years_1980_to_2018",
+        "display": "1980–2018",
+        "n": 10652,
+        "delta": 1.5692640692640671,
+        "change": -1.6610822748810679,
+        "ratio_to_full": 0.48578817937224944
+      }
+    ],
+    "min_restricted_ratio": 0.48578817937224944,
+    "all_same_sign": true
+  }
+}

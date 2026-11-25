@@ -1,0 +1,30 @@
+{
+  "files": {
+    "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v01.parquet": {
+      "bytes": 90056386,
+      "role": "immutable_input",
+      "sha256": "eb9ee67c9ba4cfd54b220c02fef2016940a3aaed638e609622594f6d9d9ca863"
+    },
+    "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v02_mpa_enriched.parquet": {
+      "bytes": 16778690,
+      "role": "enriched_output",
+      "sha256": "491de2466d5bbf71bc6df02a115eaa693ea6fdf77144ddcfc2211acbec4de729"
+    },
+    "reports\\mpa_enrichment\\mpa_enrichment_v01_manual_review_queue.csv": {
+      "bytes": 565537,
+      "role": "manual_review_queue",
+      "sha256": "6958238565ed807b173ae2e35dc3a3ef876d1053a8fa63c70528595492210783"
+    },
+    "reports\\mpa_enrichment\\mpa_enrichment_v01_resolution_ledger.csv": {
+      "bytes": 3432909,
+      "role": "resolution_ledger",
+      "sha256": "5128e46b88b0229d76e60c9261a2ff68757462ca83b0d580a7166a44866e501d"
+    },
+    "reports\\mpa_enrichment\\mpa_enrichment_v01_summary.json": {
+      "bytes": 1875,
+      "role": "summary",
+      "sha256": "9a9c332161ae583ace466bc9b2a62a1108bfbfaf81dc2fc0b8d32dac6886373b"
+    }
+  },
+  "version": "mpa_enrichment_v0.1.2"
+}

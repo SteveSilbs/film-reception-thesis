@@ -1,0 +1,68 @@
+{
+  "phase": "CH37_QUANTILE_BOOTSTRAP_V01",
+  "input_hashes": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "quantile_coeffs": "718fc6a75825bd673d8d0d1e689cb983a5733a72a0d4d3b324bd1813cadac00c",
+    "quantile_fit_audit": "74a59c8cfc914eecbc725cdb1ed402f3df4ec702848c27038ee68d486b0601af",
+    "prior_run_audit": "a56619f69c361066c0388d4ee88de0b6990ed07e380603059afaad8573196e36"
+  },
+  "frozen_script_sha256": "774be5ee6c7c31c4688fcb424cef7b7a3f56c22482441b33561a84460e767c12",
+  "bootstrap_reps": 99,
+  "seed": 2026,
+  "hypotheses": [
+    {
+      "id": "D01",
+      "target": "critic_score",
+      "feature": "genre_documentary",
+      "comparison": "q90_minus_q10"
+    },
+    {
+      "id": "G01",
+      "target": "absolute_gap",
+      "feature": "release_year_per_decade",
+      "comparison": "q90_minus_q10"
+    }
+  ],
+  "solver": "sklearn QuantileRegressor alpha=0 HiGHS exact LP",
+  "resample_unit": "film",
+  "status": "PASS_EXPLORATORY_POST_SELECTION_BOOTSTRAP",
+  "bootstrap_successes": 99,
+  "source_parity": [
+    {
+      "hypothesis_id": "D01",
+      "target": "critic_score",
+      "feature": "genre_documentary",
+      "source_ch34_q10": 45.3635777359932,
+      "source_ch34_q90": 11.681817768535891,
+      "source_ch34_delta": -33.68175996745731,
+      "hiGHS_q10": 45.36363636363636,
+      "hiGHS_q90": 11.68181818181818,
+      "hiGHS_delta": -33.68181818181818,
+      "estimator_delta_discrepancy": -5.821436086961285e-05,
+      "source_difference_review": false
+    },
+    {
+      "hypothesis_id": "G01",
+      "target": "absolute_gap",
+      "feature": "release_year_per_decade",
+      "source_ch34_q10": 0.2990168146758947,
+      "source_ch34_q90": 3.5294246240141547,
+      "source_ch34_delta": 3.23040780933826,
+      "hiGHS_q10": 0.2990654205607477,
+      "hiGHS_q90": 3.5294117647058827,
+      "hiGHS_delta": 3.230346344145135,
+      "estimator_delta_discrepancy": -6.146519312499876e-05,
+      "source_difference_review": false
+    }
+  ],
+  "limitations": [
+    "These hypotheses were selected after viewing the same data in Chapters 3.4-3.6: p values are exploratory, NOT confirmatory.",
+    "Pairs bootstrap treats 13,180 observed films as exchangeable independent film rows; does not fix retrospective sample selection.",
+    "RT scores are integer/discrete and bounded. Quantile regression may have nonunique coefficient solutions; inspect estimator parity.",
+    "The original Phase 3.4 reference fit was statsmodels iterative QuantReg; this bootstrap uses exact LP HiGHS.",
+    "Finite bootstrap Monte Carlo resolution: p-value cannot be below 1/(B+1).",
+    "The two outcomes are algebraically related to other thesis outcomes; no causal interpretation is authorized.",
+    "Bootstrap 95% percentile CIs and centered-bootstrap p-values are approximate, not prospective replication.",
+    "The unrelated Phase 5L writer historical source discrepancy remains open."
+  ]
+}

@@ -1,0 +1,18 @@
+DMC CHAPTER 3.7 — PAIRED FILM-LEVEL QUANTILE BOOTSTRAP v0.1
+STATUS: PASS_EXPLORATORY_POST_SELECTION_BOOTSTRAP
+Observed films: 13180
+HYPOTHESES WERE SELECTED AFTER PRIOR EXPLORATORY ANALYSES. NOT CONFIRMATORY.
+Paired film-level resamples: 99; successful: 99
+Family: two preselected q90-minus-q10 coefficient contrasts; Holm adjusted bootstrap p-values.
+All original Phase 3.4 and predictive/test artifacts unchanged.
+
+hypothesis_id       target                 feature                          contrast  observed_delta  bootstrap_se  ci95_percentile_low  ci95_percentile_high  ci97p5_bonferroni_low  ci97p5_bonferroni_high  p_centered_bootstrap  bootstrap_successes  post_selection_exploratory  p_holm_two_selected  holm_below_0p05  source_estimator_parity_review                          status
+          D01 critic_score       genre_documentary q90 coefficient - q10 coefficient       -33.68182       1.64455            -37.39893             -30.27837              -37.73087               -30.10171                  0.01                   99                        True                 0.02             True                           False EXPLORATORY_BOOTSTRAP_INFERENCE
+          G01 absolute_gap release_year_per_decade q90 coefficient - q10 coefficient         3.23035       0.28566              2.62676               3.62229                2.53153                 3.64030                  0.01                   99                        True                 0.02             True                           False EXPLORATORY_BOOTSTRAP_INFERENCE
+
+SOURCE ESTIMATOR PARITY:
+hypothesis_id       target                 feature  source_ch34_q10  source_ch34_q90  source_ch34_delta  hiGHS_q10  hiGHS_q90  hiGHS_delta  estimator_delta_discrepancy  source_difference_review
+          D01 critic_score       genre_documentary         45.36358         11.68182          -33.68176   45.36364   11.68182    -33.68182                     -0.00006                     False
+          G01 absolute_gap release_year_per_decade          0.29902          3.52942            3.23041    0.29907    3.52941      3.23035                     -0.00006                     False
+
+Open issue: Chapter 3.3 original-vs-modern writer-stage estimand discrepancy remains unresolved.

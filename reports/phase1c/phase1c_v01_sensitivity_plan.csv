@@ -1,0 +1,9 @@
+sensitivity_id,frozen_analysis,applies_to
+gap_threshold_5,Rebuild directional target at ±5 points.,sensitivity_gap_direction_t5
+gap_threshold_15,Rebuild directional target at ±15 points.,sensitivity_gap_direction_t15
+expanded_predictors,Repeat primary task using core + Phase 1B secondary predictors with all preprocessing learned inside training folds.,primary_gap_direction_t10
+critic_support_5_10_20_40,Repeat evaluation on predeclared minimum archived critic-review support thresholds; support is never a predictor or weight.,all
+balanced_class_weight,Compare balanced class weighting with unweighted primary classifiers.,classification
+calendar_subgroups,Report held-out performance by release-year subgroup/policy era where sample size permits; subgroup results do not select models.,all
+tmdb_scope_date_window,Sensitivity analysis excludes films whose current TMDB qualifying U.S.-theatrical evidence falls outside the Phase 0 study window; this diagnostic must not redefine primary chronology.,all
+scope_refresh,"If Phase 0B manual identity/scope corrections materially change the corpus, rebuild Phase 1A-1C and issue a new design-freeze version before refitting.",all

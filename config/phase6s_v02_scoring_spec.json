@@ -1,0 +1,53 @@
+{
+  "phase": "6S",
+  "stage": "v0.2 dual review-level scoring",
+  "frozen_design_config_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+  "frozen_raw_review_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+  "required_preflight_status": "GO_FOR_V02_DUAL_SCORING",
+  "expected_canonical_review_rows_including_missing_text": 987132,
+  "expected_canonical_score_eligible_rows": 949675,
+  "expected_canonical_missing_text_rows": 37457,
+  "expected_canonical_top_critic_eligible_rows": 290878,
+  "expected_canonical_review_date_placeholder_rows": 12,
+  "expected_unique_films": 13180,
+  "expected_films_with_text": 13079,
+  "expected_films_ge5": 12647,
+  "expected_films_top_ge3": 11196,
+  "package_versions": {
+    "python_major_minor": "3.13",
+    "textblob": "0.20.1",
+    "vaderSentiment": "3.3.2",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "models": {
+    "textblob": "TextBlob(text).sentiment via default PatternAnalyzer",
+    "vader": "vaderSentiment.vaderSentiment.SentimentIntensityAnalyzer",
+    "primary_thresholds_inherit_v01": true,
+    "keep_both_continuous_and_categorical_outputs": true,
+    "do_not_train_or_calibrate": true
+  },
+  "processing": {
+    "source_csv_encoding": "utf-8-sig",
+    "source_csv_decode_errors": "replace",
+    "duplicate_handling": "first distinct reviewId retained; all other fields must match; no conflicts",
+    "minimum_cleaning": "html.unescape once; collapse all whitespace; preserve case punctuation and negation",
+    "review_parquet_order": "original CSV order after deduplication and canonical eligibility filters",
+    "film_parquet_order": "ascending exact film_id string",
+    "scores_rounded_decimal_places": 6,
+    "sample_standard_deviation_ddof": 1,
+    "quartiles": "numpy.quantile, method=linear, Q3 minus Q1",
+    "timestamp_source": "none; no wall-clock timestamps in data artifacts",
+    "review_batch_size": 10000,
+    "no_raw_text_names_urls_or_original_review_ids_in_outputs": true,
+    "review_keys": "SHA256(reviewId) for local traceability, not irreversible anonymization",
+    "no_existing_phase_outputs_overwritten": true
+  },
+  "outputs": {
+    "review_parquet": "data/processed/phase6s_v02_review_sentiment.parquet",
+    "film_parquet": "data/processed/phase6s_v02_film_sentiment.parquet",
+    "report_json": "reports/phase6s/v02_dual_scoring/report.json",
+    "summary_txt": "reports/phase6s/v02_dual_scoring/summary.txt"
+  },
+  "scope": "post-outcome measurement only; existing Phase 6A/6A-R and V1/V2 are immutable"
+}

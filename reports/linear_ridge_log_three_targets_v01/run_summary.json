@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "smoke_mode": false,
+  "targets": [
+    "critic_score",
+    "audience_score",
+    "score_gap"
+  ],
+  "models": [
+    "ols",
+    "ridge",
+    "log_feature_ols"
+  ],
+  "fit_development_models": false,
+  "2020_plus_evaluation_performed": false
+}

@@ -1,0 +1,334 @@
+{
+  "causal_claims_made": 0,
+  "joint_models": 6,
+  "late_starter_models": 6,
+  "local_same_age_band_models": 6,
+  "models": [
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          -0.2530862742103468,
+          1.8274755958237174
+        ],
+        "effect_sd_units": 0.028986927792898416,
+        "estimate_points": 0.7871946608066853,
+        "p_bh": 0.20705930623975988,
+        "significant_fdr05": false
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -1.2139423836994512,
+          1.00819509946139
+        ],
+        "effect_sd_units": -0.0037881238077008693,
+        "estimate_points": -0.10287364211903066,
+        "p_bh": 0.9840857214116682,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          0.9001952503272261,
+          6.306774346241053
+        ],
+        "effect_sd_units": 0.13074985871213474,
+        "estimate_points": 3.603484798284139,
+        "p_bh": 0.013477203472910732,
+        "significant_fdr05": true
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          -2.1415799119214896,
+          1.8118750959533982
+        ],
+        "effect_sd_units": -0.006187292166554923,
+        "estimate_points": -0.16485240798404566,
+        "p_bh": 0.8701606839875332,
+        "significant_fdr05": false
+      },
+      "outcome": "critic_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          -0.12782770224139417,
+          1.8962230590989138
+        ],
+        "effect_sd_units": 0.0325588771562527,
+        "estimate_points": 0.8841976784287598,
+        "p_bh": 0.1100642930520475,
+        "significant_fdr05": false
+      },
+      "role": "actor"
+    },
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          0.7773833628159269,
+          2.3304747531526244
+        ],
+        "effect_sd_units": 0.07790448446302482,
+        "estimate_points": 1.5539290579842757,
+        "p_bh": 0.0005268096514135568,
+        "significant_fdr05": true
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -0.6992453516479559,
+          0.9503504850441192
+        ],
+        "effect_sd_units": 0.00629443662911577,
+        "estimate_points": 0.12555256669808165,
+        "p_bh": 0.9840857214116682,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          1.4299773616137217,
+          5.498098787095627
+        ],
+        "effect_sd_units": 0.17453462833722283,
+        "estimate_points": 3.464038074354674,
+        "p_bh": 0.00506575603082428,
+        "significant_fdr05": true
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          0.1014580215411427,
+          3.141971399349106
+        ],
+        "effect_sd_units": 0.08506546806844609,
+        "estimate_points": 1.6217147104451244,
+        "p_bh": 0.20410617192475372,
+        "significant_fdr05": false
+      },
+      "outcome": "audience_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          0.867523473310695,
+          2.387362995905721
+        ],
+        "effect_sd_units": 0.08159003497202955,
+        "estimate_points": 1.627443234608208,
+        "p_bh": 0.00016195770421347232,
+        "significant_fdr05": true
+      },
+      "role": "actor"
+    },
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          -1.7526688340929844,
+          3.953184926498254
+        ],
+        "effect_sd_units": 0.04217014380645822,
+        "estimate_points": 1.1002580462026348,
+        "p_bh": 0.4497220343641836,
+        "significant_fdr05": false
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -0.558056198627424,
+          6.086922432749105
+        ],
+        "effect_sd_units": 0.10595381919008594,
+        "estimate_points": 2.7644331170608405,
+        "p_bh": 0.6176432813797084,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          -3.032972364678314,
+          5.5146881327306945
+        ],
+        "effect_sd_units": 0.046186812752176704,
+        "estimate_points": 1.2408578840261903,
+        "p_bh": 0.5693200397531084,
+        "significant_fdr05": false
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          -13.64606069482039,
+          3.0949014291382912
+        ],
+        "effect_sd_units": -0.2100241701898103,
+        "estimate_points": -5.275579632841049,
+        "p_bh": 0.43344745255987016,
+        "significant_fdr05": false
+      },
+      "outcome": "critic_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          -0.4614358852773077,
+          4.699397870011712
+        ],
+        "effect_sd_units": 0.08121525080382772,
+        "estimate_points": 2.118980992367202,
+        "p_bh": 0.1100642930520475,
+        "significant_fdr05": false
+      },
+      "role": "director"
+    },
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          -0.8945545342774002,
+          3.2445202748201467
+        ],
+        "effect_sd_units": 0.061269292790044824,
+        "estimate_points": 1.1749828702713734,
+        "p_bh": 0.31896742941533884,
+        "significant_fdr05": false
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -1.8634012635381392,
+          3.1474407025412123
+        ],
+        "effect_sd_units": 0.03347801501313552,
+        "estimate_points": 0.6420197195015367,
+        "p_bh": 0.9840857214116682,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          -1.434197544654948,
+          5.610117571057279
+        ],
+        "effect_sd_units": 0.1097452268149734,
+        "estimate_points": 2.0879600132011653,
+        "p_bh": 0.2943407772433795,
+        "significant_fdr05": false
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          -12.438750608034304,
+          0.44431498781954826
+        ],
+        "effect_sd_units": -0.33555614133872225,
+        "estimate_points": -5.9972178101073785,
+        "p_bh": 0.20410617192475372,
+        "significant_fdr05": false
+      },
+      "outcome": "audience_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          -0.3597203965948521,
+          3.534879920744415
+        ],
+        "effect_sd_units": 0.08278409135245017,
+        "estimate_points": 1.5875797620747814,
+        "p_bh": 0.1100642930520475,
+        "significant_fdr05": false
+      },
+      "role": "director"
+    },
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          0.019249727828253516,
+          4.572320873142569
+        ],
+        "effect_sd_units": 0.08612582181413662,
+        "estimate_points": 2.295785300485411,
+        "p_bh": 0.09993187534201399,
+        "significant_fdr05": false
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -1.6237734639048793,
+          4.090042392203108
+        ],
+        "effect_sd_units": 0.04626073662451014,
+        "estimate_points": 1.2331344641491144,
+        "p_bh": 0.9840857214116682,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          1.3941979853057402,
+          8.739636892159215
+        ],
+        "effect_sd_units": 0.19586778818089873,
+        "estimate_points": 5.066917438732478,
+        "p_bh": 0.013477203472910732,
+        "significant_fdr05": true
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          -5.485499911742952,
+          8.07288414668165
+        ],
+        "effect_sd_units": 0.04836888822476674,
+        "estimate_points": 1.2936921174693485,
+        "p_bh": 0.8680942466941642,
+        "significant_fdr05": false
+      },
+      "outcome": "critic_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          0.6318896877546245,
+          4.958966948770922
+        ],
+        "effect_sd_units": 0.10486980693795113,
+        "estimate_points": 2.795428318262773,
+        "p_bh": 0.033985690189182925,
+        "significant_fdr05": true
+      },
+      "role": "writer"
+    },
+    {
+      "joint_novice_vs_established": {
+        "ci95": [
+          0.0002756318220662468,
+          3.706971236330772
+        ],
+        "effect_sd_units": 0.09466195222501687,
+        "estimate_points": 1.8536234340764193,
+        "p_bh": 0.09993187534201399,
+        "significant_fdr05": false
+      },
+      "joint_true_career_early_vs_middle": {
+        "ci95": [
+          -2.370510674538787,
+          2.4192570189874347
+        ],
+        "effect_sd_units": 0.001244703763588669,
+        "estimate_points": 0.024373172224324058,
+        "p_bh": 0.9840857214116682,
+        "significant_fdr05": false
+      },
+      "late_starter_novice_vs_established": {
+        "ci95": [
+          1.0340874576042367,
+          7.2230614166417055
+        ],
+        "effect_sd_units": 0.2152828285850676,
+        "estimate_points": 4.128574437122971,
+        "p_bh": 0.013477203472910732,
+        "significant_fdr05": true
+      },
+      "local_same_age_band_novice_vs_established": {
+        "ci95": [
+          -5.027464480268304,
+          7.243111801131604
+        ],
+        "effect_sd_units": 0.05580511649873102,
+        "estimate_points": 1.1078236604316498,
+        "p_bh": 0.8680942466941642,
+        "significant_fdr05": false
+      },
+      "outcome": "audience_score",
+      "primary_novice_vs_established": {
+        "ci95": [
+          0.20150277021838625,
+          3.782307151743151
+        ],
+        "effect_sd_units": 0.10172379609944117,
+        "estimate_points": 1.9919049609807684,
+        "p_bh": 0.05843339328448904,
+        "significant_fdr05": false
+      },
+      "role": "writer"
+    }
+  ],
+  "primary_models": 6,
+  "version": "phase5m_experience_cross_clock_inference_v0.4.1"
+}

@@ -1,0 +1,34 @@
+DMC CHAPTER 3.8 — QUANTILE BOOTSTRAP PRECISION & PERIOD SENSITIVITY v0.1
+STATUS: PASS_POST_SELECTION_QUANTILE_SENSITIVITY
+Frozen 13,180-film source; original bootstrap draws reused: 99; total requested: 299.
+ALL FINDINGS EXPLORATORY, SELECTED AFTER VIEWING EARLIER RESULTS.
+Identical pooled model specification, exact HiGHS LP quantile fits, paired film-row bootstrap.
+Holm correction for TWO previously chosen comparisons, NOT for earlier discovery search.
+
+EXTENDED BOOTSTRAP:
+hypothesis_id       target                 feature                          contrast  observed_delta  bootstrap_se  ci95_percentile_low  ci95_percentile_high  ci97p5_bonferroni_low  ci97p5_bonferroni_high  p_centered_bootstrap  bootstrap_successes  post_selection_exploratory  p_holm_two_selected  holm_below_0p05                     status  original_B  total_B
+          D01 critic_score       genre_documentary q90 coefficient - q10 coefficient      -33.681818      1.735620           -37.359219            -30.153708             -37.547335              -29.679097              0.003333                  299                        True             0.006667             True EXPLORATORY_POST_SELECTION          99      299
+          G01 absolute_gap release_year_per_decade q90 coefficient - q10 coefficient        3.230346      0.304891             2.606687              3.739590               2.478015                3.820340              0.003333                  299                        True             0.006667             True EXPLORATORY_POST_SELECTION          99      299
+
+PERIOD RESTRICTIONS (no new p-values):
+              period hypothesis_id       target                 feature  n_films  design_rank  design_terms status  q10_coef  q90_coef  q90_minus_q10  full_sample_delta  change_vs_full  same_direction_as_full
+         full_corpus           D01 critic_score       genre_documentary    13180           28            28    FIT 45.363636 11.681818     -33.681818         -33.681818        0.000000                    True
+         full_corpus           G01 absolute_gap release_year_per_decade    13180           28            28    FIT  0.299065  3.529412       3.230346           3.230346        0.000000                    True
+       exclude_1970s           D01 critic_score       genre_documentary    12533           28            28    FIT 44.838710 11.444444     -33.394265         -33.681818        0.287553                    True
+       exclude_1970s           G01 absolute_gap release_year_per_decade    12533           28            28    FIT  0.344828  3.545082       3.200254           3.230346       -0.030092                    True
+exclude_2019_to_2023           D01 critic_score       genre_documentary    11299           28            28    FIT 45.256410 12.877193     -32.379217         -33.681818        1.302601                    True
+exclude_2019_to_2023           G01 absolute_gap release_year_per_decade    11299           28            28    FIT  0.368421  2.448980       2.080559           3.230346       -1.149788                    True
+  years_1980_to_2018           D01 critic_score       genre_documentary    10652           28            28    FIT 44.743094 13.568182     -31.174912         -33.681818        2.506906                    True
+  years_1980_to_2018           G01 absolute_gap release_year_per_decade    10652           28            28    FIT  0.476190  2.045455       1.569264           3.230346       -1.661082                    True
+
+PRIOR CHAPTER 3.7 (99 bootstrap draws):
+hypothesis_id       target                 feature                          contrast  observed_delta  bootstrap_se  ci95_percentile_low  ci95_percentile_high  ci97p5_bonferroni_low  ci97p5_bonferroni_high  p_centered_bootstrap  bootstrap_successes  post_selection_exploratory  p_holm_two_selected  holm_below_0p05  source_estimator_parity_review                          status
+          D01 critic_score       genre_documentary q90 coefficient - q10 coefficient      -33.681818      1.644546           -37.398929            -30.278371             -37.730873              -30.101713                  0.01                   99                        True                 0.02             True                           False EXPLORATORY_BOOTSTRAP_INFERENCE
+          G01 absolute_gap release_year_per_decade q90 coefficient - q10 coefficient        3.230346      0.285659             2.626760              3.622286               2.531531                3.640297                  0.01                   99                        True                 0.02             True                           False EXPLORATORY_BOOTSTRAP_INFERENCE
+
+CAUTIONS:
+* A larger B improves Monte Carlo resolution but is not independent replication.
+* Period-restricted coefficients are not paired causal effects or equivalence tests.
+* Era shifts, retrospective score updating, selective records and 0–100 score bounds persist.
+* Derived target Absolute Gap is algebraically related to other scores.
+* Phase 5L writer-stage historical specification discrepancy remains open.

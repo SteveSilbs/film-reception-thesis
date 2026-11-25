@@ -1,0 +1,17 @@
+feature,level,validation_rate,final_test_rate,test_minus_validation_rate,appears_only_in_final_test
+mpa_rating_group,NC-17,0,0.000531632111,0.000531632111,True
+mpa_rating_group,PG,0.073138876796,0.065922381712,-0.007216495084,False
+mpa_rating_group,PG-13,0.188506747932,0.155236576289,-0.033270171643,False
+mpa_rating_group,R,0.363082281236,0.347687400319,-0.015394880917,False
+mpa_rating_group,other,0,0.001063264221,0.001063264221,True
+mpa_rating_group,unrated_or_missing,0.375272094036,0.429558745348,0.054286651313,False
+release_day_of_week_us,Friday,0.915106660862,0.911217437533,-0.003889223329,False
+release_day_of_week_us,Monday,0.0030474532,0.005316321106,0.002268867906,False
+release_day_of_week_us,Saturday,0.001741401828,0.003189792663,0.001448390835,False
+release_day_of_week_us,Sunday,0.002612102743,0.001594896332,-0.001017206411,False
+release_day_of_week_us,Thursday,0.011319111885,0.013290802764,0.001971690879,False
+release_day_of_week_us,Tuesday,0.008707009142,0.010101010101,0.001394000959,False
+release_day_of_week_us,Wednesday,0.05746626034,0.0552897395,-0.002176520839,False
+tmdb_release_pattern,limited_and_theatrical,0.060949063997,0.053694843169,-0.007254220828,False
+tmdb_release_pattern,limited_only,0.299521114497,0.544391281233,0.244870166736,False
+tmdb_release_pattern,theatrical_only,0.639529821506,0.401913875598,-0.237615945908,False

@@ -1,0 +1,15 @@
+condition,vocabulary_size,training_nnz,removed_terms,baseline_vocabulary_terms,method,ngram_range,max_excerpts_per_film,selection,feature,features
+baseline_full,20000.0,4067223.0,,,,,,,,
+without_manual_eval,19293.0,,707.0,20000.0,Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization,,,,,
+without_vader_lexicon,15550.0,,4450.0,20000.0,Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization,,,,,
+without_genre,19586.0,,414.0,20000.0,Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization,,,,,
+without_numeric,19762.0,,238.0,20000.0,Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization,,,,,
+without_stopwords,20000.0,,0.0,20000.0,Frozen train-fitted TF-IDF columns removed; Ridge refitted; no renormalization,,,,,
+unigrams_only,20000.0,,,,,"[1, 1]",,,,
+bigrams_only,20000.0,,,,,"[2, 2]",,,,
+cap_5,20000.0,,,,,,5.0,Lowest salted SHA-256 hash of distinct review IDs,,
+cap_10,20000.0,,,,,,10.0,Lowest salted SHA-256 hash of distinct review IDs,,
+cap_20,20000.0,,,,,,20.0,Lowest salted SHA-256 hash of distinct review IDs,,
+cap_50,20000.0,,,,,,50.0,Lowest salted SHA-256 hash of distinct review IDs,,
+review_count_only,,,,,,,,,training-standardized log(1+number of reviews),
+baseline_plus_log_count,,,,,,,,,,Full TF-IDF plus standardized log(1+number of reviews)

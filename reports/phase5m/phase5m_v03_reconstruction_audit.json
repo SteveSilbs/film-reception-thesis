@@ -1,0 +1,48 @@
+{
+  "actor_source_limitation": "title_principals_is_principal_credit_not_exhaustive_filmography",
+  "count_rule": "unique_qualifying_movie_titles_strictly_before_DMC_release_year",
+  "credit_year_rows": 422874,
+  "qualifying_movie_titles": 585210,
+  "role_coverage": {
+    "actor": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 52560,
+      "person_film_rows": 115932,
+      "rows_with_experience_clock": 115932,
+      "unique_people": 52560
+    },
+    "director": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 7454,
+      "person_film_rows": 14680,
+      "rows_with_experience_clock": 14680,
+      "unique_people": 7454
+    },
+    "writer": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 15924,
+      "person_film_rows": 27917,
+      "rows_with_experience_clock": 27917,
+      "unique_people": 15924
+    }
+  },
+  "same_year_rule": "count_separately_do_not_order_within_calendar_year",
+  "sources": {
+    "title_basics": {
+      "bytes": 226184498,
+      "path": "data\\raw\\imdb\\title.basics.tsv.gz",
+      "sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239"
+    },
+    "title_crew": {
+      "bytes": 82919569,
+      "path": "data\\raw\\imdb\\title.crew.tsv.gz",
+      "sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6"
+    },
+    "title_principals": {
+      "bytes": 780863178,
+      "path": "data\\raw\\imdb\\title.principals.tsv.gz",
+      "sha256": "b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46"
+    }
+  },
+  "version": "phase5m_prior_credit_experience_clock_freeze_v0.3"
+}

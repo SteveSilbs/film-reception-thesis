@@ -1,0 +1,18 @@
+DMC CHAPTER 2.2 v0.3 — RETROSPECTIVE PLOT TF-IDF BASELINE
+STATUS: PASS_V03_RETROSPECTIVE_TFIDF_TRAIN_VALIDATION_ONLY
+Canonical films: 13,180; fit: 9,002 train; validation: 2,297; TEST: NOT SCORED
+Vocabulary (training only): 25,000 features
+Training missing text: 7; validation missing text: 4
+All four outcomes: validation MAE / RMSE / R² for Dummy, Ridge, and derived Ridge gap alternatives:
+        model                           target  n_train  n_validation      mae     rmse       r2
+derived_ridge                     absolute_gap     9002          2297 15.20974 20.43478 -1.07267
+        dummy                     absolute_gap     9002          2297 10.70037 14.38879 -0.02763
+        ridge                     absolute_gap     9002          2297 10.68974 14.36875 -0.02477
+        dummy                   audience_score     9002          2297 17.71970 21.17071 -0.02702
+        ridge                   audience_score     9002          2297 16.77834 20.21077  0.06400
+        dummy                     critic_score     9002          2297 25.40760 28.96424 -0.01353
+        ridge                     critic_score     9002          2297 24.12367 27.71395  0.07208
+derived_ridge signed_gap_audience_minus_critic     9002          2297 18.96090 23.59409 -0.05217
+        dummy signed_gap_audience_minus_critic     9002          2297 19.41602 23.98042 -0.08691
+        ridge signed_gap_audience_minus_critic     9002          2297 18.96091 23.59410 -0.05217
+Warning: cached text is NOT certified pre-release. No original model results changed.

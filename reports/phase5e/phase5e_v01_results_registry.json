@@ -1,0 +1,66 @@
+{
+  "atlas_entity_types": [
+    "actor",
+    "director",
+    "genre",
+    "production_company",
+    "writer"
+  ],
+  "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+  "model_v2_tasks": {
+    "primary_gap_direction_t10": {
+      "development_direction_preserved_on_historical_benchmark": true,
+      "development_improvement": 0.00806396513229,
+      "development_improvement_ci95_high": 0.0178817459102,
+      "development_improvement_ci95_low": -0.00241251068218,
+      "development_v1_metric": 0.47957957099,
+      "development_v2_metric": 0.487643536123,
+      "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": 0.0113774877264,
+      "historical_improvement_ci95_high": 0.0349240121281,
+      "historical_improvement_ci95_low": -0.0118179622792,
+      "historical_v1_metric": 0.420170654119,
+      "historical_v2_metric": 0.431548141846,
+      "new_independent_test_claim_allowed": false,
+      "primary_metric_name": "macro_f1"
+    },
+    "secondary_polarization_binary": {
+      "development_direction_preserved_on_historical_benchmark": false,
+      "development_improvement": 0.00754906894816,
+      "development_improvement_ci95_high": 0.0150233392574,
+      "development_improvement_ci95_low": -3.39537150417e-05,
+      "development_v1_metric": 0.507968461668,
+      "development_v2_metric": 0.515517530616,
+      "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": -0.00203566581748,
+      "historical_improvement_ci95_high": 0.0130601503746,
+      "historical_improvement_ci95_low": -0.018864585698,
+      "historical_v1_metric": 0.520039205416,
+      "historical_v2_metric": 0.518003539598,
+      "new_independent_test_claim_allowed": false,
+      "primary_metric_name": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "development_direction_preserved_on_historical_benchmark": true,
+      "development_improvement": 0.297117786449,
+      "development_improvement_ci95_high": 0.424470079137,
+      "development_improvement_ci95_low": 0.18537519334,
+      "development_v1_metric": 15.566865763,
+      "development_v2_metric": 15.2697479765,
+      "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": 0.210035354867,
+      "historical_improvement_ci95_high": 0.43575376376,
+      "historical_improvement_ci95_low": -0.0113427119263,
+      "historical_v1_metric": 19.2671729345,
+      "historical_v2_metric": 19.0571375796,
+      "new_independent_test_claim_allowed": false,
+      "primary_metric_name": "mae"
+    }
+  },
+  "new_independent_v2_test_claim_allowed": false,
+  "phase": "definitive_model_v2_analysis_package_v0.1",
+  "registry_rows": 234
+}

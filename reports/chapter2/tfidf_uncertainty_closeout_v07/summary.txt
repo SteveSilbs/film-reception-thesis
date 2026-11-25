@@ -1,0 +1,13 @@
+DMC CHAPTER 2.2 v0.7 — TRAIN OOF PAIRED UNCERTAINTY CLOSEOUT
+STATUS: PASS_V07_TRAIN_OOF_UNCERTAINTY_CLOSEOUT
+Train 9,002; validation 2,297 and final test 1,881 NOT ACCESSED
+Frozen model reference: TF-IDF char_wb 3-5 + Ridge alpha=10 for all four targets
+Paired post-selection descriptive cluster bootstrap: 2000 resamples
+Positive improvement % favors LinearSVR C=0.1:
+  absolute_gap: -0.439% CI [-0.600, -0.278]; positive folds 0/3
+  audience_score: +0.760% CI [+0.577, +0.930]; positive folds 3/3
+  critic_score: +0.896% CI [+0.726, +1.068]; positive folds 3/3
+  signed_gap_audience_minus_critic: +0.065% CI [-0.099, +0.234]; positive folds 3/3
+DECISION: No model promoted; prior >=1% train CV gate retained.
+Bootstrap intervals are exploratory, not confirmatory and not test-set performance estimates.
+No historical pre-release provenance; no validation/test reinspection.

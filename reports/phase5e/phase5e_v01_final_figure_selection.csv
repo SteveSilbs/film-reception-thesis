@@ -1,0 +1,42 @@
+final_figure_order,source_phase,source_figure_id,path,reporting_role,rationale
+1,Phase4A,phase3b_fig01_primary_performance_timeline,reports/figures/phase3b/phase3b_fig01_primary_performance_timeline.png,main_text,Baseline temporal performance context for Model V1.
+2,Phase4A,phase3b_fig02_primary_confusion_matrix,reports/figures/phase3b/phase3b_fig02_primary_confusion_matrix.png,main_text,Baseline primary error structure before V2.
+3,Phase4A,phase3b_fig05_release_pattern_shift,reports/figures/phase3b/phase3b_fig05_release_pattern_shift.png,main_text,Key distribution-shift context motivating V2 diagnostics.
+4,Phase4A,phase3b_fig06_regression_mae_by_year,reports/figures/phase3b/phase3b_fig06_regression_mae_by_year.png,main_text,Baseline temporal deterioration in exact score-gap prediction.
+5,Phase5B,P5B_F01,reports/figures/phase5b/phase5b_v01_predictor_association_heatmap.png,appendix,Target-free association structure among the 64 frozen base predictors.
+6,Phase5B,P5B_F02,reports/figures/phase5b/phase5b_v01_interaction_temporal_stability.png,main_text,Held-out score-gap MAE change for each predeclared interaction family across five temporal folds.
+7,Phase5B,P5B_F03,reports/figures/phase5b/phase5b_v01_rarity_vs_regression_error.png,appendix,Cross-fitted V1 score-gap error by target-free feature-space rarity decile.
+8,Phase5B,P5B_F04,reports/figures/phase5b/phase5b_v01_release_pattern_regression_error.png,appendix,Cross-fitted V1 regression error by release-pattern subgroup.
+9,Phase5B,P5B_F05,reports/figures/phase5b/phase5b_v01_parametric_influence.png,appendix,Classical leverage and Cook's D for the OLS core37 companion; not HGB influence.
+10,Phase5C,P5C_01,reports/figures/phase5c/phase5c_v01_gap_direction_t10_candidate_means.png,appendix,Documents the frozen candidate competition.
+11,Phase5C,P5C_02,reports/figures/phase5c/phase5c_v01_gap_direction_t10_selected_v2_vs_m0_temporal.png,main_text,Shows frozen V2 versus V1-reference temporal development performance.
+12,Phase5C,P5C_03,reports/figures/phase5c/phase5c_v01_score_gap_regression_candidate_means.png,appendix,Documents the frozen candidate competition.
+13,Phase5C,P5C_04,reports/figures/phase5c/phase5c_v01_score_gap_regression_selected_v2_vs_m0_temporal.png,main_text,Shows frozen V2 versus V1-reference temporal development performance.
+14,Phase5C,P5C_05,reports/figures/phase5c/phase5c_v01_polarization_binary_candidate_means.png,appendix,Documents the frozen candidate competition.
+15,Phase5C,P5C_06,reports/figures/phase5c/phase5c_v01_polarization_binary_selected_v2_vs_m0_temporal.png,appendix,Shows frozen V2 versus V1-reference temporal development performance.
+16,Phase5D,phase5d_gap_direction_t10_overall,reports/figures/phase5d/phase5d_v01_gap_direction_t10_overall_v1_vs_v2.png,main_text,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+17,Phase5D,phase5d_gap_direction_t10_annual,reports/figures/phase5d/phase5d_v01_gap_direction_t10_annual_v1_vs_v2.png,appendix,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+18,Phase5D,phase5d_score_gap_regression_overall,reports/figures/phase5d/phase5d_v01_score_gap_regression_overall_v1_vs_v2.png,main_text,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+19,Phase5D,phase5d_score_gap_regression_annual,reports/figures/phase5d/phase5d_v01_score_gap_regression_annual_v1_vs_v2.png,appendix,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+20,Phase5D,phase5d_polarization_binary_overall,reports/figures/phase5d/phase5d_v01_polarization_binary_overall_v1_vs_v2.png,appendix,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+21,Phase5D,phase5d_polarization_binary_annual,reports/figures/phase5d/phase5d_v01_polarization_binary_annual_v1_vs_v2.png,appendix,Paired Model V1 versus frozen V2 performance on the previously exposed 2019-2023 historical benchmark.
+22,Phase5E-R,P5ER_F01,reports/figures/phase5er/phase5er_v01_actor_divisiveness_dumbbell.png,main_text,Post-freeze descriptive critic-audience reception ranking visualization.
+23,Phase5E-R,P5ER_F02,reports/figures/phase5er/phase5er_v01_actor_highest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+24,Phase5E-R,P5ER_F03,reports/figures/phase5er/phase5er_v01_actor_lowest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+25,Phase5E-R,P5ER_F04,reports/figures/phase5er/phase5er_v01_actor_reception_plane.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+26,Phase5E-R,P5ER_F05,reports/figures/phase5er/phase5er_v01_genre_divisiveness_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+27,Phase5E-R,P5ER_F06,reports/figures/phase5er/phase5er_v01_genre_highest_joint_reception_dumbbell.png,main_text,Post-freeze descriptive critic-audience reception ranking visualization.
+28,Phase5E-R,P5ER_F07,reports/figures/phase5er/phase5er_v01_genre_lowest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+29,Phase5E-R,P5ER_F08,reports/figures/phase5er/phase5er_v01_genre_reception_plane.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+30,Phase5E-R,P5ER_F09,reports/figures/phase5er/phase5er_v01_writer_divisiveness_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+31,Phase5E-R,P5ER_F10,reports/figures/phase5er/phase5er_v01_writer_highest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+32,Phase5E-R,P5ER_F11,reports/figures/phase5er/phase5er_v01_writer_lowest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+33,Phase5E-R,P5ER_F12,reports/figures/phase5er/phase5er_v01_writer_reception_plane.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+34,Phase5E-R,P5ER_F13,reports/figures/phase5er/phase5er_v01_director_divisiveness_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+35,Phase5E-R,P5ER_F14,reports/figures/phase5er/phase5er_v01_director_highest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+36,Phase5E-R,P5ER_F15,reports/figures/phase5er/phase5er_v01_director_lowest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+37,Phase5E-R,P5ER_F16,reports/figures/phase5er/phase5er_v01_director_reception_plane.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+38,Phase5E-R,P5ER_F17,reports/figures/phase5er/phase5er_v01_production_company_divisiveness_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+39,Phase5E-R,P5ER_F18,reports/figures/phase5er/phase5er_v01_production_company_highest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+40,Phase5E-R,P5ER_F19,reports/figures/phase5er/phase5er_v01_production_company_lowest_joint_reception_dumbbell.png,appendix,Post-freeze descriptive critic-audience reception ranking visualization.
+41,Phase5E-R,P5ER_F20,reports/figures/phase5er/phase5er_v01_production_company_reception_plane.png,main_text,Post-freeze descriptive critic-audience reception ranking visualization.

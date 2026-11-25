@@ -1,0 +1,22 @@
+{
+  "api_token_persisted": false,
+  "cache_records": 13180,
+  "distributor_substitution_used": false,
+  "endpoint": "/3/movie/{movie_id}",
+  "enrichment_may_influence_model_v2_selection": false,
+  "films_with_at_least_one_production_company": 12440,
+  "model_v2_selection_already_frozen_before_enrichment": true,
+  "movie_ids_requested": 13180,
+  "phase": "phase5er_tmdb_production_company_enrichment_v0.1",
+  "phase1a_metadata_backbone_sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7",
+  "phase1a_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73",
+  "phase5d_output_hash_manifest_sha256": "84fd0b4f4fc6e45d6851dcedaa27629d344ab30e1d5c476a1c987bb848025a37",
+  "phase5d_post_benchmark_lock_sha256": "e1c0bc684dd0686662528971cac2817c8cd9e47b43c533003fcea204ed9977e2",
+  "production_company_links": 39926,
+  "raw_cache_path": "data/raw/tmdb/phase5er_tmdb_production_company_cache_v01.jsonl",
+  "raw_cache_sha256": "2bde8f4ead1f321480f586dc08d439e8c64aaac9baf3e69b774957b58c01df1c",
+  "status": "post_model_v2_freeze_descriptive_source_enrichment",
+  "tmdb_not_found_records": 0,
+  "tmdb_ok_records": 13180,
+  "unique_production_companies": 13793
+}

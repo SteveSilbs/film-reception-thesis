@@ -1,0 +1,3 @@
+target,candidate,reference,pooled_eval_rows,mae_improvement,ci_low,ci_high,bootstrap_reps
+critic_score,rf19_forward,rf63_all_features,6955,-1.3113332386146557,-1.5236800779715995,-1.0886074563185495,500
+critic_score,rf19_forward,median_dummy,6955,4.337582585339359,4.044076643863137,4.665366445868046,500

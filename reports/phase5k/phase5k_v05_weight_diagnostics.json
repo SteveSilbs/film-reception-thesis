@@ -1,0 +1,43 @@
+{
+  "acceptance_gates": {
+    "entropy_optimizer_success": false,
+    "ess_ratio_ge_0_60": true,
+    "linear_balance_problem_feasible": false,
+    "multi_control_max_weight_le_0_80": true,
+    "multi_control_min_multiplier_ge_0_20": true,
+    "post_weight_balance_all_abs_smd_le_0_10": false
+  },
+  "acceptance_thresholds": {
+    "balance_tolerance_absolute_smd": 0.1,
+    "maximum_multi_control_weight": 0.8,
+    "minimum_calibrated_to_base_ess_ratio": 0.6,
+    "minimum_multi_control_base_weight_multiplier": 0.2,
+    "singleton_control_weight": 1.0
+  },
+  "adjusted_reception_sensitivity_authorized": false,
+  "authorization_status": "NOT_AUTHORIZED_WEIGHTING_DIAGNOSTICS_FAILED",
+  "base_control_ess": 92.812877263565,
+  "calibrated_control_ess": 92.812877263565,
+  "calibrated_to_base_ess_ratio": 1.0,
+  "calibration_method": "bounded_event_normalized_approximate_entropy_balancing",
+  "control_event_rows": 112,
+  "entropy_objective": null,
+  "events": 62,
+  "iterations": 0,
+  "linear_balance_problem_feasible": false,
+  "maximum_bound_violation": 0.0,
+  "maximum_control_weight_all_events": 1.0,
+  "maximum_event_sum_error": 9.99866855977416e-13,
+  "maximum_frozen_scale_standardized_moment_residual": 0.3308616856470606,
+  "maximum_multi_control_weight": 0.5,
+  "maximum_multi_control_weight_multiplier_vs_base": 1.0,
+  "maximum_post_weight_absolute_smd": 0.3308616856468026,
+  "minimum_control_weight_all_events": 0.25,
+  "minimum_multi_control_weight_multiplier_vs_base": 1.0,
+  "multi_control_events": 37,
+  "multi_control_events_with_max_weight_ge_0_95": 0,
+  "optimizer_message": "FEASIBILITY_FAILED: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "optimizer_status": 2,
+  "optimizer_success": false,
+  "singleton_control_events": 25
+}

@@ -1,0 +1,38 @@
+DMC CHAPTER 3.1 — FULL-CORPUS FOUR-TARGET DESCRIPTION v0.1
+====================================================================
+STATUS: PASS; OBSERVATIONAL AND NON-PREDICTIVE
+Input: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet
+Input SHA-256: d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2
+Canonical films: 13,180; unique film_id: 13,180
+Release year range: 1970 to 2023
+Critic and audience scores are observed Rotten Tomatoes snapshot outcomes.
+Signed Gap = audience - critic; Absolute Gap = abs(Signed Gap).
+Existing derived gap columns were checked; any inconsistency aborts.
+Bootstrap: 2000 film-level draws for percentile CIs of observed mean; seed=2026.
+All 13,180 films are analyzed, with no train/test holdout or predictive modeling.
+
+TARGET DISTRIBUTIONS (mean CI reflects film-level bootstrap; not a causal estimate)
+                          target     n    mean  median  std_sample   p25  p75    skew  mean_bootstrap_95_low  mean_bootstrap_95_high
+                    critic_score 13180 59.5043    64.0     28.0102  37.0 84.0 -0.4035                59.0275                 59.9727
+                  audience_score 13180 61.7428    64.0     20.6352  46.0 79.0 -0.3227                61.3711                 62.0749
+signed_gap_audience_minus_critic 13180  2.2385     0.0     21.9042 -13.0 16.0  0.4197                 1.8554                  2.6040
+                    absolute_gap 13180 17.0735    14.0     13.9025   6.0 24.0  1.2602                16.8322                 17.3213
+
+DISAGREEMENT BANDS (10-point boundary counts descriptive only)
+critic_higher_more_than_10: 3,776 (28.65%)
+within_plusminus_10: 5,226 (39.65%)
+audience_higher_more_than_10: 4,178 (31.70%)
+absolute_gap_ge_20: 4,595 (34.86%)
+absolute_gap_ge_30: 2,265 (17.19%)
+
+VALIDATED EXISTING GAP FIELDS:
+ score_gap: present=True; inconsistent_rows=0
+ signed_gap: present=False; inconsistent_rows=None
+ signed_gap_audience_minus_critic: present=False; inconsistent_rows=None
+ absolute_gap: present=False; inconsistent_rows=None
+
+GROUP SUMMARIES PRODUCED: release_decade, mpa_rating_group, tmdb_release_pattern, genre_multimembership
+Genre memberships are non-exclusive: do not sum genre-group film counts.
+Correlation between targets is partly algebraic; do not interpret derived gaps as independent evidence.
+No causal interpretations, p-value mining, or claims of representative sampling.
+No source files changed; numeric summaries and simple PNGs only.

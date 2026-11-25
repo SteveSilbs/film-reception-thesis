@@ -1,0 +1,38 @@
+{
+  "codebook_sha256": "004585fbc8a2949354e6ce36d374ed0fac65b7350f94fc27c31f9799bf068cfc",
+  "coder_checks": [
+    {
+      "error_count": 0,
+      "incomplete_rows": 400,
+      "role": "coder_a",
+      "rows": 400,
+      "stance_counts": {},
+      "uninterpretable_n": 0
+    },
+    {
+      "error_count": 0,
+      "incomplete_rows": 80,
+      "role": "coder_b",
+      "rows": 80,
+      "stance_counts": {},
+      "uninterpretable_n": 0
+    }
+  ],
+  "coder_sheets_present": [
+    "coder_a",
+    "coder_b"
+  ],
+  "errors": [],
+  "frozen_double_coded_n": 80,
+  "frozen_sample_n": 400,
+  "frozen_strata_n": 8,
+  "human_model_accuracy_estimated": false,
+  "incomplete_rows_total": 480,
+  "mode": "draft",
+  "note": "Passing final QA checks completeness and frozen identities only. Independent reliability, adjudication, and model validation are separate steps.",
+  "phase": "6S",
+  "privacy": "AGGREGATE_QA_AND_ROW_NUMBER_ERROR_CODES_ONLY_NO_RAW_EXCERPTS_IDS_OR_NOTES",
+  "status": "PASS_DRAFT_QA",
+  "two_coder_reliability_estimated": false,
+  "version": "v0.3.1"
+}

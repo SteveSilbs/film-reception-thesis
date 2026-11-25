@@ -1,0 +1,3 @@
+target,config_id,learning_rate,max_iter,max_leaf_nodes,min_samples_leaf,l2_regularization,folds,mean_mae,sd_mae,mean_rmse,mean_r2
+critic_score,H01_lr003_i500_leaf15_min20_l20_SMOKE,0.03,50,15,20,0.0,5,19.560536946435274,0.5761599822642143,23.91416359651929,0.24481336098137393
+critic_score,H02_lr003_i500_leaf31_min20_l21_SMOKE,0.03,50,31,20,1.0,5,19.383394989728377,0.55620767649956,23.644141374989356,0.26208149589625385

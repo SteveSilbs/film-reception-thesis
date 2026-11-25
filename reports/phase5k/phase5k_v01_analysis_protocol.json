@@ -1,0 +1,23 @@
+{
+  "causal_oscar_effect_claim_allowed": false,
+  "comparison_controls": "same_award_year_same_category_nonwinning_nominees",
+  "control_contamination": "exclude_prior_acting_winners_and_controls_winning_through_focal_post_horizon",
+  "estimator_model_fits": 0,
+  "event_film_outside_backbone_policy": "manual/frozen-IMDb verified event film may remain outside frozen Phase 1A; an explicitly verified IMDb person may also be outside Phase 1A and is then support-ineligible by construction",
+  "minimum_support": {
+    "post_acting_films": 3,
+    "pre_acting_films": 3
+  },
+  "official_source": "Academy Awards Database",
+  "post_window": "award_year_plus_2_through_award_year_plus_6",
+  "pre_window": "award_year_minus_4_through_award_year_excluding_nominated_event_film",
+  "primary_event": "first_competitive_acting_oscar_win",
+  "primary_full_horizon_award_years": [
+    1974,
+    2016
+  ],
+  "reception_comparisons_performed": 0,
+  "reception_outcomes_loaded": false,
+  "version": "oscar_acting_event_study_enrichment_design_freeze_v0.1.3",
+  "washout": "award_year_plus_1"
+}

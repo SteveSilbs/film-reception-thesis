@@ -1,0 +1,3 @@
+n,paired_mae_improvement,ci95_lower,ci95_upper,bootstrap_reps,positive_ci,nonpositive_ci,challenger,baseline
+2293,-0.07739997461171738,-0.12808004683716245,-0.025359798777430987,2000,False,True,tfidf_kbest5000_ridge,tfidf_ridge_direct
+2293,0.16565937669423797,-0.022603424885779346,0.350789810006815,2000,False,False,tfidf_svd200_ridge,tfidf_ridge_direct

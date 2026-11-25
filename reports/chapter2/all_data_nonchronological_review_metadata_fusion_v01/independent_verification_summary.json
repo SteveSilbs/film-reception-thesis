@@ -1,0 +1,15 @@
+{
+  "status": "PASS_INDEPENDENT_NONCHRONOLOGICAL_ALL_DATA_AUDIT",
+  "actual_cv_films": 13180,
+  "target_predictions": 52720,
+  "outer_folds": 5,
+  "inner_oof_prediction_rows_checked": 210880,
+  "level2_calibration_rows_checked": 209264,
+  "metric_rows_recomputed": 288,
+  "bootstrap_rows_recomputed": 64,
+  "all_original_test_films_explicitly_included": true,
+  "no_in_sample_predictions_reported_as_outer_oof": true,
+  "review_corpus_not_refit_by_verifier": true,
+  "not_a_prerelease_or_fresh_holdout_test": true,
+  "caveat": "Saved-output arithmetic and split consistency audit; not proof of raw review mapping validity, metadata-frozen parity, or prerelease availability"
+}

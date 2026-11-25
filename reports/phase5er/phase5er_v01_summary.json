@@ -1,0 +1,54 @@
+{
+  "bootstrap_replicates": 1000,
+  "corpus_rows": 13180,
+  "entity_film_bridge_rows": 231695,
+  "headline_rank_1_entities": {
+    "actor": {
+      "highest_joint_reception": "Tony Leung Chiu-wai",
+      "lowest_joint_reception": "Rob Schneider",
+      "most_divisive": "Josephine Langford"
+    },
+    "director": {
+      "highest_joint_reception": "Martin Scorsese",
+      "lowest_joint_reception": "Jason Friedberg",
+      "most_divisive": "Dinesh D'Souza"
+    },
+    "genre": {
+      "highest_joint_reception": "Anime",
+      "lowest_joint_reception": "Horror",
+      "most_divisive": "Holiday"
+    },
+    "production_company": {
+      "highest_joint_reception": "Artemis Rising",
+      "lowest_joint_reception": "Grindstone Entertainment Group",
+      "most_divisive": "Tyler Perry Studios"
+    },
+    "writer": {
+      "highest_joint_reception": "Mark Monroe",
+      "lowest_joint_reception": "Aaron Seltzer",
+      "most_divisive": "Dinesh D'Souza"
+    }
+  },
+  "input_hashes": {
+    "phase1a_metadata_backbone_sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7",
+    "phase1a_person_links_sha256": "7e7885c08dfba4c64b09cbc821a9d9a594fc479380771a189093feda0ca93957",
+    "phase1c_outcomes_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase5d_output_hash_manifest_sha256": "84fd0b4f4fc6e45d6851dcedaa27629d344ab30e1d5c476a1c987bb848025a37",
+    "phase5d_post_benchmark_lock_sha256": "e1c0bc684dd0686662528971cac2817c8cd9e47b43c533003fcea204ed9977e2",
+    "phase5er_production_company_links_sha256": "4ddd0d8f24ba018f973ccc2fd57ff9e944f6e972875f18b0d7729eab9ffb1a55",
+    "phase5er_production_company_source_snapshot_sha256": "4775a4b47bc63717705e39f89bdddc3bf1ef0ae1d3d3125e648a581162e9bbd5"
+  },
+  "model_v2_specifications_changed": false,
+  "next_stage": "Phase_5E_definitive_Model_V2_analysis_package",
+  "person_link_duplicate_rows_removed": 2413,
+  "person_link_rows_after_film_person_role_deduplication": 167299,
+  "person_link_rows_raw": 169712,
+  "phase": "post_freeze_reception_divisiveness_atlas_v0.1",
+  "production_company_film_coverage": 12440,
+  "production_company_substituted_with_distributor": false,
+  "production_company_unique_entities": 1505,
+  "reception_atlas_executed_after_model_v2_freeze": true,
+  "reception_atlas_influenced_model_v2_selection": false,
+  "status": "reception_divisiveness_atlas_complete_after_model_v2_freeze",
+  "support_eligible_entities": 8366
+}

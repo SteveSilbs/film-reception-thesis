@@ -1,0 +1,24 @@
+{
+  "actor_boundary": "Actor continuation is another IMDb principal movie acting credit, not exhaustive employment and not an individual acting-quality measure.",
+  "causal_claim_allowed": false,
+  "focal_unit": "percentage-point change in continuation probability per +1 SD current-film reception",
+  "interaction_multiplicity": "BH across 12 reception x experience-stage interaction terms",
+  "interpretation_boundary": "A positive coefficient is evidence that better-received current films are associated with greater subsequent qualifying-movie continuation within creator. It does not show that reception causally creates future work, and non-continuation does not imply retirement.",
+  "ipcw_gate": {
+    "authorized_if_any_primary_survives_fdr": true,
+    "result": true,
+    "separate_design_freeze_required": true
+  },
+  "phase": "Phase 5M v1.0",
+  "primary_model": "ContinueWithin5Y ~ release-year-standardized reception + novice + veteran, absorbing creator and release-year fixed effects; linear probability model; two-way creator/film clustered standard errors.",
+  "primary_multiplicity": "BH across 6 role x reception-source focal coefficients",
+  "primary_question": "Within the same creator, is a better-received current film associated with a higher probability of another qualifying same-role movie credit within five years?",
+  "sensitivities": [
+    "same model with 3-year continuation horizon",
+    "5-year model plus chronological age-band indicators",
+    "5-year model plus reconstructed true-career-stage indicators",
+    "5-year reception x novice/veteran interactions"
+  ],
+  "status": "RECEPTION_DEPENDENT_CONTINUATION_INFERENCE",
+  "version": "phase5m_reception_dependent_continuation_v1.0"
+}

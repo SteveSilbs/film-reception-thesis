@@ -1,0 +1,86 @@
+{
+  "phase": "chapter2_2_retrospective_plot_tfidf_diagnostics",
+  "version": "v0.5",
+  "status": "PASS_V05_TFIDF_DIAGNOSTICS_NO_MODEL_SELECTION",
+  "study_type": "RETROSPECTIVE_CACHE_TEXT_NOT_CERTIFIED_PRERELEASE",
+  "population": 13180,
+  "split_sizes": {
+    "train": 9002,
+    "validation": 2297,
+    "test": 1881
+  },
+  "final_test_transformed_or_predicted": false,
+  "model_fitted": false,
+  "model_selected": false,
+  "train_char_vocabulary_reconstructed_only_for_diagnostics": true,
+  "v04_predictions_reused_without_modification": true,
+  "input_sha256": {
+    "corpus": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v04_config": "ad7fa3f52646029e01d08f2c501392d1c4aaf402c7b9f40e016fbf12afbaf492",
+    "v04_report": "54dfba3594f1e78522c002aa3c6ca7030bb24a43281b69762c97ab404f4e8fdb",
+    "v04_cv": "6de367e47e242e28e32bdd9f633528564132d87832a346fc52b8b61a15b9e5c0",
+    "v04_selected": "960606fe400e9d91e152d4ee808672c2aeedb62cce5814207f0a599c1372de65",
+    "v04_metrics": "0bd6f290791f2eee834bc9b969474fd8a29d730a449e1a39d2454e24bc82dcd2",
+    "v04_val_predictions": "65dd1f229abc24b7a5e53aa10503925342a03cfa9b41262b86aec22c2a3173eb",
+    "v04_train_oof_predictions": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73",
+    "v04_duplicate_audit": "7365d34ef5e848043b5fe7c889fe0240ef112df32fd5a1211e246a7f74c24793"
+  },
+  "config_sha256": "1eb2b5d767d589446177ac540b30cc6a1c87022f27515bdd25a3e8e4a06aecb3",
+  "output_sha256": {
+    "target_shift.csv": "d1064ded26c6403d76119c07f74d5cb9ef741dae4f0f9b082d996e395bd08139",
+    "prediction_error_summary.csv": "af983f7950ec757df2565caaeb0a5c0053d114335f40182c945268b0a6bbb347",
+    "gap_error_decomposition.csv": "2933c577bd11114fcd25e01f67a50c854f3f977c6acc73e119e8cfd6d78a27ff",
+    "gap_magnitude_errors.csv": "943d0d4e753bc293708f68c00216bc66fb2da303021a2ed71d797e1497e44ea9",
+    "text_feature_coverage.csv": "5d0c64e4af4ea8a960b14c7538f3b19361625153ec7398f75a24489c0440796c",
+    "text_length_error_bands.csv": "efe62ca78845aceb8470a0717129ceef1447ccba290b3acc494254192b184d4f",
+    "diagnostic_decisions.json": "449daaa4d99e74a4dc57cc013152638111b4841acaeb81c2def9baa4f11b936f"
+  },
+  "analysis_counts": {
+    "target_shift_rows": 4,
+    "error_summary_rows": 8,
+    "gap_decomposition_rows": 2,
+    "gap_band_rows": 16,
+    "length_band_rows": 32,
+    "text_feature_rows": 2
+  },
+  "headline": {
+    "validation_r2": {
+      "critic_score": 0.08512977698925472,
+      "audience_score": 0.08121155766293942,
+      "signed_gap_audience_minus_critic": -0.04474247883480165,
+      "absolute_gap": -0.033473645029803434
+    },
+    "train_vs_validation_distribution_smd": {
+      "critic_score": 0.1183655939478008,
+      "audience_score": -0.1682170411324447,
+      "signed_gap_audience_minus_critic": -0.3128563486169304,
+      "absolute_gap": 0.1732603991452108
+    },
+    "validation_char_ngram_occurrence_coverage": 0.9197023938973183
+  },
+  "decision": {
+    "decision": "GO_TARGETED_TRAIN_ONLY_MODEL_ASSESSMENT_NO_FINAL_TEST_YET",
+    "overall_receipt": "DIAGNOSTIC_ONLY_NO_MODEL_RESELECTION",
+    "score_targets_positive_validation_r2": true,
+    "gap_targets_positive_validation_r2": false,
+    "interpretation": "Investigate signed and absolute gap instability before choosing additional candidate models; make no validation-driven selection.",
+    "next_experiments_must_be_preregistered_train_cv_only": true,
+    "final_test_remains_unscored": true,
+    "no_historical_prerelease_provenance": true
+  },
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "sklearn": "1.9.1"
+  },
+  "limitations": [
+    "Training grouped out-of-fold estimates use smaller fit folds than validation predictions fitted on all training films; their errors are not directly matched generalization estimates.",
+    "Validation outcomes have been inspected in prior phases. No model choice is made using this diagnostic.",
+    "Text n-gram coverage is descriptive, not a new predictive feature or model selection.",
+    "Cached plots are not certified historically available before release.",
+    "Exact duplicate checks cannot exclude semantic near-duplicates.",
+    "No inference or causal claims from this diagnostic. Original final-test films never scored."
+  ]
+}

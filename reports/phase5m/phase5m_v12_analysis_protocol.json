@@ -1,0 +1,21 @@
+{
+  "causal_claim_allowed": false,
+  "full_marginal_structural_model": false,
+  "multiplicity": {
+    "5_95_ipcw": "descriptive sensitivity; unadjusted inference only",
+    "primary_ipcw_novice": "BH across 6",
+    "unweighted_same_target_novice": "BH across 6"
+  },
+  "one_step_not_cumulative": true,
+  "phase": "Phase 5M v1.2",
+  "positivity_warning_count": 6,
+  "selection_model_unit": "creator-role-prior-release-year",
+  "selection_models": "Denominator adds prior-year mean same-source reception z to experience stage, age band, true-career stage, creator FE, and year FE. Numerator omits reception.",
+  "status": "ONE_STEP_LAGGED_IPCW_SURVIVORSHIP_SENSITIVITY",
+  "trajectory_model": "current release-year-standardized reception ~ novice + veteran + age-band controls + creator FE + release-year FE; compare unweighted same target, 1/99 IPCW WLS, and 5/95 IPCW WLS.",
+  "v041_context_boundary": "v0.4.1 estimates are shown only as original full-sample context; they are not on the same score scale or sample as v1.2 and must not be numerically subtracted.",
+  "version": "phase5m_lagged_ipcw_survivorship_sensitivity_v1.2",
+  "weight": "For observed continuers, clipped numerator probability / clipped denominator probability; primary truncation 1/99, sensitivity 5/95 within role/source.",
+  "weighted_change_boundary": "The weighted-minus-unweighted coefficient change is descriptive because v1.1 did not freeze a paired bootstrap for the difference.",
+  "weighted_target": "Later DMC person-film-role rows whose immediately preceding distinct DMC year is fully observed through five years and continued into the current year."
+}

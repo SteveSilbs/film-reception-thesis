@@ -1,0 +1,28 @@
+{
+  "final_exclusions_made": 0,
+  "input_hashes": {
+    "tmdb_us_release_evidence_sha256": "9ccaca5c87fe7c1e297a45127aa3554439b3dceef147abad1fd6061df9095f0d",
+    "working_feature_scope_sha256": "0f2acb77f3c365e337fa913ecb29cdb48dcbecec5557b6aa98706444819bbc2b"
+  },
+  "later_identity_update_policy": "rerun bridge, feature metadata join, and TMDB evidence only for new/changed IMDb IDs",
+  "not_yet_provisional_in_scope_rows": 3311,
+  "output_hashes": {
+    "counts_sha256": "a69785cc88d68f78e6ca0faa2a1a09fe275b662d82f962e875c90db9a106818c",
+    "provisional_in_scope_csv_sha256": "54098d92ca288363ba46a155488f1492349bd0912b140ff0178148eeab857082",
+    "provisional_in_scope_parquet_sha256": "7fa9187b7aef78a3c704272a5bccf1eaabbdecf6e790264f0d383f4c67d9fdc0",
+    "provisional_scope_csv_sha256": "8a116c7214977a78ed81e1576dd86e3689d6afabed0dff5b1eb5cb7df76256a3",
+    "provisional_scope_parquet_sha256": "0d0db89dcf890ddfd7d6ddca1afa783d3137330f79331835813157c739805bdd",
+    "review_queue_sha256": "cc1285b22bc66e61ae0598ca774adc3d22e5b2b67a0afd440743340b98711598"
+  },
+  "phase": "0B_provisional_us_theatrical_feature_scope_v0.7",
+  "provisional_in_scope_rows": 13181,
+  "scope_is_final": false,
+  "seed_rows": 16492,
+  "status_counts": {
+    "identity_pending": 1589,
+    "provisional_in_scope": 13181,
+    "tmdb_mapping_unmatched_review": 12,
+    "us_theatrical_not_documented_in_tmdb_review": 1710
+  },
+  "target_scores_used": false
+}

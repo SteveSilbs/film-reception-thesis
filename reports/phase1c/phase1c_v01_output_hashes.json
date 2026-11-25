@@ -1,0 +1,86 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 264657,
+      "path": "data/processed/phase1c_outcomes_v01.csv.gz",
+      "sha256": "f2dcf33c8ab86942c2acdc73f78a11d96e16642dfe1997dd843d73d252b89a08"
+    },
+    {
+      "bytes": 2783048,
+      "path": "data/processed/phase1c_outcomes_v01.parquet",
+      "sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e"
+    },
+    {
+      "bytes": 223635,
+      "path": "data/processed/phase1c_temporal_split_assignments_v01.csv.gz",
+      "sha256": "8eaeee956fc04426bc53e4f83aee09596b744c478e4759a853008959a7cbdc29"
+    },
+    {
+      "bytes": 2101535,
+      "path": "data/processed/phase1c_temporal_split_assignments_v01.parquet",
+      "sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+    },
+    {
+      "bytes": 5408,
+      "path": "reports/phase1c/phase1c_v01_design_freeze.json",
+      "sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39"
+    },
+    {
+      "bytes": 420,
+      "path": "reports/phase1c/phase1c_v01_gap_class_by_split.csv",
+      "sha256": "eb8bcb8582f7de72da01fc202f2dac93fd3e7fff7a0d2036b9b8b9799aadc2f0"
+    },
+    {
+      "bytes": 570,
+      "path": "reports/phase1c/phase1c_v01_inner_temporal_fold_diagnostics.csv",
+      "sha256": "4acdfbd2b61a81ee4479732cf3eddb78f52c7ad79f095838e5275d442d651b10"
+    },
+    {
+      "bytes": 1266,
+      "path": "reports/phase1c/phase1c_v01_model_family_registry.csv",
+      "sha256": "fcc2cfade9ba76ce343aaffe3bdc23f2fe6fc037841b0c70269a5b28290b56c5"
+    },
+    {
+      "bytes": 1188,
+      "path": "reports/phase1c/phase1c_v01_modeling_task_registry.csv",
+      "sha256": "39a2d2cf9d92b27d10895da3110b75c1aa6f39ad3b46c378496830e89462d333"
+    },
+    {
+      "bytes": 225,
+      "path": "reports/phase1c/phase1c_v01_polarization_by_split.csv",
+      "sha256": "d6686d0a19e8bb655aba4934fe0f47397cab830d8fff31395d8d3e4e921c9e23"
+    },
+    {
+      "bytes": 1312,
+      "path": "reports/phase1c/phase1c_v01_preprocessing_freeze.csv",
+      "sha256": "6e2fc98e4b3f46748a0c4eab01ba6e182d7cd0c844ec4646609ba64d5ffd3508"
+    },
+    {
+      "bytes": 214,
+      "path": "reports/phase1c/phase1c_v01_score_gap_summary_by_split.csv",
+      "sha256": "da54025929a6901a52d4bd6064a72b4b9f79e05ef5cca4b73b97b55dd72d3433"
+    },
+    {
+      "bytes": 263,
+      "path": "reports/phase1c/phase1c_v01_selected_split_counts.csv",
+      "sha256": "7b6dd05ace36ef20c07442d42640e3e5869c15ee62060888886821a40ecedc87"
+    },
+    {
+      "bytes": 1180,
+      "path": "reports/phase1c/phase1c_v01_sensitivity_plan.csv",
+      "sha256": "9850beeaa2013ba8e745cc207715619463b563d1d3f11d3a03c71ceca0cc32cc"
+    },
+    {
+      "bytes": 1549,
+      "path": "reports/phase1c/phase1c_v01_summary.json",
+      "sha256": "711e1a996ca97f6c9b3f3c9e5ec555bc362c79db79f0a843f4045b2b6bc784d5"
+    },
+    {
+      "bytes": 1775,
+      "path": "reports/phase1c/phase1c_v01_temporal_split_candidate_diagnostics.csv",
+      "sha256": "e395f6131815418bc5525a91c2bf1c528a7b0f36f6fb4f7484a11388ab930159"
+    }
+  ],
+  "self_hash_included": false
+}

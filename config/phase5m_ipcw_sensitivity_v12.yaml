@@ -1,0 +1,109 @@
+version: phase5m_lagged_ipcw_survivorship_sensitivity_v1.2
+analysis_status: executes_v11_frozen_one_step_lagged_ipcw_design
+
+inputs:
+  v11_lagged_target_bridge: reports/phase5m/phase5m_v11_lagged_ipcw_target_bridge.csv.gz
+  v11_selection_year_bridge: reports/phase5m/phase5m_v11_selection_year_bridge.csv.gz
+  v11_support_audit: reports/phase5m/phase5m_v11_ipcw_support_audit.csv
+  v11_hashes: reports/phase5m/phase5m_v11_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+  v041_primary_coefficients: reports/phase5m/phase5m_v041_primary_experience_fe_coefficients.csv
+  v041_hashes: reports/phase5m/phase5m_v041_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  reception_sources:
+    critic:
+      column: critic_score_year_z
+    audience:
+      column: audience_score_year_z
+
+selection_model:
+  unit: creator_role_prior_release_year
+  outcome: prior_continue_within_5y
+  denominator:
+    predictors:
+      - prior_year_mean_reception_z
+      - prior_experience_stage
+      - prior_age_band
+      - prior_true_career_stage
+  numerator:
+    predictors:
+      - prior_experience_stage
+      - prior_age_band
+      - prior_true_career_stage
+  fixed_effects: [creator, prior_release_year]
+  estimator: linear_probability_model
+  probability_clip: [0.01, 0.99]
+  stabilized_weight_for_continuers: p_numerator_clipped_divided_by_p_denominator_clipped
+  no_selection_model_significance_claims: true
+
+weights:
+  primary_truncation_quantiles: [0.01, 0.99]
+  sensitivity_truncation_quantiles: [0.05, 0.95]
+  truncation_within_role_and_reception_source: true
+  all_current_films_same_creator_role_year_share_same_lagged_weight: true
+
+weighted_reception:
+  sample_flag: v12_primary_target_row
+  outcome: current_same_source_release_year_standardized_reception
+  experience_categories: [novice, established, veteran]
+  experience_reference: established
+  focal_term: novice
+  nuisance: chronological_age_band
+  chronological_age_band_reference: "40-44"
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+  estimators:
+    - unweighted_same_target_OLS
+    - primary_1_99_truncated_IPCW_WLS
+    - sensitivity_5_95_truncated_IPCW_WLS
+  multiplicity:
+    unweighted_novice: benjamini_hochberg_across_6_role_source_tests
+    primary_ipcw_novice: benjamini_hochberg_across_6_role_source_tests
+    sensitivity_ipcw_novice: descriptive_unadjusted_only
+
+inference:
+  alpha: 0.05
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 10000
+  minimum_creator_clusters: 30
+  minimum_film_clusters: 100
+
+diagnostics:
+  denominator_clip_warning_threshold: 0.10
+  ess_fraction_warning_threshold: 0.50
+  raw_weight_p99_warning_threshold: 10.0
+
+interpretation:
+  causal_claim_allowed: false
+  full_marginal_structural_model_claim_allowed: false
+  one_step_lagged_sensitivity_only: true
+  weighted_minus_unweighted_coefficient_change_is_descriptive: true
+  weighted_focal_coefficients_have_cluster_robust_inference: true
+  original_v041_is_context_not_same_sample: true
+  actor_performance_quality_claim_allowed: false
+  actor_continuation_is_principal_movie_acting_credit_continuation: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  selection_model_coefficients: reports/phase5m/phase5m_v12_selection_model_coefficients.csv
+  selection_probabilities: reports/phase5m/phase5m_v12_selection_probabilities.csv.gz
+  weight_diagnostics: reports/phase5m/phase5m_v12_weight_diagnostics.csv
+  target_weights: reports/phase5m/phase5m_v12_target_weights.csv.gz
+
+  trajectory_coefficients: reports/phase5m/phase5m_v12_weighted_trajectory_coefficients.csv
+  trajectory_model_diagnostics: reports/phase5m/phase5m_v12_weighted_trajectory_model_diagnostics.csv
+  novice_comparison: reports/phase5m/phase5m_v12_novice_coefficient_comparison.csv
+
+  join_audit: reports/phase5m/phase5m_v12_join_audit.json
+  protocol: reports/phase5m/phase5m_v12_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v12_design_compliance.json
+  summary: reports/phase5m/phase5m_v12_summary.json
+  hashes: reports/phase5m/phase5m_v12_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v12_reports_complete.txt

@@ -1,0 +1,30 @@
+DMC REVIEW-LEVEL CRITIC METADATA — v0.2
+Original canonical corpus: 13,180 films
+Frozen 9,002/2,297/1,881 film-level train/validation/test splits unchanged
+Exact ordered film-level text and per-source review counts reconcile to v0.1.1: PASS
+Only AUTO_EXACT_RT_SLUG_AND_TITLE Stefano films are joined.
+Top Critic flags: True / False / UNKNOWN. Missing flags are never inferred.
+Records are Rotten Tomatoes critic excerpts, not full reviews or synopsis.
+
+SOURCE SUMMARY
+             source  accepted_excerpts  top_true  top_false  top_unknown  fresh  rotten  verdict_unknown  publisher_missing  rating_missing  date_missing  mean_words  median_words  p25_words  p75_words
+             andrea             928525    284205     644320            0 602658  325867                0                  0          266327             0      22.244          22.0       15.0       29.0
+stefano_incremental              22006      5147      16859            0  14006    8000                0                  0            6069             0      22.281          22.0       15.0       29.0
+
+REVIEW FILTER COUNTS
+{
+  "andrea_rows_read": 1444963,
+  "andrea_outside_or_unmatched": 449236,
+  "andrea_accepted_unique": 928525,
+  "andrea_short_or_empty": 58732,
+  "andrea_duplicate_within_film": 8470,
+  "stefano_incremental_rows_read": 1130017,
+  "stefano_incremental_outside_or_unmatched": 254496,
+  "stefano_incremental_no_critic_name": 18529,
+  "stefano_incremental_duplicate_within_film": 780714,
+  "stefano_incremental_short_or_empty": 54272,
+  "stefano_incremental_accepted_unique": 22006
+}
+
+WARNING: PRIVATE review-level Parquet includes third-party critic text and identities.
+No Top Critic or text quality inference is made from missing flags.

@@ -1,0 +1,7 @@
+family,role,outcome,target_terms,n_rows,n_creator_clusters,n_film_clusters,n_creator_age_band_cells,wald_statistic,p_value,p_adjust_holm_family,significant_holm05
+local_same_creator_age_band,actor,critic_score,novice,5826,1276,3869,1276,0.026717336628106596,0.8701606839875333,1.0,False
+local_same_creator_age_band,actor,audience_score,novice,5826,1276,3869,1276,4.371306397938645,0.036548961013124624,0.21929376607874773,False
+local_same_creator_age_band,director,critic_score,novice,379,145,374,145,1.5259338656216122,0.21672372627993147,0.8668949051197259,False
+local_same_creator_age_band,director,audience_score,novice,379,145,374,145,3.329794114581061,0.06803539064158468,0.3401769532079234,False
+local_same_creator_age_band,writer,critic_score,novice,634,203,575,203,0.13989499398807842,0.7083854247818917,1.0,False
+local_same_creator_age_band,writer,audience_score,novice,634,203,575,203,0.125247056161727,0.723411872245137,1.0,False

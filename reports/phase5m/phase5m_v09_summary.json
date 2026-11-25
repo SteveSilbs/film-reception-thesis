@@ -1,0 +1,42 @@
+{
+  "primary_5y_support": {
+    "actor": {
+      "continuation_rate": 0.9646712701808987,
+      "creator_clusters": 3466,
+      "eligible_index_rows": 41128,
+      "events": 39675,
+      "film_clusters": 9113,
+      "nonevents": 1453,
+      "ready": true,
+      "within_creator_switchers": 1012
+    },
+    "director": {
+      "continuation_rate": 0.9040599323344611,
+      "creator_clusters": 526,
+      "eligible_index_rows": 4138,
+      "events": 3741,
+      "film_clusters": 4004,
+      "nonevents": 397,
+      "ready": true,
+      "within_creator_switchers": 277
+    },
+    "writer": {
+      "continuation_rate": 0.8397963180571876,
+      "creator_clusters": 677,
+      "eligible_index_rows": 5106,
+      "events": 4288,
+      "film_clusters": 3849,
+      "nonevents": 818,
+      "ready": true,
+      "within_creator_switchers": 475
+    }
+  },
+  "reception_columns_loaded": false,
+  "reception_models_fit": 0,
+  "roles_ready_for_v10_primary": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "version": "phase5m_selective_continuation_design_freeze_v0.9"
+}

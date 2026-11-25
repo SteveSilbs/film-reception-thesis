@@ -1,0 +1,889 @@
+{
+  "canonical_master": {
+    "all_columns": [
+      "film_id",
+      "title",
+      "imdb_id",
+      "tmdb_movie_id",
+      "release_date_us_rt",
+      "release_year",
+      "critic_score",
+      "audience_score",
+      "score_gap",
+      "gap_direction_class",
+      "is_polarized",
+      "tmdb_us_theatrical_pattern",
+      "genres_rt",
+      "mpa_rating",
+      "runtime_minutes_primary",
+      "original_language",
+      "distributor",
+      "imdb_director_names",
+      "imdb_writer_names",
+      "imdb_principal_cast_names",
+      "production_company_names",
+      "phase1a_scope_source",
+      "phase1a_identity_source",
+      "phase1a_identity_override_applied",
+      "phase1a_feature_scope_status",
+      "phase1a_tmdb_release_evidence_status",
+      "release_date_us_tmdb_first",
+      "release_decade",
+      "release_month",
+      "release_quarter",
+      "release_day_of_week",
+      "release_season",
+      "release_date_rt_minus_tmdb_days",
+      "runtime_minutes_rt",
+      "runtime_minutes_imdb",
+      "runtime_primary_source",
+      "runtime_diff_imdb_minus_rt",
+      "runtime_abs_diff_minutes",
+      "imdb_start_year",
+      "release_year_diff_imdb_minus_rt",
+      "release_year_abs_diff",
+      "imdb_primary_title",
+      "imdb_original_title",
+      "mpa_rating_raw",
+      "rating_contents",
+      "rating_contents_count",
+      "genre_primary_rt",
+      "genre_count_rt",
+      "genres_imdb",
+      "genre_primary_imdb",
+      "genre_count_imdb",
+      "genre_literal_set_match_rt_imdb",
+      "sound_mix",
+      "rt_director_names",
+      "rt_director_count",
+      "rt_writer_names",
+      "rt_writer_count",
+      "tmdb_us_limited_theatrical_count",
+      "tmdb_us_theatrical_count",
+      "imdb_director_count",
+      "imdb_director_ids",
+      "imdb_writer_count",
+      "imdb_writer_ids",
+      "imdb_principal_cast_count",
+      "imdb_principal_cast_ids",
+      "imdb_principal_cast_birth_year_known_count",
+      "phase1a_metadata_version",
+      "rating_contents_raw",
+      "release_date_theaters",
+      "release_date_streaming",
+      "runtime_minutes",
+      "genres_raw",
+      "original_language_raw",
+      "director_raw",
+      "writer_raw",
+      "box_office_raw",
+      "distributor_raw",
+      "sound_mix_raw",
+      "source_row_number",
+      "score_snapshot_date",
+      "snapshot_lag_days",
+      "snapshot_lag_years",
+      "gap_direction_t5",
+      "gap_direction_t10",
+      "gap_direction_t15",
+      "polarity_class",
+      "polarization_direction",
+      "rt_critic_criteria_release_era",
+      "rt_audience_verification_release_era",
+      "rt_joint_policy_release_era",
+      "release_on_or_after_critic_criteria_refresh",
+      "release_on_or_after_verified_audience_launch",
+      "is_duplicate_id",
+      "is_conflicting_duplicate_id",
+      "phase0_manual_review_required",
+      "critic_review_support_available",
+      "archived_critic_review_count",
+      "archived_fresh_critic_review_count",
+      "archived_rotten_critic_review_count",
+      "archived_top_critic_review_count",
+      "archived_distinct_critic_count",
+      "archived_distinct_publication_count",
+      "archived_review_first_date",
+      "archived_review_last_date",
+      "archived_tomatometer_reconstructed",
+      "archived_tomatometer_reconstructed_rounded",
+      "archived_tomatometer_error_pp",
+      "archived_tomatometer_abs_error_pp",
+      "archived_fresh_share_wilson95_low",
+      "archived_fresh_share_wilson95_high",
+      "archived_fresh_share_wilson95_width_pp",
+      "archived_critic_review_count_band",
+      "release_date_us",
+      "release_year_us",
+      "release_month_sin",
+      "release_month_cos",
+      "release_day_of_week_us",
+      "runtime_minutes_squared",
+      "genre_count",
+      "genre_action",
+      "genre_adventure",
+      "genre_animation",
+      "genre_anime",
+      "genre_biography",
+      "genre_comedy",
+      "genre_crime",
+      "genre_documentary",
+      "genre_drama",
+      "genre_fantasy",
+      "genre_history",
+      "genre_holiday",
+      "genre_horror",
+      "genre_kids_family",
+      "genre_lgbtq",
+      "genre_music",
+      "genre_musical",
+      "genre_mystery_thriller",
+      "genre_romance",
+      "genre_sci_fi",
+      "genre_sports",
+      "genre_sports_fitness",
+      "genre_war",
+      "genre_western",
+      "language_base",
+      "language_missing",
+      "language_english",
+      "mpa_rating_group",
+      "rating_content_violence",
+      "rating_content_language",
+      "rating_content_sexual",
+      "rating_content_nudity",
+      "rating_content_substance",
+      "rating_content_frightening",
+      "rating_content_thematic",
+      "rating_content_peril",
+      "tmdb_release_pattern",
+      "director_count",
+      "writer_count",
+      "principal_cast_count",
+      "director_prior_corpus_films_mean",
+      "director_prior_corpus_films_max",
+      "director_share_with_prior_corpus_film",
+      "director_age_mean_years",
+      "director_age_known_share",
+      "writer_prior_corpus_films_mean",
+      "writer_prior_corpus_films_max",
+      "writer_share_with_prior_corpus_film",
+      "writer_age_mean_years",
+      "writer_age_known_share",
+      "principal_cast_prior_corpus_films_mean",
+      "principal_cast_prior_corpus_films_max",
+      "principal_cast_share_with_prior_corpus_film",
+      "principal_cast_age_mean_years",
+      "principal_cast_age_known_share",
+      "phase1b_feature_version",
+      "phase1c_outcome_version",
+      "split",
+      "split_spec_id",
+      "phase1c_split_version",
+      "imdb_person_link_count",
+      "imdb_person_links_json",
+      "production_company_count",
+      "production_company_ids",
+      "production_company_origin_countries",
+      "production_company_links_json",
+      "mpa_rating_group_original",
+      "mpa_rating_raw_original",
+      "mpa_enrichment_resolved_raw_rating",
+      "mpa_enrichment_resolved_harmonized_rating",
+      "mpa_enrichment_resolved_display_group",
+      "mpa_enrichment_resolution_method",
+      "mpa_enrichment_confidence",
+      "mpa_enrichment_needs_manual_review",
+      "mpa_enrichment_conflict_reason",
+      "mpa_enrichment_tmdb_movie_id",
+      "mpa_enrichment_tmdb_status",
+      "mpa_enrichment_tmdb_candidate_rating",
+      "mpa_enrichment_omdb_status",
+      "mpa_enrichment_omdb_candidate_rating",
+      "mpa_rating_raw_enriched",
+      "mpa_rating_harmonized",
+      "mpa_rating_group_enriched",
+      "mpa_rating_final_source",
+      "mpa_rating_confidence",
+      "mpa_rating_needs_manual_review",
+      "mpa_enrichment_version",
+      "mpa_enrichment_generated_at_utc",
+      "mpa_rating_raw_enriched_pre_manual_closeout",
+      "mpa_rating_harmonized_pre_manual_closeout",
+      "mpa_rating_group_enriched_pre_manual_closeout",
+      "mpa_rating_final_source_pre_manual_closeout",
+      "mpa_rating_confidence_pre_manual_closeout",
+      "mpa_rating_needs_manual_review_pre_manual_closeout",
+      "mpa_closeout_manual_final_mpa_rating_raw",
+      "mpa_closeout_manual_review_status",
+      "mpa_closeout_manual_resolution_method",
+      "mpa_closeout_manual_authoritative_source",
+      "mpa_closeout_manual_review_notes",
+      "mpa_closeout_manual_reviewed",
+      "mpa_closeout_manual_reviewer",
+      "mpa_closeout_manual_review_date",
+      "mpa_closeout_manual_identity_check_status",
+      "mpa_closeout_manual_identity_notes",
+      "mpa_closeout_official_mpa_lookup_status",
+      "mpa_closeout_official_mpa_title",
+      "mpa_closeout_official_mpa_year_rated",
+      "mpa_closeout_official_mpa_rating_raw",
+      "mpa_closeout_official_mpa_certificate_number",
+      "mpa_closeout_official_mpa_distributor",
+      "mpa_closeout_official_mpa_reason",
+      "mpa_closeout_official_mpa_source_reference",
+      "mpa_closeout_secondary_source_name",
+      "mpa_closeout_secondary_authoritative_rating_raw",
+      "mpa_closeout_secondary_source_reference",
+      "mpa_closeout_resolution_method",
+      "mpa_closeout_tmdb_status",
+      "mpa_closeout_tmdb_candidate_rating",
+      "mpa_closeout_omdb_status",
+      "mpa_closeout_omdb_candidate_rating",
+      "mpa_nonmanual_override_applied",
+      "mpa_nonmanual_override_source",
+      "mpa_nonmanual_override_notes",
+      "mpa_nonmanual_override_original_value",
+      "mpa_rating_final_status",
+      "mpa_rating_final_evidence_class",
+      "mpa_finalization_version",
+      "mpa_finalization_generated_at_utc",
+      "rt_release_date_theaters_anchor",
+      "tmdb_movie_id_release",
+      "us_theatrical_release_date",
+      "us_theatrical_release_basis",
+      "us_theatrical_tmdb_type",
+      "us_theatrical_date_offset_days_from_rt",
+      "tmdb_type3_pre_snapshot_count",
+      "tmdb_type2_pre_snapshot_count",
+      "tmdb_type3_plausible_count",
+      "tmdb_type2_plausible_count",
+      "tmdb_first_type3_pre_snapshot_date",
+      "tmdb_first_type2_pre_snapshot_date",
+      "tmdb_post_snapshot_record_count",
+      "tmdb_distant_pre_snapshot_record_count",
+      "us_theatrical_release_year",
+      "us_theatrical_release_month",
+      "us_theatrical_release_day_of_year_sin",
+      "us_theatrical_release_day_of_year_cos",
+      "us_theatrical_year_delta_vs_canonical"
+    ],
+    "candidate_id_column_coverage": {
+      "film_id": {
+        "matched_ids_ge_3_top_critic_text_reviews": 11196,
+        "matched_ids_ge_5_text_reviews": 12647,
+        "matched_ids_with_text": 13079,
+        "unique_nonnull_ids": 13180
+      },
+      "mpa_enrichment_tmdb_movie_id": {
+        "matched_ids_ge_3_top_critic_text_reviews": 0,
+        "matched_ids_ge_5_text_reviews": 0,
+        "matched_ids_with_text": 0,
+        "unique_nonnull_ids": 6243
+      },
+      "tmdb_movie_id": {
+        "matched_ids_ge_3_top_critic_text_reviews": 13,
+        "matched_ids_ge_5_text_reviews": 15,
+        "matched_ids_with_text": 30,
+        "unique_nonnull_ids": 13180
+      },
+      "tmdb_movie_id_release": {
+        "matched_ids_ge_3_top_critic_text_reviews": 13,
+        "matched_ids_ge_5_text_reviews": 15,
+        "matched_ids_with_text": 30,
+        "unique_nonnull_ids": 13180
+      }
+    },
+    "note": "Identity columns are candidates, not automatically verified joins; investigate unexpected counts.",
+    "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "rows": 13180,
+    "status": "read_ok"
+  },
+  "methodology_notes": [
+    "Only aggregated statistics and code structure are exported, not raw review text or identifying review records.",
+    "reviewState and scoreSentiment may encode the same Fresh/Rotten label and are not independent labels.",
+    "Review language is post-outcome; exclude from pre-release film prediction.",
+    "Review blurbs may be excerpts with HTML entities; inspect short-text and HTML-entity rates before sentiment modeling.",
+    "Keep original Phase 6A and Phase 6A-R outputs frozen; build new sentiment analyses as separately versioned outputs.",
+    "A master ID join must be explicitly verified before interpreting coverage as canonical-film coverage."
+  ],
+  "phase6a_source_inventory": {
+    "file_count": 9,
+    "files": [
+      {
+        "classes": [],
+        "line_count": 299,
+        "path": "scripts\\audit_phase6a_sentiment_readiness_v01.py",
+        "sha256": "f120e158bfcbd3b9112f0f874f56d7c81c51d35d76cef231c16b34462b867603",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "CountVectorizer": [
+            30
+          ],
+          "TfidfVectorizer": [
+            30
+          ],
+          "bootstrap": [
+            32
+          ],
+          "isTopCritic": [
+            24,
+            29,
+            96
+          ],
+          "kruskal": [
+            31
+          ],
+          "mannwhitneyu": [
+            31
+          ],
+          "min_df": [
+            30
+          ],
+          "multipletests": [
+            31
+          ],
+          "ngram_range": [
+            30
+          ],
+          "read_csv": [
+            32
+          ],
+          "read_parquet": [
+            32,
+            192
+          ],
+          "reviewId": [
+            24,
+            29,
+            83,
+            90,
+            99,
+            101
+          ],
+          "reviewState": [
+            25,
+            29,
+            93,
+            278
+          ],
+          "reviewText": [
+            25,
+            29,
+            92
+          ],
+          "scoreSentiment": [
+            26,
+            29,
+            94,
+            278
+          ],
+          "spearman": [
+            31
+          ],
+          "train_test_split": [
+            32
+          ]
+        },
+        "top_level_functions": [
+          "sha256_file",
+          "label_from_state",
+          "label_from_sentiment",
+          "is_top",
+          "inspect_reviews",
+          "inspect_master",
+          "inspect_phase6a_code",
+          "infer_master",
+          "main"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 291,
+        "path": "scripts\\build_phase6ar_review_language_robustness_v01.py",
+        "sha256": "e4e22e6f0562f54b88be0f90cb1255c402f46a75d6fd2105181a454a14e91db0",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "bootstrap": [
+            87,
+            158,
+            224,
+            225,
+            277
+          ],
+          "min_df": [
+            137
+          ],
+          "read_csv": [
+            113,
+            141,
+            142
+          ],
+          "read_parquet": [
+            114
+          ]
+        },
+        "top_level_functions": [
+          "_load_json",
+          "_assert_manifest_record",
+          "_write_csv",
+          "_write_json",
+          "_savefig",
+          "_plot_cleaned_term_persistence",
+          "_plot_conditioned_themes",
+          "main"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 240,
+        "path": "scripts\\build_phase6a_review_language_analysis_v01.py",
+        "sha256": "5439e819449b738feb6b4257661b431761ba2a9fbdcfc25102cd7f673f89ed16",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "min_df": [
+            168,
+            169
+          ],
+          "read_parquet": [
+            150
+          ],
+          "reviewText": [
+            211
+          ]
+        },
+        "top_level_functions": [
+          "_load_json",
+          "_assert_manifest_record",
+          "_write_csv",
+          "_write_json",
+          "_savefig",
+          "_plot_effect_sizes",
+          "_plot_theme_heatmap",
+          "_plot_replicated_terms",
+          "_plot_theme_temporal",
+          "_plot_valence",
+          "_plot_top_critic_sensitivity",
+          "main"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 106,
+        "path": "scripts\\verify_phase6ar_v01_outputs.py",
+        "sha256": "b03e6cb520262684bde51cd7f1d487e59bc22ed9dd26caf2bffa049381257460",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "bootstrap": [
+            82,
+            87,
+            88
+          ],
+          "read_csv": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        },
+        "top_level_functions": [
+          "main"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 57,
+        "path": "scripts\\verify_phase6a_v01_outputs.py",
+        "sha256": "b309f159357d7df62944977451cc6ed43385f78752b63fdfec4327fd62f37c76",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "read_csv": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "reviewText": [
+            45
+          ]
+        },
+        "top_level_functions": [
+          "main"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 612,
+        "path": "src\\dmc_thesis\\phase6a.py",
+        "sha256": "30f02c2e72af6dcb83cf280f9afbc8b70cedb08600e4c92de7c0a6a2d9dc5e06",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "CountVectorizer": [
+            13,
+            514,
+            538
+          ],
+          "TfidfVectorizer": [
+            13,
+            564
+          ],
+          "isTopCritic": [
+            217,
+            233
+          ],
+          "kruskal": [
+            12,
+            409,
+            414,
+            417
+          ],
+          "mannwhitneyu": [
+            12,
+            437
+          ],
+          "min_df": [
+            502,
+            514,
+            562,
+            564
+          ],
+          "ngram_range": [
+            514,
+            538,
+            564
+          ],
+          "read_csv": [
+            168,
+            218
+          ],
+          "reviewId": [
+            158,
+            217,
+            229,
+            231,
+            243
+          ],
+          "reviewText": [
+            158,
+            217,
+            225,
+            226,
+            233
+          ],
+          "spearman": [
+            12,
+            457,
+            458
+          ]
+        },
+        "top_level_functions": [
+          "_compile_phrase_pattern",
+          "bh_adjust",
+          "holm_adjust",
+          "validate_phase6a_handoff_v01",
+          "_normalize_top_critic",
+          "aggregate_review_text_for_films_v01",
+          "_count_matches",
+          "review_language_features_for_text_v01",
+          "build_film_level_language_features_v01",
+          "numeric_feature_columns_v01",
+          "omnibus_language_tests_v01",
+          "pairwise_language_tests_v01",
+          "score_gap_correlations_v01",
+          "theme_presence_tests_v01",
+          "ngram_discovery_and_replication_v01",
+          "tfidf_distinctive_terms_v01",
+          "theme_temporal_stability_v01",
+          "review_support_sensitivity_v01",
+          "select_close_reading_candidates_v01"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 405,
+        "path": "src\\dmc_thesis\\phase6ar.py",
+        "sha256": "7111889853c92e2effb935d4b9d30178a895236772e22491b20446a30c297515",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "CountVectorizer": [
+            11
+          ],
+          "bootstrap": [
+            270,
+            331,
+            332,
+            351,
+            352,
+            353
+          ],
+          "min_df": [
+            95,
+            108,
+            118
+          ]
+        },
+        "top_level_functions": [
+          "clean_review_text_for_term_sensitivity_v01",
+          "apply_cleaning_to_film_docs_v01",
+          "cleaned_ngram_sensitivity_v01",
+          "compare_original_and_cleaned_terms_v01",
+          "release_era_v01",
+          "review_support_bin_v01",
+          "critic_score_bin_v01",
+          "_normalize_stratum_value",
+          "prepare_conditioning_frame_v01",
+          "_matched_stratum_ids",
+          "_weighted_stratum_difference",
+          "conditioned_feature_contrasts_v01",
+          "unconditioned_pairwise_mean_differences_v01",
+          "conditioned_direction_persistence_v01",
+          "validate_phase6ar_handoff_v01"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 150,
+        "path": "tests\\test_phase6a.py",
+        "sha256": "cc85bd1beb6722cd9785699bfe6bbff61fe9746d447b0db21829be5985e13625",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "isTopCritic": [
+            24,
+            28
+          ],
+          "min_df": [
+            99
+          ],
+          "reviewId": [
+            24,
+            28,
+            52
+          ],
+          "reviewState": [
+            24,
+            28
+          ],
+          "reviewText": [
+            24,
+            28
+          ],
+          "scoreSentiment": [
+            24,
+            28
+          ]
+        },
+        "top_level_functions": [
+          "_review",
+          "test_phase6a_requires_closed_phase5e",
+          "test_review_aggregation_deduplicates_exact_review_ids",
+          "test_review_aggregation_rejects_conflicting_duplicate_review_text",
+          "test_review_language_features_use_word_boundaries_and_guiraud",
+          "test_film_feature_builder_preserves_one_row_per_film_and_does_not_need_synopsis",
+          "test_multiple_testing_adjustments_are_monotone_and_bounded",
+          "_text_docs_for_replication",
+          "test_ngram_vocabulary_is_discovery_only_and_can_replicate",
+          "test_omnibus_and_theme_tests_report_effect_sizes_and_fdr",
+          "test_close_reading_candidates_are_deterministic_six_per_group",
+          "test_degenerate_constant_language_features_do_not_crash_inference",
+          "test_persistent_review_count_names_are_not_raw_text_columns"
+        ]
+      },
+      {
+        "classes": [],
+        "line_count": 154,
+        "path": "tests\\test_phase6ar.py",
+        "sha256": "7aef02188e2eaea203c9d9272dc3fddb1da3d7c5afcbee4f7667a5fc55315a58",
+        "syntax_ok": true,
+        "token_line_numbers": {
+          "bootstrap": [
+            101
+          ]
+        },
+        "top_level_functions": [
+          "test_phase6ar_cleaning_removes_archive_boilerplate_html_entities_and_numbers",
+          "test_phase6ar_cleaning_audit_is_outcome_blind_and_preserves_rows",
+          "test_critic_score_bins_cover_100_and_validate_width",
+          "_conditioning_inputs",
+          "test_prepare_conditioning_frame_has_frozen_composition_fields",
+          "test_conditioned_contrasts_recover_known_within_stratum_difference",
+          "test_conditioned_direction_persistence_reports_attenuation",
+          "test_term_persistence_handles_empty_replication_tables",
+          "test_phase6ar_handoff_requires_frozen_zero_fit_phase6a"
+        ]
+      }
+    ],
+    "note": "Static inventory; code behavior cannot be certified by keyword occurrences alone."
+  },
+  "review_dataset": {
+    "columns": [
+      "id",
+      "reviewId",
+      "creationDate",
+      "criticName",
+      "isTopCritic",
+      "originalScore",
+      "reviewState",
+      "publicatioName",
+      "reviewText",
+      "scoreSentiment",
+      "reviewUrl"
+    ],
+    "counts": {
+      "distinct_review_rows": 1432569,
+      "duplicate_review_ids": 12394,
+      "empty_review_text_rows": 68694,
+      "nonempty_review_text_rows": 1363875,
+      "raw_rows": 1444963,
+      "review_text_rows_with_html_entities": 50510,
+      "state_sentiment_comparable": 1432569,
+      "top_critic_review_rows": 433004
+    },
+    "expected_columns_present": {
+      "creationDate": true,
+      "criticName": true,
+      "id": true,
+      "isTopCritic": true,
+      "originalScore": true,
+      "publicatioName": true,
+      "reviewId": true,
+      "reviewState": true,
+      "reviewText": true,
+      "reviewUrl": true,
+      "scoreSentiment": true
+    },
+    "expected_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "film_support_ge_1": 67607,
+    "film_support_ge_5": 31437,
+    "film_top_critic_support_ge_3": 23646,
+    "mean_excerpt_characters": 130.88,
+    "mean_excerpt_words": 21.76,
+    "path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv",
+    "review_date_max": "2023-04-08",
+    "review_date_min": "1800-01-01",
+    "review_state_distribution": {
+      "fresh": 955523,
+      "rotten": 477046
+    },
+    "review_text_word_bins": {
+      "10_to_24": 689173,
+      "25_to_49": 523992,
+      "50_to_99": 366,
+      "under_10": 150344
+    },
+    "reviews_by_creation_year": {
+      "1800": 71,
+      "1923": 1,
+      "1927": 2,
+      "1928": 2,
+      "1929": 1,
+      "1930": 1,
+      "1931": 1,
+      "1932": 2,
+      "1933": 1,
+      "1934": 2,
+      "1935": 4,
+      "1936": 1,
+      "1937": 1,
+      "1938": 1,
+      "1939": 2,
+      "1940": 1,
+      "1941": 3,
+      "1942": 1,
+      "1943": 1,
+      "1944": 1,
+      "1945": 4,
+      "1946": 1,
+      "1947": 1,
+      "1948": 5,
+      "1949": 1,
+      "1950": 2,
+      "1951": 5,
+      "1953": 5,
+      "1954": 2,
+      "1955": 2,
+      "1956": 1,
+      "1958": 4,
+      "1959": 2,
+      "1960": 3,
+      "1961": 3,
+      "1962": 2,
+      "1963": 4,
+      "1964": 1,
+      "1965": 3,
+      "1966": 3,
+      "1967": 2,
+      "1968": 1,
+      "1969": 2,
+      "1970": 2,
+      "1971": 3,
+      "1972": 1,
+      "1973": 1,
+      "1974": 3,
+      "1975": 1,
+      "1976": 2,
+      "1977": 2,
+      "1978": 1,
+      "1979": 6,
+      "1980": 4,
+      "1981": 9,
+      "1982": 4,
+      "1983": 5,
+      "1984": 7,
+      "1985": 11,
+      "1986": 8,
+      "1987": 6,
+      "1988": 17,
+      "1989": 18,
+      "1990": 20,
+      "1991": 17,
+      "1992": 17,
+      "1993": 18,
+      "1994": 29,
+      "1995": 30,
+      "1996": 38,
+      "1997": 25,
+      "1998": 39,
+      "1999": 35,
+      "2000": 48785,
+      "2001": 27005,
+      "2002": 51303,
+      "2003": 56009,
+      "2004": 53516,
+      "2005": 60529,
+      "2006": 49478,
+      "2007": 52380,
+      "2008": 48927,
+      "2009": 48150,
+      "2010": 47036,
+      "2011": 53200,
+      "2012": 48581,
+      "2013": 53679,
+      "2014": 53905,
+      "2015": 57106,
+      "2016": 63445,
+      "2017": 70438,
+      "2018": 90701,
+      "2019": 106046,
+      "2020": 93060,
+      "2021": 91919,
+      "2022": 86861,
+      "2023": 19972
+    },
+    "score_sentiment_distribution": {
+      "negative": 477046,
+      "positive": 955523
+    },
+    "sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "sha256_matches_frozen_archive": true,
+    "size_bytes": 410691413,
+    "unique_film_ids_with_nonempty_review_text": 67607
+  }
+}

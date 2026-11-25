@@ -1,0 +1,163 @@
+DMC CHAPTER 2 — ALL-DATA NONCHRONOLOGICAL METADATA+CRITIC REVIEW FUSION v0.1
+==============================================================================
+Status: PASS_ALL_CANONICAL_NONCHRONOLOGICAL_OOF
+RETROSPECTIVE NONCHRONOLOGICAL CROSS-VALIDATION; NOT PRERELEASE PREDICTION
+Original Phase1C final-test films explicitly INCLUDED (now exposed in this separate study)
+Canonical full films: 13,180; CV-scored films: 13,180
+Review-eligible: 13,079; below threshold: 101
+Outer folds: 5; inner folds: 5; min reviews: 1
+All available deduplicated review excerpts per film; no length or count cap
+
+LOWER MAE = BETTER; scores based on out-of-fold predictions, never training fit itself.
+
+all_canonical_films
+
+critic_score
+       model  n_films     mae    rmse      r2
+dummy_median    13180 23.8901 28.4775 -0.0337
+    metadata    13180 17.9051 22.6329  0.3470
+      review    13180 12.3489 15.7508  0.6838
+ equal_blend    13180 14.2129 17.7626  0.5978
+      convex    13180 12.2963 15.6753  0.6868
+ ridge_stack    13180 11.2294 14.3430  0.7378
+    selected    13180 11.2294 14.3430  0.7378
+
+audience_score
+       model  n_films     mae    rmse      r2
+dummy_median    13180 17.3621 20.7575 -0.0120
+    metadata    13180 13.7923 16.9528  0.3250
+      review    13180 12.5488 15.4799  0.4372
+ equal_blend    13180 12.7417 15.6001  0.4284
+      convex    13180 12.4944 15.3635  0.4456
+ ridge_stack    13180 11.5350 14.5803  0.5007
+    selected    13180 11.5350 14.5803  0.5007
+
+signed_gap
+       model  n_films     mae    rmse      r2
+dummy_median    13180 17.0735 22.0175 -0.0104
+    metadata    13180 15.0925 19.8170  0.1814
+      review    13180 12.8907 17.1316  0.3883
+ equal_blend    13180 13.4324 17.8828  0.3334
+      convex    13180 12.8676 17.1204  0.3891
+ ridge_stack    13180 12.5528 16.4312  0.4372
+    selected    13180 12.5528 16.4312  0.4372
+
+absolute_gap
+       model  n_films     mae    rmse      r2
+dummy_median    13180 10.5553 14.2377 -0.0489
+    metadata    13180 10.4170 13.3731  0.0746
+      review    13180 10.0329 12.9271  0.1353
+ equal_blend    13180 10.1322 13.0324  0.1212
+      convex    13180 10.0336 12.9237  0.1358
+ ridge_stack    13180  9.8364 12.6627  0.1703
+    selected    13180  9.8364 12.6627  0.1703
+
+review_eligible
+
+critic_score
+       model  n_films     mae    rmse      r2
+dummy_median    13079 23.8842 28.4767 -0.0336
+    metadata    13079 17.9061 22.6338  0.3470
+      review    13079 12.2539 15.6107  0.6894
+ equal_blend    13079 14.1853 17.7208  0.5997
+      convex    13079 12.2539 15.6107  0.6894
+ ridge_stack    13079 11.1788 14.2616  0.7407
+    selected    13079 11.1788 14.2616  0.7407
+
+audience_score
+       model  n_films     mae    rmse      r2
+dummy_median    13079 17.3669 20.7639 -0.0119
+    metadata    13079 13.7964 16.9525  0.3255
+      review    13079 12.5165 15.4406  0.4404
+ equal_blend    13079 12.7377 15.5888  0.4297
+      convex    13079 12.4885 15.3503  0.4470
+ ridge_stack    13079 11.5217 14.5601  0.5024
+    selected    13079 11.5217 14.5601  0.5024
+
+signed_gap
+       model  n_films     mae    rmse      r2
+dummy_median    13079 17.0746 22.0111 -0.0105
+    metadata    13079 15.0996 19.8192  0.1808
+      review    13079 12.8595 17.0802  0.3916
+ equal_blend    13079 13.4266 17.8695  0.3340
+      convex    13079 12.8575 17.1005  0.3901
+ ridge_stack    13079 12.5402 16.4050  0.4387
+    selected    13079 12.5402 16.4050  0.4387
+
+absolute_gap
+       model  n_films     mae    rmse      r2
+dummy_median    13079 10.5423 14.2267 -0.0490
+    metadata    13079 10.4031 13.3592  0.0750
+      review    13079 10.0159 12.9043  0.1370
+ equal_blend    13079 10.1161 13.0154  0.1220
+      convex    13079 10.0167 12.9057  0.1368
+ ridge_stack    13079  9.8180 12.6424  0.1716
+    selected    13079  9.8180 12.6424  0.1716
+
+below_min_review_support
+
+critic_score
+       model  n_films     mae    rmse      r2
+dummy_median      101 24.6535 28.5844 -0.0452
+    metadata      101 17.7847 22.5228  0.3511
+      review      101 24.6535 28.5844 -0.0452
+ equal_blend      101 17.7847 22.5228  0.3511
+      convex      101 17.7847 22.5228  0.3511
+ ridge_stack      101 17.7847 22.5228  0.3511
+    selected      101 17.7847 22.5228  0.3511
+
+audience_score
+       model  n_films     mae    rmse      r2
+dummy_median      101 16.7327 19.9241 -0.0280
+    metadata      101 13.2590 16.9943  0.2521
+      review      101 16.7327 19.9241 -0.0280
+ equal_blend      101 13.2590 16.9943  0.2521
+      convex      101 13.2590 16.9943  0.2521
+ ridge_stack      101 13.2590 16.9943  0.2521
+    selected      101 13.2590 16.9943  0.2521
+
+signed_gap
+       model  n_films     mae    rmse      r2
+dummy_median      101 16.9307 22.8291 -0.0084
+    metadata      101 14.1808 19.5293  0.2621
+      review      101 16.9307 22.8291 -0.0084
+ equal_blend      101 14.1808 19.5293  0.2621
+      convex      101 14.1808 19.5293  0.2621
+ ridge_stack      101 14.1808 19.5293  0.2621
+    selected      101 14.1808 19.5293  0.2621
+
+absolute_gap
+       model  n_films     mae    rmse      r2
+dummy_median      101 12.2376 15.5920 -0.0366
+    metadata      101 12.2192 15.0691  0.0317
+      review      101 12.2376 15.5920 -0.0366
+ equal_blend      101 12.2192 15.0691  0.0317
+      convex      101 12.2192 15.0691  0.0317
+ ridge_stack      101 12.2192 15.0691  0.0317
+    selected      101 12.2192 15.0691  0.0317
+
+Training-only selected model by outer fold:
+  RANDOM1/critic_score: ridge_stack
+  RANDOM1/audience_score: ridge_stack
+  RANDOM1/signed_gap: ridge_stack
+  RANDOM1/absolute_gap: ridge_stack
+  RANDOM2/critic_score: ridge_stack
+  RANDOM2/audience_score: ridge_stack
+  RANDOM2/signed_gap: ridge_stack
+  RANDOM2/absolute_gap: ridge_stack
+  RANDOM3/critic_score: ridge_stack
+  RANDOM3/audience_score: ridge_stack
+  RANDOM3/signed_gap: ridge_stack
+  RANDOM3/absolute_gap: ridge_stack
+  RANDOM4/critic_score: ridge_stack
+  RANDOM4/audience_score: ridge_stack
+  RANDOM4/signed_gap: ridge_stack
+  RANDOM4/absolute_gap: ridge_stack
+  RANDOM5/critic_score: ridge_stack
+  RANDOM5/audience_score: ridge_stack
+  RANDOM5/signed_gap: ridge_stack
+  RANDOM5/absolute_gap: ridge_stack
+
+ATTENTION: The previous chronological 2019–2023 final-test independence is NOT preserved in this new all-data CV.
+Those prior frozen results remain separate historical benchmarks; do not merge with this nonchronological CV.
+A successful test here does not establish prerelease forecasting; review text follows film release.

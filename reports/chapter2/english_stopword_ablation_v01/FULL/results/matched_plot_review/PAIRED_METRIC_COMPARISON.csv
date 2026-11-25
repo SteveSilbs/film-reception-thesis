@@ -1,0 +1,10 @@
+experiment,comparison_key,metric,none,english,delta_english_minus_none,improvement,improvement_percent,better,quick_unreportable
+matched_plot_review,group=same_validation_films; model=plot_description_tfidf_ridge; n=2278,mae,24.09706894,24.1268685,0.02979956,-0.02979956,-0.12366,none,false
+matched_plot_review,group=same_validation_films; model=plot_description_tfidf_ridge; n=2278,r2,0.07291242,0.07377052,0.0008581,0.0008581,1.17689,english,false
+matched_plot_review,group=same_validation_films; model=plot_description_tfidf_ridge; n=2278,rmse,27.70786175,27.69503582,-0.01282592,0.01282592,0.04629,english,false
+matched_plot_review,group=same_validation_films; model=review_excerpt_tfidf_ridge; n=2278,mae,12.41284708,12.60650108,0.193654,-0.193654,-1.56011,none,false
+matched_plot_review,group=same_validation_films; model=review_excerpt_tfidf_ridge; n=2278,r2,0.69471137,0.68535716,-0.0093542,-0.0093542,-1.34649,none,false
+matched_plot_review,group=same_validation_films; model=review_excerpt_tfidf_ridge; n=2278,rmse,15.90003022,16.14178488,0.24175466,-0.24175466,-1.52047,none,false
+matched_plot_review,group=same_validation_films; model=training_mean; n=2278,mae,25.3873658,25.3873658,0.0,0.0,0.0,tied,false
+matched_plot_review,group=same_validation_films; model=training_mean; n=2278,r2,-0.0126962,-0.0126962,0.0,0.0,0.0,tied,false
+matched_plot_review,group=same_validation_films; model=training_mean; n=2278,rmse,28.95891072,28.95891072,0.0,0.0,0.0,tied,false

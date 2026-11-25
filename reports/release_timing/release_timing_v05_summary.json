@@ -1,0 +1,28 @@
+{
+  "canonical_release_year_preserved": true,
+  "distant_pre_snapshot_tmdb_records_rejected": 674,
+  "features_added": [
+    "us_theatrical_release_year",
+    "us_theatrical_release_month",
+    "us_theatrical_release_day_of_year_sin",
+    "us_theatrical_release_day_of_year_cos"
+  ],
+  "input_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v03_mpa_final.parquet",
+  "input_master_sha256": "832f6109be00d9ea1d8cacad03e8da578148017f478a6ff696999428b631e36c",
+  "output_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v05_release_timing.parquet",
+  "output_master_sha256": "94107015edf1036bee5e60ba3501788475ab1781c4ce2ab25f3d1cc47b8886f0",
+  "plausible_window_days": 366,
+  "post_snapshot_tmdb_records_rejected": 202,
+  "rows": 13180,
+  "rows_using_rt_fallback": 413,
+  "rows_with_post_snapshot_tmdb_records": 180,
+  "rt_anchor_source": "master:release_date_theaters",
+  "selection_basis_counts": {
+    "rt_release_date_theaters_fallback": 413,
+    "tmdb_us_type2_limited_near_rt_anchor": 2637,
+    "tmdb_us_type3_near_rt_anchor": 10130
+  },
+  "snapshot_date": "2023-04-12",
+  "us_timing_year_differs_from_canonical": 876,
+  "version": "release_timing_v0.5"
+}

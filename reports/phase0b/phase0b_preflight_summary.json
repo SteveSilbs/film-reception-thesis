@@ -1,0 +1,24 @@
+{
+  "external_id_matches_made": 0,
+  "feature_film_decisions_made": 0,
+  "feature_length_operational_screen": "runtime > 40 minutes",
+  "feature_length_screen_role": "diagnostic_only_pending_external_title_type_and_runtime_evidence",
+  "input_rows": 16492,
+  "phase": "0B_preflight",
+  "phase0_input_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+  "phase0_manual_review_rows": 1,
+  "release_date_max": "2023-04-07",
+  "release_date_min": "1970-01-01",
+  "runtime_gt40_rows": 16435,
+  "runtime_le40_rows": 29,
+  "runtime_missing_rows": 28,
+  "runtime_status_counts": {
+    "fails_le40": 29,
+    "passes_gt40": 16435,
+    "runtime_missing": 28
+  },
+  "scope_exclusions_made": 0,
+  "target_columns_used_for_record_linkage": false,
+  "unique_film_ids": 16492,
+  "us_theatrical_decisions_made": 0
+}

@@ -1,0 +1,95 @@
+version: phase5m_cross_validated_clock_comparison_design_freeze_v0.6
+analysis_status: design_freeze_before_formal_clock_superiority_comparison
+
+inputs:
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+  v05_hashes: reports/phase5m/phase5m_v05_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  future_outcomes: [critic_score_year_z, audience_score_year_z]
+  primary_support_only: true
+  minimum_creator_films: 8
+  minimum_distinct_cv_folds_per_creator: 3
+
+cross_validation:
+  n_folds: 5
+  unit: film_key
+  fold_hash_algorithm: sha256
+  fold_salt: phase5m-v06-clock-comparison
+  rule: sha256_of_salt_pipe_film_key_mod_5
+  same_film_must_share_fold_across_all_creators_and_roles: true
+  purpose: prevent_identical_film_outcome_from_appearing_in_train_and_test_within_a_role
+  prediction_population: known_creators_with_training_films_in_each_test_fold
+
+clocks:
+  chronological_age:
+    column: age_at_release
+    label: chronological_age
+  true_career_year:
+    column: true_career_age_years
+    label: true_career_year
+  accumulated_experience:
+    column: prior_qualifying_movie_credits
+    label: accumulated_experience
+
+basis:
+  type: continuous_piecewise_linear
+  parameters_per_clock: 4
+  formula: x_plus_positive_part_hinges_at_three_knots
+  lower_clip_quantile: 0.01
+  upper_clip_quantile: 0.99
+  internal_knot_quantiles: [0.25, 0.50, 0.75]
+  role_specific: true
+  predictor_only_freeze: true
+  same_basis_complexity_for_all_clocks: true
+
+future_v07_model:
+  outcome_scale: release_year_standardized
+  training_model: creator_fixed_effect_plus_clock_basis
+  release_year_fixed_effect: false
+  rationale_for_no_year_fe: >
+    The future outcomes are standardized within release year. Omitting release-year
+    FE avoids exact linear collinearity between chronological age / true career
+    age and creator + release-year fixed effects, allowing equal four-parameter
+    clock flexibility.
+  creator_effect_prediction: estimate_creator_intercept_from_training_fold_only
+  held_out_unit: film
+  covariance_for_paired_loss_differences: two_way_cluster_creator_and_film
+  primary_metric: mae
+  secondary_metrics: [rmse, r2]
+  baseline: creator_intercept_only
+
+formal_superiority_tests:
+  primary_family:
+    comparisons:
+      - accumulated_experience_vs_chronological_age
+      - accumulated_experience_vs_true_career_year
+    direction: negative_loss_difference_means_accumulated_experience_better
+    multiplicity: benjamini_hochberg_across_12_role_outcome_comparisons
+  secondary_family:
+    comparisons:
+      - true_career_year_vs_chronological_age
+    multiplicity: benjamini_hochberg_across_6_role_outcome_comparisons
+  alpha: 0.05
+
+interpretation_guardrails:
+  causal_claim_allowed: false
+  clock_superiority_means_lower_cross_validated_prediction_error_not_causal_mechanism: true
+  actor_performance_quality_claim_allowed: false
+  release_year_standardization_is_not_equivalent_to_full_age_period_cohort_identification: true
+  same_film_fold_grouping_required: true
+
+outputs:
+  report_dir: reports/phase5m
+  cv_bridge: reports/phase5m/phase5m_v06_clock_comparison_cv_bridge.csv.gz
+  creator_support: reports/phase5m/phase5m_v06_clock_comparison_creator_support.csv
+  role_support: reports/phase5m/phase5m_v06_clock_comparison_role_support.csv
+  basis_spec: reports/phase5m/phase5m_v06_clock_basis_spec.json
+  fold_audit: reports/phase5m/phase5m_v06_cv_fold_audit.csv
+  protocol: reports/phase5m/phase5m_v06_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v06_design_compliance.json
+  summary: reports/phase5m/phase5m_v06_summary.json
+  hashes: reports/phase5m/phase5m_v06_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v06_reports_complete.txt

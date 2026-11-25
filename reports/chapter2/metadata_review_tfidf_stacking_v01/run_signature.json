@@ -1,0 +1,41 @@
+{
+  "input_hashes": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "reviews": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "min_reviews": 5,
+  "max_reviews": 0,
+  "max_chars": 0,
+  "review_movie_key": null,
+  "master_key": null,
+  "review_map": null,
+  "quick": false,
+  "quick_per_year": 8,
+  "vocab": 20000,
+  "min_df": 3,
+  "alpha": 10.0,
+  "rf_trees": 600,
+  "rf_seeds": [
+    163,
+    271,
+    397,
+    503,
+    617,
+    733,
+    859,
+    977,
+    1091,
+    1213
+  ],
+  "hgb_iter": 300,
+  "hgb_min_leaf": 30,
+  "jobs": -1,
+  "min_gain_pct": 0.01,
+  "stack_alpha": 10.0,
+  "skip_validation": false,
+  "min_inner_train": 60,
+  "min_inner_eval": 15,
+  "bootstrap": 3000,
+  "seed": 20261118
+}

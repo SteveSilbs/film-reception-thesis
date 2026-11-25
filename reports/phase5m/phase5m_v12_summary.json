@@ -1,0 +1,68 @@
+{
+  "causal_claims_made": 0,
+  "full_msm_claim_made": false,
+  "novice_results": [
+    {
+      "ipcw_5_95_estimate_z": 0.017385661523740006,
+      "ipcw_primary_estimate_z": 0.017376780004760548,
+      "ipcw_primary_p_bh": 0.46369502924933914,
+      "primary_weight_minus_unweighted_change_z_descriptive": -0.00010019962163622387,
+      "role": "actor",
+      "source": "critic",
+      "unweighted_same_target_estimate_z": 0.01747697962639677,
+      "unweighted_same_target_p_bh": 0.4611050980598342
+    },
+    {
+      "ipcw_5_95_estimate_z": 0.05543500638579085,
+      "ipcw_primary_estimate_z": 0.055434320480911244,
+      "ipcw_primary_p_bh": 0.05863092156303643,
+      "primary_weight_minus_unweighted_change_z_descriptive": -9.275988560339399e-05,
+      "role": "actor",
+      "source": "audience",
+      "unweighted_same_target_estimate_z": 0.05552708036651464,
+      "unweighted_same_target_p_bh": 0.058070515169174164
+    },
+    {
+      "ipcw_5_95_estimate_z": 0.0970193414828412,
+      "ipcw_primary_estimate_z": 0.09675787488685822,
+      "ipcw_primary_p_bh": 0.11886200446072367,
+      "primary_weight_minus_unweighted_change_z_descriptive": -0.001590514030920795,
+      "role": "director",
+      "source": "critic",
+      "unweighted_same_target_estimate_z": 0.09834838891777901,
+      "unweighted_same_target_p_bh": 0.11251520156152897
+    },
+    {
+      "ipcw_5_95_estimate_z": 0.1186300280912569,
+      "ipcw_primary_estimate_z": 0.11878383338499846,
+      "ipcw_primary_p_bh": 0.0660905709205435,
+      "primary_weight_minus_unweighted_change_z_descriptive": -0.0004987323876058519,
+      "role": "director",
+      "source": "audience",
+      "unweighted_same_target_estimate_z": 0.11928256577260431,
+      "unweighted_same_target_p_bh": 0.06469930068100113
+    },
+    {
+      "ipcw_5_95_estimate_z": 0.15717572045955747,
+      "ipcw_primary_estimate_z": 0.156944181980261,
+      "ipcw_primary_p_bh": 0.016852881164619103,
+      "primary_weight_minus_unweighted_change_z_descriptive": -0.0019041529745618124,
+      "role": "writer",
+      "source": "critic",
+      "unweighted_same_target_estimate_z": 0.1588483349548228,
+      "unweighted_same_target_p_bh": 0.01512206720704188
+    },
+    {
+      "ipcw_5_95_estimate_z": 0.13421458823966848,
+      "ipcw_primary_estimate_z": 0.13386538022727748,
+      "ipcw_primary_p_bh": 0.05863092156303643,
+      "primary_weight_minus_unweighted_change_z_descriptive": -0.0026432623700761715,
+      "role": "writer",
+      "source": "audience",
+      "unweighted_same_target_estimate_z": 0.13650864259735365,
+      "unweighted_same_target_p_bh": 0.05174620423290681
+    }
+  ],
+  "positivity_or_weight_warning_count": 6,
+  "version": "phase5m_lagged_ipcw_survivorship_sensitivity_v1.2"
+}

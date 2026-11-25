@@ -1,0 +1,96 @@
+version: phase5m_experience_cross_clock_inference_v0.4.1
+analysis_status: frozen_cross_clock_inference_after_v03_outcome_blind_design_freeze
+
+inputs:
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_cross_clock_support: reports/phase5m/phase5m_v03_cross_clock_support.csv
+  v03_local_age_band_support: reports/phase5m/phase5m_v03_creator_age_band_local_support.csv
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+primary:
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  experience_categories: [novice, established, veteran]
+  experience_reference: established
+  focal_experience_term: novice
+  chronological_age_band_reference: "40-44"
+  sample: primary_supported_creators_with_at_least_one_novice_and_one_established_film
+  fixed_effects: [creator, release_year]
+  nuisance_controls: [chronological_age_band]
+  covariance: two_way_cluster_creator_and_film
+
+joint_cross_clock:
+  experience_categories: [novice, established, veteran]
+  experience_reference: established
+  true_career_categories: [early, middle, late]
+  true_career_reference: middle
+  fixed_effects: [creator, release_year]
+  nuisance_controls: [chronological_age_band]
+  focal_experience_term: novice
+  companion_true_career_term: early
+
+late_starter_sensitivity:
+  debut_age_min: 35
+  run_only_for_v03_authorized_roles: true
+  focal_experience_term: novice
+  reference: established
+  fixed_effects: [creator, release_year]
+  nuisance_controls: [chronological_age_band]
+
+local_same_age_band_sensitivity:
+  run_only_for_v03_authorized_roles: true
+  identifying_sample: creator_x_5year_age_band_cells_containing_both_novice_and_established_films
+  absorbed_fixed_effects: [creator_x_age_band, release_year]
+  focal_experience_term: novice
+  reference: established
+  rationale: compare_experience_position_within_creator_and_same_five_year_biological_age_band
+
+inference:
+  alpha: 0.05
+  primary_focal_multiple_testing: benjamini_hochberg_across_6_role_outcome_novice_tests
+  joint_focal_multiple_testing: benjamini_hochberg_across_6_role_outcome_novice_tests
+  joint_true_career_multiple_testing: benjamini_hochberg_across_6_role_outcome_early_tests
+  late_starter_focal_multiple_testing: benjamini_hochberg_across_authorized_role_outcome_novice_tests
+  local_focal_multiple_testing: benjamini_hochberg_across_authorized_role_outcome_novice_tests
+  omnibus_multiple_testing: holm_within_each_model_family
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 10000
+  minimum_creator_clusters_primary: 100
+  minimum_creator_clusters_late_starter: 50
+  minimum_creator_age_band_cells_local: 50
+  minimum_film_clusters: 50
+
+interpretation:
+  causal_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  professional_experience_clock_claim: accumulated_prior_movie_credits_not_elapsed_years
+  local_same_age_band_strength: materially_reduces_simple_biological_age_explanation_but_does_not_prove_causality
+  direct_clock_superiority_claim_requires_separate_model_comparison_phase: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  primary_coefficients: reports/phase5m/phase5m_v041_primary_experience_fe_coefficients.csv
+  primary_omnibus: reports/phase5m/phase5m_v041_primary_experience_omnibus_tests.csv
+
+  joint_coefficients: reports/phase5m/phase5m_v041_joint_experience_truecareer_coefficients.csv
+  joint_omnibus: reports/phase5m/phase5m_v041_joint_omnibus_tests.csv
+
+  late_starter_coefficients: reports/phase5m/phase5m_v041_late_starter_experience_coefficients.csv
+  late_starter_omnibus: reports/phase5m/phase5m_v041_late_starter_experience_omnibus_tests.csv
+
+  local_coefficients: reports/phase5m/phase5m_v041_local_same_age_band_coefficients.csv
+  local_omnibus: reports/phase5m/phase5m_v041_local_same_age_band_omnibus_tests.csv
+
+  support_audit: reports/phase5m/phase5m_v041_support_audit.csv
+  model_diagnostics: reports/phase5m/phase5m_v041_model_diagnostics.csv
+  outcome_join_audit: reports/phase5m/phase5m_v041_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v041_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v041_design_compliance.json
+  summary: reports/phase5m/phase5m_v041_summary.json
+  hashes: reports/phase5m/phase5m_v041_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v041_reports_complete.txt

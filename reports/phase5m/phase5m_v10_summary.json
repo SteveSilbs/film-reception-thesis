@@ -1,0 +1,418 @@
+{
+  "causal_claims_made": 0,
+  "ipcw_followup_authorized": true,
+  "ipcw_separate_design_freeze_required": true,
+  "primary_model_count": 6,
+  "primary_significant_fdr_count": 6,
+  "role_reception_results": [
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -0.0796534059071732,
+          "p_bh": 0.8651279982932311,
+          "significant_fdr05": false,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": 0.23528043493825693,
+          "p_bh": 0.6454753623792138,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          0.06422603933393337,
+          0.4536964336928679
+        ],
+        "estimate_pp_per_sd": 0.25896123651340064,
+        "p_bh": 0.010980458342338597,
+        "significant_fdr05": true
+      },
+      "reception_source": "critic_score_year_z",
+      "role": "actor",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 0.502226744431789,
+        "p_bh": 0.0005631691014903832
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 0.27840422643138507,
+        "p_bh": 0.006039014880832745
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 0.26335054588214846,
+        "p_bh": 0.009697559580801627
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            -0.19486678888913822,
+            0.5086523719333595
+          ],
+          "estimate_pp_per_sd": 0.15689279152211064,
+          "experience_stage": "established",
+          "p_value_unadjusted": 0.3820155444750216
+        },
+        {
+          "ci95_pp": [
+            -0.44155311194897423,
+            0.596031883178849
+          ],
+          "estimate_pp_per_sd": 0.07723938561493743,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.7704354726603327
+        },
+        {
+          "ci95_pp": [
+            0.14443182305954316,
+            0.639914629861192
+          ],
+          "estimate_pp_per_sd": 0.39217322646036756,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.0019182108376155072
+        }
+      ]
+    },
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -0.25223592656041266,
+          "p_bh": 0.6454753623792138,
+          "significant_fdr05": false,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": 0.1643300471866603,
+          "p_bh": 0.6454753623792138,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          0.021254313328379647,
+          0.38882448748732423
+        ],
+        "estimate_pp_per_sd": 0.20503940040785193,
+        "p_bh": 0.02876960300920277,
+        "significant_fdr05": true
+      },
+      "reception_source": "audience_score_year_z",
+      "role": "actor",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 0.27722991414019016,
+        "p_bh": 0.03978567786524825
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 0.2372914068138797,
+        "p_bh": 0.011074471392816289
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 0.21006278797821445,
+        "p_bh": 0.025040805010417732
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            -0.1594013412372889,
+            0.4955446037606161
+          ],
+          "estimate_pp_per_sd": 0.1680716312616636,
+          "experience_stage": "established",
+          "p_value_unadjusted": 0.31445004177851754
+        },
+        {
+          "ci95_pp": [
+            -0.5877354328689885,
+            0.4194068422714905
+          ],
+          "estimate_pp_per_sd": -0.08416429529874904,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.7432305158782895
+        },
+        {
+          "ci95_pp": [
+            0.0875655991000761,
+            0.5772377577965716
+          ],
+          "estimate_pp_per_sd": 0.33240167844832386,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.007792170604178013
+        }
+      ]
+    },
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -4.787401499518918,
+          "p_bh": 0.001849223508113632,
+          "significant_fdr05": true,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": -1.9192757921894885,
+          "p_bh": 0.644523187224631,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          1.5987845735014168,
+          4.189198692435809
+        ],
+        "estimate_pp_per_sd": 2.8939916329686133,
+        "p_bh": 7.143184773914321e-05,
+        "significant_fdr05": true
+      },
+      "reception_source": "critic_score_year_z",
+      "role": "director",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 3.526966833146384,
+        "p_bh": 4.5850537205404194e-05
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 2.916637570715247,
+        "p_bh": 5.629742061617922e-05
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 2.9240454317130977,
+        "p_bh": 6.0990477668046146e-05
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            3.0058770203870506,
+            6.7930783212215395
+          ],
+          "estimate_pp_per_sd": 4.899477670804295,
+          "experience_stage": "established",
+          "p_value_unadjusted": 3.953455998490169e-07
+        },
+        {
+          "ci95_pp": [
+            -1.7198389017612086,
+            1.943991244331962
+          ],
+          "estimate_pp_per_sd": 0.1120761712853767,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.9045543031791796
+        },
+        {
+          "ci95_pp": [
+            0.36720854959164556,
+            5.593195207637967
+          ],
+          "estimate_pp_per_sd": 2.9802018786148063,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.025391023277928224
+        }
+      ]
+    },
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -3.1393429329418727,
+          "p_bh": 0.05999498839148262,
+          "significant_fdr05": false,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": -0.2342947464094183,
+          "p_bh": 0.8651279982932311,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          0.7113142339985135,
+          3.068984923005607
+        ],
+        "estimate_pp_per_sd": 1.8901495785020601,
+        "p_bh": 0.0025116927461080853,
+        "significant_fdr05": true
+      },
+      "reception_source": "audience_score_year_z",
+      "role": "director",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 2.5544507191068733,
+        "p_bh": 0.0012961199491918788
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 1.8885512882057305,
+        "p_bh": 0.0027377250689104363
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 1.8914688481985285,
+        "p_bh": 0.0025649223145358755
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            1.225716007495916,
+            4.689739576676768
+          ],
+          "estimate_pp_per_sd": 2.957727792086342,
+          "experience_stage": "established",
+          "p_value_unadjusted": 0.0008169180494104695
+        },
+        {
+          "ci95_pp": [
+            -2.0324513815948886,
+            1.6692210998838268
+          ],
+          "estimate_pp_per_sd": -0.18161514085553096,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.8474888830133378
+        },
+        {
+          "ci95_pp": [
+            0.5324127425052825,
+            4.914453348848564
+          ],
+          "estimate_pp_per_sd": 2.7234330456769236,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.014841220320443755
+        }
+      ]
+    },
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -2.7779136360224683,
+          "p_bh": 0.14286543276728678,
+          "significant_fdr05": false,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": 0.33490711814505947,
+          "p_bh": 0.8651279982932311,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          0.9204882509632171,
+          3.574898344971861
+        ],
+        "estimate_pp_per_sd": 2.247693297967539,
+        "p_bh": 0.0018048382538187753,
+        "significant_fdr05": true
+      },
+      "reception_source": "critic_score_year_z",
+      "role": "writer",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 3.6088880676857213,
+        "p_bh": 2.349729435606727e-05
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 2.2435773123036,
+        "p_bh": 0.0018508432773673266
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 2.278553776576477,
+        "p_bh": 0.0014350062434171009
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            1.3894431605872262,
+            5.273264615157389
+          ],
+          "estimate_pp_per_sd": 3.3313538878723077,
+          "experience_stage": "established",
+          "p_value_unadjusted": 0.0007728929250225776
+        },
+        {
+          "ci95_pp": [
+            -1.4024077759503473,
+            2.509288279650026
+          ],
+          "estimate_pp_per_sd": 0.5534402518498395,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.5791649152566656
+        },
+        {
+          "ci95_pp": [
+            0.44822583769646984,
+            6.884296174338264
+          ],
+          "estimate_pp_per_sd": 3.666261006017367,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.02555166999250695
+        }
+      ]
+    },
+    {
+      "interaction_terms": [
+        {
+          "estimate_pp": -1.1667188730363445,
+          "p_bh": 0.6454753623792138,
+          "significant_fdr05": false,
+          "term": "reception_x_novice"
+        },
+        {
+          "estimate_pp": 1.019043918197166,
+          "p_bh": 0.7467658412522683,
+          "significant_fdr05": false,
+          "term": "reception_x_veteran"
+        }
+      ],
+      "primary_5y": {
+        "ci95_pp": [
+          1.205339039997077,
+          3.688087427078665
+        ],
+        "estimate_pp_per_sd": 2.446713233537871,
+        "p_bh": 0.00033596323749644037,
+        "significant_fdr05": true
+      },
+      "reception_source": "audience_score_year_z",
+      "role": "writer",
+      "sensitivity_3y": {
+        "estimate_pp_per_sd": 3.705726620193333,
+        "p_bh": 2.349729435606727e-05
+      },
+      "sensitivity_age_adjusted_5y": {
+        "estimate_pp_per_sd": 2.457680175739407,
+        "p_bh": 0.0003179771707744352
+      },
+      "sensitivity_true_career_adjusted_5y": {
+        "estimate_pp_per_sd": 2.4661505707507825,
+        "p_bh": 0.0002850100000936946
+      },
+      "stage_specific_reception_slopes": [
+        {
+          "ci95_pp": [
+            0.9535589963405464,
+            4.566626058127475
+          ],
+          "estimate_pp_per_sd": 2.760092527234011,
+          "experience_stage": "established",
+          "p_value_unadjusted": 0.0027488643211762446
+        },
+        {
+          "ci95_pp": [
+            -0.26930348026163625,
+            3.4560507886569685
+          ],
+          "estimate_pp_per_sd": 1.5933736541976662,
+          "experience_stage": "novice",
+          "p_value_unadjusted": 0.09362172556599951
+        },
+        {
+          "ci95_pp": [
+            0.890692005488479,
+            6.667580885373874
+          ],
+          "estimate_pp_per_sd": 3.779136445431176,
+          "experience_stage": "veteran",
+          "p_value_unadjusted": 0.01033704011080829
+        }
+      ]
+    }
+  ],
+  "version": "phase5m_reception_dependent_continuation_v1.0"
+}

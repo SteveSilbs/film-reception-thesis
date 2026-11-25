@@ -1,0 +1,58 @@
+{
+  "status": "TRAIN_ONLY_REFERENCE_FREEZE_NO_NEW_MODEL",
+  "reference": "char_wb_3to5_Ridge_alpha10_v04",
+  "baseline_v04_validation_already_inspected": true,
+  "retrospective_no_historical_prerelease_provenance": true,
+  "note": "Bootstrap is descriptive and post-selection; no confirmatory inference or model change.",
+  "recommendations": [
+    {
+      "target": "absolute_gap",
+      "reference": "ridge_v04_frozen",
+      "exploratory_svr_gain_pct": -0.43856631099836335,
+      "exploratory_gain_ci_pct": [
+        -0.5999420484986311,
+        -0.27762568688272454
+      ],
+      "svr_positive_fold_count": 0,
+      "model_promotion": false,
+      "reason": "v0.6 prespecified >=1% pooled training OOF MAE change gate was not met"
+    },
+    {
+      "target": "audience_score",
+      "reference": "ridge_v04_frozen",
+      "exploratory_svr_gain_pct": 0.7601170272197291,
+      "exploratory_gain_ci_pct": [
+        0.5771654976627923,
+        0.9302466609198063
+      ],
+      "svr_positive_fold_count": 3,
+      "model_promotion": false,
+      "reason": "v0.6 prespecified >=1% pooled training OOF MAE change gate was not met"
+    },
+    {
+      "target": "critic_score",
+      "reference": "ridge_v04_frozen",
+      "exploratory_svr_gain_pct": 0.8958359918381334,
+      "exploratory_gain_ci_pct": [
+        0.7261862169855614,
+        1.068189775014995
+      ],
+      "svr_positive_fold_count": 3,
+      "model_promotion": false,
+      "reason": "v0.6 prespecified >=1% pooled training OOF MAE change gate was not met"
+    },
+    {
+      "target": "signed_gap_audience_minus_critic",
+      "reference": "ridge_v04_frozen",
+      "exploratory_svr_gain_pct": 0.0645150546826705,
+      "exploratory_gain_ci_pct": [
+        -0.09912861869964293,
+        0.23448330455615413
+      ],
+      "svr_positive_fold_count": 3,
+      "model_promotion": false,
+      "reason": "v0.6 prespecified >=1% pooled training OOF MAE change gate was not met"
+    }
+  ],
+  "next": "Close out plot-only model search; prepare a thesis-ready consolidated methods/limitations registry. Any future external test requires a separate governance decision."
+}

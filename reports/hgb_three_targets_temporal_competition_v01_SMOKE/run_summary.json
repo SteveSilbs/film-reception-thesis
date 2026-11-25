@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "smoke_mode": true,
+  "targets": [
+    "critic_score"
+  ],
+  "nested_temporal_comparison_complete": true,
+  "final_development_config_selection_complete": true,
+  "exposed_2015_2020_run": false,
+  "development_models_fit": false,
+  "2020_plus_evaluation_performed": false,
+  "next_decision": "Review nested pooled MAE, paired uncertainty, outer-fold win counts, and selected-config stability before any exposed benchmark."
+}

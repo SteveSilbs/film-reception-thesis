@@ -1,0 +1,16 @@
+experiment,comparison_key,metric,none,english,delta_english_minus_none,improvement,improvement_percent,better,quick_unreportable
+review_ridge,group=all_validation; model=review_excerpt_word_tfidf_ridge; n=2282,mae,12.42207854,12.61229844,0.1902199,-0.1902199,-1.5313,none,false
+review_ridge,group=all_validation; model=review_excerpt_word_tfidf_ridge; n=2282,r2,0.69449335,0.68528996,-0.00920339,-0.00920339,-1.32519,none,false
+review_ridge,group=all_validation; model=review_excerpt_word_tfidf_ridge; n=2282,rmse,15.90357722,16.14134742,0.2377702,-0.2377702,-1.49507,none,false
+review_ridge,group=all_validation; model=training_mean_only; n=2282,mae,25.38784907,25.38784907,0.0,0.0,0.0,tied,false
+review_ridge,group=all_validation; model=training_mean_only; n=2282,r2,-0.01280649,-0.01280649,0.0,0.0,0.0,tied,false
+review_ridge,group=all_validation; model=training_mean_only; n=2282,rmse,28.95661042,28.95661042,0.0,0.0,0.0,tied,false
+review_ridge,group=validation_reviews_ge_20; model=review_excerpt_word_tfidf_ridge; n=1613,mae,9.63731841,9.74972035,0.11240195,-0.11240195,-1.16632,none,false
+review_ridge,group=validation_reviews_ge_20; model=review_excerpt_word_tfidf_ridge; n=1613,r2,0.79812818,0.79316769,-0.00496049,-0.00496049,-0.62152,none,false
+review_ridge,group=validation_reviews_ge_20; model=review_excerpt_word_tfidf_ridge; n=1613,rmse,12.11854157,12.26652921,0.14798764,-0.14798764,-1.22117,none,false
+review_ridge,group=validation_reviews_ge_5; model=review_excerpt_word_tfidf_ridge; n=2282,mae,12.42207854,12.61229844,0.1902199,-0.1902199,-1.5313,none,false
+review_ridge,group=validation_reviews_ge_5; model=review_excerpt_word_tfidf_ridge; n=2282,r2,0.69449335,0.68528996,-0.00920339,-0.00920339,-1.32519,none,false
+review_ridge,group=validation_reviews_ge_5; model=review_excerpt_word_tfidf_ridge; n=2282,rmse,15.90357722,16.14134742,0.2377702,-0.2377702,-1.49507,none,false
+review_ridge,group=validation_reviews_ge_50; model=review_excerpt_word_tfidf_ridge; n=1111,mae,7.73785588,7.89454787,0.15669199,-0.15669199,-2.02501,none,false
+review_ridge,group=validation_reviews_ge_50; model=review_excerpt_word_tfidf_ridge; n=1111,r2,0.86334605,0.85693597,-0.00641008,-0.00641008,-0.74247,none,false
+review_ridge,group=validation_reviews_ge_50; model=review_excerpt_word_tfidf_ridge; n=1111,rmse,9.66054817,9.88452725,0.22397907,-0.22397907,-2.31849,none,false

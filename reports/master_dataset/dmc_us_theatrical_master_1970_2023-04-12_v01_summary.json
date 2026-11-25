@@ -1,0 +1,46 @@
+{
+  "columns": 185,
+  "csv_gz": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v01.csv.gz",
+  "csv_gz_sha256": "a2367e43babe71feb03eb31fff977d2daf6c810ade7216653956a1d05090bb8c",
+  "dataset_definition": "one-row-per-film flattened export of the frozen 13,180-film U.S.-theatrical corpus",
+  "films_with_production_company": 12440,
+  "important_scope_note": "U.S.-theatrical marketplace participation; not U.S. production nationality",
+  "inputs": {
+    "companies": {
+      "path": "data/processed/phase5er_production_company_links_v01.parquet",
+      "sha256": "4ddd0d8f24ba018f973ccc2fd57ff9e944f6e972875f18b0d7729eab9ffb1a55"
+    },
+    "features": {
+      "path": "data/processed/phase1b_feature_candidates_v01.parquet",
+      "sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354"
+    },
+    "metadata": {
+      "path": "data/processed/phase1a_metadata_backbone_v01.parquet",
+      "sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7"
+    },
+    "outcomes": {
+      "path": "data/processed/phase1c_outcomes_v01.parquet",
+      "sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e"
+    },
+    "person_links": {
+      "path": "data/processed/phase1a_imdb_person_links_v01.parquet",
+      "sha256": "7e7885c08dfba4c64b09cbc821a9d9a594fc479380771a189093feda0ca93957"
+    },
+    "phase0": {
+      "path": "data/processed/phase0_rt_candidate_cohort.parquet",
+      "sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09"
+    },
+    "splits": {
+      "path": "data/processed/phase1c_temporal_split_assignments_v01.parquet",
+      "sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+    }
+  },
+  "maximum_release_date": "2023-04-07",
+  "minimum_release_date": "1970-01-01",
+  "parquet": "data/processed/dmc_us_theatrical_master_1970_2023-04-12_v01.parquet",
+  "parquet_sha256": "eb9ee67c9ba4cfd54b220c02fef2016940a3aaed638e609622594f6d9d9ca863",
+  "rows": 13180,
+  "study_end": "2023-04-12",
+  "study_start": "1970-01-01",
+  "unique_film_ids": 13180
+}

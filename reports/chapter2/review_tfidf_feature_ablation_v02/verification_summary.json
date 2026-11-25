@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_OUTPUT_AUDIT",
+  "validation_films": 2278,
+  "all_official_validation_ids": true,
+  "final_test_predictions": 0,
+  "model_conditions_reconciled": 14,
+  "metrics_reconciled": true,
+  "paired_bootstrap_reconciled": true,
+  "training_cv_folds": 3,
+  "baseline_parity": {
+    "prior_summary_found": true,
+    "prior_predictions_found": true,
+    "baseline_parity_check_skipped": false,
+    "max_abs_prediction_difference": 0.0,
+    "same_film_ids": true,
+    "source_hashes_match_prior": true,
+    "strict_baseline_reproduced": true
+  }
+}

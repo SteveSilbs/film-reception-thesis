@@ -1,0 +1,277 @@
+{
+  "version": "0.1.1",
+  "status": "PASS_COMPLETE",
+  "created_utc": "2026-11-12T23:49:58.244376+00:00",
+  "canonical_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "official_split": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+  "split_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+  "n_master_films": 13180,
+  "official_split_population": {
+    "train": 9002,
+    "validation": 2297,
+    "test": 1881
+  },
+  "quick_smoke_test_only": false,
+  "plot_scope": "development_only",
+  "final_test_not_used_to_train_or_validate_review_model": true,
+  "plot_sentiment_selected": {
+    "label": "selected",
+    "source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet",
+    "source_sha256": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "input_rows": 13180,
+    "nonempty_matched_films": 13169,
+    "by_split": {
+      "train": 8995,
+      "validation": 2293,
+      "test": 1881
+    },
+    "source_distribution": {
+      "tmdb_overview": 13161,
+      "omdb_plot": 8
+    },
+    "correlation_scope": "TRAIN_AND_VALIDATION_ONLY_FINAL_TEST_NOT_CORRELATED",
+    "correlations": [
+      {
+        "group": "selected",
+        "predictor": "plot_textblob_polarity",
+        "outcome": "critic_score",
+        "paired_films": 11288,
+        "pearson_r": 0.028751950126940363,
+        "spearman_rho": 0.02449893127478888
+      },
+      {
+        "group": "selected",
+        "predictor": "plot_textblob_polarity",
+        "outcome": "audience_score",
+        "paired_films": 11288,
+        "pearson_r": 0.055420454525481826,
+        "spearman_rho": 0.050702472267226496
+      },
+      {
+        "group": "selected",
+        "predictor": "plot_vader_compound",
+        "outcome": "critic_score",
+        "paired_films": 11288,
+        "pearson_r": 0.02054363976238778,
+        "spearman_rho": 0.01745197590850543
+      },
+      {
+        "group": "selected",
+        "predictor": "plot_vader_compound",
+        "outcome": "audience_score",
+        "paired_films": 11288,
+        "pearson_r": 0.06539571015617307,
+        "spearman_rho": 0.05948992531472449
+      }
+    ]
+  },
+  "plot_vs_existing_review_sentiment": {
+    "status": "SAME_FILMS_COMPLETE",
+    "matched_films": 13169,
+    "comparison_scope": "train_plus_validation",
+    "review_sentiment_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase6s_v04_film_analysis_features.parquet",
+    "review_tb_column": "mean_textblob_polarity",
+    "review_vader_column": "mean_vader_compound",
+    "correlations": [
+      {
+        "group": "matched_selected_vs_review",
+        "predictor": "plot_textblob_polarity",
+        "outcome": "critic_score",
+        "paired_films": 11288,
+        "pearson_r": 0.028751950126940363,
+        "spearman_rho": 0.02449893127478888
+      },
+      {
+        "group": "matched_selected_vs_review",
+        "predictor": "plot_vader_compound",
+        "outcome": "critic_score",
+        "paired_films": 11288,
+        "pearson_r": 0.02054363976238778,
+        "spearman_rho": 0.01745197590850543
+      },
+      {
+        "group": "matched_selected_vs_review",
+        "predictor": "review_textblob_mean",
+        "outcome": "critic_score",
+        "paired_films": 11198,
+        "pearson_r": 0.5621228865336734,
+        "spearman_rho": 0.5840368484041614
+      },
+      {
+        "group": "matched_selected_vs_review",
+        "predictor": "review_vader_mean",
+        "outcome": "critic_score",
+        "paired_films": 11198,
+        "pearson_r": 0.42657154418611554,
+        "spearman_rho": 0.4266909079390713
+      }
+    ]
+  },
+  "raw_cache_scan": {
+    "cache_root": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw",
+    "json_files_inspected": 18729,
+    "source_payloads_recognized": {
+      "omdb": 6243,
+      "tmdb": 0
+    },
+    "matched_source_records": {
+      "omdb": 6239,
+      "tmdb": 0
+    },
+    "omdb_films_unambiguous": 6239,
+    "omdb_films_conflicting_excluded": 0,
+    "tmdb_films_unambiguous": 0,
+    "tmdb_films_conflicting_excluded": 0,
+    "status": "SCAN_COMPLETE_NO_FUZZY_MATCHES",
+    "note": "Conflicting texts within the same API source are held out, not silently selected."
+  },
+  "plot_sentiment_omdb": {
+    "label": "omdb",
+    "source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw",
+    "source_sha256": null,
+    "input_rows": 6239,
+    "nonempty_matched_films": 6239,
+    "by_split": {
+      "train": 4567,
+      "validation": 862,
+      "test": 810
+    },
+    "source_distribution": {
+      "omdb": 6239
+    },
+    "correlation_scope": "TRAIN_AND_VALIDATION_ONLY_FINAL_TEST_NOT_CORRELATED",
+    "correlations": [
+      {
+        "group": "omdb",
+        "predictor": "plot_textblob_polarity",
+        "outcome": "critic_score",
+        "paired_films": 5429,
+        "pearson_r": 0.025326650026056618,
+        "spearman_rho": 0.012238455531981093
+      },
+      {
+        "group": "omdb",
+        "predictor": "plot_textblob_polarity",
+        "outcome": "audience_score",
+        "paired_films": 5429,
+        "pearson_r": 0.05677302463630984,
+        "spearman_rho": 0.04605105483415135
+      },
+      {
+        "group": "omdb",
+        "predictor": "plot_vader_compound",
+        "outcome": "critic_score",
+        "paired_films": 5429,
+        "pearson_r": 0.03288598367028526,
+        "spearman_rho": 0.030173928127605013
+      },
+      {
+        "group": "omdb",
+        "predictor": "plot_vader_compound",
+        "outcome": "audience_score",
+        "paired_films": 5429,
+        "pearson_r": 0.06992526751572456,
+        "spearman_rho": 0.06446476361714323
+      }
+    ]
+  },
+  "plot_results_reused_from_previous_run": true,
+  "review_tfidf": {
+    "input_review_archive": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv",
+    "archive_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "mapping": {
+      "method": "CANONICAL_MASTER_IDENTIFIER",
+      "raw_review_movie_key_col": "id",
+      "master_or_explicit_map_key_col": "film_id",
+      "master_films_with_archive_id": 13087,
+      "distinct_archive_movie_ids": 69263,
+      "candidate_columns": [
+        {
+          "column": "film_id",
+          "matched_unique_films": 13087,
+          "ambiguous_movie_keys": 0
+        }
+      ]
+    },
+    "review_extraction": {
+      "raw_review_rows_read": 1444963,
+      "duplicate_review_ids_ignored": 8314,
+      "unmapped_raw_review_rows": 449236,
+      "nonempty_review_rows_missing_text": 37738,
+      "test_review_text_excluded_before_assembly": 175165,
+      "unique_development_review_excerpts_included": 774510,
+      "unique_development_excerpts_excluded_by_cap": 0,
+      "development_films_with_review_text": 11209,
+      "max_reviews_per_film": "ALL",
+      "max_chars_per_film": "ALL"
+    },
+    "train_films_scored": 8927,
+    "validation_films_scored": 2282,
+    "final_test_films_scored": 0,
+    "final_test_text_vectorized": false,
+    "vocabulary_terms": 20000,
+    "training_tfidf_shape": [
+      8927,
+      20000
+    ],
+    "training_tfidf_nonzero": 7355846,
+    "validation_tfidf_shape": [
+      2282,
+      20000
+    ],
+    "ridge_alpha": 10.0,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "metrics": [
+      {
+        "model": "training_mean_only",
+        "group": "all_validation",
+        "n": 2282,
+        "mae": 25.387849071252493,
+        "rmse": 28.95661042499754,
+        "r2": -0.01280648556142383,
+        "pearson_r": 1.4803901087072245e-16
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "all_validation",
+        "n": 2282,
+        "mae": 12.422078543201291,
+        "rmse": 15.90357722373987,
+        "r2": 0.6944933477314104,
+        "pearson_r": 0.8587634817612576
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_5",
+        "n": 2282,
+        "mae": 12.422078543201291,
+        "rmse": 15.90357722373987,
+        "r2": 0.6944933477314104,
+        "pearson_r": 0.8587634817612576
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_20",
+        "n": 1613,
+        "mae": 9.63731840527506,
+        "rmse": 12.118541573293518,
+        "r2": 0.7981281802362662,
+        "pearson_r": 0.9076093134760824
+      },
+      {
+        "model": "review_excerpt_word_tfidf_ridge",
+        "group": "validation_reviews_ge_50",
+        "n": 1111,
+        "mae": 7.737855882590511,
+        "rmse": 9.660548174933648,
+        "r2": 0.8633460494772327,
+        "pearson_r": 0.9360140141362584
+      }
+    ],
+    "interpretation": "RETROSPECTIVE_OUTCOME_OVERLAP_REVIEWS_MAY_BE_THE_REVIEWS_USED_IN_RT_SCORE"
+  }
+}

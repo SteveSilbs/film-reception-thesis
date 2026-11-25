@@ -1,0 +1,13 @@
+target,quantile,n,iterations,max_iterations,status,warnings,input_design_terms
+critic_score,0.1,13180,280,800,CONVERGED,,28
+critic_score,0.5,13180,159,800,CONVERGED,,28
+critic_score,0.9,13180,248,800,CONVERGED,,28
+audience_score,0.1,13180,191,800,CONVERGED,,28
+audience_score,0.5,13180,270,800,CONVERGED,,28
+audience_score,0.9,13180,266,800,CONVERGED,,28
+signed_gap_audience_minus_critic,0.1,13180,740,800,CONVERGED,,28
+signed_gap_audience_minus_critic,0.5,13180,121,800,CONVERGED,,28
+signed_gap_audience_minus_critic,0.9,13180,242,800,CONVERGED,,28
+absolute_gap,0.1,13180,253,800,CONVERGED,,28
+absolute_gap,0.5,13180,329,800,CONVERGED,,28
+absolute_gap,0.9,13180,209,800,CONVERGED,,28

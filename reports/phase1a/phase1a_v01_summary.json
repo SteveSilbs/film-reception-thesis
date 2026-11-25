@@ -1,0 +1,41 @@
+{
+  "box_office_in_backbone": false,
+  "cross_source_severe_conflict_queue_rows": 469,
+  "director_coverage_rows": 13177,
+  "film_rows": 13180,
+  "final_thesis_population_claimed": false,
+  "identity_overrides_present": 0,
+  "input_hashes": {
+    "imdb_name_basics_sha256": "3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b",
+    "imdb_title_crew_sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6",
+    "imdb_title_principals_sha256": "b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46",
+    "phase0_rt_candidate_cohort_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "phase0b_provisional_in_scope_v082_parquet_sha256": "73d4e1693ebafe54f75abc26a449a9ed2d430b642b967608ad0d68c94cb2a7b5"
+  },
+  "language_missing_rows": 13,
+  "mpa_rating_missing_rows": 6241,
+  "next_stage": "Phase_1B_feature_engineering_and_predictor_eligibility_review",
+  "outputs": {
+    "field_registry": "reports/phase1a/phase1a_v01_field_registry.csv",
+    "imdb_person_links": "data/processed/phase1a_imdb_person_links_v01.parquet",
+    "metadata_backbone": "data/processed/phase1a_metadata_backbone_v01.parquet",
+    "quarantined_fields": "reports/phase1a/phase1a_v01_quarantined_fields.csv"
+  },
+  "person_link_rows": 169712,
+  "phase": "1A_provisional_metadata_enrichment_baseline_v0.1",
+  "primary_genre_missing_rows": 1,
+  "principal_cast_coverage_rows": 13109,
+  "runtime_primary_missing_rows": 0,
+  "scope_semantics": "uses_phase0b_v0.8.2_provisional_in_scope_corpus_as_is; later identity/scope corrections may be merged by rebuilding",
+  "source_snapshot_policy": {
+    "imdb_snapshots": "same pinned dynamic IMDb snapshots already used in Phase 0B",
+    "rotten_tomatoes": "same pinned April 2023 source family represented by canonical Phase 0 artifact",
+    "tmdb_release_evidence": "carried from Phase 0B v0.8.2; no new TMDB API call in Phase 1A v0.1"
+  },
+  "streaming_release_date_in_backbone": false,
+  "target_scores_in_backbone": false,
+  "unique_effective_imdb_ids": 13180,
+  "unique_film_ids": 13180,
+  "unique_person_ids": 76036,
+  "writer_coverage_rows": 12614
+}

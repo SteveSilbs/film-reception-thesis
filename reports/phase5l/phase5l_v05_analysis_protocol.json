@@ -1,0 +1,23 @@
+{
+  "career_age_stage_definition": {
+    "early": "0-9 years",
+    "late": "20+ years",
+    "middle": "10-19 years"
+  },
+  "causal_claims_allowed": false,
+  "covariance": "two-way cluster creator and film",
+  "fixed_effects": [
+    "creator",
+    "release_year"
+  ],
+  "next_stage": "integrate_v03_v04_v05_into_final_creator_age_conclusion",
+  "phase": "Phase 5L v0.5",
+  "status": "SURVIVORSHIP_AND_CAREER_AGE_SENSITIVITY",
+  "survivorship_sample": "v0.1 stayer-supported creators only",
+  "survivorship_stage_definition": {
+    "midlife": "35-54",
+    "older": "55+",
+    "young": "<35"
+  },
+  "version": "creator_age_survivorship_career_age_sensitivity_v0.5"
+}

@@ -1,0 +1,108 @@
+{
+  "version": "0.2",
+  "status": "COMPLETE_YEAR_ADJUSTED_TRAJECTORY_AUDIT",
+  "input_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "input_bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "input_previous_actor_csv_exists": true,
+  "v01_parity_audit": {
+    "prior_actor_csv_found": true,
+    "comparison": "PASS",
+    "matched_people": 52560,
+    "endpoint_changes": 0,
+    "max_raw_slope_difference": 2.2737367544323206e-13
+  },
+  "original_v01_bridge_audit": {
+    "bridge_rows_original": 158529,
+    "acting_rows_before_dedupe": 115932,
+    "duplicate_actor_film_credit_rows_removed": 0,
+    "acting_rows_deduplicated": 115932,
+    "join_column_master": "imdb_id",
+    "pre_join_coverage_actor_film_rows": 1.0,
+    "matched_actor_film_rows_with_both_scores_and_year": 115932,
+    "matched_distinct_films": 12214,
+    "matched_distinct_actors": 52560,
+    "matched_year_missing_after_join_before_filter": 0,
+    "date_columns_available": [
+      "release_date_theaters",
+      "us_theatrical_release_date",
+      "release_date_us"
+    ],
+    "date_source_usage": {
+      "release_date_theaters": 115932
+    },
+    "film_rows_with_full_date": 115932,
+    "film_rows_year_only": 0
+  },
+  "canonical_unique_films": 13180,
+  "year_reference_years": 54,
+  "z_min_films_per_year": 20,
+  "z_eligible_reference_years_critic": 54,
+  "z_eligible_reference_years_audience": 54,
+  "actor_profiles": 52560,
+  "endpoint_eligible": 14355,
+  "corrected_slope_eligible_3_distinct_years": 7911,
+  "prior_slope_eligible_v01": 8381,
+  "robust_eligible": 3773,
+  "robust_results": {
+    "critic_raw": {
+      "n": 3773,
+      "negative_pct": 58.65359130665253,
+      "median_slope_per_decade": -2.685874124980252
+    },
+    "critic_year_centered_points": {
+      "n": 3773,
+      "negative_pct": 64.29896633978267,
+      "median_slope_per_decade": -3.813125918997305
+    },
+    "audience_raw": {
+      "n": 3773,
+      "negative_pct": 62.496686986482906,
+      "median_slope_per_decade": -2.8020410568000216
+    },
+    "audience_year_centered_points": {
+      "n": 3773,
+      "negative_pct": 59.97879671349059,
+      "median_slope_per_decade": -1.9407328558316923
+    }
+  },
+  "raw_vs_centered_slope_sign_audit": {
+    "critic": {
+      "n": 3773,
+      "raw_vs_centered_same_direction_n": 3264,
+      "raw_vs_centered_opposite_direction_n": 509
+    },
+    "audience": {
+      "n": 3773,
+      "raw_vs_centered_same_direction_n": 3434,
+      "raw_vs_centered_opposite_direction_n": 339
+    }
+  },
+  "critic_audience_slope_agreement": {
+    "raw": {
+      "n": 3773,
+      "same_direction_n": 2764,
+      "same_direction_pct": 73.25735489000795,
+      "pearson_slope_correlation": 0.619003449930167
+    },
+    "year_centered_points": {
+      "n": 3773,
+      "same_direction_n": 2710,
+      "same_direction_pct": 71.82613305062284,
+      "pearson_slope_correlation": 0.6024283241859163
+    }
+  },
+  "actor_bootstrap_reps": 1000,
+  "film_cluster_bootstrap_reps": 200,
+  "interpretation_limits": [
+    "Each film enters annual normalization ONCE in the canonical master, not once per actor.",
+    "Year-centered slopes reflect within-release-year RT point deviations, not a causal aging effect.",
+    "Z score uses film-level same-year SD; years with insufficient support are excluded from Z only.",
+    "Raw and year-centered slopes are fitted to the same actor-film observations.",
+    "Actor bootstrap treats actors as independent, although actors share films; interpret cautiously.",
+    "Film-cluster bootstrap resamples ACTOR-LINKED FILMS with replacement, preserving shared-film clustering, holding full-corpus year norms fixed and the robust actor cohort fixed.",
+    "Film-cluster replicates retain only actors with at least three distinct release years sampled; CI denominator varies per replicate and is reported.",
+    "Raw scores are historical scrape-era values; do not treat as scores at original release.",
+    "First/last are observed corpus endpoints, not actor debuts and retirements.",
+    "No causal assertions and no adjustments for genre/role prominence, career selection or film economics."
+  ]
+}

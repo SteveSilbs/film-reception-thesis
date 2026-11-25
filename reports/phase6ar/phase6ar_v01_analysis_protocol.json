@@ -1,0 +1,28 @@
+{
+  "2015_2023_new_independent_model_test_claim_allowed": false,
+  "analysis_status": "post_outcome_descriptive_robustness_extension_no_model_reopening",
+  "bootstrap_replicates": 1000,
+  "bootstrap_unit": "film_within_matched_stratum_and_reception_group",
+  "causal_claim_allowed": false,
+  "cleaning_rules_outcome_blind": true,
+  "cleaning_sensitivity_status": "mechanical_html_archive_boilerplate_and_numeric_token_sensitivity",
+  "conditioning_pair": "audience_higher_vs_critic_higher",
+  "conditioning_status": "coarsened_exact_matching_style_descriptive_conditioning_not_causal",
+  "conditioning_tiers": [
+    "critic_score+release_era+review_support",
+    "+primary_genre",
+    "+MPA_rating+TMDb_US_theatrical_release_pattern"
+  ],
+  "critic_score_bin_widths": [
+    10,
+    5
+  ],
+  "estimator_model_fits_performed": 0,
+  "matched_stratum_weight": "minimum_of_critic_higher_and_audience_higher_film_counts",
+  "model_v1_or_v2_modified": false,
+  "phase6a_v01_results_replaced": false,
+  "pre_release_prediction_claim_allowed": false,
+  "primary_critic_score_bin_width": 10,
+  "purpose": "Robustness extension for Phase 6A review-language findings; frozen Phase 6A v0.1 remains unchanged.",
+  "version": "review_language_robustness_extension_v0.1"
+}

@@ -1,0 +1,8 @@
+Film-level word TF-IDF -> TruncatedSVD/LSA -> Ridge regression
+Train 8,995; validation 2,293; untouched test 1,881
+Vocabulary 15,626; latent components 200
+Provenance: Retrospective plot summaries: plot description availability at theatrical release has NOT been established; do not describe this experiment as prerelease prediction.
+                        model    n     mae    rmse      r2  pearson_r
+              train_mean_only 2293 25.4071 28.9665 -0.0134    -0.0000
+word_tfidf_ridge_no_reduction 2293 24.1317 27.6872  0.0741     0.3187
+         word_tfidf_svd_ridge 2293 23.9875 27.8801  0.0612     0.2682

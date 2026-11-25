@@ -1,0 +1,37 @@
+{
+  "authorization": {
+    "v10_ipcw_gate_open": true,
+    "v10_primary_fdr_significant_count": 6
+  },
+  "causal_claim_allowed": false,
+  "design_timing_note": "Designed after v1.0 established selective continuation and before any IPCW weight or weighted reception trajectory was estimated.",
+  "formal_boundary": "v1.2 is a survivorship sensitivity. It may show whether the novice-vs-established association strengthens, weakens, or reverses after one-step continuation weighting, but it is not a fully identified causal correction.",
+  "phase": "Phase 5M v1.1",
+  "reception_columns_loaded_in_v11": false,
+  "selection_model_unit": "creator-role-calendar-year",
+  "selection_weight_model": {
+    "denominator": "5y continuation ~ prior-year mean reception z + experience stage + age band + true-career stage + creator FE + release-year FE",
+    "numerator": "5y continuation ~ experience stage + age band + true-career stage + creator FE + release-year FE",
+    "primary_weight_truncation_quantiles": [
+      0.01,
+      0.99
+    ],
+    "probability_clip": [
+      0.01,
+      0.99
+    ],
+    "sensitivity_weight_truncation_quantiles": [
+      0.05,
+      0.95
+    ],
+    "separate_by_role_and_reception_source": true
+  },
+  "selection_weight_models_fit_in_v11": 0,
+  "status": "LAGGED_IPCW_SURVIVORSHIP_SENSITIVITY_DESIGN_FREEZE",
+  "target_outcome_unit": "person-film-role",
+  "version": "phase5m_lagged_ipcw_survivorship_design_freeze_v1.1",
+  "weighted_reception_model": "current release-year-standardized reception ~ novice + veteran + current age-band controls + creator FE + release-year FE, on lagged-IPCW eligible creators with both novice and established target rows; compare unweighted matched sample, 1/99 IPCW, and 5/95 IPCW.",
+  "weighted_reception_models_fit_in_v11": 0,
+  "why_lagged": "Reception used in the selection model comes from the immediately preceding distinct DMC creator-role-year, while the weighted reception outcome comes from the later DMC year. This prevents same-row outcome/predictor reuse.",
+  "why_one_step_not_cumulative": "The v1.0 continuation endpoint uses overlapping five-year windows. Multiplying such overlapping event probabilities would double-count partially shared future risk periods. v1.2 therefore uses one-step lagged stabilized weights rather than claiming a full cumulative marginal structural model."
+}

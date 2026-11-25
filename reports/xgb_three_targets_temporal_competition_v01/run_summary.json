@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "smoke_mode": false,
+  "targets": [
+    "critic_score",
+    "audience_score",
+    "score_gap"
+  ],
+  "nested_temporal_competition_complete": true,
+  "final_development_xgb_selection_complete": true,
+  "exposed_2015_2020_run": false,
+  "development_models_fit": false,
+  "2020_plus_evaluation_performed": false,
+  "next_decision": "Review nested pooled MAE, paired bootstrap intervals, outer-fold win counts, and selected-config stability before any exposed benchmark or final model fit."
+}

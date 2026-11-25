@@ -1,0 +1,36 @@
+{
+  "award_outcomes_used": false,
+  "box_office_used": false,
+  "candidate_frame_columns": 68,
+  "canonical_release_timing_source": "Rotten_Tomatoes_releaseDateTheaters_from_Phase0_cohort; TMDB_country_specific_dates_retained_for_scope_evidence_only",
+  "career_history_semantics": "corpus_relative_same_role_prior_films_only; strictly earlier canonical RT analysis release dates; same-date ties are not prior; not industry-wide experience",
+  "core_matrix_columns_including_ids": 39,
+  "core_predictor_features": 37,
+  "distributor_encoding_policy": "raw_label_retained_as_secondary; any rare-level grouping/encoding must be fit on training fold only",
+  "film_rows": 13180,
+  "final_thesis_population_claimed": false,
+  "genre_indicator_features": 24,
+  "input_hashes": {
+    "phase1a_imdb_person_links_v01_parquet_sha256": "7e7885c08dfba4c64b09cbc821a9d9a594fc479380771a189093feda0ca93957",
+    "phase1a_metadata_backbone_v01_parquet_sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7",
+    "phase1a_v01_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73"
+  },
+  "language_encoding_policy": "English binary is core; base-language multicategory is secondary and fold-aware",
+  "next_stage": "Phase_1C_modeling_design_and_temporal_split_preflight_after_review_of_phase1b_v0.1_reports",
+  "outputs": {
+    "core_predictor_matrix": "data/processed/phase1b_core_predictor_matrix_v01.parquet",
+    "feature_candidates": "data/processed/phase1b_feature_candidates_v01.parquet",
+    "predictor_eligibility_registry": "reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv"
+  },
+  "phase": "1B_feature_engineering_and_predictor_eligibility_review_v0.1.1",
+  "phase0b_scope_reclassified": false,
+  "phase1a_v01_status": "closed_validated_input",
+  "rating_content_indicator_features": 8,
+  "secondary_predictor_features": 27,
+  "sound_mix_in_primary_candidate_frame": false,
+  "streaming_release_date_used": false,
+  "target_derived_labels_used": false,
+  "target_scores_used": false,
+  "unique_film_ids": 13180,
+  "unique_imdb_ids": 13180
+}

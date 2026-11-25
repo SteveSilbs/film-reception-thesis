@@ -1,0 +1,10 @@
+finding_id,finding,value,interpretation
+D01,predictor_redundancy_audited,2016,Redundancy was measured target-blind and used only where frozen.
+D02,best_explicit_interaction_mean_mae_improvement,0.06833170222102325,Explicit pairwise interaction gains were small in the Phase 5B companion analysis.
+D03,rarity_vs_absolute_error_spearman_rho,-0.06140177402077207,Aggregate feature-space rarity was not a strong explanation of V1 regression error.
+D04,core37_ols_r2,0.11386295994918039,A simple additive parametric companion explained a limited share of score-gap variance.
+D05,cooks_d_rows_above_4_over_n,489,Influential observations are nontrivial in the classical companion and are retained rather than deleted.
+D06,distributor_mixed_effects_eligibility,eligible,Repeated distributor structure was adequate for an exploratory variance-components analysis.
+T_primary_gap_direction_t10,primary_direction_transport,0.0113774877264,Positive values favor V2; paired 95% bootstrap uncertainty must accompany interpretation.
+T_secondary_polarization_binary,polarization_transport,-0.00203566581748,Positive values favor V2; paired 95% bootstrap uncertainty must accompany interpretation.
+T_secondary_score_gap_regression,score_gap_transport,0.210035354867,Positive values favor V2; paired 95% bootstrap uncertainty must accompany interpretation.

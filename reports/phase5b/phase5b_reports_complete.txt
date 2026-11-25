@@ -1,0 +1,19 @@
+PASS — Phase 5B v0.1 development-only statistical and structural diagnostics complete.
+Development rows analyzed: 11,299 (1970-2018 only)
+2019-2023 rows materialized for Phase 5B analysis: 0
+Model V2 candidate selection performed: NO
+Selection-eligible M1/M2/M3/M4 fits performed: 0
+Diagnostic frozen-V1 M0 cross-fit estimator fits performed: 15
+Target-free predictor association pairs evaluated: 2,016
+Fold-local redundancy stability folds completed: 5
+Predeclared interaction families analyzed: 7
+Cross-fitted regression MAE: 15.566866
+Cross-fitted regression median absolute error: 12.829541
+Feature-space rarity vs regression absolute-error Spearman rho: -0.061402
+Largest mean temporal interaction MAE improvement: release_year_x_release_pattern (+0.068332)
+Classical core37 OLS companion R^2: 0.113863
+Classical OLS rows above Cook's D 4/n threshold: 489
+Distributor mixed-effects eligibility: ELIGIBLE
+Reception & Divisiveness Atlas executed: NO (reserved for Phase 5E-R after Model V2 freeze)
+Original Phase 2C Model V1 results changed: NO
+Next stage: Phase 5C candidate-model competition after Phase 5B review.

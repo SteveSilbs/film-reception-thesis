@@ -1,0 +1,57 @@
+{
+  "method": "greedy_forward_random_forest_wrapper_selection",
+  "data": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "target": "critic_score",
+  "metric": "mae",
+  "min_improvement": 0.0,
+  "candidate_feature_count": 63,
+  "selected_feature_count": 19,
+  "selected_features": [
+    "genre_documentary",
+    "language_base",
+    "tmdb_release_pattern",
+    "genre_drama",
+    "genre_count",
+    "genre_biography",
+    "director_share_with_prior_corpus_film",
+    "runtime_minutes",
+    "genre_action",
+    "principal_cast_age_known_share",
+    "rating_content_thematic",
+    "genre_crime",
+    "director_count",
+    "director_prior_corpus_films_max",
+    "genre_romance",
+    "language_missing",
+    "principal_cast_count",
+    "language_english",
+    "genre_western"
+  ],
+  "categorical_features": [
+    "language_base",
+    "mpa_rating_group",
+    "tmdb_release_pattern"
+  ],
+  "train_rows": 9226,
+  "validation_rows": 2642,
+  "quarantined_rows": 1312,
+  "dropped_rows_missing_target": 0,
+  "rf": {
+    "n_estimators": 600,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "max_samples": null,
+    "bootstrap": true,
+    "seeds": [
+      163
+    ]
+  },
+  "final_validation_metrics": {
+    "mae": 19.88423228057682,
+    "rmse": 24.130481192368478,
+    "r2": 0.27088059200639947
+  },
+  "test_set_used_for_selection": false
+}

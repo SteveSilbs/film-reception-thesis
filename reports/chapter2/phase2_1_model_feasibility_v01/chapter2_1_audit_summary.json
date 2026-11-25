@@ -1,0 +1,30 @@
+{
+  "audit_version": "0.1",
+  "utc_generated_at": "2026-10-22T20:09:40.770043+00:00",
+  "python": "3.13.7",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "input_master": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "master_rows": 13180,
+  "master_columns": 266,
+  "master_unique_film_ids": 13180,
+  "legacy_feature_count": 63,
+  "available_features": 63,
+  "n_candidate_features": 63,
+  "bridge": {
+    "bridge_present": true,
+    "bridge_path": "reports\\phase5er\\phase5er_v01_entity_film_bridge.csv.gz",
+    "bridge_sha256": "39856f374566f2175ce5699262152373af8113b2f05a62af6544d38b4dd9840b",
+    "n_rows_source": 231695,
+    "n_matched_deduplicated_links": 231695,
+    "identifier_source": "entity_id"
+  },
+  "qa_fail_count": 0,
+  "target_counts": {
+    "critic_score": 13180,
+    "audience_score": 13180,
+    "signed_gap_audience_minus_critic": 13180,
+    "absolute_gap": 13180
+  }
+}

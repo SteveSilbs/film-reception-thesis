@@ -1,0 +1,73 @@
+version: phase5m_late_starter_falsification_v0.2
+analysis_status: frozen_late_starter_true_career_age_falsification
+
+inputs:
+  v011_true_career_bridge: reports/phase5m/phase5m_v011_true_career_age_bridge.csv.gz
+  v011_late_starter_support: reports/phase5m/phase5m_v011_late_starter_support.csv
+  v011_hashes: reports/phase5m/phase5m_v011_output_hashes.json
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+primary:
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  late_starter_min_debut_age: 35
+  career_stages: [early, middle, late]
+  reference_stage: middle
+  focal_contrast: early_vs_middle
+  minimum_early_stage_films_per_creator: 1
+  minimum_middle_stage_films_per_creator: 1
+  creator_fixed_effects: true
+  release_year_fixed_effects: true
+  covariance: two_way_cluster_creator_and_film
+
+strict_sensitivity:
+  minimum_early_stage_films_per_creator: 2
+  minimum_middle_stage_films_per_creator: 2
+
+very_late_sensitivity:
+  debut_age_min: 40
+  use_only_if_v011_ready_flag_true: true
+
+interaction:
+  sample: primary_supported_creators_with_valid_debut_group_and_early_middle_support
+  late_starter_indicator: debut_age_approx_ge_35
+  focal_term: early_x_late_starter
+  interpretation: difference_in_early_vs_middle_true_career_contrast_for_late_vs_nonlate_starters
+
+inference:
+  alpha: 0.05
+  primary_focal_multiple_testing: benjamini_hochberg_across_6_role_outcome_early_vs_middle_tests
+  all_stage_multiple_testing: benjamini_hochberg_within_each_sample_family
+  omnibus_multiple_testing: holm_across_6_role_outcome_models_within_each_sample_family
+  interaction_focal_multiple_testing: benjamini_hochberg_across_6_role_outcome_interaction_tests
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 500
+  minimum_creator_clusters: 50
+  minimum_film_clusters: 50
+
+interpretation:
+  causal_age_effect_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  falsifies_only_simple_under35_youth_law: true
+  does_not_by_itself_separate_continuous_biological_aging_from_career_progression: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+  primary_coefficients: reports/phase5m/phase5m_v02_late_starter_fe_coefficients.csv
+  primary_omnibus: reports/phase5m/phase5m_v02_late_starter_omnibus_tests.csv
+  strict_coefficients: reports/phase5m/phase5m_v02_late_starter_strict_fe_coefficients.csv
+  strict_omnibus: reports/phase5m/phase5m_v02_late_starter_strict_omnibus_tests.csv
+  very_late_coefficients: reports/phase5m/phase5m_v02_very_late_starter_fe_coefficients.csv
+  very_late_omnibus: reports/phase5m/phase5m_v02_very_late_starter_omnibus_tests.csv
+  interaction_coefficients: reports/phase5m/phase5m_v02_career_stage_late_starter_interactions.csv
+  interaction_omnibus: reports/phase5m/phase5m_v02_interaction_omnibus_tests.csv
+  support_audit: reports/phase5m/phase5m_v02_support_audit.csv
+  model_diagnostics: reports/phase5m/phase5m_v02_model_diagnostics.csv
+  join_audit: reports/phase5m/phase5m_v02_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v02_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v02_design_compliance.json
+  summary: reports/phase5m/phase5m_v02_summary.json
+  hashes: reports/phase5m/phase5m_v02_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v02_reports_complete.txt

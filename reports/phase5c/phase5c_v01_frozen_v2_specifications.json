@@ -1,0 +1,72 @@
+{
+  "historical_benchmark_period": "2019-2023",
+  "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+  "historical_benchmark_viewed_for_phase5c_selection": false,
+  "input_hashes": {
+    "phase1b_feature_candidates_v01_sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354",
+    "phase1c_outcomes_v01_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase5a_output_hash_manifest_sha256": "7aea188429d7fdc5373988a5b5f434655f46e95dad0d9665d9d35ef24b372222",
+    "phase5b_output_hash_manifest_sha256": "96f0443b7a5c603918212eab2458e334bace86060deed9157ee234c222302ba2",
+    "phase5b_redundancy_fold_detail_sha256": "4e387abb3df291ddee52a0e7aad855d1d5e3eaddde458813a8451eef5cfd681b",
+    "predictor_registry_sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f"
+  },
+  "phase": "frozen_temporal_candidate_model_competition_v0.1",
+  "retuning_after_phase5d_historical_benchmark_allowed": false,
+  "selected_specifications": {
+    "primary_gap_direction_t10": {
+      "candidate_id": "M2_interaction_hgb",
+      "config_id": "M2_interaction_hgb__hgb_lr_0.05_leaves_31_l2_0",
+      "development_paired_improvement_vs_m0": 0.008063965132287576,
+      "historical_2019_2023_benchmark_viewed": false,
+      "mean_temporal_selection_metric": 0.4477283960828755,
+      "model_id": "hist_gradient_boosting",
+      "params": {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 31
+      },
+      "predictor_set_id": "P2_expanded64_interactions",
+      "selection_metric": "macro_f1",
+      "temporal_selection_metric_sd": 0.030111346241992742
+    },
+    "secondary_polarization_binary": {
+      "candidate_id": "M3_redundancy_controlled_hgb",
+      "config_id": "M3_redundancy_controlled_hgb__hgb_lr_0.1_leaves_31_l2_0",
+      "development_paired_improvement_vs_m0": 0.007549068948163096,
+      "historical_2019_2023_benchmark_viewed": false,
+      "mean_temporal_selection_metric": 0.5161272804625965,
+      "model_id": "hist_gradient_boosting",
+      "params": {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_iter": 150,
+        "max_leaf_nodes": 31
+      },
+      "predictor_set_id": "P3_redundancy_controlled",
+      "selection_metric": "balanced_accuracy",
+      "temporal_selection_metric_sd": 0.011610486985432402
+    },
+    "secondary_score_gap_regression": {
+      "candidate_id": "M1_expanded_hgb",
+      "config_id": "M1_expanded_hgb__hgb_lr_0.05_leaves_31_l2_0",
+      "development_paired_improvement_vs_m0": 0.2971177864485668,
+      "historical_2019_2023_benchmark_viewed": false,
+      "mean_temporal_selection_metric": 15.116530466975856,
+      "model_id": "hist_gradient_boosting",
+      "params": {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 31
+      },
+      "predictor_set_id": "P1_expanded64",
+      "selection_metric": "mae",
+      "temporal_selection_metric_sd": 0.8058379328108793
+    }
+  },
+  "selection_period": "1970-2018",
+  "selection_protocol": "five_expanding_temporal_folds",
+  "status": "model_v2_task_specific_specifications_frozen_before_historical_benchmark"
+}

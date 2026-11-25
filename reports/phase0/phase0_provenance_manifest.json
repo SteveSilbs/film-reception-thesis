@@ -1,0 +1,273 @@
+{
+  "candidate_release_range": {
+    "max": "2023-04-07",
+    "min": "1970-01-01"
+  },
+  "candidate_shape": {
+    "columns": 55,
+    "rows": 16492,
+    "unique_ids": 16492
+  },
+  "canonical_parquet_file": "phase0_rt_candidate_cohort.parquet",
+  "critic_review_file_name": "rotten_tomatoes_movie_reviews.csv",
+  "critic_review_reliability": {
+    "audience_count_status": "unavailable_in_2023_massive_source",
+    "candidate_support_n": 16370,
+    "candidate_support_pct": 99.26024739267524,
+    "count_role": "measurement_support_diagnostic_not_model_predictor",
+    "count_semantics": "distinct_reviewId_rows_after_deduplication",
+    "count_sensitivity_file": "phase0_critic_review_count_sensitivity.csv",
+    "primary_cohort_filter": "none",
+    "primary_model_weighting": "none",
+    "raw_review_file": "rotten_tomatoes_movie_reviews.csv",
+    "raw_review_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "reconstruction_agreement_file": "phase0_tomatometer_reconstruction_agreement.csv",
+    "sensitivity_min_review_counts": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "source_audit": {
+      "conflicting_review_ids": 0,
+      "distinct_review_ids": 1432569,
+      "earliest_valid_review_date": "1923-01-01",
+      "films_with_archived_reviews": 69263,
+      "implausible_review_dates_before_1900": 71,
+      "latest_review_date": "2023-04-08",
+      "raw_review_rows": 1444963,
+      "redundant_review_rows": 12394
+    },
+    "support_summary_file": "phase0_critic_review_support_summary.csv"
+  },
+  "critic_review_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+  "critic_review_size_bytes": 410691413,
+  "environment_lock_file": "requirements-lock.txt",
+  "environment_lock_sha256": "ec3216891fd3241cc63d6dde62f7e1ddc5edc64ecea12521e473fe76a91a6518",
+  "exclusion_reason_counts": {
+    "included": 16492,
+    "missing_or_invalid_audience_score": 811,
+    "missing_or_invalid_both_scores": 2926,
+    "missing_or_invalid_tomatometer_score": 3953,
+    "missing_or_unparseable_theatrical_date": 111542,
+    "redundant_exact_duplicate": 1204,
+    "theatrical_release_after_snapshot_date": 116,
+    "theatrical_release_before_1970": 6214
+  },
+  "execution_environment": {
+    "canonical_parquet_required": true,
+    "environment_lock_file": "requirements-lock.txt",
+    "intended_python_version": "3.13.7",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "ipykernel": "7.2.0",
+      "joblib": "1.5.3",
+      "jupyterlab": "4.5.3",
+      "matplotlib": "3.10.8",
+      "nbclient": "0.10.4",
+      "nbformat": "5.10.4",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyarrow": "18.1.0",
+      "pytest": "9.0.2",
+      "python-dotenv": "1.2.2",
+      "requests": "2.32.5",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "setuptools": "82.0.1"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.7",
+    "python_implementation": "CPython",
+    "required_pyarrow_version": "18.1.0"
+  },
+  "local_file_name": "rotten_tomatoes_movies.csv",
+  "matched_dataset_documented_scrape_date": "2023-04-12",
+  "missingness_by_era_diagnostics": {
+    "candidate_by_decade_file": "phase0_candidate_missingness_by_decade.csv",
+    "candidate_by_rt_policy_era_file": "phase0_candidate_missingness_by_rt_policy_era.csv",
+    "candidate_drift_summary_file": "phase0_candidate_missingness_era_drift_summary.csv",
+    "date_eligible_by_decade_file": "phase0_date_eligible_missingness_by_decade.csv",
+    "date_eligible_drift_summary_file": "phase0_date_eligible_missingness_era_drift_summary.csv"
+  },
+  "paired_source_hashes_verified": true,
+  "phase0_rules": {
+    "american_film_filter_applied": false,
+    "critic_criteria_refresh_date": "2018-08-28",
+    "deduplication_rule": "remove redundant exact-copy rows only; conflicting duplicate IDs remain flagged",
+    "feature_runtime_filter_applied": false,
+    "gap_direction_target": "audience_higher / similar_reception / critic_higher",
+    "maximum_theatrical_release_date": "2023-04-12",
+    "minimum_theatrical_release_date": "1970-01-01",
+    "polarity_target": "both_positive / both_negative / audience_positive_critics_negative / critics_positive_audience_negative",
+    "polarized_definition": "exactly one of audience_score or critic_score is >= 60",
+    "population_construction_order": [
+      "remove_redundant_exact_duplicate_rows",
+      "require_parseable_theatrical_release_date",
+      "require_theatrical_release_on_or_after_1970_01_01",
+      "require_theatrical_release_on_or_before_2023_04_12_snapshot",
+      "require_both_rt_target_scores_valid_0_100"
+    ],
+    "positive_score_threshold_points": 60,
+    "primary_gap_threshold_points": 10,
+    "rt_policy_release_era_proxy_semantics": "release_date_proxy_only_not_score_provenance",
+    "score_semantics": "point_in_time_snapshot_values_not_guaranteed_release_time_values",
+    "score_valid_range": [
+      0,
+      100
+    ],
+    "scores_required": [
+      "audience_score",
+      "critic_score"
+    ],
+    "sensitivity_gap_thresholds_points": [
+      5,
+      10,
+      15
+    ],
+    "source_snapshot_date": "2023-04-12",
+    "source_snapshot_date_status": "provisional_pending_exact_dataset_version_confirmation",
+    "verified_audience_launch_date": "2019-05-23"
+  },
+  "polarized_n": 4154,
+  "polarized_pct": 25.18796992481203,
+  "population_first_ledger": [
+    {
+      "description": "Raw source rows",
+      "excluded_from_previous": 0,
+      "remaining_n": 143258,
+      "retained_pct_of_raw": 100.0,
+      "step": "0"
+    },
+    {
+      "description": "Remove redundant exact-copy source rows",
+      "excluded_from_previous": 1204,
+      "remaining_n": 142054,
+      "retained_pct_of_raw": 99.15955827946782,
+      "step": "1"
+    },
+    {
+      "description": "Plus parseable theatrical release date",
+      "excluded_from_previous": 111542,
+      "remaining_n": 30512,
+      "retained_pct_of_raw": 21.298636027307374,
+      "step": "2"
+    },
+    {
+      "description": "Plus theatrical release date on/after study start",
+      "excluded_from_previous": 6214,
+      "remaining_n": 24298,
+      "retained_pct_of_raw": 16.961007413198566,
+      "step": "3"
+    },
+    {
+      "description": "Plus theatrical release date on/before source snapshot",
+      "excluded_from_previous": 116,
+      "remaining_n": 24182,
+      "retained_pct_of_raw": 16.88003462284829,
+      "step": "4"
+    },
+    {
+      "description": "Plus both valid Rotten Tomatoes target scores",
+      "excluded_from_previous": 7690,
+      "remaining_n": 16492,
+      "retained_pct_of_raw": 11.512097055661814,
+      "step": "5"
+    }
+  ],
+  "provenance_status": "UNRESOLVED — confirm exact Kaggle dataset/version before thesis freeze",
+  "python_version_file_sha256": "3ce16e94590543a327d3e5ae412e663206e0ed1b46628ed3dd5ad29caa1ff5ac",
+  "raw_shape": {
+    "columns": 16,
+    "rows": 143258
+  },
+  "resolved_environment_freeze_file": "phase0_resolved_environment.txt",
+  "resolved_environment_freeze_sha256": "54686aa160fbda86a66124f4da6c7cc259fa79b099d81e6e295fa5dad1641284",
+  "row_level_audit": {
+    "candidate_manual_review_n": 1,
+    "file": "phase0_row_eligibility_audit.csv.gz",
+    "rows": 143258
+  },
+  "rt_policy_release_era_proxies": {
+    "critic_criteria_breakpoint_basis": "official_2018_08_28_announcement_date_used_as_operational_release_proxy",
+    "critic_criteria_refresh_date": "2018-08-28",
+    "feb_2019_audience_update_modeled_as_score_regime": false,
+    "release_era_summary_file": "phase0_rt_policy_release_era_summary.csv",
+    "score_provenance_claimed": false,
+    "semantics": "release_date_proxy_only_not_score_provenance",
+    "target_summary_file": "phase0_rt_policy_target_summary.csv",
+    "verified_audience_breakpoint_basis": "official_2019_05_23_launch_date",
+    "verified_audience_launch_date": "2019-05-23"
+  },
+  "schema_contract": {
+    "canonical_columns": [
+      "film_id",
+      "title",
+      "audience_score",
+      "critic_score",
+      "mpa_rating_raw",
+      "rating_contents_raw",
+      "release_date_theaters",
+      "release_date_streaming",
+      "runtime_minutes",
+      "genres_raw",
+      "original_language_raw",
+      "director_raw",
+      "writer_raw",
+      "box_office_raw",
+      "distributor_raw",
+      "sound_mix_raw"
+    ],
+    "effective_config_file": "phase0_effective_config.json",
+    "raw_to_canonical_mapping": {
+      "audienceScore": "audience_score",
+      "boxOffice": "box_office_raw",
+      "director": "director_raw",
+      "distributor": "distributor_raw",
+      "genre": "genres_raw",
+      "id": "film_id",
+      "originalLanguage": "original_language_raw",
+      "rating": "mpa_rating_raw",
+      "ratingContents": "rating_contents_raw",
+      "releaseDateStreaming": "release_date_streaming",
+      "releaseDateTheaters": "release_date_theaters",
+      "runtimeMinutes": "runtime_minutes",
+      "soundMix": "sound_mix_raw",
+      "title": "title",
+      "tomatoMeter": "critic_score",
+      "writer": "writer_raw"
+    },
+    "schema_mapping_file": "phase0_schema_mapping.csv"
+  },
+  "schema_match_candidate_url": "https://www.kaggle.com/datasets/andrezaza/clapper-massive-rotten-tomatoes-movies-and-reviews",
+  "score_availability_diagnostics": {
+    "both_scores_available_n": 16492,
+    "both_scores_available_pct": 68.1994872219006,
+    "by_decade_file": "phase0_score_availability_by_decade.csv",
+    "by_language_file": "phase0_score_availability_by_language.csv",
+    "by_primary_genre_file": "phase0_score_availability_by_primary_genre.csv",
+    "continuous_comparison_file": "phase0_score_availability_continuous_comparison.csv",
+    "date_eligible_population_n": 24182,
+    "metadata_completeness_file": "phase0_score_availability_metadata_completeness.csv",
+    "one_or_both_scores_unavailable_n": 7690,
+    "summary_file": "phase0_score_availability_summary.csv"
+  },
+  "sha256": "7a2e0e33d77def8b5da502227d9465a07c4131055c5a4c55d0653e2a490512bf",
+  "size_bytes": 17396636,
+  "snapshot_date_status": "PROVISIONAL — based on the schema-matching Massive Rotten Tomatoes dataset documentation",
+  "snapshot_measurement": {
+    "post_snapshot_records_excluded_n": 116,
+    "post_snapshot_records_with_both_valid_scores_n": 0,
+    "snapshot_boundary_summary_file": "phase0_snapshot_boundary_summary.csv",
+    "snapshot_lag_by_decade_file": "phase0_snapshot_lag_by_decade.csv",
+    "snapshot_staleness_days_at_thesis_reference": 1233,
+    "snapshot_staleness_years_at_thesis_reference": 3.37583933961683,
+    "source_snapshot_date": "2023-04-12",
+    "staleness_disclosure": "source snapshot predates Fall 2026 thesis by more than three years",
+    "target_interpretation": "RT scores observed in the April 12, 2023 source snapshot; not reconstructed release-time scores",
+    "thesis_reference_date": "2026-08-27"
+  },
+  "source_hash_assertion_required": true,
+  "target_measurement_semantics": "point-in-time Rotten Tomatoes scores observed in the source snapshot, not guaranteed release-time scores",
+  "user_supplied_source_url": "https://www.kaggle.com/datasets/stefanoleone992/rotten-tomatoes-movies-and-critic-reviews-dataset"
+}

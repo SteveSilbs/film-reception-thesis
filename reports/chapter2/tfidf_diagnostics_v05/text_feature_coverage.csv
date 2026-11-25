@@ -1,0 +1,3 @@
+split,n_films,n_nonempty,missing_count,conflict_count,mean_words,median_words,p10_words,p90_words,vocabulary_size_fit_on_training_only,avg_nnz_features_per_film,zero_vector_films,char_ngram_occurrences,char_ngram_unseen_occurrences,char_ngram_occurrence_coverage,mean_per_film_char_ngram_coverage_nonempty,method
+train,9002,8995,7,19,48.0554321262,43,21,79,25000,437.590313264,7,5123863,418331,0.918356326077,0.921356493088,char_wb_3to5_fit_train_only_diagnostic_reconstruction
+validation,2297,2293,4,1,43.5794514584,36,19,78,25000,406.906399652,4,1195540,95999,0.919702393897,0.924133055257,char_wb_3to5_fit_train_only_diagnostic_reconstruction

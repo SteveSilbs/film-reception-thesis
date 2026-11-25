@@ -1,0 +1,83 @@
+{
+  "appendix_figures_selected": 29,
+  "estimator_model_fits_performed": 0,
+  "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+  "historical_task_cis_excluding_zero": 0,
+  "input_hashes": {
+    "phase4a_figures_sha256": "ef5494301671885bc1e48496904175adb9571a57250ed0302abd72076d8b08d7",
+    "phase4a_limitations_sha256": "e53d5733e437b9efd3bd8c429096240aa92aed5f16df8bdec33c4489c2941846",
+    "phase5b_figures_sha256": "714d935eb63445c163e7092ddf74ee875ceddc3ae54d542db6bf3560517f655a",
+    "phase5b_summary_sha256": "607db5d425f3d674e88d90214dc9c34d22e6a1d7519e060c5d9ef6e58f10e2e8",
+    "phase5c_figures_sha256": "9c041527130244a1464b55afae2f24e3aa91eff0ef85001b9da2ff0ff28c6ed8",
+    "phase5c_frozen_sha256": "ecb6e9abd9b7aab2418e7f470cfc029fea6e1330e0c43c385890c241599f3ecc",
+    "phase5c_paired_sha256": "dd1dda78440d743c44a566a4edac06d51818e23f7db0aef07f94cbd768645490",
+    "phase5d_compliance_sha256": "bdaed0d84649175bdbcadc739bd0e1743ec62f4c186e4a8cb5158d45a6d734ce",
+    "phase5d_figures_sha256": "13af83a01fcdd551b3c6f6cbec6937efa6f728f2fff4c490754ac890b10dfb89",
+    "phase5d_paired_sha256": "286c147ba7477796e2dfaa50ba7ffe587d1bc11342f93220c1f40d08cb086421",
+    "phase5d_summary_sha256": "f50f9115f42e279b0d1a6c3a271bb8f1b1a554c42ddf62d7b104b399daa602a4",
+    "phase5d_transport_sha256": "12ebc15c2b10301c9afa7e305c529d3f442c33c0dd3c66ada12143bd707b954e",
+    "phase5er_compliance_sha256": "dfadfa4e7ad9087ea56331ce40df85332557507e0f2fade8d22b0dab2708d926",
+    "phase5er_figures_sha256": "40892185c764c9b0cf376aa4d5e65ca6783dfb5d88ec722458109b90e6398d90",
+    "phase5er_rankings_sha256": "ad8e63c319771fb8edd638ccb2c5dcee138689be5fc3288f8ce147887efd2bc7",
+    "phase5er_sensitivity_sha256": "2c452688d6665de2eb48e02bda742f6a3c55fc0d7537d101d829c9fb5472ef7b",
+    "phase5er_source_audit_sha256": "ff1d6576a304e5e3314470b465f54f7cd69137ed25d3d8c344dca6fddbb93ec0",
+    "phase5er_summary_sha256": "f9962219b931f2bacd9b163380ab889183978571a41cfc2217c1e846137b90d1",
+    "phase5er_support_audit_sha256": "a7c6da61ad4260dac4186ac24d81e8b73effe2eddb26179078903c7b0e09f8f6"
+  },
+  "main_text_figures_selected": 12,
+  "model_v2_overall_conclusion": "modest_task_specific_refinement_not_decisive_breakthrough",
+  "new_independent_v2_test_claim_from_2019_2023_allowed": false,
+  "next_stage": "prospective_external_or_future_cohort_confirmation_only; no retrospective Model V2 retuning",
+  "phase": "definitive_model_v2_analysis_package_v0.1",
+  "phase5c_frozen_v2_specifications_changed": false,
+  "production_company_substituted_with_distributor": false,
+  "prospective_future_data_required_for_new_independent_v2_test": true,
+  "reception_atlas_completed": true,
+  "reception_atlas_support_eligible_entities": 8366,
+  "retuning_or_reselection_performed": false,
+  "status": "definitive_model_v2_analysis_package_complete",
+  "task_results": {
+    "primary_gap_direction_t10": {
+      "development_improvement": 0.00806396513229,
+      "development_v1": 0.47957957099,
+      "development_v2": 0.487643536123,
+      "historical_ci95": [
+        -0.0118179622792,
+        0.0349240121281
+      ],
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": 0.0113774877264,
+      "historical_v1": 0.420170654119,
+      "historical_v2": 0.431548141846,
+      "metric": "macro_f1"
+    },
+    "secondary_polarization_binary": {
+      "development_improvement": 0.00754906894816,
+      "development_v1": 0.507968461668,
+      "development_v2": 0.515517530616,
+      "historical_ci95": [
+        -0.018864585698,
+        0.0130601503746
+      ],
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": -0.00203566581748,
+      "historical_v1": 0.520039205416,
+      "historical_v2": 0.518003539598,
+      "metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "development_improvement": 0.297117786449,
+      "development_v1": 15.566865763,
+      "development_v2": 15.2697479765,
+      "historical_ci95": [
+        -0.0113427119263,
+        0.43575376376
+      ],
+      "historical_ci_excludes_zero": false,
+      "historical_improvement": 0.210035354867,
+      "historical_v1": 19.2671729345,
+      "historical_v2": 19.0571375796,
+      "metric": "mae"
+    }
+  }
+}

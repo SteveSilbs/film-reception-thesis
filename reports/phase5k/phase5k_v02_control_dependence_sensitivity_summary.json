@@ -1,0 +1,17 @@
+{
+  "bootstrap_reps": 5000,
+  "causal_claim_allowed": false,
+  "duplicate_control_event_rows_beyond_unique_people": 19,
+  "estimator_model_fits_performed": 0,
+  "formal_null_hypothesis_tests_performed": 0,
+  "matched_control_rows": 112,
+  "matched_winner_events": 62,
+  "outputs": [
+    "reports/phase5k/phase5k_v02_control_recurrence_diagnostic.csv",
+    "reports/phase5k/phase5k_v02_repeated_control_leave_one_person_out.csv",
+    "reports/phase5k/phase5k_v02_person_linked_multiplier_bootstrap.csv"
+  ],
+  "repeated_control_people": 14,
+  "unique_matched_control_people": 93,
+  "version": "phase5k_v0.2_control_dependence_sensitivity_diagnostic"
+}

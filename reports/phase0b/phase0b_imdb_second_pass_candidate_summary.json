@@ -1,0 +1,29 @@
+{
+  "aka_enriched_candidate_pairs_with_movie_year_filter": 3577,
+  "aka_film_imdb_evidence_pairs": 89761,
+  "aka_raw_matched_evidence_rows": 215713,
+  "auto_acceptance_performed": false,
+  "candidate_year_tolerance": 2,
+  "combined_second_pass_candidate_pairs": 3717,
+  "input_hashes": {
+    "imdb_title_akas_sha256": "00e9224c169402d28782c26254bf03a018baf3dd869ee4a2fc248afc903b9a28",
+    "imdb_title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+    "v02_basics_candidates_sha256": "84660ce87d9d7676660abc0575cfacd7da40bd6de763bff3acecb03001177856",
+    "v02_resolution_sha256": "157475bc021b9e3a52ecb44df5635e49a23588aaec298240f3c36f107994f175"
+  },
+  "output_hashes": {
+    "aka_evidence_aggregate_sha256": "eb8af2e5b3befa8628f11b9ea5f6928a1407f11281121e030a5ccd011328277f",
+    "aka_evidence_rows_sha256": "0593b115236aa0eabb42a940101718de9e4a19940e2c6bc873b6e25f390f9c29",
+    "second_pass_candidates_sha256": "17acfe0d1186773f32711f49c6887ce4c974d814149b8be477e846aff344ee98"
+  },
+  "phase": "0B_imdb_second_pass_candidate_generation_v0.3",
+  "relaxed_basics_candidate_pairs": 2960,
+  "target_scores_used": false,
+  "title_type_filter": "movie",
+  "unresolved_films_with_at_least_one_combined_candidate": 1991,
+  "unresolved_films_with_no_combined_candidate": 417,
+  "us_aka_is_identity_evidence_not_us_theatrical_evidence": true,
+  "v02_accepted_rows_frozen": 14084,
+  "v02_seed_rows": 16492,
+  "v02_unresolved_rows_entering_second_pass": 2408
+}

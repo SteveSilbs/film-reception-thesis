@@ -1,0 +1,25 @@
+{
+  "available_project_mix": [
+    "multi-label genre indicators",
+    "runtime linear and quadratic terms",
+    "English-language and language-missing indicators",
+    "MPA rating group",
+    "director/writer/principal-cast team-size counts",
+    "distributor group (top 25 + other + missing) in extended sensitivity",
+    "production-company count and missingness in extended sensitivity"
+  ],
+  "causal_claim_allowed": false,
+  "future_extended_comparison": "On exact same extended-ready rows, compare its base model with the same model plus core controls, frozen distributor group, and production-company count/missingness.",
+  "future_primary_comparison": "On exact same core-ready rows, compare base experience-stage FE model with the same model plus core observed project-mix controls.",
+  "interpretation_boundary": "Project characteristics may be endogenous consequences of professional experience. Attenuation is therefore a statistical composition result, not causal mediation. Persistence means only that these observed project-mix fields do not explain away the association under the frozen model.",
+  "phase": "Phase 5M v1.7",
+  "purpose": "Freeze a sensitivity testing whether the novice-versus-established film-reception association persists after adjustment for observed contemporaneous project composition.",
+  "reception_columns_loaded_in_v17": false,
+  "reception_models_fit_in_v17": 0,
+  "status": "OUTCOME_BLIND_OBSERVED_PROJECT_MIX_DESIGN_FREEZE",
+  "unavailable_currently": [
+    "validated production budget",
+    "validated explicit franchise/sequel status"
+  ],
+  "version": "phase5m_project_mix_design_freeze_v1.7"
+}

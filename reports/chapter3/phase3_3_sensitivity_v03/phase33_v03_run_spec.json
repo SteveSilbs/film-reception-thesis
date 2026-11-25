@@ -1,0 +1,25 @@
+{
+  "status": "PASS_SENSITIVITIES_WITH_HISTORICAL_FLAGS",
+  "version": "3.3_v0.3",
+  "source_sha256": {
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_creator_panel_reuse_v01\\phase33_four_target_creator_panel.csv.gz": "9b6ca471fbe316f011af15b9b54611de5e9d2069922572fc37e77ebb85cb28a7",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_creator_panel_reuse_v01\\phase33_bridge_audit.json": "01a923626ff2c8bac0877fd71b3ce963c46d9dad2cf9d506b18f952ac44a35ea",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase5l\\phase5l_v01_creator_support.csv.gz": "c66baa0863a0498f9dec101de2f46ebb7c17a1d5fbf20cd9ce7439d5568fcbd3",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_gap_stage_inference_v02\\phase33_four_target_stage_contrasts.csv": "fafeb04affacea0298324a1afb1d9e5b234c490c8b38aa78661d0a0d5ee21350",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_3_gap_stage_inference_v02\\phase33_run_spec.json": "6080993e9ad3d6764a79dcf9fa1f67f3d72b1c2c6224d608041d759c4ff5f2fd"
+  },
+  "primary_rows": 55065,
+  "stayer_rows": 39990,
+  "stayer_people_by_role": {
+    "actor": 1931,
+    "director": 227,
+    "writer": 260
+  },
+  "models": 48,
+  "contrasts": 96,
+  "historical_rounded_mismatches": 2,
+  "no_causal_age_vs_tenure_claim": true,
+  "true_debut_verified": false,
+  "future_original_final_test_used": false
+}

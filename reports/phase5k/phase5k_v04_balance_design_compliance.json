@@ -1,0 +1,33 @@
+{
+  "causal_claim_allowed": false,
+  "control_weighting": "each matched event contributes total control weight 1; each winner event weight 1",
+  "covariates": [
+    "pre_window_acting_film_count",
+    "canonical_prior_acting_film_count",
+    "canonical_prior_active_year_count",
+    "canonical_career_tenure_years",
+    "prior_oscar_acting_nominations_1974plus"
+  ],
+  "estimator_model_fits_performed": 0,
+  "formal_null_hypothesis_tests_performed": 0,
+  "matched_sets_modified": false,
+  "matching_rules_modified": false,
+  "new_reception_comparisons_performed": 0,
+  "p_values_computed": 0,
+  "phase1c_outcomes_file_opened": false,
+  "propensity_model_fit": false,
+  "reception_outcomes_read": false,
+  "smd_0_10_role": "diagnostic convention only; not a significance threshold",
+  "smd_definition": "(winner weighted mean - control event-weighted mean) / sqrt((winner weighted variance + control weighted variance)/2)",
+  "source_freeze_commit": "c339ffec95cc73bf88a3374675dc9dbf54215c85",
+  "source_freeze_tag": "phase5k-v0.3.2",
+  "source_input_sha256": {
+    "data/processed/phase1a_imdb_person_links_v01.csv.gz": "0da52e0b35688b15f5c176ca294546d741dc9f12e281077b5adc165109186fb1",
+    "data/processed/phase1a_metadata_backbone_v01.csv.gz": "fbab7bd12ac3ad1847519961e58cfcade868d8a477ae6c6ff35dac6dc0ef8f9d",
+    "reports/phase5k/phase5k_v01_academy_acting_registry.csv": "aebe9066cb1105efce9c6fb82786310da30d07df887998b5ae45b616abf175b7",
+    "reports/phase5k/phase5k_v01_control_registry.csv": "2a348f1f2d83d53fd8709f90c48efba2683de1bd8d68d5e09feb2453a46a01e4",
+    "reports/phase5k/phase5k_v01_first_win_event_registry.csv": "e3733086f7d1cae9804eaaaabf229ef390de327a0b0b10aec18ebb854e558497",
+    "reports/phase5k/phase5k_v01_identity_crosswalk.csv": "aef08f548836b81c427487ef7b810d7248ed6540a7c3fd824cc75e5092c7b299"
+  },
+  "version": "phase5k_pre_event_covariate_balance_v0.4"
+}

@@ -1,0 +1,123 @@
+version: phase5m_complete_window_debut_cohort_design_freeze_v1.5
+analysis_status: outcome_blind_debut_cohort_replication_freeze_after_v14_survivorship_closeout
+
+inputs:
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+  v14_hashes: reports/phase5m/phase5m_v14_output_hashes.json
+
+snapshot:
+  dmc_lower_release_year: 1970
+  source_upper_release_year: 2023
+  mature_window_latest_debut_year: 2008
+  rationale: at_least_15_calendar_years_from_role_specific_debut_to_2023_upper_boundary
+
+scope:
+  roles: [actor, director, writer]
+  require_phase5l_primary_support: true
+  require_valid_age_band: true
+  require_valid_experience_stage: true
+  require_valid_true_career_age: true
+
+derived_debut:
+  formula: release_year_minus_true_career_age_years
+  require_integer_with_tolerance: 1.0e-6
+  require_constant_within_person_role: true
+
+replication_samples:
+  left_truncation_clean:
+    debut_year_min: 1970
+    debut_year_max: 2023
+    creator_requirements:
+      minimum_unique_films: 5
+      minimum_novice_films: 1
+      minimum_established_films: 1
+  mature_window_primary:
+    debut_year_min: 1970
+    debut_year_max: 2008
+    creator_requirements:
+      minimum_unique_films: 8
+      minimum_novice_films: 2
+      minimum_established_films: 2
+
+debut_cohorts:
+  - label: "1970-1979"
+    min: 1970
+    max: 1979
+  - label: "1980-1989"
+    min: 1980
+    max: 1989
+  - label: "1990-1999"
+    min: 1990
+    max: 1999
+  - label: "2000-2008"
+    min: 2000
+    max: 2008
+
+future_v16_primary_model:
+  sample: mature_window_primary
+  outcomes: [critic_score, audience_score]
+  model: reception_on_experience_stage_plus_age_band_creatorFE_releaseYearFE
+  experience_reference: established
+  focal_term: novice
+  veteran_as_covariate: true
+  chronological_age_band_controls: true
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+future_v16_sensitivities:
+  release_year_standardized_outcomes:
+    outcomes: [critic_score_year_z, audience_score_year_z]
+    same_model: true
+    multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+  broader_left_truncation_clean_sample:
+    outcomes: [critic_score, audience_score]
+    same_model: true
+    multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+  debut_cohort_stratified:
+    sample: mature_window_primary
+    formal_significance_claims: false
+    report_cluster_robust_estimates_if_support_sufficient: true
+    minimum_creators_per_role_cohort: 30
+    minimum_novice_rows_per_role_cohort: 50
+    minimum_established_rows_per_role_cohort: 50
+
+support_gate:
+  primary_minimum_target_rows_per_role: 500
+  primary_minimum_creators_per_role: 75
+  primary_minimum_unique_films_per_role: 300
+  primary_minimum_novice_rows_per_role: 150
+  primary_minimum_established_rows_per_role: 150
+
+interpretation:
+  causal_claim_allowed: false
+  cohort_replication_does_not_eliminate_right_truncation_or_project_selection: true
+  post_1970_debut_reduces_left_truncation_of_DMC_observed_career: true
+  mature_window_reduces_insufficient_followup_for_established_stage: true
+  true_debut_source_limitations_from_v01_v03_still_apply: true
+  actor_principal_credit_limitation_still_applies: true
+  actor_film_reception_is_not_acting_quality: true
+
+outcome_blind_v15:
+  reception_columns_loaded: false
+  reception_models_fit: 0
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - reception
+    - score_gap
+    - tomatometer
+
+outputs:
+  report_dir: reports/phase5m
+  cohort_bridge: reports/phase5m/phase5m_v15_complete_window_cohort_bridge.csv.gz
+  creator_support: reports/phase5m/phase5m_v15_complete_window_creator_support.csv
+  role_support: reports/phase5m/phase5m_v15_complete_window_role_support.csv
+  cohort_support: reports/phase5m/phase5m_v15_debut_cohort_support.csv
+  debut_invariant_audit: reports/phase5m/phase5m_v15_debut_invariant_audit.csv
+  protocol: reports/phase5m/phase5m_v15_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v15_design_compliance.json
+  summary: reports/phase5m/phase5m_v15_summary.json
+  hashes: reports/phase5m/phase5m_v15_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v15_reports_complete.txt

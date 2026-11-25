@@ -1,0 +1,198 @@
+DMC CHAPTER 3.3 v0.3 — STAYER, FILM-COMPOSITION, AND HISTORICAL PARITY
+================================================================================
+STATUS: PASS_SENSITIVITIES_WITH_HISTORICAL_FLAGS
+Exploratory/noncausal; no prospective evaluation or true professional-debut inference.
+Existing v0.2 estimates and Phase 5L artifacts are read-only; no output overwritten.
+PRIMARY PREDECLARED SUPPORT: actor 3466, director 526, writer 677.
+STAYER SUPPORT: actor 1931, director 227, writer 260.
+Model types: 24 stayer, 24 composition-adjusted (creator & release-year FE throughout).
+Two-way creator+film clustered covariance; separate 24-contrast BH and 12-omnibus Holm families per variant/dimension.
+Composition features: MPA group, TMDB release pattern, semantically valid genre indicator flags.
+Exclude genre_literal_* technical flags; reference categories and redundant columns audited.
+Age and observed tenure cannot identify causal aging versus experience.
+
+INPUT HASHES:
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_creator_panel_reuse_v01\phase33_four_target_creator_panel.csv.gz: 9b6ca471fbe316f011af15b9b54611de5e9d2069922572fc37e77ebb85cb28a7
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_creator_panel_reuse_v01\phase33_bridge_audit.json: 01a923626ff2c8bac0877fd71b3ce963c46d9dad2cf9d506b18f952ac44a35ea
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\phase5l\phase5l_v01_creator_support.csv.gz: c66baa0863a0498f9dec101de2f46ebb7c17a1d5fbf20cd9ce7439d5568fcbd3
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet: d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_gap_stage_inference_v02\phase33_four_target_stage_contrasts.csv: fafeb04affacea0298324a1afb1d9e5b234c490c8b38aa78661d0a0d5ee21350
+  C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_gap_stage_inference_v02\phase33_run_spec.json: 6080993e9ad3d6764a79dcf9fa1f67f3d72b1c2c6224d608041d759c4ff5f2fd
+
+MODEL STATUS:
+stayer_unadjusted/actor/age_stage/critic_score: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000336; omnibus_Holm=0.13969
+stayer_unadjusted/actor/age_stage/audience_score: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000699; omnibus_Holm=0.00273
+stayer_unadjusted/actor/age_stage/signed_gap_audience_minus_critic: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000102; omnibus_Holm=1
+stayer_unadjusted/actor/age_stage/absolute_gap: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000107; omnibus_Holm=1
+stayer_unadjusted/actor/observed_career_stage/critic_score: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000633; omnibus_Holm=0.003578
+stayer_unadjusted/actor/observed_career_stage/audience_score: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000853; omnibus_Holm=0.00034832
+stayer_unadjusted/actor/observed_career_stage/signed_gap_audience_minus_critic: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000042; omnibus_Holm=1
+stayer_unadjusted/actor/observed_career_stage/absolute_gap: n=34333; creators=1931; films=9589; adj_covars=0; withinR2=0.000032; omnibus_Holm=1
+stayer_unadjusted/director/age_stage/critic_score: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.001845; omnibus_Holm=1
+stayer_unadjusted/director/age_stage/audience_score: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.001307; omnibus_Holm=1
+stayer_unadjusted/director/age_stage/signed_gap_audience_minus_critic: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.000373; omnibus_Holm=1
+stayer_unadjusted/director/age_stage/absolute_gap: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.000549; omnibus_Holm=1
+stayer_unadjusted/director/observed_career_stage/critic_score: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.004815; omnibus_Holm=0.073243
+stayer_unadjusted/director/observed_career_stage/audience_score: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.000516; omnibus_Holm=1
+stayer_unadjusted/director/observed_career_stage/signed_gap_audience_minus_critic: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.004756; omnibus_Holm=0.14777
+stayer_unadjusted/director/observed_career_stage/absolute_gap: n=2663; creators=227; films=2598; adj_covars=0; withinR2=0.001045; omnibus_Holm=1
+stayer_unadjusted/writer/age_stage/critic_score: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001730; omnibus_Holm=1
+stayer_unadjusted/writer/age_stage/audience_score: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001021; omnibus_Holm=1
+stayer_unadjusted/writer/age_stage/signed_gap_audience_minus_critic: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.000606; omnibus_Holm=1
+stayer_unadjusted/writer/age_stage/absolute_gap: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001342; omnibus_Holm=1
+stayer_unadjusted/writer/observed_career_stage/critic_score: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001387; omnibus_Holm=1
+stayer_unadjusted/writer/observed_career_stage/audience_score: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.000233; omnibus_Holm=1
+stayer_unadjusted/writer/observed_career_stage/signed_gap_audience_minus_critic: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001333; omnibus_Holm=1
+stayer_unadjusted/writer/observed_career_stage/absolute_gap: n=2994; creators=260; films=2505; adj_covars=0; withinR2=0.001551; omnibus_Holm=1
+primary_composition_adjusted/actor/age_stage/critic_score: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.113058; omnibus_Holm=0.077706
+primary_composition_adjusted/actor/age_stage/audience_score: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.130942; omnibus_Holm=0.00041814
+primary_composition_adjusted/actor/age_stage/signed_gap_audience_minus_critic: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.059711; omnibus_Holm=1
+primary_composition_adjusted/actor/age_stage/absolute_gap: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.031235; omnibus_Holm=1
+primary_composition_adjusted/actor/observed_career_stage/critic_score: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.113164; omnibus_Holm=0.0069208
+primary_composition_adjusted/actor/observed_career_stage/audience_score: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.131089; omnibus_Holm=1.3065e-05
+primary_composition_adjusted/actor/observed_career_stage/signed_gap_audience_minus_critic: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.059657; omnibus_Holm=1
+primary_composition_adjusted/actor/observed_career_stage/absolute_gap: n=45164; creators=3466; films=10434; adj_covars=28; withinR2=0.031187; omnibus_Holm=1
+primary_composition_adjusted/director/age_stage/critic_score: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.106450; omnibus_Holm=1
+primary_composition_adjusted/director/age_stage/audience_score: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.140733; omnibus_Holm=1
+primary_composition_adjusted/director/age_stage/signed_gap_audience_minus_critic: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.034461; omnibus_Holm=1
+primary_composition_adjusted/director/age_stage/absolute_gap: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.021697; omnibus_Holm=1
+primary_composition_adjusted/director/observed_career_stage/critic_score: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.108370; omnibus_Holm=0.21827
+primary_composition_adjusted/director/observed_career_stage/audience_score: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.141332; omnibus_Holm=1
+primary_composition_adjusted/director/observed_career_stage/signed_gap_audience_minus_critic: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.035844; omnibus_Holm=0.71797
+primary_composition_adjusted/director/observed_career_stage/absolute_gap: n=4430; creators=526; films=4292; adj_covars=28; withinR2=0.021085; omnibus_Holm=1
+primary_composition_adjusted/writer/age_stage/critic_score: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.092999; omnibus_Holm=1
+primary_composition_adjusted/writer/age_stage/audience_score: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.115650; omnibus_Holm=1
+primary_composition_adjusted/writer/age_stage/signed_gap_audience_minus_critic: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.041027; omnibus_Holm=1
+primary_composition_adjusted/writer/age_stage/absolute_gap: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.029598; omnibus_Holm=0.42438
+primary_composition_adjusted/writer/observed_career_stage/critic_score: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.093459; omnibus_Holm=0.6482
+primary_composition_adjusted/writer/observed_career_stage/audience_score: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.115564; omnibus_Holm=1
+primary_composition_adjusted/writer/observed_career_stage/signed_gap_audience_minus_critic: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.041486; omnibus_Holm=1
+primary_composition_adjusted/writer/observed_career_stage/absolute_gap: n=5471; creators=677; films=4144; adj_covars=28; withinR2=0.027823; omnibus_Holm=1
+
+KEY CONTRASTS (multiplicity-controlled within declared sensitivity families):
+stayer_unadjusted/actor/age_stage/critic_score/young_lt35 vs mid_35_54: est=+1.631; 95% CI [+0.521,+2.741]; q=0.04767; v02=+1.661; delta=-0.030
+stayer_unadjusted/actor/age_stage/critic_score/older_55plus vs mid_35_54: est=-0.113; 95% CI [-1.441,+1.216]; q=0.9125; v02=+0.080; delta=-0.193
+stayer_unadjusted/actor/age_stage/audience_score/young_lt35 vs mid_35_54: est=+1.361; 95% CI [+0.513,+2.209]; q=0.03987; v02=+1.384; delta=-0.023
+stayer_unadjusted/actor/age_stage/audience_score/older_55plus vs mid_35_54: est=+0.736; 95% CI [-0.262,+1.734]; q=0.351; v02=+0.927; delta=-0.190
+stayer_unadjusted/actor/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=-0.270; 95% CI [-1.125,+0.585]; q=0.7566; v02=-0.277; delta=+0.007
+stayer_unadjusted/actor/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+0.849; 95% CI [-0.160,+1.858]; q=0.351; v02=+0.847; delta=+0.002
+stayer_unadjusted/actor/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+0.037; 95% CI [-0.509,+0.584]; q=0.9125; v02=+0.115; delta=-0.078
+stayer_unadjusted/actor/age_stage/absolute_gap/older_55plus vs mid_35_54: est=+0.511; 95% CI [-0.141,+1.163]; q=0.351; v02=+0.426; delta=+0.085
+stayer_unadjusted/actor/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+1.942; 95% CI [+0.860,+3.024]; q=0.005235; v02=+1.294; delta=+0.648
+stayer_unadjusted/actor/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=+0.424; 95% CI [-0.814,+1.663]; q=0.7105; v02=+1.040; delta=-0.616
+stayer_unadjusted/actor/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+1.799; 95% CI [+0.993,+2.605]; q=0.0002931; v02=+1.609; delta=+0.191
+stayer_unadjusted/actor/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=+0.019; 95% CI [-0.924,+0.962]; q=0.9683; v02=+0.669; delta=-0.649
+stayer_unadjusted/actor/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=-0.143; 95% CI [-0.966,+0.681]; q=0.8074; v02=+0.315; delta=-0.457
+stayer_unadjusted/actor/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=-0.405; 95% CI [-1.383,+0.573]; q=0.7105; v02=-0.371; delta=-0.034
+stayer_unadjusted/actor/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=-0.203; 95% CI [-0.741,+0.335]; q=0.7105; v02=-0.022; delta=-0.181
+stayer_unadjusted/actor/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=-0.091; 95% CI [-0.738,+0.555]; q=0.8165; v02=+0.008; delta=-0.099
+stayer_unadjusted/director/age_stage/critic_score/young_lt35 vs mid_35_54: est=-0.323; 95% CI [-3.992,+3.347]; q=0.9125; v02=+0.389; delta=-0.712
+stayer_unadjusted/director/age_stage/critic_score/older_55plus vs mid_35_54: est=-3.139; 95% CI [-6.393,+0.115]; q=0.351; v02=-2.419; delta=-0.720
+stayer_unadjusted/director/age_stage/audience_score/young_lt35 vs mid_35_54: est=-0.482; 95% CI [-3.399,+2.436]; q=0.8955; v02=-0.036; delta=-0.446
+stayer_unadjusted/director/age_stage/audience_score/older_55plus vs mid_35_54: est=-1.993; 95% CI [-4.779,+0.793]; q=0.351; v02=-1.320; delta=-0.673
+stayer_unadjusted/director/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=-0.159; 95% CI [-2.994,+2.676]; q=0.9125; v02=-0.425; delta=+0.266
+stayer_unadjusted/director/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+1.146; 95% CI [-1.520,+3.812]; q=0.6392; v02=+1.099; delta=+0.047
+stayer_unadjusted/director/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+0.779; 95% CI [-1.454,+3.012]; q=0.7413; v02=+1.077; delta=-0.298
+stayer_unadjusted/director/age_stage/absolute_gap/older_55plus vs mid_35_54: est=+0.454; 95% CI [-1.456,+2.363]; q=0.8552; v02=+0.294; delta=+0.159
+stayer_unadjusted/director/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+4.684; 95% CI [+1.589,+7.779]; q=0.02412; v02=+3.062; delta=+1.622
+stayer_unadjusted/director/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=-3.375; 95% CI [-6.910,+0.160]; q=0.2307; v02=+0.869; delta=-4.244
+stayer_unadjusted/director/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+1.284; 95% CI [-1.333,+3.901]; q=0.6942; v02=+0.633; delta=+0.651
+stayer_unadjusted/director/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=-0.510; 95% CI [-3.300,+2.280]; q=0.8074; v02=+1.288; delta=-1.798
+stayer_unadjusted/director/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=-3.400; 95% CI [-5.978,-0.822]; q=0.05848; v02=-2.428; delta=-0.972
+stayer_unadjusted/director/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=+2.865; 95% CI [-0.074,+5.804]; q=0.2307; v02=+0.419; delta=+2.446
+stayer_unadjusted/director/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=+0.731; 95% CI [-0.888,+2.350]; q=0.6942; v02=+0.258; delta=+0.473
+stayer_unadjusted/director/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=+0.863; 95% CI [-1.048,+2.775]; q=0.6942; v02=+0.437; delta=+0.427
+stayer_unadjusted/writer/age_stage/critic_score/young_lt35 vs mid_35_54: est=+2.383; 95% CI [-0.927,+5.693]; q=0.351; v02=+2.056; delta=+0.327
+stayer_unadjusted/writer/age_stage/critic_score/older_55plus vs mid_35_54: est=-3.511; 95% CI [-6.996,-0.026]; q=0.351; v02=-3.099; delta=-0.412
+stayer_unadjusted/writer/age_stage/audience_score/young_lt35 vs mid_35_54: est=+1.127; 95% CI [-1.464,+3.717]; q=0.6392; v02=+1.043; delta=+0.083
+stayer_unadjusted/writer/age_stage/audience_score/older_55plus vs mid_35_54: est=-2.219; 95% CI [-5.088,+0.650]; q=0.351; v02=-2.318; delta=+0.099
+stayer_unadjusted/writer/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=-1.256; 95% CI [-3.775,+1.263]; q=0.6392; v02=-1.012; delta=-0.244
+stayer_unadjusted/writer/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+1.292; 95% CI [-1.409,+3.992]; q=0.6392; v02=+0.781; delta=+0.511
+stayer_unadjusted/writer/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+1.558; 95% CI [-0.333,+3.449]; q=0.351; v02=+1.628; delta=-0.070
+stayer_unadjusted/writer/age_stage/absolute_gap/older_55plus vs mid_35_54: est=-0.360; 95% CI [-2.120,+1.400]; q=0.8693; v02=-0.274; delta=-0.087
+stayer_unadjusted/writer/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+2.692; 95% CI [-0.405,+5.789]; q=0.2653; v02=+2.335; delta=+0.356
+stayer_unadjusted/writer/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=-1.700; 95% CI [-5.209,+1.809]; q=0.6942; v02=+0.668; delta=-2.367
+stayer_unadjusted/writer/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+0.751; 95% CI [-1.892,+3.394]; q=0.7455; v02=+0.920; delta=-0.169
+stayer_unadjusted/writer/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=-0.806; 95% CI [-3.739,+2.127]; q=0.7455; v02=+0.312; delta=-1.118
+stayer_unadjusted/writer/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=-1.941; 95% CI [-4.250,+0.368]; q=0.2653; v02=-1.415; delta=-0.526
+stayer_unadjusted/writer/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=+0.894; 95% CI [-1.724,+3.512]; q=0.7105; v02=-0.355; delta=+1.249
+stayer_unadjusted/writer/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=+1.485; 95% CI [-0.106,+3.076]; q=0.2307; v02=+0.474; delta=+1.011
+stayer_unadjusted/writer/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=-0.316; 95% CI [-2.184,+1.552]; q=0.8074; v02=-0.119; delta=-0.198
+primary_composition_adjusted/actor/age_stage/critic_score/young_lt35 vs mid_35_54: est=+1.393; 95% CI [+0.471,+2.316]; q=0.03684; v02=+1.661; delta=-0.268
+primary_composition_adjusted/actor/age_stage/critic_score/older_55plus vs mid_35_54: est=+0.112; 95% CI [-0.999,+1.223]; q=0.8683; v02=+0.080; delta=+0.032
+primary_composition_adjusted/actor/age_stage/audience_score/young_lt35 vs mid_35_54: est=+1.102; 95% CI [+0.411,+1.793]; q=0.03684; v02=+1.384; delta=-0.282
+primary_composition_adjusted/actor/age_stage/audience_score/older_55plus vs mid_35_54: est=+0.894; 95% CI [+0.087,+1.701]; q=0.179; v02=+0.927; delta=-0.032
+primary_composition_adjusted/actor/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=-0.291; 95% CI [-1.031,+0.448]; q=0.7033; v02=-0.277; delta=-0.015
+primary_composition_adjusted/actor/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+0.782; 95% CI [-0.113,+1.678]; q=0.321; v02=+0.847; delta=-0.064
+primary_composition_adjusted/actor/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+0.050; 95% CI [-0.437,+0.536]; q=0.8683; v02=+0.115; delta=-0.065
+primary_composition_adjusted/actor/age_stage/absolute_gap/older_55plus vs mid_35_54: est=+0.357; 95% CI [-0.223,+0.938]; q=0.5985; v02=+0.426; delta=-0.068
+primary_composition_adjusted/actor/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+1.053; 95% CI [+0.170,+1.936]; q=0.1658; v02=+1.294; delta=-0.241
+primary_composition_adjusted/actor/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=+1.105; 95% CI [+0.022,+2.187]; q=0.188; v02=+1.040; delta=+0.065
+primary_composition_adjusted/actor/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+1.336; 95% CI [+0.686,+1.985]; q=0.001347; v02=+1.609; delta=-0.273
+primary_composition_adjusted/actor/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=+0.752; 95% CI [-0.046,+1.550]; q=0.2218; v02=+0.669; delta=+0.083
+primary_composition_adjusted/actor/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=+0.282; 95% CI [-0.429,+0.994]; q=0.7011; v02=+0.315; delta=-0.032
+primary_composition_adjusted/actor/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=-0.353; 95% CI [-1.226,+0.521]; q=0.7011; v02=-0.371; delta=+0.019
+primary_composition_adjusted/actor/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=-0.069; 95% CI [-0.546,+0.408]; q=0.8911; v02=-0.022; delta=-0.047
+primary_composition_adjusted/actor/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=-0.041; 95% CI [-0.633,+0.551]; q=0.9105; v02=+0.008; delta=-0.049
+primary_composition_adjusted/director/age_stage/critic_score/young_lt35 vs mid_35_54: est=-0.669; 95% CI [-3.438,+2.101]; q=0.8683; v02=+0.389; delta=-1.058
+primary_composition_adjusted/director/age_stage/critic_score/older_55plus vs mid_35_54: est=-1.132; 95% CI [-3.628,+1.365]; q=0.6946; v02=-2.419; delta=+1.288
+primary_composition_adjusted/director/age_stage/audience_score/young_lt35 vs mid_35_54: est=-0.477; 95% CI [-2.661,+1.707]; q=0.8683; v02=-0.036; delta=-0.441
+primary_composition_adjusted/director/age_stage/audience_score/older_55plus vs mid_35_54: est=-0.250; 95% CI [-2.272,+1.773]; q=0.8683; v02=-1.320; delta=+1.071
+primary_composition_adjusted/director/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=+0.192; 95% CI [-2.074,+2.457]; q=0.8683; v02=-0.425; delta=+0.617
+primary_composition_adjusted/director/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+0.882; 95% CI [-1.195,+2.960]; q=0.6946; v02=+1.099; delta=-0.217
+primary_composition_adjusted/director/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+1.252; 95% CI [-0.494,+2.998]; q=0.4799; v02=+1.077; delta=+0.175
+primary_composition_adjusted/director/age_stage/absolute_gap/older_55plus vs mid_35_54: est=+0.183; 95% CI [-1.300,+1.665]; q=0.8683; v02=+0.294; delta=-0.112
+primary_composition_adjusted/director/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+2.788; 95% CI [+0.426,+5.151]; q=0.1658; v02=+3.062; delta=-0.273
+primary_composition_adjusted/director/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=+1.129; 95% CI [-1.612,+3.870]; q=0.7011; v02=+0.869; delta=+0.260
+primary_composition_adjusted/director/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+0.662; 95% CI [-1.247,+2.571]; q=0.7011; v02=+0.633; delta=+0.029
+primary_composition_adjusted/director/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=+1.266; 95% CI [-0.912,+3.445]; q=0.6686; v02=+1.288; delta=-0.022
+primary_composition_adjusted/director/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=-2.126; 95% CI [-4.062,-0.190]; q=0.188; v02=-2.428; delta=+0.302
+primary_composition_adjusted/director/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=+0.138; 95% CI [-2.260,+2.535]; q=0.9105; v02=+0.419; delta=-0.282
+primary_composition_adjusted/director/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=+0.219; 95% CI [-1.037,+1.475]; q=0.8911; v02=+0.258; delta=-0.039
+primary_composition_adjusted/director/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=+0.569; 95% CI [-1.046,+2.185]; q=0.7011; v02=+0.437; delta=+0.133
+primary_composition_adjusted/writer/age_stage/critic_score/young_lt35 vs mid_35_54: est=+1.452; 95% CI [-1.018,+3.922]; q=0.5985; v02=+2.056; delta=-0.604
+primary_composition_adjusted/writer/age_stage/critic_score/older_55plus vs mid_35_54: est=-2.569; 95% CI [-5.134,-0.005]; q=0.2379; v02=-3.099; delta=+0.530
+primary_composition_adjusted/writer/age_stage/audience_score/young_lt35 vs mid_35_54: est=+0.897; 95% CI [-0.892,+2.686]; q=0.6946; v02=+1.043; delta=-0.146
+primary_composition_adjusted/writer/age_stage/audience_score/older_55plus vs mid_35_54: est=-1.741; 95% CI [-3.777,+0.294]; q=0.321; v02=-2.318; delta=+0.577
+primary_composition_adjusted/writer/age_stage/signed_gap_audience_minus_critic/young_lt35 vs mid_35_54: est=-0.555; 95% CI [-2.471,+1.361]; q=0.8555; v02=-1.012; delta=+0.458
+primary_composition_adjusted/writer/age_stage/signed_gap_audience_minus_critic/older_55plus vs mid_35_54: est=+0.828; 95% CI [-1.103,+2.760]; q=0.6946; v02=+0.781; delta=+0.047
+primary_composition_adjusted/writer/age_stage/absolute_gap/young_lt35 vs mid_35_54: est=+1.816; 95% CI [+0.388,+3.245]; q=0.1015; v02=+1.628; delta=+0.188
+primary_composition_adjusted/writer/age_stage/absolute_gap/older_55plus vs mid_35_54: est=-0.201; 95% CI [-1.483,+1.081]; q=0.8683; v02=-0.274; delta=+0.073
+primary_composition_adjusted/writer/observed_career_stage/critic_score/early_0_9 vs middle_10_19: est=+2.224; 95% CI [+0.029,+4.418]; q=0.188; v02=+2.335; delta=-0.111
+primary_composition_adjusted/writer/observed_career_stage/critic_score/late_20plus vs middle_10_19: est=+0.963; 95% CI [-1.715,+3.641]; q=0.7011; v02=+0.668; delta=+0.295
+primary_composition_adjusted/writer/observed_career_stage/audience_score/early_0_9 vs middle_10_19: est=+1.020; 95% CI [-0.825,+2.865]; q=0.6686; v02=+0.920; delta=+0.100
+primary_composition_adjusted/writer/observed_career_stage/audience_score/late_20plus vs middle_10_19: est=+0.669; 95% CI [-1.498,+2.837]; q=0.7265; v02=+0.312; delta=+0.357
+primary_composition_adjusted/writer/observed_career_stage/signed_gap_audience_minus_critic/early_0_9 vs middle_10_19: est=-1.204; 95% CI [-2.864,+0.456]; q=0.4655; v02=-1.415; delta=+0.211
+primary_composition_adjusted/writer/observed_career_stage/signed_gap_audience_minus_critic/late_20plus vs middle_10_19: est=-0.293; 95% CI [-2.349,+1.763]; q=0.8911; v02=-0.355; delta=+0.062
+primary_composition_adjusted/writer/observed_career_stage/absolute_gap/early_0_9 vs middle_10_19: est=+0.462; 95% CI [-0.747,+1.671]; q=0.7011; v02=+0.474; delta=-0.012
+primary_composition_adjusted/writer/observed_career_stage/absolute_gap/late_20plus vs middle_10_19: est=-0.133; 95% CI [-1.642,+1.376]; q=0.9105; v02=-0.119; delta=-0.015
+
+HISTORICAL ROUNDED-DOSSIER PARITY:
+actor/age_stage/critic_score/young_lt35 vs mid_35_54: prior=+1.661; v02=+1.661; delta=-0.000; MATCH_WITHIN_ROUNDING
+actor/age_stage/critic_score/older_55plus vs mid_35_54: prior=+0.080; v02=+0.080; delta=-0.000; MATCH_WITHIN_ROUNDING
+actor/age_stage/audience_score/young_lt35 vs mid_35_54: prior=+1.384; v02=+1.384; delta=+0.000; MATCH_WITHIN_ROUNDING
+actor/age_stage/audience_score/older_55plus vs mid_35_54: prior=+0.927; v02=+0.927; delta=-0.000; MATCH_WITHIN_ROUNDING
+actor/observed_career_stage/critic_score/early_0_9 vs middle_10_19: prior=+1.294; v02=+1.294; delta=-0.000; MATCH_WITHIN_ROUNDING
+actor/observed_career_stage/audience_score/early_0_9 vs middle_10_19: prior=+1.609; v02=+1.609; delta=-0.000; MATCH_WITHIN_ROUNDING
+director/age_stage/critic_score/young_lt35 vs mid_35_54: prior=+0.389; v02=+0.389; delta=+0.000; MATCH_WITHIN_ROUNDING
+director/age_stage/critic_score/older_55plus vs mid_35_54: prior=-2.419; v02=-2.419; delta=-0.000; MATCH_WITHIN_ROUNDING
+director/age_stage/audience_score/young_lt35 vs mid_35_54: prior=-0.036; v02=-0.036; delta=+0.000; MATCH_WITHIN_ROUNDING
+director/age_stage/audience_score/older_55plus vs mid_35_54: prior=-1.320; v02=-1.320; delta=-0.000; MATCH_WITHIN_ROUNDING
+director/observed_career_stage/critic_score/early_0_9 vs middle_10_19: prior=+3.062; v02=+3.062; delta=-0.000; MATCH_WITHIN_ROUNDING
+director/observed_career_stage/audience_score/early_0_9 vs middle_10_19: prior=+0.633; v02=+0.633; delta=+0.000; MATCH_WITHIN_ROUNDING
+writer/age_stage/critic_score/young_lt35 vs mid_35_54: prior=+2.056; v02=+2.056; delta=-0.000; MATCH_WITHIN_ROUNDING
+writer/age_stage/critic_score/older_55plus vs mid_35_54: prior=-3.099; v02=-3.099; delta=-0.000; MATCH_WITHIN_ROUNDING
+writer/age_stage/audience_score/young_lt35 vs mid_35_54: prior=+1.043; v02=+1.043; delta=+0.000; MATCH_WITHIN_ROUNDING
+writer/age_stage/audience_score/older_55plus vs mid_35_54: prior=-2.318; v02=-2.318; delta=-0.000; MATCH_WITHIN_ROUNDING
+writer/observed_career_stage/critic_score/early_0_9 vs middle_10_19: prior=+2.781; v02=+2.335; delta=-0.446; DIFFERENCE_REQUIRES_SOURCE_REVIEW
+writer/observed_career_stage/audience_score/early_0_9 vs middle_10_19: prior=+1.272; v02=+0.920; delta=-0.352; DIFFERENCE_REQUIRES_SOURCE_REVIEW
+
+WARNINGS AND INTERPRETIVE BOUNDARIES:
+Different stayer and original primary samples are not paired estimands on the same people.
+A change in point estimates after composition adjustment is not itself proof of mediation.
+Historical rounded-dossier parity differs from exact raw-artifact parity.
+The v0.2 writer early career estimate discrepancy must not be labeled replicated.
+Multiple past validation looks mean new sensitivity results are exploratory.
+Signed gap is algebraically critic-audience; absolute gap is its absolute value.
+Some categorical flags may reflect post-release selection; interpret adjustment descriptively.
+Age coverage is selectively missing; especially among writers.

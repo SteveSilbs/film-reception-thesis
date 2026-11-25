@@ -1,0 +1,207 @@
+version: phase5m_project_mix_design_freeze_v1.7
+analysis_status: outcome_blind_observed_project_mix_sensitivity_freeze_after_v16
+
+inputs:
+  experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  experience_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+  v16_hashes: reports/phase5m/phase5m_v16_output_hashes.json
+
+  canonical_film_metadata_parquet: data/processed/dmc_us_theatrical_master_1970_2023-04-12_v01.parquet
+
+scope:
+  roles: [actor, director, writer]
+  require_phase5l_primary_support: true
+  require_valid_experience_stage: true
+  require_valid_chronological_age_band: true
+
+film_join:
+  preferred_direct_key:
+    left: film_key
+    right: imdb_id
+  fallback:
+    enabled: true
+    key: normalized_title_plus_release_year
+    left_title: film_title
+    right_title: title
+    require_unique_master_key: true
+    require_unique_bridge_film_key_mapping: true
+  minimum_join_coverage: 0.98
+  fail_if_one_film_key_maps_to_multiple_imdb_ids: true
+
+project_mix:
+  core:
+    genre_columns:
+      - genre_action
+      - genre_adventure
+      - genre_animation
+      - genre_anime
+      - genre_biography
+      - genre_comedy
+      - genre_crime
+      - genre_documentary
+      - genre_drama
+      - genre_fantasy
+      - genre_history
+      - genre_holiday
+      - genre_horror
+      - genre_kids_family
+      - genre_lgbtq
+      - genre_music
+      - genre_musical
+      - genre_mystery_thriller
+      - genre_romance
+      - genre_sci_fi
+      - genre_sports
+      - genre_sports_fitness
+      - genre_war
+      - genre_western
+    runtime_column: runtime_minutes
+    runtime_transform:
+      center_scale_from_outcome_blind_primary_support_bridge: true
+      include_linear: true
+      include_square: true
+    language_columns:
+      - language_english
+      - language_missing
+    mpa_rating_column: mpa_rating_group
+    team_size_columns:
+      - director_count
+      - writer_count
+      - principal_cast_count
+
+  extended:
+    include_core: true
+    distributor_column: distributor
+    distributor_grouping:
+      top_n_by_unique_films: 25
+      other_level: __OTHER__
+      missing_level: __MISSING__
+      frozen_from_outcome_blind_bridge: true
+    production_company_count_column: production_company_count
+    production_company_transform:
+      filled_zero_plus_missing_indicator: true
+      include_log1p_count: true
+
+not_available_in_current_schema:
+  budget: true
+  explicit_franchise_or_sequel_indicator: true
+  reason: >
+    The project-mix schema preflight did not surface a canonical budget field or
+    a validated franchise/sequel indicator in the current processed modeling sources.
+    v1.7 does not infer either construct from titles.
+
+support_gate:
+  minimum_join_coverage: 0.98
+  minimum_rows_per_role: 500
+  minimum_creators_per_role: 100
+  minimum_unique_films_per_role: 300
+  minimum_novice_rows_per_role: 150
+  minimum_established_rows_per_role: 150
+  minimum_creators_with_novice_and_established_per_role: 50
+
+future_v18_base_model:
+  outcomes: [critic_score, audience_score]
+  sample: project_mix_core_ready_rows
+  model: >
+    reception ~ novice + veteran + chronological_age_band +
+    creator_FE + release_year_FE
+  experience_reference: established
+  focal_term: novice
+  covariance: two_way_cluster_creator_and_film
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+future_v18_core_project_mix_model:
+  same_rows_as_base_within_role_outcome: true
+  add:
+    - frozen_genre_dummies
+    - runtime_linear_and_square
+    - language_english_and_missing
+    - mpa_rating_group_dummies
+    - director_writer_principal_cast_counts
+  model: >
+    reception ~ novice + veteran + chronological_age_band + core_project_mix +
+    creator_FE + release_year_FE
+  focal_term: novice
+  covariance: two_way_cluster_creator_and_film
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+future_v18_extended_project_mix_model:
+  authorization: only_if_v17_extended_support_ready_for_role
+  same_rows_as_extended_base_within_role_outcome: true
+  add:
+    - core_project_mix
+    - frozen_top25_distributor_group
+    - log1p_production_company_count
+    - production_company_missing_indicator
+  covariance: two_way_cluster_creator_and_film
+  multiplicity: benjamini_hochberg_across_supported_role_outcome_novice_tests
+  note: >
+    If fewer than all three roles pass extended support, the multiplicity family
+    contains only the role/outcome cells authorized by this outcome-blind freeze.
+
+future_v18_reporting:
+  required_same_sample_comparisons:
+    - base_vs_core_on_exact_core_rows
+    - extended_base_vs_extended_on_exact_extended_rows
+  coefficient_change_inference:
+    formally_tested: false
+    interpretation: descriptive_attenuation_or_amplification_only
+  report:
+    - novice_coefficient_raw_points
+    - 95pct_clustered_CI
+    - effect_SD_units
+    - BH_adjusted_p
+    - descriptive_percent_attenuation_vs_same_sample_base
+    - sample_size
+    - creator_clusters
+    - film_clusters
+
+future_v18_diagnostics:
+  project_mix_stage_balance:
+    report_stage_means_or_shares_for:
+      - runtime_z
+      - runtime_z_squared
+      - language_english
+      - mpa_rating_group
+      - genre_family
+      - team_size
+      - distributor_group
+      - production_company_count
+  multicollinearity:
+    fail_on_residualized_rank_deficiency: true
+    drop_only_fully_absorbed_nuisance_terms: true
+    never_drop_novice_focal_term: true
+
+interpretation:
+  causal_claim_allowed: false
+  mediation_claim_allowed: false
+  core_controls_may_be_endogenous_to_experience_stage: true
+  attenuation_means_observed_project_composition_statistically_accounts_for_part_of_association: true
+  persistence_means_observed_project_mix_does_not_explain_away_association_under_this_specification: true
+  budget_and_franchise_remain_unmeasured: true
+  actor_film_reception_is_not_acting_quality: true
+
+outcome_blind_v17:
+  reception_columns_loaded: false
+  reception_models_fit: 0
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - reception
+    - tomatometer
+    - audience_score
+
+outputs:
+  report_dir: reports/phase5m
+  project_mix_bridge: reports/phase5m/phase5m_v17_project_mix_bridge.csv.gz
+  film_mapping_audit: reports/phase5m/phase5m_v17_film_mapping_audit.csv
+  feature_coverage_audit: reports/phase5m/phase5m_v17_project_mix_feature_coverage.csv
+  role_support: reports/phase5m/phase5m_v17_project_mix_role_support.csv
+  stage_balance_design: reports/phase5m/phase5m_v17_stage_balance_design.csv
+  frozen_feature_spec: reports/phase5m/phase5m_v17_frozen_project_mix_feature_spec.json
+  source_fingerprint: reports/phase5m/phase5m_v17_project_mix_source_fingerprint.json
+  protocol: reports/phase5m/phase5m_v17_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v17_design_compliance.json
+  summary: reports/phase5m/phase5m_v17_summary.json
+  hashes: reports/phase5m/phase5m_v17_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v17_reports_complete.txt

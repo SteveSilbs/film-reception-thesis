@@ -1,0 +1,28 @@
+{
+  "status": "PASS_READ_ONLY_POST_SELECTION_CLOSEOUT",
+  "no_new_models": true,
+  "no_new_tests": true,
+  "frozen_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "master_verified_locally": true,
+  "inputs": {
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_8_quantile_sensitivity_v01\\chapter38_period_restriction_sensitivity.csv": {
+      "sha256": "39ddcd4413a5fd81d92eb5fe9e66d74462ef521253c3f91352babe14bd4e09ab",
+      "bytes": 1503
+    },
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_8_quantile_sensitivity_v01\\chapter38_extended_bootstrap_tests.csv": {
+      "sha256": "f9a47707649c42c4500e4ab57508831497fdfb5d908efbcf071047043d11310b",
+      "bytes": 840
+    },
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\phase3_8_quantile_sensitivity_v01\\chapter38_summary.txt": {
+      "sha256": "77ba5363d05fdd27af0227da82dbadfeb0db743e8b0a0a6b6b66384fc8094941",
+      "bytes": 5117
+    },
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet": {
+      "sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+      "bytes": 17270263
+    }
+  },
+  "original_bootstrap_draws": 99,
+  "extended_bootstrap_draws": 299,
+  "open_writer_specification_audit": true
+}

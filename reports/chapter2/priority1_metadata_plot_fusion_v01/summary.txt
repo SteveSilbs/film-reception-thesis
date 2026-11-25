@@ -1,0 +1,31 @@
+DMC PRIORITY #1 — METADATA + PLOT-TEXT FUSION v0.1
+STATUS: PASS_EXPLORATORY_HISTORICAL_AND_EXPOSED_VALIDATION
+NOT A CERTIFIED PRERELEASE FORECAST. TMDb/OMDb plot descriptions have unknown historical availability.
+PUBLISHED METADATA INCUMBENT SETTINGS RECONSTRUCTED; NUMERICAL PARITY NOT ESTABLISHED.
+NO FINAL-TEST EVALUATION. Already exposed Phase 1C validation: descriptive only.
+
+                     population         target       model    n     mae    rmse     r2
+historical_training_outer_folds   critic_score    metadata 5646 18.4195 22.9654 0.3091
+historical_training_outer_folds   critic_score        plot 5646 22.7200 26.8863 0.0530
+historical_training_outer_folds   critic_score      fusion 5646 18.4195 22.9654 0.3091
+historical_training_outer_folds   critic_score equal_blend 5646 19.6002 23.3985 0.2828
+historical_training_outer_folds audience_score    metadata 5646 13.0020 16.1939 0.3250
+historical_training_outer_folds audience_score        plot 5646 15.9236 19.2166 0.0495
+historical_training_outer_folds audience_score      fusion 5646 13.0020 16.1939 0.3250
+historical_training_outer_folds audience_score equal_blend 5646 13.9452 17.0173 0.2546
+     exposed_phase1c_validation   critic_score    metadata 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score        plot 2293 23.8289 27.5179 0.0854
+     exposed_phase1c_validation   critic_score      fusion 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score equal_blend 2293 20.8910 24.5054 0.2747
+     exposed_phase1c_validation audience_score    metadata 2293 13.7741 16.9927 0.3388
+     exposed_phase1c_validation audience_score        plot 2293 16.5809 20.0305 0.0813
+     exposed_phase1c_validation audience_score      fusion 2293 13.7741 16.9927 0.3388
+     exposed_phase1c_validation audience_score equal_blend 2293 14.6504 17.7282 0.2803
+
+Paired bootstrap: metadata MAE minus guarded fusion MAE (positive favors fusion).
+                     population         target  n_films  point_advantage_metadata_mae_minus_fusion_mae  percentile_2p5  median  percentile_97p5  repetitions                                                                                                                note
+historical_training_outer_folds   critic_score     5646                                            0.0             0.0     0.0              0.0         3000 Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+historical_training_outer_folds audience_score     5646                                            0.0             0.0     0.0              0.0         3000 Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+     exposed_phase1c_validation   critic_score     2293                                            0.0             0.0     0.0              0.0         3000 Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+     exposed_phase1c_validation audience_score     2293                                            0.0             0.0     0.0              0.0         3000 Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+Fusion weight was selected ONLY from earlier inner expanding historical folds.

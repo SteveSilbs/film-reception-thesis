@@ -1,0 +1,541 @@
+{
+  "figure_selection": [
+    {
+      "figure_stem": "phase3b_fig01_primary_performance_timeline",
+      "reporting_role": "main_text",
+      "role_order": 1,
+      "selection_rationale": "Shows temporal model-development, validation, and locked final-test performance in one panel.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig02_primary_confusion_matrix",
+      "reporting_role": "main_text",
+      "role_order": 2,
+      "selection_rationale": "Most compact visualization of the primary classifier's asymmetric error structure.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig04_outcome_class_shift",
+      "reporting_role": "main_text",
+      "role_order": 3,
+      "selection_rationale": "Documents outcome-distribution shift between validation and final-test eras.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig05_release_pattern_shift",
+      "reporting_role": "main_text",
+      "role_order": 4,
+      "selection_rationale": "Documents the largest ordinary categorical covariate shift and a repeatedly important predictor.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig06_regression_mae_by_year",
+      "reporting_role": "main_text",
+      "role_order": 5,
+      "selection_rationale": "Shows temporal deterioration in exact score-gap prediction.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig11_primary_gap_direction_t10_permutation_importance",
+      "reporting_role": "main_text",
+      "role_order": 6,
+      "selection_rationale": "Primary interpretability figure identifying stable predictive associations.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3c_fig01_primary_final_test_reliability",
+      "reporting_role": "main_text",
+      "role_order": 7,
+      "selection_rationale": "Shows the final-test improvement from validation-trained temperature scaling without changing class predictions.",
+      "source_phase": "phase3c"
+    },
+    {
+      "figure_stem": "phase3c_fig04_polarization_threshold_transport",
+      "reporting_role": "main_text",
+      "role_order": 8,
+      "selection_rationale": "Shows the transported threshold's recall/specificity tradeoff without redefining the Phase 2C result.",
+      "source_phase": "phase3c"
+    },
+    {
+      "figure_stem": "phase3b_fig03_primary_per_class",
+      "reporting_role": "appendix",
+      "role_order": 1,
+      "selection_rationale": "Detailed class-wise precision/recall/F1 retained for appendix support.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig07_regression_bias_by_year",
+      "reporting_role": "appendix",
+      "role_order": 2,
+      "selection_rationale": "Supports the critic-favoring/audience-underprediction residual-bias interpretation.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig08_primary_confidence_accuracy",
+      "reporting_role": "appendix",
+      "role_order": 3,
+      "selection_rationale": "Diagnostic evidence for overconfidence prior to Phase 3C calibration.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig09_polarization_probability_diagnostic",
+      "reporting_role": "appendix",
+      "role_order": 4,
+      "selection_rationale": "Diagnostic evidence for weakly calibrated polarization probabilities prior to recalibration.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig10_gap_threshold_sensitivity",
+      "reporting_role": "appendix",
+      "role_order": 5,
+      "selection_rationale": "Shows robustness to the predeclared ±5 and ±15 target definitions.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig12_secondary_score_gap_regression_permutation_importance",
+      "reporting_role": "appendix",
+      "role_order": 6,
+      "selection_rationale": "Secondary interpretability detail retained for appendix.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3b_fig13_secondary_polarization_binary_permutation_importance",
+      "reporting_role": "appendix",
+      "role_order": 7,
+      "selection_rationale": "Shows the small feature contributions underlying weak polarization discrimination.",
+      "source_phase": "phase3b"
+    },
+    {
+      "figure_stem": "phase3c_fig02_polarization_final_test_reliability",
+      "reporting_role": "appendix",
+      "role_order": 8,
+      "selection_rationale": "Shows the final-test improvement from monotonic probability recalibration.",
+      "source_phase": "phase3c"
+    },
+    {
+      "figure_stem": "phase3c_fig03_polarization_validation_threshold_curve",
+      "reporting_role": "appendix",
+      "role_order": 9,
+      "selection_rationale": "Documents that the 0.31 threshold was selected on validation only; appendix because it is selection-process evidence.",
+      "source_phase": "phase3c"
+    }
+  ],
+  "input_hashes": {
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531",
+    "phase3b_output_hash_manifest_sha256": "973e5a149cd877a812561ff969c6cd05e81cc8e9c4f6e981f8dbad5c01864802",
+    "phase3c_output_hash_manifest_sha256": "482f3be9def9236f1ade76056ebc3acf2ce3abf6b80ce2b7ad357e8416c125d4"
+  },
+  "limitations": [
+    {
+      "category": "population_scope",
+      "limitation": "The 13,180-film primary modeling population remains provisional because Phase 0B retained unresolved identity/scope cases outside the modeled cohort.",
+      "limitation_id": "L01",
+      "primary_evidence_source": "reports/phase3c/phase3c_v01_closeout_registry.csv",
+      "reporting_implication": "Any completed adjudication requires a separate versioned population-reproducibility analysis; it cannot silently replace the primary experiment.",
+      "severity": "material"
+    },
+    {
+      "category": "snapshot_semantics",
+      "limitation": "Rotten Tomatoes scores are point-in-time measurements from an approximately April 12, 2023 source snapshot, not release-week scores.",
+      "limitation_id": "L02",
+      "primary_evidence_source": "reports/phase0/phase0_snapshot_boundary_summary.csv",
+      "reporting_implication": "Interpret results as associations with snapshot reception rather than contemporaneous opening-week reception.",
+      "severity": "material"
+    },
+    {
+      "category": "population_definition",
+      "limitation": "The operational population represents participation in the U.S. theatrical marketplace, not films produced in the United States.",
+      "limitation_id": "L03",
+      "primary_evidence_source": "docs/phase0b_provisional_scope_v0_7.md",
+      "reporting_implication": "Use 'U.S.-theatrical' or equivalent wording rather than equating scope with production nationality.",
+      "severity": "material"
+    },
+    {
+      "category": "missing_target_selection",
+      "limitation": "A substantial share of date-eligible Rotten Tomatoes titles lacked one or both usable target scores, and score availability varied by era and metadata completeness.",
+      "limitation_id": "L04",
+      "primary_evidence_source": "reports/phase0/phase0_score_availability_summary.csv",
+      "reporting_implication": "Do not claim the score-complete sample is missing completely at random or fully representative of all theatrical films.",
+      "severity": "material"
+    },
+    {
+      "category": "measurement_reliability",
+      "limitation": "Critic-review support is available, but an equivalent audience-rating count is not available for symmetric precision analysis.",
+      "limitation_id": "L05",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_review_support_sensitivity.csv",
+      "reporting_implication": "Review-support sensitivity can be described only as critic-side reliability evidence.",
+      "severity": "material"
+    },
+    {
+      "category": "temporal_drift",
+      "limitation": "Outcome distributions and important predictors changed between 2015-2018 and 2019-2023, including a large release-pattern shift.",
+      "limitation_id": "L06",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_key_drift_table.csv",
+      "reporting_implication": "Treat validation-to-test degradation and changing feature importance as evidence of temporal instability.",
+      "severity": "material"
+    },
+    {
+      "category": "predictive_not_causal",
+      "limitation": "Permutation importance and model performance quantify predictive association, not causal effects of film characteristics on reception.",
+      "limitation_id": "L07",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_design_compliance.json",
+      "reporting_implication": "Avoid causal verbs such as 'caused' or prescriptive claims that changing a feature would change audience/critic response.",
+      "severity": "critical_interpretive"
+    },
+    {
+      "category": "moderate_discrimination",
+      "limitation": "The primary classifier has moderate rather than high final-test discrimination; exact gap regression and polarization are weaker.",
+      "limitation_id": "L08",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+      "reporting_implication": "Frame the model as informative at aggregate/probabilistic level rather than a reliable individual-film forecasting engine.",
+      "severity": "material"
+    },
+    {
+      "category": "extreme_errors",
+      "limitation": "The largest regression errors and high-confidence classification errors are enriched among films with lower archived critic-review support.",
+      "limitation_id": "L09",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_top_error_review_support_enrichment.csv",
+      "reporting_implication": "Discuss measurement support as one plausible contributor to extreme errors without asserting causation.",
+      "severity": "interpretive"
+    },
+    {
+      "category": "calibration_transport",
+      "limitation": "Phase 3C calibration/threshold parameters were selected on validation predictions from a 1970-2014 fit and transported to predictions from the same specification refitted through 2018.",
+      "limitation_id": "L10",
+      "primary_evidence_source": "reports/phase3c/phase3c_v01_design_compliance.json",
+      "reporting_implication": "Describe calibration as validation-trained transport sensitivity, not as a prospectively untouched calibration set for the exact final fitted estimator.",
+      "severity": "material"
+    },
+    {
+      "category": "partial_2023_coverage",
+      "limitation": "The 2023 portion of the final-test era is truncated by the April 2023 source snapshot.",
+      "limitation_id": "L11",
+      "primary_evidence_source": "reports/phase0/phase0_snapshot_boundary_summary.csv",
+      "reporting_implication": "Avoid treating 2023 as a complete calendar-year cohort.",
+      "severity": "material"
+    },
+    {
+      "category": "feature_scope",
+      "limitation": "The primary model intentionally used a frozen 37-feature metadata set and did not add post-release review language or tune features after the final test.",
+      "limitation_id": "L12",
+      "primary_evidence_source": "reports/phase3b/phase3b_v01_design_compliance.json",
+      "reporting_implication": "Conclusions apply to the information represented by the frozen metadata design, not to every potentially available film signal.",
+      "severity": "interpretive"
+    }
+  ],
+  "phase": "Phase_4A_v0.1.1_definitive_analysis_package_reporting_freeze",
+  "post_primary_evidence_roles": {
+    "Phase_3A": "descriptive_uncertainty_error_drift",
+    "Phase_3B": "interpretability_and_robustness",
+    "Phase_3C": "probability_and_decision_sensitivity"
+  },
+  "primary_results_authority": "Phase_2C_locked_final_test",
+  "research_question_matrix": [
+    {
+      "analysis_component": "primary_gap_direction_t10",
+      "canonical_evidence": "Phase 2C final macro-F1 plus bootstrap CI; Phase 3A class metrics/confusion; Phase 3B ±5/±15 robustness",
+      "operational_research_question": "Can target-free film and release metadata distinguish critic-higher, similar-reception, and audience-higher films?",
+      "rq_id": "RQ1",
+      "source_reports": "reports/phase3b/phase3b_v01_primary_results_table.csv; reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv; reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv",
+      "supported_conclusion": "Supported with moderate predictive signal; performance is asymmetric by class and temporally weaker than validation."
+    },
+    {
+      "analysis_component": "secondary_score_gap_regression",
+      "canonical_evidence": "Phase 2C final MAE/RMSE/R2; Phase 3A residual/year diagnostics",
+      "operational_research_question": "How accurately can the continuous audience-minus-critic score gap be predicted?",
+      "rq_id": "RQ2",
+      "source_reports": "reports/phase3a/phase3a_v01_final_test_metrics.csv; reports/phase3a/phase3a_v01_regression_residual_summary.csv",
+      "supported_conclusion": "Only modestly; final MAE is large and later years show stronger critic-favoring underprediction bias."
+    },
+    {
+      "analysis_component": "secondary_polarization_binary",
+      "canonical_evidence": "Locked Phase 2C balanced accuracy/AUC plus Phase 3C validation-selected threshold transport",
+      "operational_research_question": "Can metadata identify genuinely polarized films where critics and audiences fall on opposite sides of the 60% boundary?",
+      "rq_id": "RQ3",
+      "source_reports": "reports/phase3a/phase3a_v01_final_test_metrics.csv; reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+      "supported_conclusion": "Weak discrimination; the default 0.50 threshold suppressed recall, while a validation-selected 0.31 threshold improves recall and balanced accuracy without creating strong discrimination."
+    },
+    {
+      "analysis_component": "interpretability",
+      "canonical_evidence": "Phase 3B permutation-importance stability across validation and final-test eras",
+      "operational_research_question": "Which film characteristics carry the most stable predictive information about critic-audience disagreement?",
+      "rq_id": "RQ4",
+      "source_reports": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+      "supported_conclusion": "MPA rating group, release pattern, documentary status, and English-language status are the clearest stable predictive associations; importance is not causal."
+    },
+    {
+      "analysis_component": "robustness_and_generalization",
+      "canonical_evidence": "Phase 3A drift diagnostics; Phase 3B threshold/review-support sensitivities; Phase 3C calibration/threshold transport",
+      "operational_research_question": "How robust are the conclusions to target definition, review support, calibration, and temporal change?",
+      "rq_id": "RQ5",
+      "source_reports": "reports/phase3b/phase3b_v01_key_drift_table.csv; reports/phase3b/phase3b_v01_review_support_sensitivity.csv; reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+      "supported_conclusion": "The central directional-classification conclusion survives predeclared target thresholds, but performance and feature relationships vary over time and improve in higher critic-support subsets; calibration transports better than discrimination."
+    }
+  ],
+  "results": {
+    "decision_closeout": {
+      "polarization.locked_default_0.5.balanced_accuracy": {
+        "reporting_status": "official_phase2c_locked_default",
+        "source_report": "reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+        "unit_or_metric": "balanced_accuracy",
+        "value": 0.520039205416
+      },
+      "polarization.locked_default_0.5.recall": {
+        "reporting_status": "official_phase2c_locked_default",
+        "source_report": "reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+        "unit_or_metric": "recall_polarized",
+        "value": 0.089347079038
+      },
+      "polarization.validation_selected_transport.balanced_accuracy": {
+        "reporting_status": "post_primary_validation_selected_transport",
+        "source_report": "reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+        "unit_or_metric": "balanced_accuracy",
+        "value": 0.542286691587
+      },
+      "polarization.validation_selected_transport.recall": {
+        "reporting_status": "post_primary_validation_selected_transport",
+        "source_report": "reports/phase3c/phase3c_v01_polarization_threshold_transport.csv",
+        "unit_or_metric": "recall_polarized",
+        "value": 0.465635738832
+      }
+    },
+    "locked_final_performance": {
+      "primary_gap_direction_t10.accuracy": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "accuracy",
+        "value": 0.446570972887
+      },
+      "primary_gap_direction_t10.balanced_accuracy": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "balanced_accuracy",
+        "value": 0.44379223529
+      },
+      "primary_gap_direction_t10.bootstrap_ci_lower": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 0.397887841487
+      },
+      "primary_gap_direction_t10.bootstrap_ci_upper": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 0.441668154164
+      },
+      "primary_gap_direction_t10.macro_f1": {
+        "reporting_status": "official_phase2c_locked",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "macro_f1",
+        "value": 0.420170654119
+      },
+      "primary_gap_direction_t10.multiclass_log_loss": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "multiclass_log_loss",
+        "value": 1.06596163349
+      },
+      "secondary_polarization_binary.average_precision": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "average_precision",
+        "value": 0.36326152359
+      },
+      "secondary_polarization_binary.balanced_accuracy": {
+        "reporting_status": "official_phase2c_locked",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "balanced_accuracy",
+        "value": 0.520039205416
+      },
+      "secondary_polarization_binary.bootstrap_ci_lower": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 0.507506120886
+      },
+      "secondary_polarization_binary.bootstrap_ci_upper": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 0.532273735546
+      },
+      "secondary_polarization_binary.brier_score": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "brier_score",
+        "value": 0.218819982847
+      },
+      "secondary_polarization_binary.log_loss": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "log_loss",
+        "value": 0.635820633817
+      },
+      "secondary_polarization_binary.macro_f1": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "macro_f1",
+        "value": 0.477566452453
+      },
+      "secondary_polarization_binary.roc_auc": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "roc_auc",
+        "value": 0.56265128608
+      },
+      "secondary_score_gap_regression.bootstrap_ci_lower": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 18.5475301715
+      },
+      "secondary_score_gap_regression.bootstrap_ci_upper": {
+        "reporting_status": "post_primary_descriptive_uncertainty",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "95pct_percentile_ci",
+        "value": 20.0193872803
+      },
+      "secondary_score_gap_regression.mae": {
+        "reporting_status": "official_phase2c_locked",
+        "source_report": "reports/phase3b/phase3b_v01_primary_results_table.csv",
+        "unit_or_metric": "mae",
+        "value": 19.2671729345
+      },
+      "secondary_score_gap_regression.r2": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "r2",
+        "value": 0.106144227366
+      },
+      "secondary_score_gap_regression.rmse": {
+        "reporting_status": "official_phase2c_locked_secondary_metric",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_metrics.csv",
+        "unit_or_metric": "rmse",
+        "value": 25.1210065705
+      }
+    },
+    "primary_class_performance": {
+      "audience_higher.f1": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "f1",
+        "value": 0.385201305767
+      },
+      "audience_higher.recall": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "recall",
+        "value": 0.295492487479
+      },
+      "critic_higher.f1": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "f1",
+        "value": 0.552305961755
+      },
+      "critic_higher.recall": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "recall",
+        "value": 0.768388106416
+      },
+      "similar_reception.f1": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "f1",
+        "value": 0.323004694836
+      },
+      "similar_reception.recall": {
+        "reporting_status": "locked_final_error_profile",
+        "source_report": "reports/phase3a/phase3a_v01_final_test_per_class_metrics.csv",
+        "unit_or_metric": "recall",
+        "value": 0.267496111975
+      }
+    },
+    "probability_closeout": {
+      "primary_gap_direction_t10.uncalibrated_frozen.ece": {
+        "reporting_status": "post_primary_probability_sensitivity",
+        "source_report": "reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+        "unit_or_metric": "ece_10_bin",
+        "value": 0.099827907803
+      },
+      "primary_gap_direction_t10.validation_fitted_calibrated.ece": {
+        "reporting_status": "post_primary_probability_sensitivity",
+        "source_report": "reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+        "unit_or_metric": "ece_10_bin",
+        "value": 0.050344061342
+      },
+      "secondary_polarization_binary.uncalibrated_frozen.ece": {
+        "reporting_status": "post_primary_probability_sensitivity",
+        "source_report": "reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+        "unit_or_metric": "ece_10_bin",
+        "value": 0.082396736988
+      },
+      "secondary_polarization_binary.validation_fitted_calibrated.ece": {
+        "reporting_status": "post_primary_probability_sensitivity",
+        "source_report": "reports/phase3c/phase3c_v01_probability_calibration_metrics.csv",
+        "unit_or_metric": "ece_10_bin",
+        "value": 0.01586175124
+      }
+    },
+    "stable_predictive_characteristics": {
+      "genre_action.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.019757368717
+      },
+      "genre_documentary.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.014124167961
+      },
+      "language_english.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.013706682112
+      },
+      "mpa_rating_group.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.030031106996
+      },
+      "runtime_minutes.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.003634187219
+      },
+      "tmdb_release_pattern.final_test_importance": {
+        "reporting_status": "post_primary_association_not_causal",
+        "source_report": "reports/phase3b/phase3b_v01_permutation_importance_stability.csv",
+        "unit_or_metric": "primary_metric_decrease_on_permutation",
+        "value": 0.01523654232
+      }
+    },
+    "target_definition_robustness": {
+      "T10.macro_f1": {
+        "reporting_status": "locked_primary_or_predeclared_sensitivity",
+        "source_report": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv",
+        "unit_or_metric": "macro_f1",
+        "value": 0.420170654119
+      },
+      "T15.macro_f1": {
+        "reporting_status": "locked_primary_or_predeclared_sensitivity",
+        "source_report": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv",
+        "unit_or_metric": "macro_f1",
+        "value": 0.392196458661
+      },
+      "T5.macro_f1": {
+        "reporting_status": "locked_primary_or_predeclared_sensitivity",
+        "source_report": "reports/phase3b/phase3b_v01_gap_threshold_sensitivity_scores.csv",
+        "unit_or_metric": "macro_f1",
+        "value": 0.377503433617
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "analysis_status": "post_model_v2_freeze_descriptive_runtime_signal_hunt",
+  "causal_claim_allowed": false,
+  "fixed_runtime_bands": [
+    "<80",
+    "80–89",
+    "90–99",
+    "100–109",
+    "110–119",
+    "120–134",
+    "135–149",
+    "150–179",
+    "180+"
+  ],
+  "genre_min_support": 100,
+  "new_estimator_fits": 0,
+  "new_model_selection": false,
+  "runtime_imputation": false,
+  "runtime_measure": "IMDb runtime when available, otherwise RT runtime",
+  "version": "tier3_runtime_reception_time_signal_hunt_v0.1",
+  "within_decade_quartiles": true
+}

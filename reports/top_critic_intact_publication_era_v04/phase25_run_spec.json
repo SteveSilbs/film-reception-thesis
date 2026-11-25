@@ -1,0 +1,81 @@
+{
+  "version": "v0.4 / Phase 2.5",
+  "created_utc": "2026-10-31T03:19:40.444195+00:00",
+  "canonical_hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "metadata_sha256": "3559e26a8624eac2220fa56578558a870ee8f6bcd88de15db508621125deb69a",
+  "previous_v03_sha256": "826a0e4b949bf78210a657119ac85b58e97e6d5aef98ad41fa39536eb76bc276",
+  "previous_v03_completed": true,
+  "original_master_films": 13180,
+  "frozen_full_splits": {
+    "train": 9002,
+    "validation": 2297,
+    "test": 1881
+  },
+  "count_matched_base_splits": {
+    "train": 6396,
+    "validation": 1859,
+    "test": 1555
+  },
+  "intact_matched_train_films": 6078,
+  "intact_matched_validation_films": 1751,
+  "final_test_reviews_loaded": false,
+  "final_test_scored": false,
+  "fixed_pair_word_tolerance": 3,
+  "fixed_min_pairs": 3,
+  "pairing": "Sorted ascending whitespace word length, hash seed for same-length tie breaks; greedy max-cardinality within tolerance",
+  "preserve_original_excerpt_text": true,
+  "selection_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "bootstrap_validation_films": 5000,
+  "uncertainty": "paired film bootstrap conditional on seed-average; per-protocol four-target Bonferroni 98.75% intervals",
+  "model": {
+    "tfidf_ngrams": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 5,
+    "max_df": 0.95,
+    "stop_words": "english",
+    "sublinear_tf": true,
+    "strip_accents": "unicode",
+    "tfidf_dtype": "float32",
+    "ridge_alpha": 10.0,
+    "ridge_solver": "lsqr"
+  },
+  "publication_sensitivity": "seed2026 subset refit, >=3 unique publishers per group, largest publisher share <=0.5 each group",
+  "publication_diverse_train": 6071,
+  "publication_diverse_validation": 1751,
+  "publication_diverse_refit_performed": true,
+  "notes": [
+    "No review text in outputs",
+    "Review length controls do NOT exactly equalize total words",
+    "Publisher concentration is not publication identity matching",
+    "Subgroup results unadjusted/descriptive; exploratory repeated validation",
+    "Not prerelease forecasting; no causal interpretation"
+  ],
+  "output_files": [
+    "phase25_results.txt",
+    "phase25_overall_bootstrap.csv",
+    "phase25_seed_metrics.csv",
+    "phase25_seed_advantages.csv",
+    "phase25_length_audit.csv",
+    "phase25_subgroup_results.csv",
+    "phase25_publication_distribution.csv",
+    "phase25_publisher_diverse_sensitivity.csv",
+    "phase25_run_spec.json"
+  ]
+}

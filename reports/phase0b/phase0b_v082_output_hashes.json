@@ -1,0 +1,116 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 1750479,
+      "path": "data/processed/phase0b_provisional_in_scope_v082.csv.gz",
+      "sha256": "4e7723565a44a90bfca54394764a346e9017039674791789ba6a5dc3ee787852"
+    },
+    {
+      "bytes": 19437353,
+      "path": "data/processed/phase0b_provisional_in_scope_v082.parquet",
+      "sha256": "73d4e1693ebafe54f75abc26a449a9ed2d430b642b967608ad0d68c94cb2a7b5"
+    },
+    {
+      "bytes": 2637203,
+      "path": "data/processed/phase0b_provisional_scope_audit_v082.csv.gz",
+      "sha256": "91c442515bd0a3cada7d5f08839cbcdc9588e9745d527f58b254bdeccb5bdad1"
+    },
+    {
+      "bytes": 26299249,
+      "path": "data/processed/phase0b_provisional_scope_audit_v082.parquet",
+      "sha256": "a3b76b1851baaad4580407b441cce07940f0767afd2a1ea08cd8c0145bd85d40"
+    },
+    {
+      "bytes": 2434878,
+      "path": "data/processed/phase0b_provisional_scope_v082.csv.gz",
+      "sha256": "161820e9bad18e33d579ddcded9d5ca0cbe6061d50ceb735a4961c521055fc00"
+    },
+    {
+      "bytes": 24339992,
+      "path": "data/processed/phase0b_provisional_scope_v082.parquet",
+      "sha256": "729f1b45fb4982b8d495cf5cedb72ed9ab3234f7abfe128c1a54d7111e9600d8"
+    },
+    {
+      "bytes": 4480037,
+      "path": "reports/phase0b/phase0b_provisional_scope_review_queue_v082.csv",
+      "sha256": "ffafd7beccaa67017cff3e34ced8dc40aebe35af060b938ca33cc32986f69707"
+    },
+    {
+      "bytes": 62,
+      "path": "reports/phase0b/phase0b_v082_duplicate_effective_imdb_ids.csv",
+      "sha256": "ec728d5a7c4b10bab531fddc2533a20009d40a67655aa768373dd065ee8e00c3"
+    },
+    {
+      "bytes": 1232,
+      "path": "reports/phase0b/phase0b_v082_identity_override_audit.csv",
+      "sha256": "932605e03bb647ae2b2c78179fcf751a9667694d74383ed9353c3a57bb3170c0"
+    },
+    {
+      "bytes": 2935,
+      "path": "reports/phase0b/phase0b_v082_scope_audit_summary.json",
+      "sha256": "f4c244e4ecef53f9e25083a0d5330e443c7ba9127a07ccd9fe2226cb324907c6"
+    },
+    {
+      "bytes": 637,
+      "path": "reports/phase0b/phase0b_v082_scope_by_decade.csv",
+      "sha256": "092114d6849c5102f6b0170f4a0742d5013e018a168088fe33dc3e5b45fd7d02"
+    },
+    {
+      "bytes": 431,
+      "path": "reports/phase0b/phase0b_v082_scope_by_feature_status.csv",
+      "sha256": "14d5fc5bc6326bb69f7e5961300895dd8257dc0d6ffc89d23c67e7dc039749c6"
+    },
+    {
+      "bytes": 396,
+      "path": "reports/phase0b/phase0b_v082_scope_by_identity_source.csv",
+      "sha256": "a642bbaf828a7e1527756039ff6e2eac2e3e7f28ce561b6f9dc751b4ef1f3abc"
+    },
+    {
+      "bytes": 315,
+      "path": "reports/phase0b/phase0b_v082_scope_by_identity_state.csv",
+      "sha256": "7ccaccecb631c0dd4cccba646fa408bb31a6892e373f6825524dcac199187ce5"
+    },
+    {
+      "bytes": 6460,
+      "path": "reports/phase0b/phase0b_v082_scope_by_language.csv",
+      "sha256": "5e94b6aef42d1f10ed9e1c460afe7cf211f8d04bee3fbf2a3e24feb4f03de0bc"
+    },
+    {
+      "bytes": 1858,
+      "path": "reports/phase0b/phase0b_v082_scope_by_primary_genre.csv",
+      "sha256": "b0648980fdc35aa2c76f699686871803b31667b1322da84464c2d35b4d558efa"
+    },
+    {
+      "bytes": 593,
+      "path": "reports/phase0b/phase0b_v082_scope_by_tmdb_release_status.csv",
+      "sha256": "57fea5e67c69b0e6d0c89cfd25d5f6c15f76cc62a8041be95d6fbc4abc34b6f0"
+    },
+    {
+      "bytes": 621,
+      "path": "reports/phase0b/phase0b_v082_scope_by_tmdb_theatrical_type.csv",
+      "sha256": "77e80425138df92622c479a85b18e9b7ac25a3dc49a3b7a985bcfd8b26fa8461"
+    },
+    {
+      "bytes": 1232,
+      "path": "reports/phase0b/phase0b_v082_scope_changes_from_v07.csv",
+      "sha256": "932605e03bb647ae2b2c78179fcf751a9667694d74383ed9353c3a57bb3170c0"
+    },
+    {
+      "bytes": 312,
+      "path": "reports/phase0b/phase0b_v082_scope_status_counts.csv",
+      "sha256": "b0f9037765d2a1307c33ab084e12bbce021de9655fe0f7c6376dc57341102779"
+    },
+    {
+      "bytes": 687,
+      "path": "reports/phase0b/phase0b_v082_target_selection_diagnostics.csv",
+      "sha256": "7b7059b79ace734a6288b403bcfb84c227df266f3cbc56b8202a6d5db928a8ff"
+    },
+    {
+      "bytes": 342,
+      "path": "reports/phase0b/phase0b_v082_target_summary_by_scope_group.csv",
+      "sha256": "4e7214f4e9a2295790363e7446a942167cb56528973c0ea008cce23646433cce"
+    }
+  ],
+  "self_hash_included": false
+}

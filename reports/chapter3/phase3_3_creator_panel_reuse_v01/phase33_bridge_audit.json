@@ -1,0 +1,35 @@
+{
+  "status": "READY_DESCRIPTIVE_FOUR_TARGET_PANEL",
+  "master_join_column": "imdb_id",
+  "bridge_unique_films": 13179,
+  "canonical_matched_films": 13179,
+  "linked_person_film_role_rows": 158529,
+  "valid_age_rows": 112211,
+  "valid_observed_career_year_rows": 158529,
+  "all_four_targets_rows": 158529,
+  "legacy_canonical_year_disagreement_unique_films": 0,
+  "true_professional_debut_established": false,
+  "new_inferential_models_fitted": false,
+  "canonical_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "legacy_v02_bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "input_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "input_legacy": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase5l\\phase5l_v02_person_film_age_reception_bridge.csv.gz",
+  "role_actor": {
+    "credits": 115932,
+    "people": 52560,
+    "films": 12214,
+    "valid_age_pct": 73.93
+  },
+  "role_director": {
+    "credits": 14680,
+    "people": 7454,
+    "films": 13177,
+    "valid_age_pct": 70.77
+  },
+  "role_writer": {
+    "credits": 27917,
+    "people": 15924,
+    "films": 12614,
+    "valid_age_pct": 57.71
+  }
+}

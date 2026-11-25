@@ -1,0 +1,23 @@
+DMC PHASE 6S v0.4 — FILM-LEVEL OBSERVATIONAL SENTIMENT ANALYSIS
+STATUS: PASS_V04_FILM_LEVEL_OBSERVATIONAL
+Films: 13180; scored excerpts represented: 949675
+Human annotations: DEFERRED/NOT USED; original 400/80 design preserved
+Primary estimands: S3 dispersion vs absolute critic-audience gap; S4 conditional audience score; S5 paired Top Critic minus other critics
+Effects are computational associations, NOT human-validation accuracy, causal inference, or pre-release prediction.
+Primary results (BH q values are within question x period):
+  S3 discovery_1970_2014 textblob: N=8501 effect=-0.28912 points per 1SD, p_boot=0.032, BH_q=0.064
+  S3 discovery_1970_2014 vader: N=8501 effect=-0.11792 points per 1SD, p_boot=0.428, BH_q=0.428
+  S4 discovery_1970_2014 textblob: N=8501 effect=+0.67054 points per 1SD, p_boot=0.004, BH_q=0.004
+  S4 discovery_1970_2014 vader: N=8501 effect=+1.01216 points per 1SD, p_boot=0.004, BH_q=0.004
+  S5 discovery_1970_2014 textblob: N=7334 effect=-0.01292 paired score units, p_boot=0.004, BH_q=0.006
+  S5 discovery_1970_2014 vader: N=7334 effect=-0.01608 paired score units, p_boot=0.004, BH_q=0.006
+  S5 discovery_1970_2014 subjectivity: N=7334 effect=-0.00217 paired score units, p_boot=0.04, BH_q=0.04
+  S3 replication_2015_2023 textblob: N=4146 effect=+0.24685 points per 1SD, p_boot=0.428, BH_q=0.428
+  S3 replication_2015_2023 vader: N=4146 effect=+0.38451 points per 1SD, p_boot=0.212, BH_q=0.424
+  S4 replication_2015_2023 textblob: N=4146 effect=+2.55142 points per 1SD, p_boot=0.004, BH_q=0.004
+  S4 replication_2015_2023 vader: N=4146 effect=+3.50018 points per 1SD, p_boot=0.004, BH_q=0.004
+  S5 replication_2015_2023 textblob: N=3631 effect=-0.01346 paired score units, p_boot=0.004, BH_q=0.006
+  S5 replication_2015_2023 vader: N=3631 effect=-0.02228 paired score units, p_boot=0.004, BH_q=0.006
+  S5 replication_2015_2023 subjectivity: N=3631 effect=-0.00400 paired score units, p_boot=0.024, BH_q=0.024
+Primary bootstrap: 499 film-level replicates; exploratory support/length sensitivities: HC3.
+No earlier phase artifacts overwritten or modified.

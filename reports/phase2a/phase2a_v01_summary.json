@@ -1,0 +1,31 @@
+{
+  "class_weighting_used": false,
+  "convergence_warning_rows": 0,
+  "core_predictor_features_used": 37,
+  "estimator_fits_completed": 156,
+  "experimental_design_frozen_before_model_fitting": true,
+  "film_rows_in_provisional_corpus": 13180,
+  "final_model_family_selected": false,
+  "inner_temporal_folds": 4,
+  "input_hashes": {
+    "phase1b_core_predictor_matrix_v01_parquet_sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995",
+    "phase1c_design_freeze_json_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase1c_outcomes_v01_parquet_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase1c_temporal_split_assignments_v01_parquet_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "model_families_with_within_family_hyperparameters_frozen": 9,
+  "next_stage": "Phase_2B_frozen_family_validation_checkpoint_on_2015_2018_only",
+  "phase": "Phase_2A_v0.1_baseline_model_training_and_inner_temporal_validation",
+  "phase0b_scope_rows_reclassified": 0,
+  "predeclared_model_configs": 39,
+  "probability_calibration_performed": false,
+  "random_cross_validation_used": false,
+  "secondary_predictors_used": 0,
+  "target_encoding_used": false,
+  "test_2019_2023_rows_used_for_model_performance": 0,
+  "training_rows_used": 9002,
+  "training_warning_rows": 0,
+  "training_years": "1970-2014",
+  "validation_2015_2018_rows_used_for_model_performance": 0
+}

@@ -1,0 +1,14 @@
+PASS — Phase 5K v0.4 outcome-blind pre-event covariate-balance audit complete.
+Source freeze: phase5k-v0.3.2 @ c339ffec95cc73bf88a3374675dc9dbf54215c85
+Matched winner events: 62
+Matched control-event rows: 112
+Balance covariates: 5
+Maximum absolute SMD: 0.330862
+Covariates with |SMD| >= 0.10: 5
+Balance diagnostic status: one_or_more_covariates_abs_smd_ge_0_10
+Reception outcomes read: NO
+New reception comparisons performed: 0
+Estimator/model fits performed: 0
+Formal null-hypothesis tests performed: 0
+Frozen matched sets modified: NO
+Causal Oscar-effect claim allowed: NO

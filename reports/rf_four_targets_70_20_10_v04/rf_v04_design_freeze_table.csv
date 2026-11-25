@@ -1,0 +1,5 @@
+target,feature_set,raw_predictor_count,excluded_predictors,rf_config_name,max_depth,min_samples_leaf,max_features,max_samples,validation_mae,validation_rmse,validation_r2,interpretive_status
+critic_score,all_enriched,63,,rf_unlimited_leaf05_half,,5,0.5,,20.684021413288477,24.675448058546845,0.2375755966074902,primary_target_specific_specification
+audience_score,all_minus_release_year,62,release_year,rf_d12_leaf05_half,12.0,5,0.5,,14.443592057619115,17.736522811711755,0.3028592647023888,primary_target_specific_specification
+score_gap,all_minus_us_timing,61,us_theatrical_release_day_of_year_cos|us_theatrical_release_day_of_year_sin,rf_unlimited_leaf05_half,,5,0.5,,17.06366469619946,22.161671771869106,0.1266931417570906,primary_target_specific_specification
+absolute_gap,all_enriched,63,,rf_d12_leaf05_sqrt,12.0,5,sqrt,,10.96602634575839,14.617659821473628,0.0024634861328581,weak_benchmark

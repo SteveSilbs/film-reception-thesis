@@ -1,0 +1,32 @@
+DMC CHAPTER 3.5 v0.1 — NONLINEAR / DISTRIBUTIONAL ROBUSTNESS
+========================================================================
+STATUS: PASS_CH35_ROBUSTNESS_WITH_LIMITATIONS
+Canonical films: 13,180; 4 targets
+Unchanged Chapter 3.4 design and source SHA-256 verified.
+ALL RESULTS EXPLORATORY; NO CAUSAL OR PROSPECTIVE MODEL CLAIMS.
+
+RESTRICTION SENSITIVITY (spline minus linear in-sample R2):
+critic_score: full delta R2=+0.01908; AIC advantage=+315.72; restricted positive delta R2=3/3; restricted AIC advantage positive=3/3; skipped=1
+audience_score: full delta R2=+0.04026; AIC advantage=+667.61; restricted positive delta R2=3/3; restricted AIC advantage positive=3/3; skipped=1
+signed_gap_audience_minus_critic: full delta R2=+0.02616; AIC advantage=+381.66; restricted positive delta R2=3/3; restricted AIC advantage positive=3/3; skipped=1
+absolute_gap: full delta R2=+0.00473; AIC advantage=+57.41; restricted positive delta R2=3/3; restricted AIC advantage positive=3/3; skipped=1
+
+YEAR-TREND FIVE-FOLD DESCRIPTIVE STABILITY:
+absolute_gap: 2020−1980 +8.419 median (+8.328 to +8.565); unanimous sign=True
+audience_score: 2020−1980 -2.459 median (-2.602 to -1.922); unanimous sign=True
+critic_score: 2020−1980 -3.778 median (-4.160 to -2.897); unanimous sign=True
+signed_gap_audience_minus_critic: 2020−1980 +1.238 median (+0.975 to +1.558); unanimous sign=True
+
+HGB/RANDOM FOREST GROUP PERMUTATION TOP-FIVE OVERLAP:
+critic_score: 5/5 — genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern
+audience_score: 4/5 — genre_documentary; genre_drama; release_year; tmdb_release_pattern
+signed_gap_audience_minus_critic: 5/5 — genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern
+absolute_gap: 5/5 — genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern
+
+LIMITATIONS:
+- Multiple earlier exploratory analyses; sensitivity agreement is not confirmatory replication.
+- Original 3.4 permutations used only two in-sample repeats; ranking agreement is not independent evidence.
+- Release-year spline changes are not causal time effects; score snapshot and cohort selection persist.
+- Quantile coefficient differences lack cross-quantile inferential tests.
+- The four targets are algebraically related; do not treat results as four independent replications.
+- No new inferential evidence about creator-age vs professional experience was generated.

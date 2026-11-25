@@ -1,0 +1,70 @@
+version: creator_age_within_person_inference_v0.3
+analysis_status: frozen_within_person_age_stage_inference_post_v02_descriptives
+
+inputs:
+  v01_creator_support: reports/phase5l/phase5l_v01_creator_support.csv.gz
+  v01_hashes: reports/phase5l/phase5l_v01_output_hashes.json
+  v02_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+primary_models:
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  sample: v01_primary_support_eligible_creators_with_valid_age_and_nonmissing_outcome
+  fixed_effects:
+    - creator
+    - release_year
+  covariance: two_way_cluster_creator_and_film
+  full_age_band_reference: "40-44"
+  full_age_band_order:
+    - "<25"
+    - "25-29"
+    - "30-34"
+    - "35-39"
+    - "40-44"
+    - "45-49"
+    - "50-54"
+    - "55-59"
+    - "60-64"
+    - "65-69"
+    - "70+"
+  age_stages:
+    young:
+      bands: ["<25", "25-29", "30-34"]
+    midlife:
+      bands: ["35-39", "40-44", "45-49", "50-54"]
+    older:
+      bands: ["55-59", "60-64", "65-69", "70+"]
+  stage_reference: midlife
+
+inference:
+  alpha: 0.05
+  confidence_level: 0.95
+  full_band_multiple_testing: benjamini_hochberg_across_all_primary_band_coefficients
+  stage_multiple_testing: benjamini_hochberg_across_all_primary_stage_coefficients
+  omnibus_multiple_testing: holm_across_six_primary_models
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 500
+  minimum_creator_clusters: 30
+  minimum_film_clusters: 30
+  minimum_nonreference_age_cells: 1
+
+interpretation:
+  causal_age_effect_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  primary_interpretation: within_creator_association_between_age_stage_and_film_reception_conditional_on_release_year
+  significance_requires_adjusted_p_below_alpha: true
+  substantive_effect_reporting_required: true
+
+outputs:
+  report_dir: reports/phase5l
+  band_coefficients: reports/phase5l/phase5l_v03_age_band_fe_coefficients.csv
+  stage_coefficients: reports/phase5l/phase5l_v03_age_stage_fe_coefficients.csv
+  omnibus_tests: reports/phase5l/phase5l_v03_age_band_omnibus_tests.csv
+  model_diagnostics: reports/phase5l/phase5l_v03_model_diagnostics.csv
+  estimand_support: reports/phase5l/phase5l_v03_estimand_support.csv
+  protocol: reports/phase5l/phase5l_v03_analysis_protocol.json
+  compliance: reports/phase5l/phase5l_v03_design_compliance.json
+  summary: reports/phase5l/phase5l_v03_summary.json
+  hashes: reports/phase5l/phase5l_v03_output_hashes.json
+  reports_complete: reports/phase5l/phase5l_v03_reports_complete.txt

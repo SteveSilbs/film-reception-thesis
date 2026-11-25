@@ -1,0 +1,78 @@
+{
+  "actor_scope": "IMDb_principal_cast_only",
+  "atlas_may_influence_model_v2_selection": false,
+  "bootstrap_replicates": 1000,
+  "bootstrap_unit": "film_within_entity",
+  "corpus_rows": 13180,
+  "divisiveness_definition": "absolute(audience_score_minus_critic_score)",
+  "entity_types": [
+    "actor",
+    "genre",
+    "writer",
+    "director",
+    "production_company"
+  ],
+  "era_adjustment": "subtract_era_mean_add_global_mean_descriptive_standardization",
+  "genres_overlap": true,
+  "highest_joint_reception_principal_ranking": "adjusted_joint_min_score",
+  "input_hashes": {
+    "phase1a_metadata_backbone_sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7",
+    "phase1a_person_links_sha256": "7e7885c08dfba4c64b09cbc821a9d9a594fc479380771a189093feda0ca93957",
+    "phase1c_outcomes_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase5d_output_hash_manifest_sha256": "84fd0b4f4fc6e45d6851dcedaa27629d344ab30e1d5c476a1c987bb848025a37",
+    "phase5d_post_benchmark_lock_sha256": "e1c0bc684dd0686662528971cac2817c8cd9e47b43c533003fcea204ed9977e2",
+    "phase5er_production_company_links_sha256": "4ddd0d8f24ba018f973ccc2fd57ff9e944f6e972875f18b0d7729eab9ffb1a55",
+    "phase5er_production_company_source_snapshot_sha256": "4775a4b47bc63717705e39f89bdddc3bf1ef0ae1d3d3125e648a581162e9bbd5"
+  },
+  "lowest_joint_reception_principal_ranking": "adjusted_joint_mean_score",
+  "model_v2_selection_already_frozen": true,
+  "person_link_deduplication_rule": "drop_duplicates(film_id, person_id, credit_role, keep=first), matching Phase 1B",
+  "person_link_duplicate_rows_removed": 2413,
+  "person_link_rows_after_film_person_role_deduplication": 167299,
+  "person_link_rows_raw": 169712,
+  "phase": "post_freeze_reception_divisiveness_atlas_v0.1",
+  "principal_divisiveness_ranking": "empirical_Bayes_style_fixed_prior_strength_shrinkage_mean_absolute_gap",
+  "principal_support_thresholds": {
+    "actor": 5,
+    "director": 4,
+    "genre": 25,
+    "production_company": 5,
+    "writer": 4
+  },
+  "production_company_source": "/3/movie/{movie_id}",
+  "production_company_substitution_with_distributor": false,
+  "shrinkage_prior_strength_films": 10.0,
+  "status": "post_freeze_target_derived_descriptive_atlas",
+  "support_threshold_sensitivity": {
+    "actor": [
+      3,
+      5,
+      10,
+      20
+    ],
+    "director": [
+      3,
+      4,
+      8,
+      15
+    ],
+    "genre": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "production_company": [
+      3,
+      5,
+      10,
+      20
+    ],
+    "writer": [
+      3,
+      4,
+      8,
+      15
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+DMC CHAPTER 3.3 v0.2 — CREATOR AGE & OBSERVED CAREER STAGE, FOUR TARGETS
+============================================================================
+STATUS: PASS_FOUR_TARGET_FE_STAGE_MODELS
+Observation unit: one person x film x role; films repeat across credited people.
+Design: creator and calendar-release-year fixed effects; creator+film two-way clustered SE.
+Eligibility: authoritative frozen Phase 5L v0.1 primary-support list; legacy rule >=5 credits, >=10y span, >=2 five-year age bands.
+Age reference: 35-54; observed-career reference: 10-19 years.
+Observed tenure = years since FIRST OBSERVED role-specific film; NOT true professional debut.
+All 4 targets, but signed/absolute gap are algebraically derived from component scores.
+Separate BH FDR families for 24 contrasts per dimension; Holm for 12 omnibus tests.
+Statistical associations are NONCAUSAL; no age-vs-tenure causal isolation.
+No prediction, test leakage, or modifications to legacy results.
+
+SOURCE INPUTS:
+panel: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_creator_panel_reuse_v01\phase33_four_target_creator_panel.csv.gz
+audit: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\phase3_3_creator_panel_reuse_v01\phase33_bridge_audit.json
+
+FROZEN ELIGIBILITY (all roles; derived from available age records):
+actor: primary eligible=3,466; stayer eligible=1,931; all age-measurable people=28,173
+director: primary eligible=526; stayer eligible=227; all age-measurable people=4,148
+writer: primary eligible=677; stayer eligible=260; all age-measurable people=7,503
+
+REGRESSION MODEL STATUS:
+actor/age_stage/critic_score: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=0.028291705264662403
+actor/age_stage/audience_score: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=7.054329246451298e-05
+actor/age_stage/signed_gap_audience_minus_critic: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=1.0
+actor/age_stage/absolute_gap: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=1.0
+actor/observed_career_stage/critic_score: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=0.004487118403645077
+actor/observed_career_stage/audience_score: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=4.519623288126049e-06
+actor/observed_career_stage/signed_gap_audience_minus_critic: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=1.0
+actor/observed_career_stage/absolute_gap: FIT; n=45164; creators=3466; films=10434; omnibus Holm p=1.0
+director/age_stage/critic_score: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+director/age_stage/audience_score: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+director/age_stage/signed_gap_audience_minus_critic: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+director/age_stage/absolute_gap: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+director/observed_career_stage/critic_score: FIT; n=4430; creators=526; films=4292; omnibus Holm p=0.1983177008667794
+director/observed_career_stage/audience_score: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+director/observed_career_stage/signed_gap_audience_minus_critic: FIT; n=4430; creators=526; films=4292; omnibus Holm p=0.4236814164475706
+director/observed_career_stage/absolute_gap: FIT; n=4430; creators=526; films=4292; omnibus Holm p=1.0
+writer/age_stage/critic_score: FIT; n=5471; creators=677; films=4144; omnibus Holm p=0.4629168553220697
+writer/age_stage/audience_score: FIT; n=5471; creators=677; films=4144; omnibus Holm p=0.7949735495297244
+writer/age_stage/signed_gap_audience_minus_critic: FIT; n=5471; creators=677; films=4144; omnibus Holm p=1.0
+writer/age_stage/absolute_gap: FIT; n=5471; creators=677; films=4144; omnibus Holm p=0.7520951822185031
+writer/observed_career_stage/critic_score: FIT; n=5471; creators=677; films=4144; omnibus Holm p=0.6484793607444004
+writer/observed_career_stage/audience_score: FIT; n=5471; creators=677; films=4144; omnibus Holm p=1.0
+writer/observed_career_stage/signed_gap_audience_minus_critic: FIT; n=5471; creators=677; films=4144; omnibus Holm p=1.0
+writer/observed_career_stage/absolute_gap: FIT; n=5471; creators=677; films=4144; omnibus Holm p=1.0
+
+ROLE-SPECIFIC CONTRASTS (score points; 95% normal CIs; exploratory):
+actor/age_stage/critic_score young_lt35 vs mid_35_54: +1.661 [+0.672, +2.650]; BH q=0.01191
+actor/age_stage/critic_score older_55plus vs mid_35_54: +0.080 [-1.113, +1.273]; BH q=0.9345
+actor/age_stage/audience_score young_lt35 vs mid_35_54: +1.384 [+0.638, +2.131]; BH q=0.006678
+actor/age_stage/audience_score older_55plus vs mid_35_54: +0.927 [+0.043, +1.810]; BH q=0.1595
+actor/age_stage/signed_gap_audience_minus_critic young_lt35 vs mid_35_54: -0.277 [-1.042, +0.489]; BH q=0.6761
+actor/age_stage/signed_gap_audience_minus_critic older_55plus vs mid_35_54: +0.847 [-0.079, +1.773]; BH q=0.2194
+actor/age_stage/absolute_gap young_lt35 vs mid_35_54: +0.115 [-0.379, +0.608]; BH q=0.8151
+actor/age_stage/absolute_gap older_55plus vs mid_35_54: +0.426 [-0.169, +1.020]; BH q=0.3858
+actor/observed_career_stage/critic_score early_0_9 vs middle_10_19: +1.294 [+0.350, +2.238]; BH q=0.08675
+actor/observed_career_stage/critic_score late_20plus vs middle_10_19: +1.040 [-0.111, +2.191]; BH q=0.306
+actor/observed_career_stage/audience_score early_0_9 vs middle_10_19: +1.609 [+0.905, +2.312]; BH q=0.0001785
+actor/observed_career_stage/audience_score late_20plus vs middle_10_19: +0.669 [-0.202, +1.540]; BH q=0.3973
+actor/observed_career_stage/signed_gap_audience_minus_critic early_0_9 vs middle_10_19: +0.315 [-0.428, +1.057]; BH q=0.8284
+actor/observed_career_stage/signed_gap_audience_minus_critic late_20plus vs middle_10_19: -0.371 [-1.283, +0.540]; BH q=0.8284
+actor/observed_career_stage/absolute_gap early_0_9 vs middle_10_19: -0.022 [-0.505, +0.461]; BH q=0.9701
+actor/observed_career_stage/absolute_gap late_20plus vs middle_10_19: +0.008 [-0.595, +0.610]; BH q=0.98
+director/age_stage/critic_score young_lt35 vs mid_35_54: +0.389 [-2.455, +3.233]; BH q=0.8602
+director/age_stage/critic_score older_55plus vs mid_35_54: -2.419 [-5.060, +0.221]; BH q=0.2194
+director/age_stage/audience_score young_lt35 vs mid_35_54: -0.036 [-2.353, +2.282]; BH q=0.9759
+director/age_stage/audience_score older_55plus vs mid_35_54: -1.320 [-3.503, +0.863]; BH q=0.4717
+director/age_stage/signed_gap_audience_minus_critic young_lt35 vs mid_35_54: -0.425 [-2.691, +1.841]; BH q=0.8151
+director/age_stage/signed_gap_audience_minus_critic older_55plus vs mid_35_54: +1.099 [-1.027, +3.226]; BH q=0.4974
+director/age_stage/absolute_gap young_lt35 vs mid_35_54: +1.077 [-0.632, +2.787]; BH q=0.4717
+director/age_stage/absolute_gap older_55plus vs mid_35_54: +0.294 [-1.180, +1.769]; BH q=0.8151
+director/observed_career_stage/critic_score early_0_9 vs middle_10_19: +3.062 [+0.604, +5.519]; BH q=0.08769
+director/observed_career_stage/critic_score late_20plus vs middle_10_19: +0.869 [-2.070, +3.808]; BH q=0.8933
+director/observed_career_stage/audience_score early_0_9 vs middle_10_19: +0.633 [-1.367, +2.633]; BH q=0.8933
+director/observed_career_stage/audience_score late_20plus vs middle_10_19: +1.288 [-1.094, +3.670]; BH q=0.7711
+director/observed_career_stage/signed_gap_audience_minus_critic early_0_9 vs middle_10_19: -2.428 [-4.378, -0.479]; BH q=0.08769
+director/observed_career_stage/signed_gap_audience_minus_critic late_20plus vs middle_10_19: +0.419 [-2.026, +2.864]; BH q=0.8933
+director/observed_career_stage/absolute_gap early_0_9 vs middle_10_19: +0.258 [-0.971, +1.487]; BH q=0.8933
+director/observed_career_stage/absolute_gap late_20plus vs middle_10_19: +0.437 [-1.188, +2.061]; BH q=0.8933
+writer/age_stage/critic_score young_lt35 vs mid_35_54: +2.056 [-0.519, +4.631]; BH q=0.3137
+writer/age_stage/critic_score older_55plus vs mid_35_54: -3.099 [-5.736, -0.463]; BH q=0.1583
+writer/age_stage/audience_score young_lt35 vs mid_35_54: +1.043 [-0.901, +2.988]; BH q=0.4974
+writer/age_stage/audience_score older_55plus vs mid_35_54: -2.318 [-4.480, -0.156]; BH q=0.1595
+writer/age_stage/signed_gap_audience_minus_critic young_lt35 vs mid_35_54: -1.012 [-2.960, +0.935]; BH q=0.4974
+writer/age_stage/signed_gap_audience_minus_critic older_55plus vs mid_35_54: +0.781 [-1.190, +2.752]; BH q=0.656
+writer/age_stage/absolute_gap young_lt35 vs mid_35_54: +1.628 [+0.191, +3.065]; BH q=0.1583
+writer/age_stage/absolute_gap older_55plus vs mid_35_54: -0.274 [-1.572, +1.024]; BH q=0.8151
+writer/observed_career_stage/critic_score early_0_9 vs middle_10_19: +2.335 [+0.093, +4.578]; BH q=0.198
+writer/observed_career_stage/critic_score late_20plus vs middle_10_19: +0.668 [-2.180, +3.515]; BH q=0.8933
+writer/observed_career_stage/audience_score early_0_9 vs middle_10_19: +0.920 [-0.975, +2.815]; BH q=0.8189
+writer/observed_career_stage/audience_score late_20plus vs middle_10_19: +0.312 [-2.014, +2.639]; BH q=0.9056
+writer/observed_career_stage/signed_gap_audience_minus_critic early_0_9 vs middle_10_19: -1.415 [-3.115, +0.285]; BH q=0.3522
+writer/observed_career_stage/signed_gap_audience_minus_critic late_20plus vs middle_10_19: -0.355 [-2.490, +1.780]; BH q=0.8933
+writer/observed_career_stage/absolute_gap early_0_9 vs middle_10_19: +0.474 [-0.753, +1.701]; BH q=0.8284
+writer/observed_career_stage/absolute_gap late_20plus vs middle_10_19: -0.119 [-1.664, +1.427]; BH q=0.9605
+
+LIMITATIONS:
+Chronological age and time-since-first-observed-credit share a time trend within people.
+Age availability is incomplete and selective, particularly for writers.
+Release-year and person FE address some confounding, not film selection or role quality.
+One film can recur across many people; the two-way film/creator cluster addresses dependence.
+Models include only creator age/observed career stage plus fixed effects, not genre/coauthor composition.
+Birth years are approximate (year-only) and early career credits before 1970 may be absent.
+This phase is exploratory and should be checked against frozen Phase 5L v0.3-v0.6 findings.
+Large sample p-values must be evaluated with effect sizes and observational limitations.
+Legacy age-score comparison uses rounded historical dossier figures, not old model raw artifacts; inspect diagnostic differences.

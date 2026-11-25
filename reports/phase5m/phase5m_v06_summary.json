@@ -1,0 +1,24 @@
+{
+  "all_test_creators_seen_in_training": true,
+  "cv_folds": 5,
+  "ready_for_v07": true,
+  "reception_outcomes_loaded": false,
+  "roles": {
+    "actor": {
+      "eligible_creators": 2240,
+      "person_film_rows": 38037,
+      "unique_films": 9852
+    },
+    "director": {
+      "eligible_creators": 233,
+      "person_film_rows": 2719,
+      "unique_films": 2654
+    },
+    "writer": {
+      "eligible_creators": 288,
+      "person_film_rows": 3256,
+      "unique_films": 2655
+    }
+  },
+  "version": "phase5m_cross_validated_clock_comparison_design_freeze_v0.6"
+}

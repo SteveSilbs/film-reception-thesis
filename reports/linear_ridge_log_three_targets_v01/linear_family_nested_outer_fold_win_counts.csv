@@ -1,0 +1,10 @@
+target,candidate,reference,outer_fold_wins,outer_fold_ties,outer_fold_losses
+critic_score,ols,median_dummy,4,0,0
+critic_score,ridge_nested_selected,median_dummy,4,0,0
+critic_score,log_feature_ols,median_dummy,4,0,0
+audience_score,ols,median_dummy,4,0,0
+audience_score,ridge_nested_selected,median_dummy,4,0,0
+audience_score,log_feature_ols,median_dummy,4,0,0
+score_gap,ols,median_dummy,3,0,1
+score_gap,ridge_nested_selected,median_dummy,3,0,1
+score_gap,log_feature_ols,median_dummy,3,0,1

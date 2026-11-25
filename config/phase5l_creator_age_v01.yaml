@@ -1,0 +1,72 @@
+version: creator_age_design_freeze_v0.1
+analysis_status: outcome_blind_creator_age_support_audit
+
+inputs:
+  person_links: data/processed/phase1a_imdb_person_links_v01.csv.gz
+  metadata_backbone: data/processed/phase1a_metadata_backbone_v01.csv.gz
+  name_basics_candidates:
+    - data/raw/imdb/name.basics.tsv.gz
+    - data/raw/imdb/name.basics.tsv
+    - data/external/imdb/name.basics.tsv.gz
+    - data/external/imdb/name.basics.tsv
+    - data/raw/name.basics.tsv.gz
+    - data/raw/name.basics.tsv
+
+age:
+  min_valid_age: 0
+  max_valid_age: 100
+  bands:
+    - {label: "<25", min: 0, max: 24}
+    - {label: "25-29", min: 25, max: 29}
+    - {label: "30-34", min: 30, max: 34}
+    - {label: "35-39", min: 35, max: 39}
+    - {label: "40-44", min: 40, max: 44}
+    - {label: "45-49", min: 45, max: 49}
+    - {label: "50-54", min: 50, max: 54}
+    - {label: "55-59", min: 55, max: 59}
+    - {label: "60-64", min: 60, max: 64}
+    - {label: "65-69", min: 65, max: 69}
+    - {label: "70+", min: 70, max: 100}
+
+roles:
+  actor_tokens: ["actor", "actress", "acting", "cast"]
+  director_tokens: ["director", "directing"]
+  writer_tokens: ["writer", "writing", "screenwriter", "screenplay"]
+
+support:
+  primary_min_films: 5
+  primary_min_span_years: 10
+  primary_min_age_bands: 2
+  stayer_min_films: 8
+  stayer_min_span_years: 15
+  stayer_min_age_bands: 3
+
+outcome_blind:
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - score_gap
+    - absolute_score_gap
+    - tomatometer
+    - audience_rating
+    - reception
+  forbidden_input_fragments:
+    - phase1c
+    - outcome
+    - critic
+    - audience
+    - tomatometer
+
+outputs:
+  report_dir: reports/phase5l
+  bridge: reports/phase5l/phase5l_v01_person_film_age_bridge.csv.gz
+  creator_support: reports/phase5l/phase5l_v01_creator_support.csv.gz
+  role_summary: reports/phase5l/phase5l_v01_role_support_summary.csv
+  age_band_support: reports/phase5l/phase5l_v01_age_band_support.csv
+  birth_year_coverage: reports/phase5l/phase5l_v01_birth_year_coverage.csv
+  schema_audit: reports/phase5l/phase5l_v01_input_schema_audit.json
+  protocol: reports/phase5l/phase5l_v01_analysis_protocol.json
+  compliance: reports/phase5l/phase5l_v01_design_compliance.json
+  summary: reports/phase5l/phase5l_v01_summary.json
+  hashes: reports/phase5l/phase5l_v01_output_hashes.json
+  reports_complete: reports/phase5l/phase5l_v01_reports_complete.txt

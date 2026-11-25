@@ -1,0 +1,332 @@
+{
+  "version": "v0.1.1",
+  "status": "PASS_EXPLORATORY_RESIDUAL_CORRECTOR",
+  "started_utc": "2026-11-18T22:43:20.017340+00:00",
+  "study_type": "RETROSPECTIVE_HISTORICAL_METADATA_RESIDUAL_CORRECTION",
+  "strictly_prerelease_verified": false,
+  "final_test_evaluated": false,
+  "input_paths": {
+    "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+    "plots": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet"
+  },
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "plots": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec"
+  },
+  "previous_run_dir": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\priority1_metadata_plot_fusion_v01",
+  "previous_run_status": "PASS_EXPLORATORY_HISTORICAL_AND_EXPOSED_VALIDATION",
+  "previous_run_independent_audit": "PASS_INDEPENDENT_OUTPUT_AUDIT",
+  "source_artifacts_sha256": {
+    "previous_predictions": "4dea463a163ed745add962870488169a5349b25c37382d736cf96381adfa873e",
+    "previous_summaries": "6a94dd613c39068bdf05e009ad5a0c220b7df42aea9a1b12e1772c8dbb3b469b",
+    "previous_verification": "6da6e83c440d16a9ed941719fb7e3147211d9052de263fed230c59959d65823b",
+    "inner_BT2_critic_score": "d97764d5e7085f74e74347995540cfd5f5cbca751918d68e1bf66f0b1e4b7333",
+    "inner_BT2_audience_score": "9fef1c484d88988a9672fab2b4ce35b7fcf634da46e934ac7d9bba2d50e6065d",
+    "inner_BT3_critic_score": "3979819647c8bc900f6c39cce3225c9f580a93bb5197b9575bebbd231805854b",
+    "inner_BT3_audience_score": "08c9e3bb3c6c5a70e73b44ab713c6b544de358da807f575fb8781a5d180663c6",
+    "inner_BT4_critic_score": "e443ef43f3df5353fe40454c028937ed30b1bc356fbb94dc5cd03272be286989",
+    "inner_BT4_audience_score": "e07745f1706a10be42f079a9b54674e9fe03fc4ab1ab0109f9b7cb267f097332",
+    "inner_BT5_critic_score": "dd14863d074aa6745d17197eb39b35b79bb8ac6d36e0abbc4bc5dd1ee140a0de",
+    "inner_BT5_audience_score": "252a07ca353a07015bfd32efa0957e24d547c1a8f2d8bb296d11dd139d6ed86d",
+    "inner_PHASE1C_VALIDATION_EXPOSED_critic_score": "b92c348c60d1b93248875f9b265d62041951e94a6207413066c2df36e78c0130",
+    "inner_PHASE1C_VALIDATION_EXPOSED_audience_score": "d177f6f2e083c3865e4c2ed88dc546b398e7928e523cfc00f33a9383ec57222a"
+  },
+  "canonical_development_films_with_plots": 11288,
+  "final_test_labels_used_for_modeling": false,
+  "warnings": [
+    "Plot descriptions have NOT been authenticated as prerelease materials.",
+    "The prior metadata baselines reconstruct documented incumbent configurations, not proven numeric parity to original freezes.",
+    "This study reuses the previous exposed validation predictions. It is exploratory, not a fresh test.",
+    "Chronologically nested out-of-fold errors avoid in-sample residual leakage.",
+    "Bias-only residual control separates general calibration improvement from plot vocabulary.",
+    "Guardrail and correction magnitude selected ONLY from previous training-period errors."
+  ],
+  "completed_utc": "2026-11-18T22:44:33.216723+00:00",
+  "correction_family": "char_wb_3to5_tfidf_ridge_on_chronological_OOF_metadata_residual",
+  "bias_only_control": true,
+  "guardrail_min_gain_pct": 0.01,
+  "n_outer_model_folds": 10,
+  "selected_nonzero_text_weights": 1,
+  "metrics": [
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "metadata",
+      "n": 5646,
+      "mae": 18.419507462357394,
+      "rmse": 22.965392451730544,
+      "r2": 0.30907428942103676
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "bias_control",
+      "n": 5646,
+      "mae": 18.545876700489217,
+      "rmse": 23.09591824264204,
+      "r2": 0.30119809847557366
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "text_unrestricted",
+      "n": 5646,
+      "mae": 18.45665944529001,
+      "rmse": 22.925625112078915,
+      "r2": 0.3114650596397076
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "text_guarded",
+      "n": 5646,
+      "mae": 18.419507462357394,
+      "rmse": 22.965392451730544,
+      "r2": 0.30907428942103676
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "text_unit",
+      "n": 5646,
+      "mae": 18.618799095018343,
+      "rmse": 23.00115187631621,
+      "r2": 0.30692093265890663
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "metadata",
+      "n": 5646,
+      "mae": 13.00198894144652,
+      "rmse": 16.193894296469697,
+      "r2": 0.3249674665163329
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "bias_control",
+      "n": 5646,
+      "mae": 13.00198894144652,
+      "rmse": 16.193894296469697,
+      "r2": 0.3249674665163329
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "text_unrestricted",
+      "n": 5646,
+      "mae": 12.836618516436005,
+      "rmse": 15.981464778860467,
+      "r2": 0.3425612956234688
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "text_guarded",
+      "n": 5646,
+      "mae": 13.00198894144652,
+      "rmse": 16.193894296469697,
+      "r2": 0.3249674665163329
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "text_unit",
+      "n": 5646,
+      "mae": 12.816831404772598,
+      "rmse": 15.953790913016167,
+      "r2": 0.3448361957403834
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "metadata",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "bias_control",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "text_unrestricted",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "text_guarded",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "text_unit",
+      "n": 2293,
+      "mae": 19.561882619535695,
+      "rmse": 24.221716620749095,
+      "r2": 0.2913910775413884
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "metadata",
+      "n": 2293,
+      "mae": 13.774128486185479,
+      "rmse": 16.99274994003512,
+      "r2": 0.3387952769135236
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "bias_control",
+      "n": 2293,
+      "mae": 13.774128486185479,
+      "rmse": 16.99274994003512,
+      "r2": 0.3387952769135236
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "text_unrestricted",
+      "n": 2293,
+      "mae": 13.651251941245016,
+      "rmse": 16.974813730796917,
+      "r2": 0.34019037156550813
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "text_guarded",
+      "n": 2293,
+      "mae": 13.651251941245016,
+      "rmse": 16.974813730796917,
+      "r2": 0.34019037156550813
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "text_unit",
+      "n": 2293,
+      "mae": 13.651251941245016,
+      "rmse": 16.974813730796917,
+      "r2": 0.34019037156550813
+    }
+  ],
+  "paired_bootstrap": [
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "comparison": "metadata_minus_text_guarded",
+      "n": 5646,
+      "mae_advantage": 0.0,
+      "percentile_2p5": 0.0,
+      "bootstrap_median": 0.0,
+      "percentile_97p5": 0.0,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "comparison": "bias_control_minus_text_guarded",
+      "n": 5646,
+      "mae_advantage": 0.1263692381318224,
+      "percentile_2p5": 0.06311570680302436,
+      "bootstrap_median": 0.12621897556433476,
+      "percentile_97p5": 0.18646326538771335,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "comparison": "metadata_minus_text_guarded",
+      "n": 5646,
+      "mae_advantage": 0.0,
+      "percentile_2p5": 0.0,
+      "bootstrap_median": 0.0,
+      "percentile_97p5": 0.0,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "comparison": "bias_control_minus_text_guarded",
+      "n": 5646,
+      "mae_advantage": 0.0,
+      "percentile_2p5": 0.0,
+      "bootstrap_median": 0.0,
+      "percentile_97p5": 0.0,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "comparison": "metadata_minus_text_guarded",
+      "n": 2293,
+      "mae_advantage": 0.0,
+      "percentile_2p5": 0.0,
+      "bootstrap_median": 0.0,
+      "percentile_97p5": 0.0,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "comparison": "bias_control_minus_text_guarded",
+      "n": 2293,
+      "mae_advantage": 0.0,
+      "percentile_2p5": 0.0,
+      "bootstrap_median": 0.0,
+      "percentile_97p5": 0.0,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "comparison": "metadata_minus_text_guarded",
+      "n": 2293,
+      "mae_advantage": 0.12287654494046334,
+      "percentile_2p5": -0.002958318801044101,
+      "bootstrap_median": 0.12238945241260651,
+      "percentile_97p5": 0.2542164353792106,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "comparison": "bias_control_minus_text_guarded",
+      "n": 2293,
+      "mae_advantage": 0.12287654494046334,
+      "percentile_2p5": -0.012577156723839843,
+      "bootstrap_median": 0.1219754645034932,
+      "percentile_97p5": 0.2533147249609101,
+      "replicates": 3000,
+      "note": "Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included"
+    }
+  ]
+}

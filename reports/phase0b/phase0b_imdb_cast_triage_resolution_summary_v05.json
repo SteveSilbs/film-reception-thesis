@@ -1,0 +1,44 @@
+{
+  "cast_evidence_role": "IMDb_principal_cast_reviewer_context_only_not_automatic_cross_source_match_evidence",
+  "frozen_v04_accepted_matches": 14903,
+  "frozen_v04_ids_changed": 0,
+  "input_hashes": {
+    "v04_resolution_sha256": "40678644ae0d421714eedfb2a96f022811e4544b93c568a425716711a7336d64",
+    "v05_candidates_sha256": "ee93e6fe5ffcfa487e7e8ed891aa0da6982069fa68a957489fca22f0200e9fc6"
+  },
+  "manual_review_priority_counts": {
+    "priority_1_near_auto_singleton": 15,
+    "priority_1_phase0_identity_conflict": 1,
+    "priority_2_ambiguous_strong_candidates": 2,
+    "priority_3_weak_or_complex_evidence": 1494,
+    "priority_4_unmatched_research": 77
+  },
+  "manual_review_rows_after_v05": 1512,
+  "output_hashes": {
+    "accepted_matches_sha256": "b558bc34db56dea2a09636af9464316eba561345666afaeb53621485a1f8cb92",
+    "final_resolution_sha256": "ea5ce642ea135a73c1fa4c499ad850eb1dea72aa3736f51b84bdbac0c1fb7da5",
+    "manual_candidate_sheet_sha256": "334881ac3cbc19c0944171bf99cc80834fc80bfa96baacb94bcf88729245d0a4",
+    "manual_review_triage_sha256": "aacd89218d05e9a5ee24f8d8a8521c72a70efa2bd618bdf96fc61b6162cb6838",
+    "ranked_candidates_sha256": "def2b5cb11973ddcf4b6d8c4c081cbec602239f6edcf41ef759e8221d659be2e",
+    "resolution_counts_sha256": "d82409c3631a6ef3c9c25fb93f59fe64671a607554f7e4cdb3b2dde4ea775e8b",
+    "unmatched_sha256": "03e33b243253beabc07073131d56d28e86e82a08f904f5e8375822e4d4fcbcff"
+  },
+  "phase": "0B_cast_assisted_disambiguation_manual_review_triage_v0.5",
+  "ranked_v05_candidate_rows": 2672,
+  "remaining_unresolved_rows": 1589,
+  "resolution_thresholds": {
+    "max_auto_runtime_diff": 5.0,
+    "max_auto_year_diff": 0,
+    "multi_min_margin": 25.0,
+    "title_similarity_min": 0.98,
+    "writer_residual_multi_min_score": 120.0,
+    "writer_residual_singleton_min_score": 100.0
+  },
+  "rt_cast_field_available": false,
+  "seed_rows": 16492,
+  "target_scores_used": false,
+  "total_accepted_imdb_ids_after_v05": 14903,
+  "unmatched_rows_after_v05": 77,
+  "v05_new_high_confidence_auto_matches": 0,
+  "writer_residual_recovery_role": "candidate_retrieval_plus_strict_title_year_runtime_identity_rule"
+}

@@ -1,0 +1,9 @@
+group,predictor,outcome,paired_films,pearson_r,spearman_rho
+selected,plot_textblob_polarity,critic_score,11288,0.028751950126940363,0.02449893127478888
+selected,plot_textblob_polarity,audience_score,11288,0.055420454525481826,0.050702472267226496
+selected,plot_vader_compound,critic_score,11288,0.02054363976238778,0.01745197590850543
+selected,plot_vader_compound,audience_score,11288,0.06539571015617307,0.05948992531472449
+omdb,plot_textblob_polarity,critic_score,5429,0.025326650026056618,0.012238455531981093
+omdb,plot_textblob_polarity,audience_score,5429,0.05677302463630984,0.04605105483415135
+omdb,plot_vader_compound,critic_score,5429,0.03288598367028526,0.030173928127605013
+omdb,plot_vader_compound,audience_score,5429,0.06992526751572456,0.06446476361714323

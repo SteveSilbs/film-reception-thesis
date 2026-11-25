@@ -1,0 +1,81 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 334055,
+      "path": "data/processed/phase1b_core_predictor_matrix_v01.csv.gz",
+      "sha256": "3d9affa67d1788fce0b4ffbe960c1a73479bf97929cf6d4b210c44eec8003b71"
+    },
+    {
+      "bytes": 1918691,
+      "path": "data/processed/phase1b_core_predictor_matrix_v01.parquet",
+      "sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995"
+    },
+    {
+      "bytes": 780505,
+      "path": "data/processed/phase1b_feature_candidates_v01.csv.gz",
+      "sha256": "247101befad0e2baf44c50653f989dc7678df032df810aac11ccc82585fb1824"
+    },
+    {
+      "bytes": 5004301,
+      "path": "data/processed/phase1b_feature_candidates_v01.parquet",
+      "sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354"
+    },
+    {
+      "bytes": 1060,
+      "path": "reports/phase1b/phase1b_v01_career_history_coverage.csv",
+      "sha256": "609e44498ba4d32bc5897ee934037b219dfbfb22b44af51c4cdff3b96030a3f4"
+    },
+    {
+      "bytes": 1378,
+      "path": "reports/phase1b/phase1b_v01_core_feature_missingness.csv",
+      "sha256": "fe54159a9882be52060bf9c384004b908750dc2943ca021d8f939a3bdd33a0ba"
+    },
+    {
+      "bytes": 2931,
+      "path": "reports/phase1b/phase1b_v01_feature_missingness.csv",
+      "sha256": "8ef6d11b8fa16864b977f592f36ddcc33a47d9848455d40f7be4de136b62e718"
+    },
+    {
+      "bytes": 215,
+      "path": "reports/phase1b/phase1b_v01_feature_tier_summary.csv",
+      "sha256": "a1544a8a6563b01581b29e48a2216911c6d6ca5f058fbc8629cd8c3d0886893f"
+    },
+    {
+      "bytes": 852,
+      "path": "reports/phase1b/phase1b_v01_genre_feature_prevalence.csv",
+      "sha256": "7a4d0014ed25dea65bcabe077e4c13ac5e1ec8aaff9f3b653eb2ddcdf31f0b2e"
+    },
+    {
+      "bytes": 2067,
+      "path": "reports/phase1b/phase1b_v01_language_base_levels.csv",
+      "sha256": "87cc7497a4b76a0998afd288f37b76aec44fc4bdf2288cdec9acd5a42bf62e5e"
+    },
+    {
+      "bytes": 201,
+      "path": "reports/phase1b/phase1b_v01_mpa_rating_group_levels.csv",
+      "sha256": "50c3f1439460720a35ad1e0d18c3ed0a6512f8f6ea54e8b60a9b632e59a86e73"
+    },
+    {
+      "bytes": 23798,
+      "path": "reports/phase1b/phase1b_v01_predictor_eligibility_registry.csv",
+      "sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f"
+    },
+    {
+      "bytes": 379,
+      "path": "reports/phase1b/phase1b_v01_rating_content_feature_prevalence.csv",
+      "sha256": "eca5bdbf3296a445c068b19d670a4e0c78303ead8107e6ca5687b8e48543da1a"
+    },
+    {
+      "bytes": 154,
+      "path": "reports/phase1b/phase1b_v01_release_pattern_levels.csv",
+      "sha256": "043a3b9ca243021d6ff785fec0ef39c62fe577f68c18d632dd56f952a1d90f30"
+    },
+    {
+      "bytes": 2113,
+      "path": "reports/phase1b/phase1b_v01_summary.json",
+      "sha256": "c04ea9558e02a9041a8613591592ad8589deeb7c338c9994b9e2c161a6159de4"
+    }
+  ],
+  "self_hash_included": false
+}

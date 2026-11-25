@@ -1,0 +1,18 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "causal_claim_allowed": false,
+  "interpretation_boundary": "v0.8 can identify where v0.7 clock advantages are concentrated. It cannot upgrade an overall nonsignificant v0.7 comparison into overall superiority and cannot overturn the frozen v0.7 primary result.",
+  "multiplicity": "BH separately across 18 role x outcome x experience-stage tests for each of the two clock-comparison families.",
+  "phase": "Phase 5M v0.8",
+  "primary_diagnostic": "Within novice, established, and veteran experience stages, estimate OOF absolute-error differences for accumulated experience vs age and vs true career years, using two-way creator+film clustered inference.",
+  "purpose": "Localize the already-observed v0.7 out-of-fold clock differences without refitting or retuning any reception model.",
+  "secondary_descriptive": [
+    "clock MAE by chronological age band",
+    "clock MAE by true career stage",
+    "percent MAE improvement over creator-only baseline",
+    "incremental experience gain relative to age/career baseline gain",
+    "fractional rowwise lowest-error winner share"
+  ],
+  "status": "POST_V07_OOF_CLOCK_ADVANTAGE_DECOMPOSITION",
+  "version": "phase5m_oof_clock_advantage_decomposition_v0.8"
+}

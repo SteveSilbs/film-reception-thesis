@@ -1,0 +1,106 @@
+DMC CHAPTER 2 — METADATA + CRITIC-REVIEW TF-IDF STACKING v0.1
+===========================================================================
+Status: PASS_EXPLORATORY_FOUR_TARGETS
+RETROSPECTIVE RECONSTRUCTION ONLY — NOT PRERELEASE PREDICTION
+Matched train films: 8495; exposed validation: 2282
+Final test scored: 0
+
+Performance: paired models on identical evaluation film IDs (lower MAE better).
+
+exposed_phase1c_validation | absolute_gap
+      model    n     mae    rmse     r2
+   metadata 2282 10.4957 14.0269 0.0208
+     review 2282 10.5744 14.1293 0.0065
+equal_blend 2282 10.3917 13.9446 0.0323
+     convex 2282 10.5744 14.1293 0.0065
+ridge_stack 2282 10.5893 13.7859 0.0542
+   selected 2282 10.5744 14.1293 0.0065
+
+exposed_phase1c_validation | audience_score
+      model    n     mae    rmse     r2
+   metadata 2282 13.7939 17.0216 0.3378
+     review 2282 13.0494 16.3456 0.3894
+equal_blend 2282 12.7309 15.8009 0.4294
+     convex 2282 12.6971 15.7743 0.4313
+ridge_stack 2282 11.7503 15.3155 0.4639
+   selected 2282 11.7503 15.3155 0.4639
+
+exposed_phase1c_validation | critic_score
+      model    n     mae    rmse     r2
+   metadata 2282 19.3317 24.1723 0.2942
+     review 2282 12.5307 16.0623 0.6884
+equal_blend 2282 14.9731 18.6568 0.5796
+     convex 2282 12.5307 16.0623 0.6884
+ridge_stack 2282 12.3769 15.5698 0.7072
+   selected 2282 12.5307 16.0623 0.6884
+
+exposed_phase1c_validation | signed_gap
+      model    n     mae    rmse     r2
+   metadata 2282 16.0317 21.3778 0.1343
+     review 2282 14.2389 19.0001 0.3162
+equal_blend 2282 14.5727 19.5697 0.2745
+     convex 2282 14.2389 19.0001 0.3162
+ridge_stack 2282 13.6808 17.9866 0.3872
+   selected 2282 14.2389 19.0001 0.3162
+
+historical_training_outer_folds | absolute_gap
+      model    n    mae    rmse     r2
+   metadata 5534 9.9112 12.7509 0.0510
+     review 5534 9.4047 12.3947 0.1033
+equal_blend 5534 9.5550 12.4473 0.0957
+     convex 5534 9.4102 12.3839 0.1048
+ridge_stack 5534 9.7965 12.4217 0.0994
+   selected 5534 9.5457 12.3725 0.1065
+
+historical_training_outer_folds | audience_score
+      model    n     mae    rmse     r2
+   metadata 5534 13.0369 16.2770 0.3190
+     review 5534 12.7786 16.1375 0.3307
+equal_blend 5534 12.3217 15.4800 0.3841
+     convex 5534 12.3758 15.5286 0.3802
+ridge_stack 5534 11.7852 14.7084 0.4440
+   selected 5534 11.7852 14.7084 0.4440
+
+historical_training_outer_folds | critic_score
+      model    n     mae    rmse     r2
+   metadata 5534 18.4457 22.9990 0.3071
+     review 5534 14.2600 18.0717 0.5722
+equal_blend 5534 15.5163 19.1588 0.5192
+     convex 5534 14.7850 18.4247 0.5553
+ridge_stack 5534 14.7055 18.2680 0.5629
+   selected 5534 14.8445 18.5135 0.5510
+
+historical_training_outer_folds | signed_gap
+      model    n     mae    rmse     r2
+   metadata 5534 14.7162 18.8601 0.1593
+     review 5534 13.3087 17.2003 0.3007
+equal_blend 5534 13.6353 17.5836 0.2692
+     convex 5534 13.3547 17.2214 0.2990
+ridge_stack 5534 14.4303 18.2724 0.2109
+   selected 5534 13.3087 17.2003 0.3007
+
+Selected method by outer fold / target:
+  BT2 | critic_score: ridge_stack
+  BT2 | audience_score: ridge_stack
+  BT2 | signed_gap: review
+  BT2 | absolute_gap: review
+  BT3 | critic_score: ridge_stack
+  BT3 | audience_score: ridge_stack
+  BT3 | signed_gap: review
+  BT3 | absolute_gap: ridge_stack
+  BT4 | critic_score: ridge_stack
+  BT4 | audience_score: ridge_stack
+  BT4 | signed_gap: review
+  BT4 | absolute_gap: review
+  BT5 | critic_score: review
+  BT5 | audience_score: ridge_stack
+  BT5 | signed_gap: review
+  BT5 | absolute_gap: review
+  PHASE1C_VALIDATION_EXPOSED | critic_score: review
+  PHASE1C_VALIDATION_EXPOSED | audience_score: ridge_stack
+  PHASE1C_VALIDATION_EXPOSED | signed_gap: review
+  PHASE1C_VALIDATION_EXPOSED | absolute_gap: review
+
+Interpretation: A selected model is not necessarily a fusion. Earlier-period training decides.
+The 2015–18 validation sample was already examined repeatedly. Avoid independent-generalization claims.
+Source code and separate verifier shipped in the ZIP; archive input hashes recorded.

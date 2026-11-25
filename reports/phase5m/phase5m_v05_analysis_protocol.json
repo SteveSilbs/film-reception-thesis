@@ -1,0 +1,23 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "causal_claim_allowed": false,
+  "dispersion_sensitivity": "Within creators with >=3 novice and >=3 established films, compare stage-specific Gini mean differences on release-year-standardized reception scores.",
+  "opportunity_adjustment": "For each creator-role-outcome, compare the novice share of a score tail with the novice share of all observed films. Under the null, score-rank positions are exchangeable across the creator's observed experience-stage slots.",
+  "phase": "Phase 5M v0.5",
+  "primary_interpretation": {
+    "positive_asymmetry": "upper-tail reception is more concentrated in novice work than lower-tail reception, which is inconsistent with a purely symmetric volatility story",
+    "upper_and_lower_both_positive_with_zero_asymmetry": "novice work is compatible with greater two-sided volatility rather than a selective upper-tail concentration"
+  },
+  "primary_question": "Is novice professional status disproportionately associated with highly received work without an equivalent concentration of poorly received work?",
+  "primary_statistic": "creator-balanced novice upper-quartile share excess minus novice lower-quartile share excess, using raw reception scores",
+  "randomization_p_value_boundary": "Within-creator null variances are exact under rank-position exchangeability; aggregate p-values use a large-sample normal approximation and do not fully account for films shared across multiple creators.",
+  "secondary_tail_definitions": [
+    "best1",
+    "top2",
+    "quartile"
+  ],
+  "status": "PEAK_VERSUS_VOLATILITY_MECHANISM_TEST",
+  "tail_ties": "All ties at a tail cutoff share the remaining tail weight fractionally so the selected tail mass sums exactly to k.",
+  "version": "phase5m_peak_vs_volatility_mechanism_v0.5",
+  "year_standardized_sensitivity": true
+}

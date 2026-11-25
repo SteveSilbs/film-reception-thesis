@@ -1,0 +1,4 @@
+role,dimension,target,contrast,primary_estimate,primary_q,stayer_estimate,stayer_q,composition_estimate,composition_q,all_three_same_direction,both_sensitivities_q05,all_three_q05,interpretive_class
+actor,age_stage,critic_score,young_lt35 vs mid_35_54,1.660942451631391,0.0119126375671316,1.631046257479292,0.0476650514716533,1.3933748936501271,0.0368436200205399,True,True,True,CONSISTENT_WITHIN_TESTED_SENSITIVITIES
+actor,age_stage,audience_score,young_lt35 vs mid_35_54,1.3843479377321155,0.0066777278053838,1.3610691058089697,0.0398663360591217,1.101900322426119,0.0368436200205399,True,True,True,CONSISTENT_WITHIN_TESTED_SENSITIVITIES
+actor,observed_career_stage,audience_score,early_0_9 vs middle_10_19,1.6085387961586637,0.0001785136124007,1.799130075009146,0.0002930745329632,1.335520298257461,0.0013471802679246,True,True,True,CONSISTENT_WITHIN_TESTED_SENSITIVITIES

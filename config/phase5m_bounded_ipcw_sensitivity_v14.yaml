@@ -1,0 +1,113 @@
+version: phase5m_bounded_logistic_ipcw_survivorship_sensitivity_v1.4
+analysis_status: executes_v13_post_v12_bounded_propensity_model_form_sensitivity
+
+inputs:
+  v11_target_bridge: reports/phase5m/phase5m_v11_lagged_ipcw_target_bridge.csv.gz
+  v11_selection_year_bridge: reports/phase5m/phase5m_v11_selection_year_bridge.csv.gz
+  v11_hashes: reports/phase5m/phase5m_v11_output_hashes.json
+
+  v12_novice_comparison: reports/phase5m/phase5m_v12_novice_coefficient_comparison.csv
+  v12_hashes: reports/phase5m/phase5m_v12_output_hashes.json
+
+  v13_summary: reports/phase5m/phase5m_v13_summary.json
+  v13_hashes: reports/phase5m/phase5m_v13_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  sources:
+    critic:
+      prior_year_mean_column: prior_mean_critic_score_year_z
+      current_outcome_column: critic_score_year_z
+    audience:
+      prior_year_mean_column: prior_mean_audience_score_year_z
+      current_outcome_column: audience_score_year_z
+
+propensity:
+  estimator: sklearn_logistic_regression
+  solver: saga
+  penalty: l2
+  fit_intercept: true
+  max_iter: 10000
+  tolerance: 1.0e-8
+  random_state: 20260910
+  C_values: [0.1, 1.0, 10.0]
+  primary_C: 1.0
+  continuous_reception_additional_scaling: false
+  nuisance_categories:
+    experience: [novice, established, veteran]
+    age_band: ["<25", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70+"]
+    true_career_stage: [early, middle, late]
+  one_hot_full_categories:
+    - experience
+    - age_band
+    - true_career_stage
+    - creator
+    - prior_release_year
+  denominator_adds_same_source_prior_year_mean_reception_z: true
+  numerator_omits_reception: true
+  probability_numeric_clip: [0.000001, 0.999999]
+  coefficient_inference_claims: false
+
+weights:
+  stabilized_for_observed_continuers: p_numerator_divided_by_p_denominator
+  primary_truncation_quantiles: [0.01, 0.99]
+  sensitivity_truncation_quantiles: [0.05, 0.95]
+  sensitivity_5_95_only_for_primary_C: true
+  cumulative: false
+  target_rows_exactly_v11_v12_primary_target: true
+
+trajectory:
+  outcome: same_source_current_release_year_standardized_reception
+  experience_reference: established
+  nuisance: chronological_age_band
+  chronological_age_band_reference: "40-44"
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+  estimators:
+    - unweighted_same_target_reference
+    - logistic_C1_primary_1_99
+    - logistic_C1_sensitivity_5_95
+    - logistic_C0_1_primary_1_99
+    - logistic_C10_primary_1_99
+  primary_focal_term: novice
+  primary_multiplicity: benjamini_hochberg_across_6_role_source_C1_primary_tests
+  penalty_sensitivity_inference: cluster_robust_CI_descriptive_no_multiplicity_claim
+  weighted_minus_unweighted_change_test: none
+
+diagnostics:
+  warn_if_denominator_probability_below_0_05_share_gt: 0.10
+  warn_if_raw_weight_p99_gt: 10.0
+  warn_if_primary_ess_fraction_lt: 0.50
+  warn_if_logistic_not_converged: true
+
+interpretation:
+  causal_claim_allowed: false
+  full_marginal_structural_model_claim_allowed: false
+  v14_is_post_v12_model_form_sensitivity: true
+  v12_near_zero_weighting_change_not_confirmatory: true
+  same_target_comparison_required: true
+  actor_performance_quality_claim_allowed: false
+  actor_continuation_is_principal_movie_acting_credit_continuation: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  propensity_diagnostics: reports/phase5m/phase5m_v14_logistic_propensity_diagnostics.csv
+  propensity_probabilities: reports/phase5m/phase5m_v14_logistic_propensity_probabilities.csv.gz
+  weight_diagnostics: reports/phase5m/phase5m_v14_logistic_weight_diagnostics.csv
+  target_weights: reports/phase5m/phase5m_v14_logistic_target_weights.csv.gz
+
+  trajectory_coefficients: reports/phase5m/phase5m_v14_logistic_ipcw_trajectory_coefficients.csv
+  trajectory_model_diagnostics: reports/phase5m/phase5m_v14_logistic_ipcw_model_diagnostics.csv
+  novice_comparison: reports/phase5m/phase5m_v14_novice_coefficient_comparison.csv
+
+  join_audit: reports/phase5m/phase5m_v14_join_audit.json
+  protocol: reports/phase5m/phase5m_v14_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v14_design_compliance.json
+  summary: reports/phase5m/phase5m_v14_summary.json
+  hashes: reports/phase5m/phase5m_v14_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v14_reports_complete.txt

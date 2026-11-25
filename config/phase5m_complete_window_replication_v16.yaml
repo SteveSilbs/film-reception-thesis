@@ -1,0 +1,88 @@
+version: phase5m_complete_window_debut_cohort_replication_v1.6
+analysis_status: executes_v15_outcome_blind_complete_window_replication_freeze
+
+inputs:
+  v15_cohort_bridge: reports/phase5m/phase5m_v15_complete_window_cohort_bridge.csv.gz
+  v15_role_support: reports/phase5m/phase5m_v15_complete_window_role_support.csv
+  v15_cohort_support: reports/phase5m/phase5m_v15_debut_cohort_support.csv
+  v15_hashes: reports/phase5m/phase5m_v15_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  raw_outcomes: [critic_score, audience_score]
+  year_z_outcomes: [critic_score_year_z, audience_score_year_z]
+  experience_categories: [novice, established, veteran]
+  experience_reference: established
+  age_bands: ["<25", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70+"]
+  age_reference: "40-44"
+
+primary:
+  sample_flag: mature_window_primary_eligible
+  outcomes: raw
+  model: reception_on_novice_veteran_plus_ageband_creatorFE_releaseYearFE
+  focal_term: novice
+  covariance: two_way_cluster_creator_and_film
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+year_z_sensitivity:
+  sample_flag: mature_window_primary_eligible
+  outcomes: year_z
+  same_model_as_primary: true
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+broader_left_truncation_clean_sensitivity:
+  sample_flag: left_truncation_clean_eligible
+  outcomes: raw
+  same_model_as_primary: true
+  multiplicity: benjamini_hochberg_across_6_role_outcome_novice_tests
+
+debut_cohort_descriptive_replication:
+  sample_flag: mature_window_primary_eligible
+  use_only_v15_supported_strata: true
+  cohorts: ["1970-1979", "1980-1989", "1990-1999", "2000-2008"]
+  outcomes: raw
+  same_model_as_primary: true
+  formal_multiplicity_family: none
+  significance_claim_allowed: false
+
+inference:
+  alpha: 0.05
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 10000
+  minimum_creator_clusters: 30
+  minimum_film_clusters: 50
+
+interpretation:
+  causal_claim_allowed: false
+  mature_window_reduces_but_does_not_eliminate_window_truncation: true
+  cohort_strata_are_descriptive: true
+  actor_performance_quality_claim_allowed: false
+  actor_principal_credit_limitation_still_applies: true
+  year_z_sensitivity_is_not_a_separate_causal_identification_strategy: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  primary_coefficients: reports/phase5m/phase5m_v16_mature_window_primary_coefficients.csv
+  primary_support: reports/phase5m/phase5m_v16_mature_window_primary_support.csv
+
+  year_z_coefficients: reports/phase5m/phase5m_v16_mature_window_year_z_coefficients.csv
+  year_z_support: reports/phase5m/phase5m_v16_mature_window_year_z_support.csv
+
+  broader_coefficients: reports/phase5m/phase5m_v16_left_truncation_clean_coefficients.csv
+  broader_support: reports/phase5m/phase5m_v16_left_truncation_clean_support.csv
+
+  cohort_coefficients: reports/phase5m/phase5m_v16_debut_cohort_descriptive_coefficients.csv
+  cohort_support_used: reports/phase5m/phase5m_v16_debut_cohort_support_used.csv
+
+  model_diagnostics: reports/phase5m/phase5m_v16_model_diagnostics.csv
+  outcome_join_audit: reports/phase5m/phase5m_v16_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v16_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v16_design_compliance.json
+  summary: reports/phase5m/phase5m_v16_summary.json
+  hashes: reports/phase5m/phase5m_v16_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v16_reports_complete.txt

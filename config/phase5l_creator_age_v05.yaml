@@ -1,0 +1,73 @@
+version: creator_age_survivorship_career_age_sensitivity_v0.5
+analysis_status: frozen_survivorship_and_career_age_sensitivity
+
+inputs:
+  v01_creator_support: reports/phase5l/phase5l_v01_creator_support.csv.gz
+  v01_hashes: reports/phase5l/phase5l_v01_output_hashes.json
+  v02_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+  v03_hashes: reports/phase5l/phase5l_v03_output_hashes.json
+  v04_hashes: reports/phase5l/phase5l_v04_output_hashes.json
+
+survivorship_sensitivity:
+  sample: v01_stayer_support_eligible_creators
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  chronological_age_stages:
+    young:
+      bands: ["<25", "25-29", "30-34"]
+    midlife:
+      bands: ["35-39", "40-44", "45-49", "50-54"]
+    older:
+      bands: ["55-59", "60-64", "65-69", "70+"]
+  stage_reference: midlife
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+
+career_age_sensitivity:
+  roles: [actor, director, writer]
+  outcomes: [critic_score, audience_score]
+  sample: v01_primary_support_eligible_creators
+  career_age_stages:
+    early:
+      min_year: 0
+      max_year: 9
+    middle:
+      min_year: 10
+      max_year: 19
+    late:
+      min_year: 20
+      max_year: 200
+  stage_reference: middle
+  fixed_effects: [creator, release_year]
+  covariance: two_way_cluster_creator_and_film
+
+inference:
+  alpha: 0.05
+  survivorship_multiple_testing: benjamini_hochberg_across_12_stage_coefficients
+  career_age_multiple_testing: benjamini_hochberg_across_12_stage_coefficients
+  omnibus_multiple_testing: holm_within_each_sensitivity_family_across_6_models
+  demean_tolerance: 1.0e-10
+  demean_max_iter: 500
+  minimum_creator_clusters: 30
+  minimum_film_clusters: 30
+
+interpretation:
+  causal_age_effect_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  survivorship_interpretation: whether_chronological_age_associations_persist_among_long_career_creators
+  career_age_interpretation: whether_reception_varies_by_years_since_first_observed_role_specific_film
+
+outputs:
+  report_dir: reports/phase5l
+  stayer_stage_coefficients: reports/phase5l/phase5l_v05_stayer_age_stage_fe_coefficients.csv
+  stayer_omnibus_tests: reports/phase5l/phase5l_v05_stayer_age_stage_omnibus_tests.csv
+  career_stage_coefficients: reports/phase5l/phase5l_v05_career_age_stage_fe_coefficients.csv
+  career_omnibus_tests: reports/phase5l/phase5l_v05_career_age_stage_omnibus_tests.csv
+  model_diagnostics: reports/phase5l/phase5l_v05_model_diagnostics.csv
+  support_audit: reports/phase5l/phase5l_v05_support_audit.csv
+  protocol: reports/phase5l/phase5l_v05_analysis_protocol.json
+  compliance: reports/phase5l/phase5l_v05_design_compliance.json
+  summary: reports/phase5l/phase5l_v05_summary.json
+  hashes: reports/phase5l/phase5l_v05_output_hashes.json
+  reports_complete: reports/phase5l/phase5l_v05_reports_complete.txt

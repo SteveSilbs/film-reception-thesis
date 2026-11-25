@@ -1,0 +1,16 @@
+task_id,model_id,config_id,evaluation_years,class_label,precision,recall,f1,support
+primary_gap_direction_t10,dummy_prior,dummy_prior_default,2015-2018,audience_higher,0,0,0,559
+primary_gap_direction_t10,dummy_prior,dummy_prior_default,2015-2018,critic_higher,0,0,0,934
+primary_gap_direction_t10,dummy_prior,dummy_prior_default,2015-2018,similar_reception,0.350021767523,1,0.518542405676,804
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,2015-2018,audience_higher,0.479166666667,0.37030411449,0.417759838547,559
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,2015-2018,critic_higher,0.534222222222,0.643468950749,0.583778533269,934
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,2015-2018,similar_reception,0.421621621622,0.388059701493,0.40414507772,804
+primary_gap_direction_t10,multinomial_logistic_l2,logistic_C_10,2015-2018,audience_higher,0.37169159954,0.577817531306,0.452380952381,559
+primary_gap_direction_t10,multinomial_logistic_l2,logistic_C_10,2015-2018,critic_higher,0.582043343653,0.402569593148,0.475949367089,934
+primary_gap_direction_t10,multinomial_logistic_l2,logistic_C_10,2015-2018,similar_reception,0.407928388747,0.396766169154,0.402269861286,804
+secondary_polarization_binary,dummy_prior,dummy_prior_default,2015-2018,false,0.724858511101,1,0.840484603735,1665
+secondary_polarization_binary,dummy_prior,dummy_prior_default,2015-2018,true,0,0,0,632
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,2015-2018,false,0.728647686833,0.983783783784,0.837209302326,1665
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,2015-2018,true,0.448979591837,0.034810126582,0.064610866373,632
+secondary_polarization_binary,logistic_l2,logistic_C_10,2015-2018,false,0.724618736383,0.998798798799,0.839898989899,1665
+secondary_polarization_binary,logistic_l2,logistic_C_10,2015-2018,true,0,0,0,632

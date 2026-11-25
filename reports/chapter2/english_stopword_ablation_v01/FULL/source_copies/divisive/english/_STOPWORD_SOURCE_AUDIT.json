@@ -1,0 +1,20 @@
+{
+  "experiment": "divisive",
+  "arm": "english",
+  "replacement_files": [
+    {
+      "file": "cross_corpus_analysis.py",
+      "replacements": 1,
+      "sha256_before": "17f9e204447bd1d3c76e08b40764b3122f4a605289b8f92b62cab21f74e05bd8",
+      "sha256_after": "e9bc35a2a97f21290f0ef599b689870bf58547998c7a202407e3aa63870d6e6d"
+    },
+    {
+      "file": "divisive_review_tfidf_v01.py",
+      "replacements": 1,
+      "sha256_before": "1bb9ae922d93583014c0d362cfbce010a5c41e8023b9d86ae5c8631aba202dfd",
+      "sha256_after": "d6d5da15d8e2f44ecf0bdfbb407aa5af430e62724e960d605a755589cc1fe94d"
+    }
+  ],
+  "source_original": "C:\\Users\\steph\\Downloads\\DMC_TFIDF_English_Stopword_Ablation_v01\\sources\\DMC_Chapter2_Divisive_Review_TFIDF_Features_v01",
+  "source_copy": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\english_stopword_ablation_v01\\FULL\\source_copies\\divisive\\english"
+}

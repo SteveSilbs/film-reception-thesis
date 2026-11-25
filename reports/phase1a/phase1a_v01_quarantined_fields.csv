@@ -1,0 +1,8 @@
+field_or_family,quarantine_reason,notes
+critic_score,target,Primary reception outcome; never part of predictor metadata construction.
+audience_score,target,Primary reception outcome; never part of predictor metadata construction.
+score_gap and reception labels,target_derived,Derived directly from the outcomes; reserved for later EDA/modeling joins.
+box_office_raw,post_release_leakage_risk,Final/accumulated gross may be downstream of reception and release success.
+release_date_streaming,post_theatrical_leakage_risk,Streaming timing can occur after theatrical reception and may respond to distribution outcomes.
+critic review support/count fields,measurement_support_only,"Phase 0 explicitly classified critic-review support as a reliability diagnostic, not a predictor."
+award outcomes,post_release_leakage_risk,Awards generally occur after release/reception and are excluded from baseline predictors.

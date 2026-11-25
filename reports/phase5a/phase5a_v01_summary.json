@@ -1,0 +1,52 @@
+{
+  "candidate_registry_rows": 8,
+  "design_frozen": true,
+  "diagnostic_analysis_count": 8,
+  "estimator_model_fits_performed": 0,
+  "historical_benchmark_eligible_for_v2_selection": false,
+  "historical_benchmark_period": "2019-2023",
+  "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+  "input_hashes": {
+    "phase1b_predictor_eligibility_registry_sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f",
+    "phase1b_summary_sha256": "c04ea9558e02a9041a8613591592ad8589deeb7c338c9994b9e2c161a6159de4",
+    "phase1c_design_freeze_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase4a_design_compliance_sha256": "aeb8b640ab0bec9e54455fcbc7d651e25972ae3d613f7efd0bae3dae6efb6594",
+    "phase4a_output_hash_manifest_sha256": "3101d090f104bbd79380e7e968f1d75eb950230015cf78438f014ec7e5d075d3",
+    "phase4a_summary_sha256": "6c144dd76a032ab585816477e7c01f1c4b4ffefe9ad92fe2aff816110d43c538"
+  },
+  "interaction_family_count": 7,
+  "new_independent_v2_test_claim_available_from_existing_corpus": false,
+  "next_stage": "Phase_5B_development_only_diagnostics_under_frozen_design",
+  "phase": "diagnostic_driven_model_v2_experimental_design_freeze_v0.1",
+  "phase5a_model_selection_performed": false,
+  "phase5a_target_access_for_model_selection": false,
+  "predictor_set_count": 4,
+  "prospective_confirmation_required": true,
+  "reception_atlas_influences_v2_selection": false,
+  "reception_atlas_plan_rows": 15,
+  "selection_data_end_year": 2018,
+  "selection_policy": {
+    "2019_2023_status": "previously_exposed_post_primary_historical_benchmark",
+    "candidate_complexity_tie_break": "if_mean_primary_metric_exactly_tied_to_12_decimals_choose_lower_temporal_fold_sd_then_simpler_candidate_order_M1_M3_M2_M4_then_config_id",
+    "candidate_selection_period": "1970-2018_only_via_five_expanding_temporal_evaluation_folds",
+    "paired_bootstrap_required": true,
+    "paired_v1_v2_comparisons": true,
+    "post_2019_2023_retuning_allowed": false,
+    "practical_equivalence_margin": "not_used_for_selection_in_v0.1_to_avoid_unjustified_arbitrary_threshold",
+    "primary_task": {
+      "direction": "maximize",
+      "metric": "macro_f1"
+    },
+    "secondary_metrics_may_override_primary_metric": false,
+    "secondary_polarization_binary": {
+      "direction": "maximize",
+      "metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "direction": "minimize",
+      "metric": "mae"
+    },
+    "test_period_access_for_selection": false
+  },
+  "temporal_fold_count": 5
+}

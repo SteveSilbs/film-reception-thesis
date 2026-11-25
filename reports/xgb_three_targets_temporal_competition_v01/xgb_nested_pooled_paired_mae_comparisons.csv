@@ -1,0 +1,7 @@
+target,candidate,reference,pooled_outer_rows,mae_improvement_xgb_vs_reference,ci_low,ci_high,bootstrap_reps
+critic_score,xgb_nested_selected,current_incumbent,5875,-0.04987577591671944,-0.1819748756427826,0.0804592410437599,5000
+critic_score,xgb_nested_selected,median_dummy,5875,6.084624297608721,5.6785795969131145,6.48736803313722,5000
+audience_score,xgb_nested_selected,current_incumbent,5875,0.03221244435482589,-0.05965361406329899,0.12544459792844184,5000
+audience_score,xgb_nested_selected,median_dummy,5875,4.144159640697723,3.8644869661777577,4.430863487811799,5000
+score_gap,xgb_nested_selected,current_incumbent,5875,-0.0965902045854254,-0.1839696801770808,-0.0069752154056130075,5000
+score_gap,xgb_nested_selected,median_dummy,5875,1.7674087032209687,1.5514777701746039,1.9810258411509083,5000

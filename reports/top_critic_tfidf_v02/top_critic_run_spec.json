@@ -1,0 +1,31 @@
+{
+  "version": "v0.2",
+  "created_utc": "2026-10-31T00:50:45.115228+00:00",
+  "metadata_hash": "3559e26a8624eac2220fa56578558a870ee8f6bcd88de15db508621125deb69a",
+  "previous_validation_hash": "ecd5da9ff91260c9adc9e605f126b6ec38b839fba8ffa604bb28a1e1fbbc3ac8",
+  "master_hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "model": "Ridge",
+  "alpha": 10,
+  "min_df": 5,
+  "max_df": 0.95,
+  "max_features": 50000,
+  "ngrams": [
+    1,
+    2
+  ],
+  "top_critic_min_support": 3,
+  "seed": 2026,
+  "bootstrap": 5000,
+  "final_test_scored": false,
+  "output_files": [
+    "top_critic_validation_metrics.csv",
+    "top_critic_paired_bootstrap.csv",
+    "top_critic_validation_predictions.csv",
+    "top_critic_results.txt",
+    "top_critic_run_spec.json",
+    "top_critic_cohort_counts.csv"
+  ]
+}

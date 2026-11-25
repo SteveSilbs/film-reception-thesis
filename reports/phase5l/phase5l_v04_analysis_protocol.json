@@ -1,0 +1,26 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "causal_age_effect_claim_allowed": false,
+  "exact_null_moments": true,
+  "mean_age_multiplicity": "holm_across_6_role_outcome_tests",
+  "mean_age_test": "Observed mean age among tied personal-best films minus the creator's mean observed film age; aggregated equally across creators.",
+  "monte_carlo_permutations_required": false,
+  "next_stage": "review_personal_best_results_then_freeze_survivorship_and_career_age_sensitivity",
+  "opportunity_null": "Within each creator-role-outcome, the observed score multiset is exchangeable across that creator's observed film-age slots. If m films tie at the maximum among n films, their null positions are a uniformly random subset of size m.",
+  "outcomes": [
+    "critic_score",
+    "audience_score"
+  ],
+  "phase": "Phase 5L v0.4",
+  "roles": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "sample": "v01_primary_support_eligible_creators_with_at_least_5_valid_outcome_films_and_2_age_bands",
+  "stage_multiplicity": "benjamini_hochberg_across_12_primary_stage_excess_tests",
+  "stage_test": "Observed fractional share of tied personal-best films in young/older stages minus the creator's opportunity share of films in that stage; aggregated equally across creators.",
+  "status": "PERSONAL_BEST_OPPORTUNITY_ADJUSTED_RANDOMIZATION_INFERENCE",
+  "tie_policy": "all_maximum_score_films_receive_equal_fractional_best_work_weight",
+  "version": "creator_age_personal_best_permutation_null_v0.4"
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation": "EXPLORATORY_TRAIN_CV_ONLY_NOT_VALIDATION_SELECTED",
+  "criterion": "min train OOF MAE; require >=1% gain over v0.4 Ridge to recommend model change",
+  "recommendations": [
+    {
+      "target": "absolute_gap",
+      "best_candidate": "ridge_v04_frozen",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.0
+    },
+    {
+      "target": "audience_score",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.00760117027218722
+    },
+    {
+      "target": "critic_score",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.008958359918364883
+    },
+    {
+      "target": "signed_gap_audience_minus_critic",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.0006451505468329266
+    }
+  ],
+  "caution": "Train-only differences need paired uncertainty before inferential claims; no validation/test results produced."
+}

@@ -1,0 +1,40 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "age_bands": [
+    "<25",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70+"
+  ],
+  "causal_age_effect_claim_allowed": false,
+  "creator_balancing": "For each person-role-age-band, average that creator's films first; then average creators equally within role-age-band.",
+  "formal_null_hypothesis_tests": 0,
+  "next_stage": "review_v02_curves_and_missingness_then_freeze_v03_within_person_age_stage_models",
+  "phase": "Phase 5L v0.2",
+  "primary_descriptive_outcomes": [
+    "critic_score",
+    "audience_score"
+  ],
+  "roles": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "secondary_descriptive_outcomes": [
+    "score_gap",
+    "absolute_score_gap",
+    "critic_score_year_z",
+    "audience_score_year_z"
+  ],
+  "status": "DESCRIPTIVE_RECEPTION_EXPOSURE_AFTER_V01_FREEZE",
+  "version": "creator_age_reception_descriptive_v0.2",
+  "within_person_fixed_effect_models": 0,
+  "year_standardization": "Scores are standardized within release year at the unique-film level; years with fewer than 20 nonmissing films for a score receive no z-score."
+}

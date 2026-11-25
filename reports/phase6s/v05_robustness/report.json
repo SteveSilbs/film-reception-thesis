@@ -1,0 +1,471 @@
+{
+  "causal_or_prerelease_claimed": false,
+  "human_accuracy_claimed": false,
+  "human_annotation_used": false,
+  "input_film_rows": 13180,
+  "limitations": [
+    "No human-text-sentiment accuracy inference",
+    "Retrospective held-out evaluation only: cannot be used for pre-release prediction",
+    "Observational conditional correlations: no causal inference",
+    "S3 closeout is based on original v0.4 estimates, not post hoc refits"
+  ],
+  "new_output_path": "reports/phase6s/v05_robustness",
+  "output_sha256": {
+    "s3_closeout": "121dc8de5b9eacae9c5b2360a4ff601e36b3a6a1e5530f937c5719ff61f89219",
+    "s4_era_comparison": "582db142ac5fd5d13bd3d093cde3d0b6a2c5e22e0864544b93d68083dbff442f",
+    "s4_heldout": "d122c0926beb9d92941dde2412587fe054d0ae9dc511c5e64d792ff7bf3007c3",
+    "s5_robustness": "cc5f44c5ff3aa7f50ce6b2971a869f67c833e6c76d6d854c1ae2c9776299540a"
+  },
+  "phase": "6S",
+  "previous_phase_outputs_modified": false,
+  "reproduced_v04_s4": [
+    {
+      "model": "textblob",
+      "period": "discovery_1970_2014",
+      "slope": 7.270805862115854
+    },
+    {
+      "model": "vader",
+      "period": "discovery_1970_2014",
+      "slope": 5.513471305409456
+    },
+    {
+      "model": "textblob",
+      "period": "replication_2015_2023",
+      "slope": 30.47074920660125
+    },
+    {
+      "model": "vader",
+      "period": "replication_2015_2023",
+      "slope": 17.306982345545993
+    }
+  ],
+  "s3_closeout": {
+    "evidence_origin": "frozen_v04_primary_no_new_s3_refitting",
+    "interpretation": "Insufficient robust computational evidence of a stable dispersion/gap relationship",
+    "primary_estimates": [
+      {
+        "bh_q": 0.064,
+        "ci_high": -0.02826921921014527,
+        "ci_low": -0.5343666595823092,
+        "effect_per_one_sd": -0.28912268817538406,
+        "model": "textblob",
+        "p_boot": 0.032,
+        "period": "discovery_1970_2014"
+      },
+      {
+        "bh_q": 0.428,
+        "ci_high": 0.20319327984812494,
+        "ci_low": -0.3999576590071076,
+        "effect_per_one_sd": -0.11792404037005572,
+        "model": "vader",
+        "p_boot": 0.428,
+        "period": "discovery_1970_2014"
+      },
+      {
+        "bh_q": 0.428,
+        "ci_high": 0.7813354641399365,
+        "ci_low": -0.3070030315126431,
+        "effect_per_one_sd": 0.24685102534582043,
+        "model": "textblob",
+        "p_boot": 0.428,
+        "period": "replication_2015_2023"
+      },
+      {
+        "bh_q": 0.424,
+        "ci_high": 1.0012963124905538,
+        "ci_low": -0.2535922726063572,
+        "effect_per_one_sd": 0.38450706006060725,
+        "model": "vader",
+        "p_boot": 0.212,
+        "period": "replication_2015_2023"
+      }
+    ],
+    "research_question": "S3",
+    "robustness_criterion": "BH_q_below_0.05_for_both_methods_and_periods_same_sign",
+    "status": "NOT_ROBUST_IN_V04"
+  },
+  "s4_era_comparison": [
+    {
+      "bh_q": 0.002,
+      "bootstrap_reps": 999,
+      "discovery_exposure_sd": 0.09222419223055237,
+      "discovery_slope_raw": 7.270805862115854,
+      "method": "stratified_film_bootstrap_period_slope_difference",
+      "model": "textblob",
+      "n_discovery": 8501,
+      "n_replication": 4146,
+      "p_boot": 0.002,
+      "raw_diff_ci_high": 33.41490255662698,
+      "raw_diff_ci_low": 13.589356188376268,
+      "replication_exposure_sd": 0.08373329860452695,
+      "replication_minus_discovery_effect_per_era_sd": 1.880872144521196,
+      "replication_minus_discovery_slope_raw": 23.199943344485398,
+      "replication_slope_raw": 30.47074920660125,
+      "standardized_diff_ci_high": 2.7508815124811687,
+      "standardized_diff_ci_low": 1.056522279589594
+    },
+    {
+      "bh_q": 0.002,
+      "bootstrap_reps": 999,
+      "discovery_exposure_sd": 0.18357971611393395,
+      "discovery_slope_raw": 5.513471305409456,
+      "method": "stratified_film_bootstrap_period_slope_difference",
+      "model": "vader",
+      "n_discovery": 8501,
+      "n_replication": 4146,
+      "p_boot": 0.002,
+      "raw_diff_ci_high": 15.852044280290086,
+      "raw_diff_ci_low": 7.483173159452627,
+      "replication_exposure_sd": 0.2022410110469014,
+      "replication_minus_discovery_effect_per_era_sd": 2.4880201106847055,
+      "replication_minus_discovery_slope_raw": 11.793511040136536,
+      "replication_slope_raw": 17.306982345545993,
+      "standardized_diff_ci_high": 3.289752833871626,
+      "standardized_diff_ci_low": 1.6448420976131575
+    }
+  ],
+  "s4_heldout_cv": [
+    {
+      "baseline_oof_mae": 10.79115368230561,
+      "baseline_oof_r2": 0.5351656174863069,
+      "delta_oof_mae_vs_baseline": 0.0,
+      "delta_oof_r2_vs_baseline": 0.0,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "baseline",
+      "n_films": 8501,
+      "oof_mae": 10.79115368230561,
+      "oof_r2": 0.5351656174863069,
+      "oof_rmse": 13.58332602100904,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "baseline_oof_mae": 10.79115368230561,
+      "baseline_oof_r2": 0.5351656174863069,
+      "delta_oof_mae_vs_baseline": -0.008249271202677377,
+      "delta_oof_r2_vs_baseline": 0.0005816639162105064,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "textblob",
+      "n_films": 8501,
+      "oof_mae": 10.782904411102933,
+      "oof_r2": 0.5357472814025174,
+      "oof_rmse": 13.574824709431303,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "baseline_oof_mae": 10.79115368230561,
+      "baseline_oof_r2": 0.5351656174863069,
+      "delta_oof_mae_vs_baseline": -0.016949353803399347,
+      "delta_oof_r2_vs_baseline": 0.001517834378577776,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "vader",
+      "n_films": 8501,
+      "oof_mae": 10.774204328502211,
+      "oof_r2": 0.5366834518648846,
+      "oof_rmse": 13.561130914529036,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "baseline_oof_mae": 10.79115368230561,
+      "baseline_oof_r2": 0.5351656174863069,
+      "delta_oof_mae_vs_baseline": -0.016035674847781678,
+      "delta_oof_r2_vs_baseline": 0.00143229887241203,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "both",
+      "n_films": 8501,
+      "oof_mae": 10.775118007457829,
+      "oof_r2": 0.5365979163587189,
+      "oof_rmse": 13.562382655557865,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "baseline_oof_mae": 14.294045242249815,
+      "baseline_oof_r2": 0.34952656017111483,
+      "delta_oof_mae_vs_baseline": 0.0,
+      "delta_oof_r2_vs_baseline": 0.0,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "baseline",
+      "n_films": 4146,
+      "oof_mae": 14.294045242249815,
+      "oof_r2": 0.34952656017111483,
+      "oof_rmse": 17.811402973116557,
+      "period": "replication_2015_2023"
+    },
+    {
+      "baseline_oof_mae": 14.294045242249815,
+      "baseline_oof_r2": 0.34952656017111483,
+      "delta_oof_mae_vs_baseline": -0.09648614089349117,
+      "delta_oof_r2_vs_baseline": 0.0074265458553416375,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "textblob",
+      "n_films": 4146,
+      "oof_mae": 14.197559101356324,
+      "oof_r2": 0.35695310602645647,
+      "oof_rmse": 17.709433453360255,
+      "period": "replication_2015_2023"
+    },
+    {
+      "baseline_oof_mae": 14.294045242249815,
+      "baseline_oof_r2": 0.34952656017111483,
+      "delta_oof_mae_vs_baseline": -0.16892241349520631,
+      "delta_oof_r2_vs_baseline": 0.014185684233598672,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "vader",
+      "n_films": 4146,
+      "oof_mae": 14.12512282875461,
+      "oof_r2": 0.3637122444047135,
+      "oof_rmse": 17.616114658973093,
+      "period": "replication_2015_2023"
+    },
+    {
+      "baseline_oof_mae": 14.294045242249815,
+      "baseline_oof_r2": 0.34952656017111483,
+      "delta_oof_mae_vs_baseline": -0.1764273890840613,
+      "delta_oof_r2_vs_baseline": 0.014340805103065457,
+      "folds": 5,
+      "interpretation": "retrospective_held_out_not_prerelease_prediction",
+      "model": "both",
+      "n_films": 4146,
+      "oof_mae": 14.117617853165754,
+      "oof_r2": 0.3638673652741803,
+      "oof_rmse": 17.61396720794493,
+      "period": "replication_2015_2023"
+    }
+  ],
+  "s5_review_support": [
+    {
+      "ci_high_normal": -0.010593361785906958,
+      "ci_low_normal": -0.015252525790371207,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0011885840865483094,
+      "mean_top_minus_other": -0.012922943788139083,
+      "method": "textblob_polarity",
+      "min_reviews_each": 3,
+      "n_films": 7334,
+      "p_normal_approx": 1.5577926882110742e-27,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.012173113445425855,
+      "ci_low_normal": -0.01999143277219617,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0019945058655261587,
+      "mean_top_minus_other": -0.016082273108811013,
+      "method": "vader_compound",
+      "min_reviews_each": 3,
+      "n_films": 7334,
+      "p_normal_approx": 7.42699143328288e-16,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": 4.019616483501862e-05,
+      "ci_low_normal": -0.004379393742731127,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0011274671224643176,
+      "mean_top_minus_other": -0.0021695987889480545,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 3,
+      "n_films": 7334,
+      "p_normal_approx": 0.05431545671042564,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.009859602206305768,
+      "ci_low_normal": -0.014098031001259727,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0010812517037012272,
+      "mean_top_minus_other": -0.011978816603782748,
+      "method": "textblob_polarity",
+      "min_reviews_each": 5,
+      "n_films": 6614,
+      "p_normal_approx": 1.592434563809254e-28,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.011429012838918522,
+      "ci_low_normal": -0.01854819761810246,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.001816151938336408,
+      "mean_top_minus_other": -0.01498860522851049,
+      "method": "vader_compound",
+      "min_reviews_each": 5,
+      "n_films": 6614,
+      "p_normal_approx": 1.545359272071076e-16,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.0013321242126596061,
+      "ci_low_normal": -0.005315859834014702,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0010162777614227338,
+      "mean_top_minus_other": -0.003323992023337154,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 5,
+      "n_films": 6614,
+      "p_normal_approx": 0.001072621146604049,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.009005340648786598,
+      "ci_low_normal": -0.012884252862867894,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0009895366049268402,
+      "mean_top_minus_other": -0.010944796755827246,
+      "method": "textblob_polarity",
+      "min_reviews_each": 10,
+      "n_films": 5349,
+      "p_normal_approx": 1.9494777949014057e-28,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.011116897947994114,
+      "ci_low_normal": -0.017586076055424074,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0016503308628265656,
+      "mean_top_minus_other": -0.014351487001709094,
+      "method": "vader_compound",
+      "min_reviews_each": 10,
+      "n_films": 5349,
+      "p_normal_approx": 3.4340367015941734e-18,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.001636604660933545,
+      "ci_low_normal": -0.005308654435141611,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0009367646046490461,
+      "mean_top_minus_other": -0.0034726295480375776,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 10,
+      "n_films": 5349,
+      "p_normal_approx": 0.00020969080685611974,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "ci_high_normal": -0.010307522835071933,
+      "ci_low_normal": -0.01660291321570217,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.001605996444395783,
+      "mean_top_minus_other": -0.013455218025387052,
+      "method": "textblob_polarity",
+      "min_reviews_each": 3,
+      "n_films": 3631,
+      "p_normal_approx": 5.37834701337872e-17,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.016674540247988593,
+      "ci_low_normal": -0.027892174737915134,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0028616940358113245,
+      "mean_top_minus_other": -0.022283357492951864,
+      "method": "vader_compound",
+      "min_reviews_each": 3,
+      "n_films": 3631,
+      "p_normal_approx": 6.8743123077212694e-15,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.0008847794945054128,
+      "ci_low_normal": -0.0071241391555827704,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.001591702630837258,
+      "mean_top_minus_other": -0.004004459325044092,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 3,
+      "n_films": 3631,
+      "p_normal_approx": 0.011875115694539548,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.013119174133041415,
+      "ci_low_normal": -0.018793740750519407,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.001447620125226343,
+      "mean_top_minus_other": -0.01595645744178041,
+      "method": "textblob_polarity",
+      "min_reviews_each": 5,
+      "n_films": 3202,
+      "p_normal_approx": 2.975272530756661e-28,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.02125791755606412,
+      "ci_low_normal": -0.03140058479522351,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0025874626572639746,
+      "mean_top_minus_other": -0.026329251175643813,
+      "method": "vader_compound",
+      "min_reviews_each": 5,
+      "n_films": 3202,
+      "p_normal_approx": 2.5455552476329453e-24,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.0006564979610568706,
+      "ci_low_normal": -0.006243400105818572,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0014252563283893157,
+      "mean_top_minus_other": -0.0034499490334377217,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 5,
+      "n_films": 3202,
+      "p_normal_approx": 0.015495707334181272,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.015250775026134547,
+      "ci_low_normal": -0.02039728967923559,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0013129105161360348,
+      "mean_top_minus_other": -0.01782403235268507,
+      "method": "textblob_polarity",
+      "min_reviews_each": 10,
+      "n_films": 2525,
+      "p_normal_approx": 5.560351459126714e-42,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": -0.02201483414404056,
+      "ci_low_normal": -0.031022926456610977,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0022980249595464753,
+      "mean_top_minus_other": -0.02651888030032577,
+      "method": "vader_compound",
+      "min_reviews_each": 10,
+      "n_films": 2525,
+      "p_normal_approx": 8.306282151253971e-31,
+      "period": "replication_2015_2023"
+    },
+    {
+      "ci_high_normal": 0.00027844485379607906,
+      "ci_low_normal": -0.004613348306175526,
+      "interval_method": "normal_approx_over_equal_weight_film_differences_exploratory",
+      "mean_diff_se": 0.0012479293493547446,
+      "mean_top_minus_other": -0.0021674517261897233,
+      "method": "textblob_subjectivity",
+      "min_reviews_each": 10,
+      "n_films": 2525,
+      "p_normal_approx": 0.0824156831338291,
+      "period": "replication_2015_2023"
+    }
+  ],
+  "score_support": 949675,
+  "spec_sha256": "0a41b386667011d7a1cfde4fc06f137d92a4ac9726f9b495e5b0b2fc577f1f26",
+  "status": "PASS_V05_ROBUSTNESS_COMPUTATIONAL_ONLY",
+  "upstream_pins": {
+    "v04_frame": "7e4f04a6766f0590336c92c2cd146dcc34aff5b1291c6caaecf6a765baa5514d",
+    "v04_primary": "b5e78f1f3021c7507005a9a7ee72604b668953836976515e7784f99218ac9865",
+    "v04_sensitivity": "71e0ac6647967c37f8cd001aaebedab66f6300d5741ae3949bacf9778c0a7e1c",
+    "v04_spec": "7d53aabc3aec5f227e3e02b088404fab7da6364da2ecd2806af639fe24de40d6"
+  },
+  "v04_report_sha256": "84e47cbb3330a6e9e5b165e6efd4f23d6917ca96b2cd751c1e9161390e7101b3",
+  "version": "v0.5"
+}

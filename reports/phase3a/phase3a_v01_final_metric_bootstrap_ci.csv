@@ -1,0 +1,4 @@
+task_id,primary_metric_name,observed_final_test_metric,bootstrap_replicates,bootstrap_seed,bootstrap_mean,bootstrap_sd,percentile_95_ci_lower,percentile_95_ci_upper,stratified_by_actual_class_for_classification,post_primary_descriptive_uncertainty
+primary_gap_direction_t10,macro_f1,0.420170654119,2000,750,0.419757399446,0.011350455072,0.397887841487,0.441668154164,True,True
+secondary_score_gap_regression,mae,19.2671729345,2000,750,19.2538619026,0.372509664108,18.5475301715,20.0193872803,False,True
+secondary_polarization_binary,balanced_accuracy,0.520039205416,2000,750,0.519979052086,0.006486244072,0.507506120886,0.532273735546,True,True

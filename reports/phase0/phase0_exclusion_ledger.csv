@@ -1,0 +1,7 @@
+step,description,remaining_n,excluded_from_previous,retained_pct_of_raw
+0,Raw source rows,143258,0,100
+1,Remove redundant exact-copy source rows,142054,1204,99.1595582795
+2,Plus parseable theatrical release date,30512,111542,21.2986360273
+3,Plus theatrical release date on/after study start,24298,6214,16.9610074132
+4,Plus theatrical release date on/before source snapshot,24182,116,16.8800346228
+5,Plus both valid Rotten Tomatoes target scores,16492,7690,11.5120970557

@@ -1,0 +1,64 @@
+version: phase5m_oof_clock_advantage_decomposition_v0.8
+analysis_status: post_v07_out_of_fold_error_decomposition_no_new_reception_models
+
+inputs:
+  v07_predictions: reports/phase5m/phase5m_v07_out_of_fold_predictions.csv.gz
+  v07_hashes: reports/phase5m/phase5m_v07_output_hashes.json
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  outcomes: [critic_score_year_z, audience_score_year_z]
+  comparison_models:
+    - accumulated_experience_minus_chronological_age
+    - accumulated_experience_minus_true_career_year
+  experience_stages: [novice, established, veteran]
+  age_bands: ["<25", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70+"]
+  true_career_stages: [early, middle, late]
+
+primary_decomposition:
+  subgroup: experience_stage
+  loss: absolute_error
+  covariance: two_way_cluster_creator_and_film
+  multiplicity:
+    accumulated_experience_vs_age: benjamini_hochberg_across_18_role_outcome_stage_tests
+    accumulated_experience_vs_career: benjamini_hochberg_across_18_role_outcome_stage_tests
+  negative_difference_favors_accumulated_experience: true
+
+secondary_descriptive:
+  by_chronological_age_band: true
+  by_true_career_stage: true
+  no_formal_subgroup_significance_claims: true
+  baseline_relative_improvement: true
+  rowwise_winner_share: true
+
+practical_significance:
+  baseline_model: creator_intercept_only
+  report_percent_mae_improvement_vs_baseline: true
+  report_incremental_gain_over_age_as_fraction_of_age_gain: true
+  report_incremental_gain_over_career_as_fraction_of_career_gain: true
+
+interpretation:
+  causal_claim_allowed: false
+  subgroup_results_are_diagnostic_not_new_primary_hypotheses: true
+  formal_clock_superiority_claim_remains_v07_only: true
+  v08_may_localize_but_not_override_v07_overall_result: true
+  actor_performance_quality_claim_allowed: false
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  stage_tests: reports/phase5m/phase5m_v08_experience_stage_clock_loss_tests.csv
+  stage_metrics: reports/phase5m/phase5m_v08_experience_stage_metrics.csv
+  age_band_metrics: reports/phase5m/phase5m_v08_age_band_clock_metrics.csv
+  career_stage_metrics: reports/phase5m/phase5m_v08_true_career_stage_clock_metrics.csv
+  practical_significance: reports/phase5m/phase5m_v08_practical_significance.csv
+  rowwise_winner_share: reports/phase5m/phase5m_v08_rowwise_clock_winner_share.csv
+  join_audit: reports/phase5m/phase5m_v08_join_audit.json
+  protocol: reports/phase5m/phase5m_v08_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v08_design_compliance.json
+  summary: reports/phase5m/phase5m_v08_summary.json
+  hashes: reports/phase5m/phase5m_v08_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v08_reports_complete.txt

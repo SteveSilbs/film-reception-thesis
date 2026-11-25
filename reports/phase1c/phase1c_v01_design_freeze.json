@@ -1,0 +1,125 @@
+{
+  "alternative_split_diagnostics_role": "diagnostic_only_never_selected_by_model_performance",
+  "artifacts": {
+    "core_predictor_matrix_input": "data/processed/phase1b_core_predictor_matrix_v01.parquet",
+    "feature_candidates_input": "data/processed/phase1b_feature_candidates_v01.parquet",
+    "outcomes": "data/processed/phase1c_outcomes_v01.parquet",
+    "split_assignments": "data/processed/phase1c_temporal_split_assignments_v01.parquet"
+  },
+  "core_feature_count": 37,
+  "design_frozen": true,
+  "global_future_frequency_grouping_allowed": false,
+  "hyperparameter_tuning_policy": "inner expanding-window temporal folds inside 1970-2014 training period only",
+  "inner_temporal_validation_folds": [
+    {
+      "fold_id": "inner_1",
+      "train_end_year": 1999,
+      "train_start_year": 1970,
+      "validation_end_year": 2004,
+      "validation_start_year": 2000
+    },
+    {
+      "fold_id": "inner_2",
+      "train_end_year": 2004,
+      "train_start_year": 1970,
+      "validation_end_year": 2008,
+      "validation_start_year": 2005
+    },
+    {
+      "fold_id": "inner_3",
+      "train_end_year": 2008,
+      "train_start_year": 1970,
+      "validation_end_year": 2011,
+      "validation_start_year": 2009
+    },
+    {
+      "fold_id": "inner_4",
+      "train_end_year": 2011,
+      "train_start_year": 1970,
+      "validation_end_year": 2014,
+      "validation_start_year": 2012
+    }
+  ],
+  "input_hashes": {
+    "phase0_output_hash_manifest_sha256": "f72a088e3d6e37001a0672a17016538982d8d98512636c66da573bbb8f6e6328",
+    "phase0_rt_candidate_cohort_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "phase1b_core_predictor_matrix_v01_parquet_sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995",
+    "phase1b_feature_candidates_v01_parquet_sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354",
+    "phase1b_v01_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6"
+  },
+  "model_fitting_performed_in_phase1c": false,
+  "outcomes_attached_after_feature_engineering": true,
+  "phase": "modeling_design_temporal_split_preflight_v0.1.1",
+  "preferred_split_adequacy_criteria": {
+    "min_test_not_polarized_rows": 100,
+    "min_test_polarized_rows": 100,
+    "min_test_rows": 800,
+    "min_test_rows_per_primary_class": 100,
+    "min_train_rows": 7000,
+    "min_train_rows_per_primary_class": 500,
+    "min_validation_not_polarized_rows": 100,
+    "min_validation_polarized_rows": 100,
+    "min_validation_rows": 800,
+    "min_validation_rows_per_primary_class": 100
+  },
+  "preferred_temporal_split": {
+    "preferred": true,
+    "split_id": "preferred_2015_2018_validation_2019_2023_test",
+    "test_end_year": 2023,
+    "test_start_year": 2019,
+    "train_end_year": 2014,
+    "train_start_year": 1970,
+    "validation_end_year": 2018,
+    "validation_start_year": 2015
+  },
+  "primary_metric": "macro_f1",
+  "primary_predictor_set": "phase1b_core_predictor_matrix_v01",
+  "primary_task": "primary_gap_direction_t10",
+  "probability_calibration_policy": "not part of primary model selection; sigmoid calibration may be reported as a predeclared sensitivity using validation-era data only after model specification is fixed",
+  "random_seed": 750,
+  "random_split_allowed": false,
+  "rebuild_trigger": "any material Phase 0B scope/identity change requires a new Phase 1A/1B/1C build and new design-freeze version before refitting",
+  "scope_is_still_provisional": true,
+  "secondary_tasks": [
+    "secondary_score_gap_regression",
+    "secondary_polarization_binary"
+  ],
+  "selected_split_observed_counts": {
+    "adequacy_failures": "",
+    "passes_frozen_adequacy": true,
+    "preferred": true,
+    "split_id": "preferred_2015_2018_validation_2019_2023_test",
+    "test_audience_higher_rows": 599,
+    "test_critic_higher_rows": 639,
+    "test_not_polarized_rows": 1299,
+    "test_polarized_rows": 582,
+    "test_rows": 1881,
+    "test_score_gap_mean": 1.0467836257309941,
+    "test_score_gap_sd": 26.57778510696456,
+    "test_similar_reception_rows": 643,
+    "test_years": "2019-2023",
+    "train_audience_higher_rows": 3020,
+    "train_critic_higher_rows": 2203,
+    "train_not_polarized_rows": 6936,
+    "train_polarized_rows": 2066,
+    "train_rows": 9002,
+    "train_score_gap_mean": 3.815374361253055,
+    "train_score_gap_sd": 20.254680940706557,
+    "train_similar_reception_rows": 3779,
+    "train_years": "1970-2014",
+    "validation_audience_higher_rows": 559,
+    "validation_critic_higher_rows": 934,
+    "validation_not_polarized_rows": 1665,
+    "validation_polarized_rows": 632,
+    "validation_rows": 2297,
+    "validation_score_gap_mean": -2.9656073138876797,
+    "validation_score_gap_sd": 23.006724162680065,
+    "validation_similar_reception_rows": 804,
+    "validation_years": "2015-2018"
+  },
+  "split_selection_rule": "use_predeclared_preferred_split_if_adequacy_passes_else_stop_and_version_a_revised_design",
+  "target_aware_encoding_allowed": false,
+  "test_set_feature_selection_allowed": false,
+  "test_set_policy": "held_out_until_model_family_hyperparameters_and_preprocessing_are_frozen; one final evaluation per frozen model specification",
+  "validation_set_policy": "used for model-family selection/checkpointing only after inner training-era tuning; never merged into training until final specification is frozen"
+}

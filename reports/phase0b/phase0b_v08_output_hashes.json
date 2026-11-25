@@ -1,0 +1,81 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 2225574,
+      "path": "data/processed/phase0b_provisional_scope_audit_v08.csv.gz",
+      "sha256": "11c34a2ec5f15fa71acef61b6189b12b9e9ca090ce519b3bc5c6ef99bee1aa84"
+    },
+    {
+      "bytes": 19753811,
+      "path": "data/processed/phase0b_provisional_scope_audit_v08.parquet",
+      "sha256": "43278690d40749ea1cfe5ce7097726d8c72c6c57aa3c972c08207fe146394432"
+    },
+    {
+      "bytes": 7036,
+      "path": "reports/phase0b/phase0b_v08_duplicate_working_imdb_ids.csv",
+      "sha256": "ff6f8cb424cf60ad77095b81688a61963f2d577fc28c6a6784fd5aeade013c7c"
+    },
+    {
+      "bytes": 1472,
+      "path": "reports/phase0b/phase0b_v08_scope_audit_summary.json",
+      "sha256": "c03ba3b48b45978b32517c515c60cceda99fd3d7e8cc9dc311af5ffbb19692ad"
+    },
+    {
+      "bytes": 631,
+      "path": "reports/phase0b/phase0b_v08_scope_by_decade.csv",
+      "sha256": "8f6e8cf94f0e50af0c98d9c21548778ff6960b9b36ed85d96f628b5bf0c3e98b"
+    },
+    {
+      "bytes": 428,
+      "path": "reports/phase0b/phase0b_v08_scope_by_feature_status.csv",
+      "sha256": "6df881c4a701c8eeee89f86844ea886c2abbda037b213dd4da3f8eb9f71d0abc"
+    },
+    {
+      "bytes": 305,
+      "path": "reports/phase0b/phase0b_v08_scope_by_identity_source.csv",
+      "sha256": "7c6fd11e494ff3cd432b4f4009f6462e422661853f502ff92a6851115c8749ea"
+    },
+    {
+      "bytes": 315,
+      "path": "reports/phase0b/phase0b_v08_scope_by_identity_state.csv",
+      "sha256": "baed04e603b82a7f4ec2c0aa2c921f87e4f564d21ede508ee3873bae421fd758"
+    },
+    {
+      "bytes": 6373,
+      "path": "reports/phase0b/phase0b_v08_scope_by_language.csv",
+      "sha256": "12956bb731a3373e2bae398149c649f1e549a53f2be232fbe86599cf2a737f16"
+    },
+    {
+      "bytes": 205,
+      "path": "reports/phase0b/phase0b_v08_scope_by_primary_genre.csv",
+      "sha256": "e8a087596bf22c800803dbad5392d1fb96a7bc043d8df6ffe42d1868c7bb0401"
+    },
+    {
+      "bytes": 588,
+      "path": "reports/phase0b/phase0b_v08_scope_by_tmdb_release_status.csv",
+      "sha256": "75be5476f987617cdfe249e5ec0aaeff4a2c1a2ff06b8eee4b2d86fc0f546d92"
+    },
+    {
+      "bytes": 616,
+      "path": "reports/phase0b/phase0b_v08_scope_by_tmdb_theatrical_type.csv",
+      "sha256": "423c29973b1b9d3bc0cb6de1bc74f0c7bb42913382f8138290afea3f5e3fa3b9"
+    },
+    {
+      "bytes": 311,
+      "path": "reports/phase0b/phase0b_v08_scope_status_counts.csv",
+      "sha256": "c626115c4ffbb93fc7856a17afba855c27c9497c2b39fd5d2da70b85281c5672"
+    },
+    {
+      "bytes": 688,
+      "path": "reports/phase0b/phase0b_v08_target_selection_diagnostics.csv",
+      "sha256": "2efd7ddba4af9b6ce2f8493609abfc3e93de4fff59ae85d19cf60cfd96ed00ed"
+    },
+    {
+      "bytes": 341,
+      "path": "reports/phase0b/phase0b_v08_target_summary_by_scope_group.csv",
+      "sha256": "8861d734a3841424494f0b5d772fb1b2d4ebb0ccc25ebf2bff407f1e5e01cd6c"
+    }
+  ],
+  "self_hash_included": false
+}

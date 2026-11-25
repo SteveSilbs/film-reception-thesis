@@ -1,0 +1,28 @@
+{
+  "alternate_model_family_selection_after_test_allowed": false,
+  "deterministic_rebuild_for_reproducibility_allowed": true,
+  "development_refit_period": "1970-2018",
+  "development_refit_rows": 11299,
+  "feature_changes_to_redefine_primary_model_after_test_allowed": false,
+  "final_test_evaluations_per_frozen_specification": 1,
+  "final_test_opened_for_primary_evaluation": true,
+  "final_test_period": "2019-2023",
+  "final_test_rows": 1881,
+  "frozen_specifications_evaluated": 3,
+  "hyperparameter_retuning_after_primary_test_allowed": false,
+  "input_hashes": {
+    "phase1b_core_predictor_matrix_v01_parquet_sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995",
+    "phase1c_design_freeze_json_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase1c_outcomes_v01_parquet_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase1c_temporal_split_assignments_v01_parquet_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_json_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0"
+  },
+  "phase": "one_time_final_evaluation_2019_2023_v0.1",
+  "post_primary_analyses_must_be_labeled_sensitivity_or_exploratory": true,
+  "primary_test_results_may_change_model_specification": false,
+  "probability_calibration_to_redefine_primary_test_after_test_allowed": false,
+  "status": "primary_final_test_consumed_and_model_specifications_locked",
+  "threshold_tuning_to_redefine_primary_test_after_test_allowed": false
+}

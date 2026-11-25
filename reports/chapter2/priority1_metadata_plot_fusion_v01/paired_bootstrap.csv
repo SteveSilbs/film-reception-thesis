@@ -1,0 +1,5 @@
+population,target,n_films,point_advantage_metadata_mae_minus_fusion_mae,percentile_2p5,median,percentile_97p5,repetitions,note
+historical_training_outer_folds,critic_score,5646,0.0,0.0,0.0,0.0,3000,Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+historical_training_outer_folds,audience_score,5646,0.0,0.0,0.0,0.0,3000,Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+exposed_phase1c_validation,critic_score,2293,0.0,0.0,0.0,0.0,3000,Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included
+exposed_phase1c_validation,audience_score,2293,0.0,0.0,0.0,0.0,3000,Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_CH35_ROBUSTNESS_WITH_LIMITATIONS",
+  "canonical_films": 13180,
+  "source_parity_verified": true,
+  "phase34_input_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "subset_models": 40,
+  "quantile_source_converged": 12,
+  "reviewed_tree_methods": 8,
+  "original_tree_permutation_repeats": 2,
+  "no_new_tree_models": true,
+  "no_new_quantile_fits": true,
+  "no_prospective_evaluation": true,
+  "descriptive_not_causal": true,
+  "note": "Reuses frozen Chapter3.4 design, comparison outputs, and original model reliance. No claims of statistically significant cross-quantile differences."
+}

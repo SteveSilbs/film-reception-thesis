@@ -1,0 +1,197 @@
+{
+  "version": "v0.1",
+  "status": "PASS_COMPLETE",
+  "created_utc": "2026-11-19T23:08:36.460005+00:00",
+  "quick_smoke_test": false,
+  "source_files": {
+    "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "official_splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+    "plots": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet",
+    "review_archive": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv"
+  },
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "official_splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "plots": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "review_archive": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "purpose": "MATCHED_FILM_RETROSPECTIVE_RECONSTRUCTION_NOT_PRERELEASE_FORECAST",
+  "mapping_audit": {
+    "method": "CANONICAL_MASTER_IDENTIFIER",
+    "raw_review_movie_key_col": "id",
+    "master_or_explicit_map_key_col": "film_id",
+    "master_films_with_archive_id": 13087,
+    "distinct_archive_movie_ids": 69263,
+    "candidate_columns": [
+      {
+        "column": "film_id",
+        "matched_unique_films": 13087,
+        "ambiguous_movie_keys": 0
+      }
+    ]
+  },
+  "review_extraction_audit": {
+    "raw_review_rows_read": 1444963,
+    "duplicate_review_ids_ignored": 8314,
+    "unmapped_raw_review_rows": 449236,
+    "nonempty_review_rows_missing_text": 37738,
+    "test_review_text_excluded_before_assembly": 175417,
+    "unique_development_review_excerpts_included": 774258,
+    "unique_development_excerpts_excluded_by_cap": 0,
+    "development_films_with_review_text": 11198,
+    "max_reviews_per_film": "ALL",
+    "max_chars_per_film": "ALL"
+  },
+  "canonical_films": 13180,
+  "matched_training_films": 8920,
+  "matched_validation_films": 2278,
+  "final_test_evaluated": false,
+  "matched_train_ids_sha256": "c943c1457ae133f69080ced5e1527bfe71a379c89fd39c030951049a6d5b1694",
+  "matched_validation_ids_sha256": "ef956321f462897d45a0f0a51ecc7dc55b064f82309705e6df6ef64df163ae30",
+  "shared_training_and_validation_ids": true,
+  "model_params": {
+    "min_df": 3,
+    "max_features": 20000,
+    "ridge_alpha": 10.0
+  },
+  "plot_model": {
+    "vocabulary_terms": 15527,
+    "training_matrix_shape": [
+      8920,
+      15527
+    ],
+    "validation_matrix_shape": [
+      2278,
+      15527
+    ],
+    "training_nonzeros": 225336,
+    "validation_nonzeros": 50570,
+    "ridge_alpha": 10.0,
+    "tfidf_settings": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 20000,
+      "min_df": 3,
+      "max_df": 0.95,
+      "sublinear_tf": true,
+      "stop_words": null
+    }
+  },
+  "review_model": {
+    "vocabulary_terms": 20000,
+    "training_matrix_shape": [
+      8920,
+      20000
+    ],
+    "validation_matrix_shape": [
+      2278,
+      20000
+    ],
+    "training_nonzeros": 4067223,
+    "validation_nonzeros": 1403910,
+    "ridge_alpha": 10.0,
+    "tfidf_settings": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 20000,
+      "min_df": 3,
+      "max_df": 0.95,
+      "sublinear_tf": true,
+      "stop_words": null
+    }
+  },
+  "validation_metrics": [
+    {
+      "model": "training_mean",
+      "group": "same_validation_films",
+      "n": 2278,
+      "mae": 25.387365795659004,
+      "rmse": 28.958910723558414,
+      "r2": -0.012696202463446493,
+      "pearson_r": -1.4567771521313338e-16
+    },
+    {
+      "model": "plot_description_tfidf_ridge",
+      "group": "same_validation_films",
+      "n": 2278,
+      "mae": 24.126868496267196,
+      "rmse": 27.69503582419229,
+      "r2": 0.07377051946939639,
+      "pearson_r": 0.31628072840156435
+    },
+    {
+      "model": "review_excerpt_tfidf_ridge",
+      "group": "same_validation_films",
+      "n": 2278,
+      "mae": 12.60650107519339,
+      "rmse": 16.1417848758786,
+      "r2": 0.68535716425841,
+      "pearson_r": 0.8530398914530741
+    }
+  ],
+  "paired_resampling": {
+    "n_common_validation_films": 2278,
+    "definition": "MAE(plot TF-IDF) minus MAE(review TF-IDF); positive favors review text",
+    "point_improvement_points": 11.520367421073805,
+    "bootstrap_2p5": 11.066774359008196,
+    "bootstrap_97p5": 11.980371003318451,
+    "bootstrap_median": 11.524942559561126,
+    "bootstrap_repetitions": 5000,
+    "randomization_p_two_sided": 9.999000099990002e-05,
+    "randomization_repetitions": 10000,
+    "random_seed": 20261112,
+    "films_review_smaller_abs_error": 1914,
+    "films_plot_smaller_abs_error": 364,
+    "films_tied_abs_error": 0,
+    "interpretation": "Retrospective paired validation comparison, film-level bootstrap. Not prerelease prediction."
+  },
+  "observed_review_support_subgroups": [
+    {
+      "group": "all_common_validation",
+      "n": 2278,
+      "review_mae": 12.60650107519339,
+      "plot_mae": 24.126868496267196,
+      "plot_minus_review_mae": 11.520367421073805,
+      "review_r2": 0.68535716425841,
+      "plot_r2": 0.07377051946939639
+    },
+    {
+      "group": "reviews_ge_5",
+      "n": 2278,
+      "review_mae": 12.60650107519339,
+      "plot_mae": 24.126868496267196,
+      "plot_minus_review_mae": 11.520367421073805,
+      "review_r2": 0.68535716425841,
+      "plot_r2": 0.07377051946939639
+    },
+    {
+      "group": "reviews_ge_20",
+      "n": 1611,
+      "review_mae": 9.742243893987297,
+      "plot_mae": 23.580172823964062,
+      "plot_minus_review_mae": 13.837928929976766,
+      "review_r2": 0.7933410142789357,
+      "plot_r2": 0.015347777292113451
+    },
+    {
+      "group": "reviews_ge_50",
+      "n": 1111,
+      "review_mae": 7.894654450643182,
+      "plot_mae": 23.707263192277455,
+      "plot_minus_review_mae": 15.812608741634273,
+      "review_r2": 0.8569092400425836,
+      "plot_r2": -0.03776882448030028
+    }
+  ],
+  "limits": [
+    "Review excerpts may be the very material used to produce Tomatometer scores",
+    "Retrospective TMDb/OMDb plot descriptions are not certified to exist before release",
+    "Models are refitted on the same film IDs; content types and lengths differ",
+    "Resampling at film level does not solve all selection and historical biases",
+    "Review-support threshold groups are different film subsets"
+  ]
+}

@@ -1,0 +1,12 @@
+DMC Matched-film TF-IDF comparison — PASS_COMPLETE
+Train 8,920; validation 2,278; final test used: NO
+Same training film IDs, same validation film IDs, same vectorizer specification and Ridge alpha.
+Metrics (same validation films):
+  training_mean: MAE=25.387, RMSE=28.959, R2=-0.013
+  plot_description_tfidf_ridge: MAE=24.097, RMSE=27.708, R2=0.073
+  review_excerpt_tfidf_ridge: MAE=12.413, RMSE=15.900, R2=0.695
+Paired MAE advantage (plot minus reviews): +11.684 points
+Bootstrap 2.5–97.5%: +11.235 to +12.148
+Paired sign-flip randomization p (exploratory): 0.000100
+RETROSPECTIVE RECONSTRUCTION ONLY: review text overlaps RT scoring evidence.
+No input files were overwritten.

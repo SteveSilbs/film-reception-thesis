@@ -1,0 +1,19 @@
+{
+  "file": {
+    "bytes": 780863178,
+    "filename": "title.principals.tsv.gz",
+    "http_etag": "\"0ac9c1e981bf286280a438f013e83dc3-94\"",
+    "http_last_modified": "2026-08-30T12:26:48+00:00",
+    "retrieved_at_utc": "2026-08-31T13:16:16.323828+00:00",
+    "sha256": "b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46",
+    "url": "https://datasets.imdbws.com/title.principals.tsv.gz"
+  },
+  "license_note": "IMDb non-commercial dataset; retain and comply with IMDb licensing/attribution terms.",
+  "method_note": "The pinned Rotten Tomatoes movie source has no cast field. IMDb principal cast is reviewer context only and is never automatic cross-source match evidence.",
+  "paired_name_basics_sha256": "3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b",
+  "paired_title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+  "paired_title_crew_sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6",
+  "phase": "0B_v0.5_cast_context",
+  "snapshot_semantics": "IMDb public datasets are dynamic. The retained raw file and SHA-256 hash define the exact principal-credit context used by Phase 0B v0.5.",
+  "source": "IMDb Non-Commercial Datasets"
+}

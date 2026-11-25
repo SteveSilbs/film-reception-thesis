@@ -1,0 +1,52 @@
+{
+  "bridge_rows_original": 158529,
+  "acting_rows_before_dedupe": 115932,
+  "duplicate_actor_film_credit_rows_removed": 0,
+  "acting_rows_deduplicated": 115932,
+  "join_column_master": "imdb_id",
+  "pre_join_coverage_actor_film_rows": 1.0,
+  "matched_actor_film_rows_with_both_scores_and_year": 115932,
+  "matched_distinct_films": 12214,
+  "matched_distinct_actors": 52560,
+  "matched_year_missing_after_join_before_filter": 0,
+  "date_columns_available": [
+    "release_date_theaters",
+    "us_theatrical_release_date",
+    "release_date_us"
+  ],
+  "date_source_usage": {
+    "release_date_theaters": 115932
+  },
+  "film_rows_with_full_date": 115932,
+  "film_rows_year_only": 0,
+  "status": "COMPLETE_DESCRIPTIVE_ACTOR_CAREER_TRAJECTORIES",
+  "source_master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "source_bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "full_corpus_actor_profiles": 52560,
+  "single_film_actor_profiles": 37764,
+  "endpoint_eligible_actors_n_ge_2_distinct_years_unambiguous": 14355,
+  "endpoint_actors_excluded_due_to_first_or_last_year_tie": 35,
+  "slope_eligible_actors_n_ge_3_distinct_years": 8381,
+  "robust_actors_n_ge_5_span_ge_10_calendar_years": 3773,
+  "neutral_band_in_primary_chart_points": 0.0,
+  "more_than_one_film_in_first_observed_year_actors": 1278,
+  "more_than_one_film_in_last_observed_year_actors": 1475,
+  "earliest_latest_mean_film_score_not_actor_performance": true,
+  "sample_ends_at_2023_04_12_and_starts_1970": true,
+  "complete_professional_careers_not_established": true,
+  "no_random_train_test_splits": true,
+  "mean_critic_first_last_change": -3.7644026471612677,
+  "mean_audience_first_last_change": -2.568443051201672,
+  "median_critic_slope_per_decade_robust": -2.685874124984022,
+  "median_audience_slope_per_decade_robust": -2.8020410567977376,
+  "notes": [
+    "Scores belong to films, not to the quality of actor performances.",
+    "Career boundaries are first/last films observed within the study corpus, not debut/retirement.",
+    "One actor may appear in many films per year; stable film_id resolves same-time ties.",
+    "Year-only entries are positioned at mid-year. Endpoints with uncertain same-year ordering are excluded from the primary endpoint comparison.",
+    "Film scores are repeated across every credited actor; actor observations are not independent.",
+    "No causal claim, historical release-week-score claim, or prediction claim is made.",
+    "All available film scores from the canonical master; missing-score films excluded, eligibility documented.",
+    "Slope is simple within-actor unadjusted OLS, not adjusted for genre, period, role prominence or exposure."
+  ]
+}

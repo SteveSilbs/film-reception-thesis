@@ -1,0 +1,62 @@
+{
+  "version": "0.3",
+  "status": "PASS_FIXED_COHORT_SHARED_FILM_MULTIPLIER_AUDIT",
+  "created_utc": "2026-11-12T16:11:25.212912+00:00",
+  "master_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "bridge_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase5l\\phase5l_v02_person_film_age_reception_bridge.csv.gz",
+  "v02_actor_csv_source": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter3\\actor_trajectory_statistical_audit_v02\\all_actors_year_adjusted_trajectory_audit.csv",
+  "v02_prior_status": "AVAILABLE_REQUIRE_STRICT_PARITY",
+  "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "bridge_sha256": "96a21b391c78a7522aa35e8cafa058ed395940ea9f211f4a64293c4d4c480cf7",
+  "n_canonical_films": 13180,
+  "n_linked_films_in_robust_cohort": 10527,
+  "n_actor_film_rows_in_robust_cohort": 47781,
+  "n_actors_prespecified": 3773,
+  "n_actor_profiles_each_rep_min": 3773,
+  "n_actor_profiles_each_rep_max": 3773,
+  "actor_cohort_constant_across_replicates": true,
+  "n_reps": 30,
+  "seed": 43,
+  "weighting_scheme": "independent positive Exp(1) film multipliers, shared by all actors credited on each film",
+  "annual_reference_modes": [
+    "frozen_annual_reference",
+    "reestimated_annual_reference"
+  ],
+  "baseline_by_measure": {
+    "critic": {
+      "pct_negative_raw": 58.65359130665253,
+      "pct_negative_centered": 64.29896633978267,
+      "delta_pct_negative": 5.64537503313014,
+      "median_raw_slope": -2.685874124980252,
+      "median_centered_slope": -3.813125918997305,
+      "delta_median_slope": -1.1272517940170528,
+      "critic_score_slope_decade_max_difference_v02": 7.105427357601002e-15,
+      "critic_centered_slope_decade_max_difference_v02": 7.105427357601002e-15,
+      "n_actors": 3773.0
+    },
+    "audience": {
+      "pct_negative_raw": 62.496686986482906,
+      "pct_negative_centered": 59.97879671349059,
+      "delta_pct_negative": -2.517890272992318,
+      "median_raw_slope": -2.8020410568000216,
+      "median_centered_slope": -1.9407328558316923,
+      "delta_median_slope": 0.8613082009683293,
+      "audience_score_slope_decade_max_difference_v02": 7.105427357601002e-15,
+      "audience_centered_slope_decade_max_difference_v02": 7.105427357601002e-15,
+      "n_actors": 3773.0
+    }
+  },
+  "v02_point_estimate_parity": "PASS",
+  "original_inputs_modified": false,
+  "interpretation_limits": [
+    "Bayesian/multiplier percentile intervals are uncertainty/sensitivity summaries; do not call validated frequentist 95% confidence intervals.",
+    "Positive film weights preserve all original actor-film and distinct-year support, avoiding v0.2 bootstrap actor attrition.",
+    "The actor cohort is fixed before outcome resampling and never filtered per replicate.",
+    "Film weights are shared across actors credited on the same film, acknowledging dependency from shared outcomes.",
+    "Fixed-annual mode keeps canonical full-corpus release-year means identical across all replicates.",
+    "Reestimated-annual mode recomputes annual means from unique canonical films using the same weights, without actor-frequency weighting.",
+    "This analysis does not adjust for genre, career selection, film production factors or role prominence.",
+    "Results describe observed films from 1970 through 2023-04-12, not full professional careers.",
+    "Scores are scraped retrospective RT outcomes, not original release-time values; results are noncausal."
+  ]
+}

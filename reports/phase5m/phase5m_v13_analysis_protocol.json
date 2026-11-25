@@ -1,0 +1,15 @@
+{
+  "causal_claim_allowed": false,
+  "future_v14_selection_model": "Sparse L2-penalized logistic continuation model with creator and prior-year one-hot effects. Denominator includes lagged same-source reception; numerator omits reception. Primary C=1, sensitivity C=0.1 and 10.",
+  "future_v14_trajectory": "Use the exact v1.2 target rows and exact v1.2 reception model specification. Compare unweighted, C=1 logistic IPCW, and C-sensitivity IPCW estimates.",
+  "future_v14_weights": "Stabilized numerator/denominator probability ratio for observed continuers; primary 1/99 truncation, 5/95 sensitivity; one-step lagged weights only.",
+  "models_fit_in_v13": 0,
+  "phase": "Phase 5M v1.3",
+  "positivity_boundary": "Continuation probabilities close to one are expected for high-continuation roles and are not by themselves a positivity failure for continuer weights. The main instability flags are denominator probabilities near zero, extreme weights, or low ESS.",
+  "reception_columns_loaded_in_v13": false,
+  "status": "POST_V12_BOUNDED_PROPENSITY_IPCW_DESIGN_FREEZE",
+  "timing_boundary": "This sensitivity was designed after v1.2 weighting results were observed. It is therefore a post-result model-form robustness branch, not a pre-v1.2 preregistered analysis.",
+  "trigger": "At least one Phase 5M v1.2 FE-LPM denominator prediction clipping share exceeded 10%. In fact the trigger is evaluated directly from the hashed v1.2 weight-diagnostic output.",
+  "version": "phase5m_bounded_propensity_ipcw_design_freeze_v1.3",
+  "why_logistic": "The v1.2 FE-LPM generated many fitted continuation values outside the admissible probability range, forcing extensive clipping. Logistic regression is bounded by construction; ridge regularization prevents infinite sparse creator/year effects."
+}

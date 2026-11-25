@@ -1,0 +1,23 @@
+DMC — Actor average slopes vs historical RT Critic mean and median trends
+Status: PASS_COMPLETE; actors n=4,428; master films n=13,180
+
+critic_score: actor slope -1.2837 points/decade; median -2.4172; negative=56.89%.
+  NAIVE independence-only t p(one-sided)=0.000384277; binomial sign p=2.4477e-20.
+  shared_film multiplier CI95=[-2.0824,-0.8473]; excludes_zero=True; centered p~0.000999001
+  release_year multiplier CI95=[-2.4304,-0.6049]; excludes_zero=True; centered p~0.00599401
+  Actor slope after annual own_year_mean subtraction: -4.1246
+  Actor slope after annual own_year_median subtraction: -5.2440
+
+audience_score: actor slope -1.1480 points/decade; median -2.3943; negative=59.87%.
+  NAIVE independence-only t p(one-sided)=7.77846e-05; binomial sign p=7.24578e-40.
+  shared_film multiplier CI95=[-1.7850,-0.8006]; excludes_zero=True; centered p~0.000999001
+  release_year multiplier CI95=[-2.5795,-0.1352]; excludes_zero=True; centered p~0.0739261
+  Actor slope after annual own_year_mean subtraction: -2.2497
+  Actor slope after annual own_year_median subtraction: -2.6544
+
+Full-corpus annual mean Critic Score WLS slope: -0.2329 pts/decade (HAC CI95 [-2.5372,+2.0715], p=0.840107).
+Full-corpus annual median Critic Score WLS slope: -0.1139 pts/decade (HAC CI95 [-3.1454,+2.9176], p=0.940188).
+
+Evidence assessment (strict checks, two outcomes): {"critic_score": "CONSISTENT_NEGATIVE_ASSOCIATION_ACROSS_PREDECLARED_CHECKS_NONCAUSAL", "audience_score": "CONSISTENT_NEGATIVE_ASSOCIATION_ACROSS_PREDECLARED_CHECKS_NONCAUSAL"}
+
+Interpretation: Report robust downward evidence only when shared-film AND release-year CIs exclude zero in the negative direction; also inspect adjusted slopes. No causal actor-decline claim. Bonferroni two-outcome 97.5% CI is also reported.

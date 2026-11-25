@@ -1,0 +1,48 @@
+{
+  "article_stripped_only_never_auto_accepted": true,
+  "films_with_second_pass_candidates": 1991,
+  "frozen_v02_accepted_matches": 14084,
+  "frozen_v02_ids_changed": 0,
+  "initial_v02_unresolved_rows": 2408,
+  "input_hashes": {
+    "v02_resolution_sha256": "157475bc021b9e3a52ecb44df5635e49a23588aaec298240f3c36f107994f175",
+    "v03_candidates_sha256": "17acfe0d1186773f32711f49c6887ce4c974d814149b8be477e846aff344ee98"
+  },
+  "manual_review_rows_after_second_pass": 1725,
+  "output_hashes": {
+    "accepted_matches_sha256": "6159488d1134d6d9ef8feec801449c029ed727c018aea548d144b6ca924412e1",
+    "final_resolution_sha256": "c6831832a22154c078c1f8ae50da8278b54a46bdabeae860c4834656fa7abecd",
+    "manual_review_sha256": "dc4b87475729212d152df20332af1d3c3b032aab84157dc1b78bd9b1e04f23b6",
+    "ranked_candidates_sha256": "ecb96509e01fb902e7a53915f34ea2489259d3cddbb47978ffc9e6fe6b0be078",
+    "resolution_counts_sha256": "aafcfaa9ebb11e828b37d004094fe88924337bd17873c0aa564def061065e70b",
+    "unmatched_sha256": "51ee55280889973515d4b0ee451f3bf1a29f5b2ef8b51c3a229660e5dbb12b4e"
+  },
+  "phase": "0B_imdb_second_pass_v0.3",
+  "ranked_second_pass_candidate_rows": 3717,
+  "remaining_unresolved_rows": 2142,
+  "resolution_thresholds": {
+    "manual_medium_min_score": 65.0,
+    "multi_max_runtime_diff": 5.0,
+    "multi_min_margin": 20.0,
+    "multi_min_score": 100.0,
+    "severe_runtime_conflict_minutes": 20,
+    "singleton_exact_year_max_runtime_diff": 10.0,
+    "singleton_min_score": 80.0,
+    "singleton_offset_year_max_runtime_diff": 5.0
+  },
+  "second_pass_new_auto_matches": 266,
+  "seed_rows": 16492,
+  "status_counts": {
+    "ambiguous_manual_review_after_second_pass": 345,
+    "frozen_v02_high_confidence_match": 14084,
+    "high_confidence_second_pass_auto_match": 266,
+    "manual_review_after_second_pass": 1380,
+    "unmatched_after_second_pass": 417
+  },
+  "target_scores_used": false,
+  "total_accepted_imdb_ids_after_v03": 14350,
+  "unmatched_rows_after_second_pass": 417,
+  "unresolved_reduction_rows": 266,
+  "us_aka_is_identity_evidence_not_us_theatrical_evidence": true,
+  "year_difference_2_never_auto_accepted": true
+}

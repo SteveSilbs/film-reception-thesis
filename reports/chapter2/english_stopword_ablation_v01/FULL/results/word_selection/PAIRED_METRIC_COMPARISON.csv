@@ -1,0 +1,13 @@
+experiment,comparison_key,metric,none,english,delta_english_minus_none,improvement,improvement_percent,better,quick_unreportable
+word_selection,model=tfidf_kbest5000_ridge; n=2293,mae,24.18609922,24.1876101,0.00151088,-0.00151088,-0.00625,none,false
+word_selection,model=tfidf_kbest5000_ridge; n=2293,r2,0.0677952,0.06979825,0.00200304,0.00200304,2.95455,english,false
+word_selection,model=tfidf_kbest5000_ridge; n=2293,rmse,27.78160146,27.75173805,-0.02986342,0.02986342,0.10749,english,false
+word_selection,model=tfidf_ridge_direct; n=2293,mae,24.10869924,24.1316587,0.02295946,-0.02295946,-0.09523,none,false
+word_selection,model=tfidf_ridge_direct; n=2293,r2,0.0727269,0.07412181,0.00139491,0.00139491,1.91801,english,false
+word_selection,model=tfidf_ridge_direct; n=2293,rmse,27.70801677,27.68716818,-0.02084859,0.02084859,0.07524,english,false
+word_selection,model=tfidf_svd200_ridge; n=2293,mae,23.94304438,23.92070348,-0.0223409,0.0223409,0.09331,english,false
+word_selection,model=tfidf_svd200_ridge; n=2293,r2,0.06350099,0.06433887,0.00083788,0.00083788,1.31947,english,false
+word_selection,model=tfidf_svd200_ridge; n=2293,rmse,27.84551606,27.83305671,-0.01245935,0.01245935,0.04474,english,false
+word_selection,model=train_mean_only; n=2293,mae,25.4071411,25.4071411,0.0,0.0,0.0,tied,false
+word_selection,model=train_mean_only; n=2293,r2,-0.01342054,-0.01342054,0.0,0.0,0.0,tied,false
+word_selection,model=train_mean_only; n=2293,rmse,28.96652924,28.96652924,0.0,0.0,0.0,tied,false

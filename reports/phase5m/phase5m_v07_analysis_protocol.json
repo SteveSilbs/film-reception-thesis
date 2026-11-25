@@ -1,0 +1,33 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "basis": "Phase 5M v0.6 predictor-only frozen role-specific four-parameter piecewise-linear basis",
+  "causal_claim_allowed": false,
+  "cv": {
+    "creator_intercepts_estimated_from_training_only": true,
+    "folds": 5,
+    "group": "film_key",
+    "same_film_never_crosses_train_test": true
+  },
+  "formal_primary_family": "experience-age and experience-career MAE differences, 12 tests, two-way creator+film clustered inference, BH corrected",
+  "formal_secondary_family": "true-career-year versus chronological-age MAE differences, 6 tests, two-way creator+film clustered inference, BH corrected",
+  "interpretation_boundary": "A clock is called superior only when it has lower out-of-fold MAE and the paired loss difference survives the frozen multiplicity correction. This is predictive/organizational superiority, not causal-mechanism identification.",
+  "models": {
+    "accumulated_experience": "creator FE + frozen four-parameter prior-credit basis",
+    "baseline": "creator training-fold mean",
+    "chronological_age": "creator FE + frozen four-parameter age basis",
+    "true_career_year": "creator FE + frozen four-parameter true-career-year basis"
+  },
+  "outcomes": [
+    "critic_score_year_z",
+    "audience_score_year_z"
+  ],
+  "phase": "Phase 5M v0.7",
+  "primary_metric": "held-out MAE",
+  "question": "Does accumulated prior-film experience organize held-out within-creator reception better than chronological age or reconstructed elapsed career years under equal-complexity clock representations?",
+  "secondary_metrics": [
+    "held-out RMSE",
+    "held-out R2"
+  ],
+  "status": "FORMAL_CROSS_VALIDATED_CLOCK_COMPARISON",
+  "version": "phase5m_cross_validated_clock_comparison_v0.7"
+}

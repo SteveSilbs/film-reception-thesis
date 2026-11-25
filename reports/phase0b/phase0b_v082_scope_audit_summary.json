@@ -1,0 +1,62 @@
+{
+  "correction_layer": {
+    "final_thesis_exclusions_made": 0,
+    "historical_v07_identity_columns_mutated": false,
+    "identity_overrides_applied": 1,
+    "non_override_rows_preserved": 16491,
+    "non_override_scope_changes": 0,
+    "phase": "0B_audit_corrections_genre_repair_identity_override_v0.8.2",
+    "provisional_in_scope_rows": 13180,
+    "retained_pending_review_rows": 3312,
+    "scope_changes_due_to_documented_overrides": 1,
+    "scope_is_final": false,
+    "seed_rows": 16492,
+    "target_scores_used_to_apply_identity_overrides": false,
+    "target_scores_used_to_define_scope": false
+  },
+  "duplicate_effective_imdb_ids": 0,
+  "duplicate_rt_rows_involved": 0,
+  "final_thesis_exclusions_made": 0,
+  "genre_repair": {
+    "join_key": "film_id",
+    "join_semantics": "strict_one_to_one_non_target_metadata_attachment",
+    "source": "canonical_phase0_rt_candidate_cohort_parquet.genres_raw",
+    "used_to_define_scope": false
+  },
+  "genre_source": "canonical_phase0_genres_raw_strict_film_id_join",
+  "identity_overrides_applied": 1,
+  "input_hashes": {
+    "identity_override_ledger_sha256": "39a5b71eddb4c8c2c9adb90f6c4bf075b480b8a2d6e3ad606de8e93034bfc60b",
+    "imdb_title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+    "override_tmdb_evidence_sha256": "736fbdcb070ac8a6a6bddff84605a9ff55fb96bc83ff9993f767bcdc6964757d",
+    "phase0_rt_candidate_cohort_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "phase0b_provisional_scope_v07_parquet_sha256": "0d0db89dcf890ddfd7d6ddca1afa783d3137330f79331835813157c739805bdd"
+  },
+  "next_stage": "Phase_1A_provisional_metadata_enrichment_baseline",
+  "non_override_scope_changes": 0,
+  "phase": "0B_audit_corrections_genre_repair_identity_override_v0.8.2",
+  "phase1a_handoff_artifact": "data/processed/phase0b_provisional_in_scope_v082.parquet",
+  "primary_genre_missing_rows": 2,
+  "primary_genre_nonmissing_rows": 16490,
+  "provisional_in_scope_rate": 0.7991753577492118,
+  "provisional_in_scope_rows": 13180,
+  "retained_pending_review_rows": 3312,
+  "scope_changes_from_v07": 1,
+  "scope_is_final": false,
+  "seed_rows": 16492,
+  "selection_diagnostic_semantics": "descriptive_association_only; differences may reflect external-database coverage, identity resolution, release documentation, historical era, or other selection mechanisms",
+  "target_attachment": {
+    "columns_attached": [
+      "critic_score",
+      "audience_score"
+    ],
+    "join_key": "film_id",
+    "join_semantics": "strict_one_to_one_after_v0.8.2_effective_scope_construction",
+    "source": "canonical_phase0_rt_candidate_cohort_parquet",
+    "used_post_hoc_for_selection_diagnostics": true,
+    "used_to_define_scope": false
+  },
+  "target_scores_used_post_hoc_for_selection_diagnostics": true,
+  "target_scores_used_to_apply_identity_overrides": false,
+  "target_scores_used_to_define_scope": false
+}

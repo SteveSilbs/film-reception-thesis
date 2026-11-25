@@ -1,0 +1,5 @@
+target,top_k,overlap_n,jaccard,overlapping_groups,interpretation
+critic_score,5,5,1.0,genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern,"ranking agreement only; 2 repeats and in-sample, not inferential"
+audience_score,5,4,0.6666666666666666,genre_documentary; genre_drama; release_year; tmdb_release_pattern,"ranking agreement only; 2 repeats and in-sample, not inferential"
+signed_gap_audience_minus_critic,5,5,1.0,genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern,"ranking agreement only; 2 repeats and in-sample, not inferential"
+absolute_gap,5,5,1.0,genre_documentary; genre_drama; mpa_rating_group; release_year; tmdb_release_pattern,"ranking agreement only; 2 repeats and in-sample, not inferential"

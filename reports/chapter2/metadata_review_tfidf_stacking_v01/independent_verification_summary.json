@@ -1,0 +1,13 @@
+{
+  "status": "PASS_INDEPENDENT_FOUR_TARGET_STACKING_AUDIT",
+  "fold_target_models_checked": 20,
+  "prediction_rows_reconciled": 31264,
+  "inner_oof_rows_checked": 76628,
+  "second_level_calibration_rows_checked": 58492,
+  "published_metric_rows_checked": 48,
+  "paired_bootstrap_rows_checked": 24,
+  "official_split_and_film_ID_parity": true,
+  "all_selected_model_weights_and_coefficients_recomputed": true,
+  "no_final_test_predictions": true,
+  "caveat": "Saved-output consistency only; no proof of original metadata model numeric parity or prerelease availability of reviews"
+}

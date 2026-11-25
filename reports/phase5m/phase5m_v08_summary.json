@@ -1,0 +1,314 @@
+{
+  "causal_claims_made": 0,
+  "formal_overall_superiority_retested": false,
+  "new_reception_models_fit": 0,
+  "role_outcome_results": [
+    {
+      "experience_incremental_gain_vs_age_fraction": 0.10235996032281698,
+      "experience_incremental_gain_vs_career_fraction": 0.10209766644639261,
+      "experience_percent_improvement_vs_baseline": 1.3130997000659315,
+      "outcome": "critic_score_year_z",
+      "role": "actor",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.004076155040506851,
+          "experience_stage": "novice",
+          "experience_superior_bh05": true,
+          "p_bh": 0.0016040424428943134
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0005242513271838732,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0004423893812451151,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.0027129975919484538,
+          "experience_stage": "novice",
+          "experience_superior_bh05": true,
+          "p_bh": 0.0348364088262484
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.00046059427160228617,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.4398928822990619
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.000813390472042158,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.10355012123405505
+        }
+      ]
+    },
+    {
+      "experience_incremental_gain_vs_age_fraction": 0.19555867347649564,
+      "experience_incremental_gain_vs_career_fraction": 0.1748599028263983,
+      "experience_percent_improvement_vs_baseline": 0.6525358278286615,
+      "outcome": "audience_score_year_z",
+      "role": "actor",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.005188497422637666,
+          "experience_stage": "novice",
+          "experience_superior_bh05": true,
+          "p_bh": 0.0004364789830319276
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.00010911836215726783,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.8590404457893237
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0001908711173414968,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.002727853080808304,
+          "experience_stage": "novice",
+          "experience_superior_bh05": true,
+          "p_bh": 0.01293568591855903
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.00034201227012020457,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.4398928822990619
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.0005429377685523645,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": true,
+          "p_bh": 0.0348364088262484
+        }
+      ]
+    },
+    {
+      "experience_incremental_gain_vs_age_fraction": -0.08730473858530728,
+      "experience_incremental_gain_vs_career_fraction": -0.1528452322637932,
+      "experience_percent_improvement_vs_baseline": 3.9043489149722683,
+      "outcome": "critic_score_year_z",
+      "role": "director",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": 0.0034219156204082952,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": 0.004568872603222131,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.28364144720221546
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0027475602667790247,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6700899406764601
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.00811987291307459,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.08386077987768671
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.0033499433940528886,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.3557513464324078
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.004084760017597151,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.39324191333360287
+        }
+      ]
+    },
+    {
+      "experience_incremental_gain_vs_age_fraction": -0.07157910085374258,
+      "experience_incremental_gain_vs_career_fraction": -0.19245523041239065,
+      "experience_percent_improvement_vs_baseline": 3.457350512657849,
+      "outcome": "audience_score_year_z",
+      "role": "director",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0021263461794840764,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6700899406764601
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": 0.0032626874659954733,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.581220575146406
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": 0.0033919628712884443,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.010468362641529833,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.10355012123405505
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.0027676181499526322,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.4398928822990619
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": 0.008275726873799901,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.08659170751547704
+        }
+      ]
+    },
+    {
+      "experience_incremental_gain_vs_age_fraction": 0.09537989572139303,
+      "experience_incremental_gain_vs_career_fraction": 0.14028717964485926,
+      "experience_percent_improvement_vs_baseline": 2.7971440609029434,
+      "outcome": "critic_score_year_z",
+      "role": "writer",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0036860408251282073,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0003831051983209548,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.8590404457893237
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.002367852840746606,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6600188522056497
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.004442330943917077,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.24543312157759486
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.0010723431780156694,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.5601086976325229
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.003097310514347089,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.4628818761773012
+        }
+      ]
+    },
+    {
+      "experience_incremental_gain_vs_age_fraction": 0.2811874419446911,
+      "experience_incremental_gain_vs_career_fraction": 0.25859294773544445,
+      "experience_percent_improvement_vs_baseline": 1.9859458798833194,
+      "outcome": "audience_score_year_z",
+      "role": "writer",
+      "stage_localization": [
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.002538224432042839,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.0018133472850823497,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.6354367097508308
+        },
+        {
+          "comparison": "experience_vs_age",
+          "delta_mae": -0.008097253425844195,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.581220575146406
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.003103145058699816,
+          "experience_stage": "novice",
+          "experience_superior_bh05": false,
+          "p_bh": 0.3557513464324078
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.0016647210770497755,
+          "experience_stage": "established",
+          "experience_superior_bh05": false,
+          "p_bh": 0.4628818761773012
+        },
+        {
+          "comparison": "experience_vs_career",
+          "delta_mae": -0.006637235617988796,
+          "experience_stage": "veteran",
+          "experience_superior_bh05": false,
+          "p_bh": 0.39324191333360287
+        }
+      ]
+    }
+  ],
+  "version": "phase5m_oof_clock_advantage_decomposition_v0.8"
+}

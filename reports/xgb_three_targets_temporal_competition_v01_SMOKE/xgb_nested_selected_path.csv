@@ -1,0 +1,5 @@
+target,outer_fold,prior_folds_used_for_selection,selected_config_id,prior_mean_mae,prior_mean_rmse,prior_mean_r2,config_id,learning_rate,n_estimators,max_depth,min_child_weight,subsample,colsample_bytree,reg_lambda,reg_alpha,gamma
+critic_score,BT2,BT1,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,21.31160148691248,26.536123800887037,0.06176623906698342,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,0.03,50,4,5.0,0.85,0.8,1.0,0.0,0.0
+critic_score,BT3,BT1|BT2,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,21.017529987203254,25.814004078052513,0.09529905323829363,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,0.03,50,4,5.0,0.85,0.8,1.0,0.0,0.0
+critic_score,BT4,BT1|BT2|BT3,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,20.821313948358,25.28935429173588,0.14252838969278137,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,0.03,50,4,5.0,0.85,0.8,1.0,0.0,0.0
+critic_score,BT5,BT1|BT2|BT3|BT4,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,20.686764228470082,24.94798188367237,0.16967833780869815,X02_lr003_n500_d4_mcw5_sub085_col080_l21_a0_SMOKE,0.03,50,4,5.0,0.85,0.8,1.0,0.0,0.0

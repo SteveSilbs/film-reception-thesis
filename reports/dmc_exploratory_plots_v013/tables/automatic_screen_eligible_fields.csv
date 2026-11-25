@@ -1,0 +1,61 @@
+field,field_class,classification_reason,dtype,nonmissing,unique_nonmissing,looks_multivalue,raw_multilabel_genre,automatic_screen_eligible,screen_reason
+release_year,metadata,detected substantive metadata role: release_year,Int64,13180,54.0,False,False,True,eligible substantive metadata
+runtime_minutes_primary,metadata,substantive film/release/personnel metadata,float64,13180,165.0,False,False,True,eligible substantive metadata
+runtime_minutes_rt,metadata,substantive film/release/personnel metadata,float64,13170,159.0,False,False,True,eligible substantive metadata
+runtime_abs_diff_minutes,metadata,substantive film/release/personnel metadata,float64,13168,11.0,False,False,True,eligible substantive metadata
+release_year_abs_diff,metadata,substantive film/release/personnel metadata,Int64,13180,2.0,False,False,True,eligible substantive metadata
+genre_primary_rt,metadata,substantive film/release/personnel metadata,object,13180,22.0,False,False,True,eligible substantive metadata
+genre_count_rt,metadata,substantive film/release/personnel metadata,Int64,13180,8.0,False,False,True,eligible substantive metadata
+rt_director_count,metadata,substantive film/release/personnel metadata,Int64,13180,14.0,False,False,True,eligible substantive metadata
+rt_writer_count,metadata,substantive film/release/personnel metadata,Int64,13180,13.0,False,False,True,eligible substantive metadata
+release_date_theaters,metadata,detected substantive metadata role: release_date,datetime64[ns],13180,4132.0,False,False,True,eligible substantive metadata
+runtime_minutes,metadata,detected substantive metadata role: runtime_minutes,float64,13170,159.0,False,False,True,eligible substantive metadata
+original_language_raw,metadata,detected substantive metadata role: language,object,13167,77.0,False,False,True,eligible substantive metadata
+release_year_us,metadata,substantive film/release/personnel metadata,Int64,13180,54.0,False,False,True,eligible substantive metadata
+runtime_minutes_squared,metadata,substantive film/release/personnel metadata,float64,13180,165.0,False,False,True,eligible substantive metadata
+genre_count,metadata,substantive film/release/personnel metadata,Int64,13180,8.0,False,False,True,eligible substantive metadata
+genre_action,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_adventure,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_animation,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_anime,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_biography,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_comedy,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_crime,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_documentary,metadata,detected substantive metadata role: documentary_flag,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_drama,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_fantasy,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_history,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_holiday,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_horror,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_kids_family,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_lgbtq,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_music,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_musical,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_mystery_thriller,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_romance,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_sci_fi,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_war,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+genre_western,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+language_english,metadata,detected substantive metadata role: english_flag,bool,13180,2.0,False,False,True,eligible substantive metadata
+rating_content_language,metadata,substantive film/release/personnel metadata,bool,13180,2.0,False,False,True,eligible substantive metadata
+tmdb_release_pattern,metadata,detected substantive metadata role: release_pattern,object,13180,3.0,False,False,True,eligible substantive metadata
+director_count,metadata,substantive film/release/personnel metadata,Int64,13180,19.0,False,False,True,eligible substantive metadata
+writer_count,metadata,substantive film/release/personnel metadata,Int64,13180,30.0,False,False,True,eligible substantive metadata
+principal_cast_count,metadata,substantive film/release/personnel metadata,Int64,13180,11.0,False,False,True,eligible substantive metadata
+director_prior_corpus_films_mean,metadata,substantive film/release/personnel metadata,float64,13177,79.0,False,False,True,eligible substantive metadata
+director_prior_corpus_films_max,metadata,substantive film/release/personnel metadata,float64,13177,42.0,False,False,True,eligible substantive metadata
+director_share_with_prior_corpus_film,metadata,substantive film/release/personnel metadata,float64,13177,21.0,False,False,True,eligible substantive metadata
+director_age_mean_years,metadata,substantive film/release/personnel metadata,float64,9754,154.0,False,False,True,eligible substantive metadata
+director_age_known_share,metadata,substantive film/release/personnel metadata,float64,13180,22.0,False,False,True,eligible substantive metadata
+writer_prior_corpus_films_mean,metadata,substantive film/release/personnel metadata,float64,12614,239.0,False,False,True,eligible substantive metadata
+writer_prior_corpus_films_max,metadata,substantive film/release/personnel metadata,float64,12614,43.0,False,False,True,eligible substantive metadata
+writer_share_with_prior_corpus_film,metadata,substantive film/release/personnel metadata,float64,12614,61.0,False,False,True,eligible substantive metadata
+writer_age_mean_years,metadata,substantive film/release/personnel metadata,float64,9441,504.0,False,False,True,eligible substantive metadata
+writer_age_known_share,metadata,substantive film/release/personnel metadata,float64,13180,62.0,False,False,True,eligible substantive metadata
+principal_cast_prior_corpus_films_mean,metadata,substantive film/release/personnel metadata,float64,13109,527.0,False,False,True,eligible substantive metadata
+principal_cast_prior_corpus_films_max,metadata,substantive film/release/personnel metadata,float64,13109,78.0,False,False,True,eligible substantive metadata
+principal_cast_share_with_prior_corpus_film,metadata,substantive film/release/personnel metadata,float64,13109,33.0,False,False,True,eligible substantive metadata
+principal_cast_age_mean_years,metadata,substantive film/release/personnel metadata,float64,12730,1432.0,False,False,True,eligible substantive metadata
+principal_cast_age_known_share,metadata,substantive film/release/personnel metadata,float64,13180,33.0,False,False,True,eligible substantive metadata
+production_company_count,metadata,substantive film/release/personnel metadata,Int64,13180,23.0,False,False,True,eligible substantive metadata
+mpa_rating_group_enriched,metadata,canonical final MPA/MPAA film metadata,object,13180,7.0,False,False,True,eligible substantive metadata

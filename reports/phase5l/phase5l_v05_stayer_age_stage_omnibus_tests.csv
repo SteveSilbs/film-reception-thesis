@@ -1,0 +1,7 @@
+family,role,outcome,reference,n_rows,n_parameters_tested,wald_statistic,p_value,p_adjust_holm_6_models,significant_holm05
+stayer_chronological_age,actor,critic_score,midlife,34333,2,8.732448082688027,0.012699101432794247,0.06349550716397123,False
+stayer_chronological_age,actor,audience_score,midlife,34333,2,16.77671932168789,0.00022750014986097075,0.0013650008991658246,True
+stayer_chronological_age,director,critic_score,midlife,2663,2,4.2335175997184145,0.12042130621325604,0.4149438352288299,False
+stayer_chronological_age,director,audience_score,midlife,2663,2,2.551317751717451,0.2792469185418695,0.558493837083739,False
+stayer_chronological_age,writer,critic_score,midlife,2994,2,4.531812931656361,0.10373595880720747,0.4149438352288299,False
+stayer_chronological_age,writer,audience_score,midlife,2994,2,2.4552618858256157,0.29298585636769287,0.558493837083739,False

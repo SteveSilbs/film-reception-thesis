@@ -1,0 +1,32 @@
+DMC Chapter 3 v0.2 — actor slope significance and FE robustness
+STATUS PASS_COMPLETE; master films 13,180; actors 4,428
+Each actor receives equal weight; primary slope units = RT points / decade.
+Bootstrap CI and p now follow the SAME symmetric absolute-error decision rule.
+
+critic_score: raw -1.2837; annual-mean-adjusted -4.1246
+  shared_film raw ci95: CI [-1.938, -0.629], p=0.00050, exclude0=True
+  shared_film raw ci97_5_two_targets: CI [-2.058, -0.510], p=0.00050, exclude0=True
+  shared_film annual_mean_centered ci95: CI [-4.780, -3.469], p=0.00050, exclude0=True
+  shared_film annual_mean_centered ci97_5_two_targets: CI [-4.873, -3.376], p=0.00050, exclude0=True
+  release_year raw ci95: CI [-2.269, -0.299], p=0.00900, exclude0=True
+  release_year raw ci97_5_two_targets: CI [-2.420, -0.148], p=0.00900, exclude0=True
+  release_year annual_mean_centered ci95: CI [-4.727, -3.522], p=0.00050, exclude0=True
+  release_year annual_mean_centered ci97_5_two_targets: CI [-4.806, -3.444], p=0.00050, exclude0=True
+
+audience_score: raw -1.1480; annual-mean-adjusted -2.2497
+  shared_film raw ci95: CI [-1.695, -0.601], p=0.00050, exclude0=True
+  shared_film raw ci97_5_two_targets: CI [-1.773, -0.523], p=0.00050, exclude0=True
+  shared_film annual_mean_centered ci95: CI [-2.790, -1.709], p=0.00050, exclude0=True
+  shared_film annual_mean_centered ci97_5_two_targets: CI [-2.863, -1.636], p=0.00050, exclude0=True
+  release_year raw ci95: CI [-2.445, +0.149], p=0.07800, exclude0=False
+  release_year raw ci97_5_two_targets: CI [-2.662, +0.366], p=0.07800, exclude0=False
+  release_year annual_mean_centered ci95: CI [-2.863, -1.637], p=0.00050, exclude0=True
+  release_year annual_mean_centered ci97_5_two_targets: CI [-2.966, -1.533], p=0.00050, exclude0=True
+
+STRICT ASSESSMENT (2 outcomes, unadjusted AND year-adjusted, both clusters, restrictions): {"critic_score": {"classification": "CONSISTENT_NEGATIVE_ASSOCIATION_WITHIN_PRESPECIFIED_SENSITIVITIES", "raw_cluster_two_target_97_5_intervals_both_negative": true, "annual_mean_adjusted_cluster_two_target_97_5_intervals_both_negative": true, "negative_in_all_restricted_periods": true, "not_a_causal_conclusion": true}, "audience_score": {"classification": "MIXED_OR_INCONCLUSIVE_ON_STRICT_SENSITIVITIES", "raw_cluster_two_target_97_5_intervals_both_negative": false, "annual_mean_adjusted_cluster_two_target_97_5_intervals_both_negative": true, "negative_in_all_restricted_periods": true, "not_a_causal_conclusion": true}}
+
+PERIOD RESTRICTIONS: see period_sensitivity.csv (cohort requalified and matched-full comparator).
+FE critic_score: PASS_APPROX_TWO_WAY_CLUSTER_SANDWICH; per-10-films coefficient -2.8980, p=8.343e-12
+FE audience_score: PASS_APPROX_TWO_WAY_CLUSTER_SANDWICH; per-10-films coefficient -1.1204, p=0.0005388
+
+CAUTION: Film-order FE estimate differs from a calendar-year OLS slope. These are retrospective associations, not acting ability or causal trends.

@@ -1,0 +1,81 @@
+{
+  "categorical_level_shift_rows": 16,
+  "core_predictor_features_available_for_diagnostics": 37,
+  "film_rows_in_provisional_corpus": 13180,
+  "final_results": {
+    "primary_gap_direction_t10": {
+      "config_id": "hgb_lr_0.05_leaves_31_l2_1",
+      "final_test_primary_metric": 0.420170654119,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "macro_f1"
+    },
+    "secondary_polarization_binary": {
+      "config_id": "hgb_lr_0.1_leaves_31_l2_0",
+      "final_test_primary_metric": 0.520039205416,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "config_id": "hgb_lr_0.05_leaves_15_l2_1",
+      "final_test_primary_metric": 19.2671729345,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "mae"
+    }
+  },
+  "final_test_rows_analyzed": 1881,
+  "future_model_changes_must_be_labeled_sensitivity_or_exploratory": true,
+  "genre_metric_rows": 72,
+  "input_hashes": {
+    "phase1a_output_hash_manifest_sha256": "7ea7339a776855b72e3906e102a64be848393877eff9ac8c0673ab3118efae73",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79"
+  },
+  "model_fits_performed": 0,
+  "next_stage": "Phase_3B_interpretive_figures_tables_and_post_primary_sensitivity_plan",
+  "phase": "Phase_3A_v0.1_final_results_consolidation_error_analysis_and_interpretive_diagnostics",
+  "post_primary_bootstrap_95_ci": {
+    "primary_gap_direction_t10": {
+      "ci_lower": 0.3978878414866285,
+      "ci_upper": 0.44166815416370425
+    },
+    "secondary_polarization_binary": {
+      "ci_lower": 0.5075061208860107,
+      "ci_upper": 0.532273735545979
+    },
+    "secondary_score_gap_regression": {
+      "ci_lower": 18.547530171497872,
+      "ci_upper": 20.019387280285567
+    }
+  },
+  "post_primary_subgroup_results_are_exploratory": true,
+  "predictor_shift_rows": 37,
+  "primary_high_confidence_errors_reported": 25,
+  "primary_model_specifications_changed": false,
+  "primary_test_consumed_before_phase3a": true,
+  "probability_bins_are_diagnostic_not_calibration": true,
+  "regression_largest_errors_reported": 25,
+  "subgroup_metric_rows": 69,
+  "validation_rows_analyzed": 2297,
+  "validation_to_test_change": {
+    "primary_gap_direction_t10": {
+      "change_positive_is_better": -0.048390495726000016,
+      "final_test_primary_metric": 0.420170654119,
+      "validation_primary_metric": 0.468561149845
+    },
+    "secondary_polarization_binary": {
+      "change_positive_is_better": 0.010742250233000017,
+      "final_test_primary_metric": 0.520039205416,
+      "validation_primary_metric": 0.509296955183
+    },
+    "secondary_score_gap_regression": {
+      "change_positive_is_better": -2.7818198505,
+      "final_test_primary_metric": 19.2671729345,
+      "validation_primary_metric": 16.485353084
+    }
+  }
+}

@@ -1,0 +1,2 @@
+experiment,model,target,n_matched_film_predictions,mae_none,mae_english,mean_paired_MAE_gain_positive_english,paired_bootstrap_CI95_low,paired_bootstrap_CI95_high,repetitions,interpretation
+review_ablation,baseline_full,critic_score,2278,12.412847079125601,12.60650107519339,-0.19365399606778924,-0.2876648821057488,-0.10029910253964464,1500,descriptive fixed-prediction film bootstrap; no model-selection or multiple-testing adjustment

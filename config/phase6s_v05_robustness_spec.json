@@ -1,0 +1,42 @@
+{
+  "phase": "6S",
+  "version": "v0.5",
+  "analysis_type": "POST_OUTCOME_DESCRIPTIVE_ROBUSTNESS_NO_HUMAN_ANNOTATION",
+  "inputs": {
+    "v04_frame": "data/processed/phase6s_v04_film_analysis_features.parquet",
+    "v04_report": "reports/phase6s/v04_film_level/report.json",
+    "v04_primary": "reports/phase6s/v04_film_level/primary_results.csv",
+    "v04_sensitivity": "reports/phase6s/v04_film_level/sensitivity_results.csv",
+    "v04_spec": "config/phase6s_v04_analysis_spec.json"
+  },
+  "frozen_hashes": {
+    "v04_frame": "7e4f04a6766f0590336c92c2cd146dcc34aff5b1291c6caaecf6a765baa5514d",
+    "v04_primary": "b5e78f1f3021c7507005a9a7ee72604b668953836976515e7784f99218ac9865",
+    "v04_sensitivity": "71e0ac6647967c37f8cd001aaebedab66f6300d5741ae3949bacf9778c0a7e1c",
+    "v04_spec": "7d53aabc3aec5f227e3e02b088404fab7da6364da2ecd2806af639fe24de40d6"
+  },
+  "expected": {"films": 13180, "review_rows": 949675, "n_principal_discovery": 8501, "n_principal_replication": 4146, "n_paired_discovery": 7334, "n_paired_replication": 3631},
+  "analysis": {
+    "min_primary_reviews": 5,
+    "s4_methods": ["textblob", "vader"],
+    "s4_interaction_bootstrap_reps": 999,
+    "bootstrap_seed": 6202605,
+    "s4_heldout_folds": 5,
+    "fold_seed": "DMC_PHASE6S_V05_FROZEN",
+    "s5_min_reviews_each": [3, 5, 10],
+    "s5_scores": ["textblob_polarity", "vader_compound", "textblob_subjectivity"],
+    "confidence_interval_normal_approx": 1.959963984540054,
+    "claim_limitations": ["No human-text-sentiment accuracy inference", "Retrospective held-out evaluation only: cannot be used for pre-release prediction", "Observational conditional correlations: no causal inference", "S3 closeout is based on original v0.4 estimates, not post hoc refits"]
+  },
+  "outputs": {
+    "directory": "reports/phase6s/v05_robustness",
+    "s4_era_comparison": "s4_era_comparison.csv",
+    "s4_heldout": "s4_heldout_cv.csv",
+    "s5_robustness": "s5_review_support.csv",
+    "s3_closeout": "s3_closeout.json",
+    "report": "report.json",
+    "summary": "summary.txt"
+  },
+  "immutable": true,
+  "annotations": "DEFERRED_AND_OPTIONAL_FUTURE_REASSESSMENT"
+}

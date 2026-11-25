@@ -1,0 +1,99 @@
+{
+  "slope_eligible_actors_strict_three_distinct_years": 7911,
+  "critic_score_slope_n": 7911,
+  "audience_score_slope_n": 7911,
+  "critic_score_slope_median_per_decade": -2.343601375522429,
+  "audience_score_slope_median_per_decade": -2.5189614508445306,
+  "critic_score_slope_negative_pct": 55.2774617621034,
+  "audience_score_slope_negative_pct": 57.86879029199849,
+  "run_mode": "complete",
+  "linked_actors": 52560,
+  "linked_actor_film_rows": 115932,
+  "distinct_linked_films": 12214,
+  "top_actors_selected": [
+    {
+      "name": "Samuel L. Jackson",
+      "films": 78
+    },
+    {
+      "name": "Robert De Niro",
+      "films": 76
+    },
+    {
+      "name": "Nicolas Cage",
+      "films": 75
+    },
+    {
+      "name": "Bruce Willis",
+      "films": 73
+    },
+    {
+      "name": "Morgan Freeman",
+      "films": 67
+    },
+    {
+      "name": "Liam Neeson",
+      "films": 62
+    },
+    {
+      "name": "Michael Caine",
+      "films": 61
+    },
+    {
+      "name": "Alec Baldwin",
+      "films": 59
+    },
+    {
+      "name": "Julianne Moore",
+      "films": 59
+    },
+    {
+      "name": "Susan Sarandon",
+      "films": 59
+    },
+    {
+      "name": "Willem Dafoe",
+      "films": 59
+    },
+    {
+      "name": "Woody Harrelson",
+      "films": 56
+    },
+    {
+      "name": "Anthony Hopkins",
+      "films": 54
+    },
+    {
+      "name": "Dennis Quaid",
+      "films": 54
+    },
+    {
+      "name": "John Goodman",
+      "films": 54
+    }
+  ],
+  "source_join_audit": {
+    "bridge_rows_original": 158529,
+    "acting_rows_before_dedupe": 115932,
+    "duplicate_actor_film_credit_rows_removed": 0,
+    "acting_rows_deduplicated": 115932,
+    "join_column_master": "imdb_id",
+    "pre_join_coverage_actor_film_rows": 1.0,
+    "matched_actor_film_rows_with_both_scores_and_year": 115932,
+    "matched_distinct_films": 12214,
+    "matched_distinct_actors": 52560,
+    "matched_year_missing_after_join_before_filter": 0,
+    "date_columns_available": [
+      "release_date_theaters",
+      "us_theatrical_release_date",
+      "release_date_us"
+    ],
+    "date_source_usage": {
+      "release_date_theaters": 115932
+    },
+    "film_rows_with_full_date": 115932,
+    "film_rows_year_only": 0
+  },
+  "film_by_film_plots_created": true,
+  "method_note": "All slopes are simple OLS of the film score on release date. Actor is unit for slope distributions. A film score is repeated across credited actors; plots are descriptive, noncausal, retrospective. Career start/end are within-corpus; film order ties by canonical release date then stable film key. All slope distributions require >=3 films in >=3 distinct release years."
+}

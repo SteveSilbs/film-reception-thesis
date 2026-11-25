@@ -1,0 +1,54 @@
+{
+  "candidate_grid_rows": 96,
+  "development_rows": 11299,
+  "development_year_end": 2018,
+  "development_year_start": 1970,
+  "fold_metric_rows": 495,
+  "historical_benchmark_2019_2023_rows_materialized": 0,
+  "historical_benchmark_2019_2023_used_for_selection": false,
+  "input_hashes": {
+    "phase1b_feature_candidates_v01_sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354",
+    "phase1c_outcomes_v01_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase5a_output_hash_manifest_sha256": "7aea188429d7fdc5373988a5b5f434655f46e95dad0d9665d9d35ef24b372222",
+    "phase5b_output_hash_manifest_sha256": "96f0443b7a5c603918212eab2458e334bace86060deed9157ee234c222302ba2",
+    "phase5b_redundancy_fold_detail_sha256": "4e387abb3df291ddee52a0e7aad855d1d5e3eaddde458813a8451eef5cfd681b",
+    "predictor_registry_sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f"
+  },
+  "m0_reference_estimator_fits": 15,
+  "m4_release_regime_expert_estimator_fits": 264,
+  "model_v2_candidate_selection_performed": true,
+  "next_stage": "Phase_5D_previously_exposed_2019_2023_historical_benchmark_after_v2_freeze",
+  "nonselection_parametric_companions_used_to_override_hgb_selection": false,
+  "paired_bootstrap_replicates": 1000,
+  "phase": "frozen_temporal_candidate_model_competition_v0.1",
+  "reception_atlas_executed": false,
+  "retuning_after_phase5d_historical_benchmark_allowed": false,
+  "selection_eligible_estimator_fits_total": 744,
+  "selection_eligible_pooled_estimator_fits": 480,
+  "status": "model_v2_task_specific_specifications_frozen_before_historical_benchmark",
+  "task_specific_v2_winners": {
+    "primary_gap_direction_t10": {
+      "candidate_id": "M2_interaction_hgb",
+      "config_id": "M2_interaction_hgb__hgb_lr_0.05_leaves_31_l2_0",
+      "mean_primary_metric": 0.4477283960828755,
+      "paired_development_improvement_vs_m0": 0.008063965132287576,
+      "sd_primary_metric": 0.030111346241992742
+    },
+    "secondary_polarization_binary": {
+      "candidate_id": "M3_redundancy_controlled_hgb",
+      "config_id": "M3_redundancy_controlled_hgb__hgb_lr_0.1_leaves_31_l2_0",
+      "mean_primary_metric": 0.5161272804625965,
+      "paired_development_improvement_vs_m0": 0.007549068948163096,
+      "sd_primary_metric": 0.011610486985432402
+    },
+    "secondary_score_gap_regression": {
+      "candidate_id": "M1_expanded_hgb",
+      "config_id": "M1_expanded_hgb__hgb_lr_0.05_leaves_31_l2_0",
+      "mean_primary_metric": 15.116530466975856,
+      "paired_development_improvement_vs_m0": 0.2971177864485668,
+      "sd_primary_metric": 0.8058379328108793
+    }
+  },
+  "v2_specification_frozen": true
+}

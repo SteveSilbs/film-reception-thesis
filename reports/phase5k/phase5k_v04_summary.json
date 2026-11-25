@@ -1,0 +1,18 @@
+{
+  "adjusted_sensitivity_triggered_automatically": false,
+  "balance_covariates": 5,
+  "balance_diagnostic_status": "one_or_more_covariates_abs_smd_ge_0_10",
+  "causal_claim_allowed": false,
+  "covariates_abs_smd_ge_0_10": 5,
+  "estimator_model_fits_performed": 0,
+  "formal_null_hypothesis_tests_performed": 0,
+  "matched_control_event_rows": 112,
+  "matched_total_unit_rows": 174,
+  "matched_winner_events": 62,
+  "max_absolute_standardized_mean_difference": 0.33086168564678475,
+  "new_reception_comparisons_performed": 0,
+  "reception_outcomes_read": false,
+  "source_freeze_commit": "c339ffec95cc73bf88a3374675dc9dbf54215c85",
+  "source_freeze_tag": "phase5k-v0.3.2",
+  "version": "phase5k_pre_event_covariate_balance_v0.4"
+}

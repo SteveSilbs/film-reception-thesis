@@ -1,0 +1,38 @@
+version: creator_age_evidence_synthesis_v0.6
+analysis_status: final_evidence_synthesis_no_new_inference
+
+inputs:
+  v03_stage_coefficients: reports/phase5l/phase5l_v03_age_stage_fe_coefficients.csv
+  v03_omnibus_tests: reports/phase5l/phase5l_v03_age_band_omnibus_tests.csv
+  v03_hashes: reports/phase5l/phase5l_v03_output_hashes.json
+  v04_stage_tests: reports/phase5l/phase5l_v04_personal_best_stage_excess_tests.csv
+  v04_mean_age_tests: reports/phase5l/phase5l_v04_personal_best_mean_age_tests.csv
+  v04_hashes: reports/phase5l/phase5l_v04_output_hashes.json
+  v05_stayer_coefficients: reports/phase5l/phase5l_v05_stayer_age_stage_fe_coefficients.csv
+  v05_stayer_omnibus: reports/phase5l/phase5l_v05_stayer_age_stage_omnibus_tests.csv
+  v05_career_coefficients: reports/phase5l/phase5l_v05_career_age_stage_fe_coefficients.csv
+  v05_career_omnibus: reports/phase5l/phase5l_v05_career_age_stage_omnibus_tests.csv
+  v05_hashes: reports/phase5l/phase5l_v05_output_hashes.json
+
+classification:
+  alpha: 0.05
+  small_effect_sd_threshold: 0.10
+  evidence_labels:
+    - clear_chronological_youth_advantage
+    - clear_early_career_advantage
+    - personal_best_earlier_than_opportunity
+    - suggestive_late_decline_not_multiplicity_robust
+    - no_clear_chronological_stage_signal
+    - mixed_or_nonlinear_age_pattern
+
+outputs:
+  report_dir: reports/phase5l
+  figure_dir: reports/figures/phase5l
+  evidence_matrix: reports/phase5l/phase5l_v06_evidence_matrix.csv
+  role_conclusions: reports/phase5l/phase5l_v06_role_conclusions.csv
+  thesis_results_registry: reports/phase5l/phase5l_v06_thesis_results_registry.csv
+  protocol: reports/phase5l/phase5l_v06_analysis_protocol.json
+  compliance: reports/phase5l/phase5l_v06_design_compliance.json
+  summary: reports/phase5l/phase5l_v06_summary.json
+  hashes: reports/phase5l/phase5l_v06_output_hashes.json
+  reports_complete: reports/phase5l/phase5l_v06_reports_complete.txt

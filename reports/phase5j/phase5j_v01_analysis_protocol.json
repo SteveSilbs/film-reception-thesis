@@ -1,0 +1,20 @@
+{
+  "actor_only_prepost_min_films_each": 3,
+  "case_studies": 14,
+  "causal_claim_allowed": false,
+  "directing_onset_definition": "first_calendar_release_year_with_any_frozen_director_credit",
+  "film_scores_interpreted_as_acting_quality": false,
+  "film_scores_interpreted_as_directing_quality": false,
+  "identity_policy": "frozen_exact_IMDb_ID_only",
+  "new_estimator_fits": 0,
+  "new_model_selection": false,
+  "pure_role_min_films_each": 3,
+  "role_groups": [
+    "actor_only",
+    "director_only",
+    "actor_and_director"
+  ],
+  "role_groups_mutually_exclusive": true,
+  "transition_year_actor_only_films_kept_separate": true,
+  "version": "tier5_actor_to_director_role_transition_case_studies_v0.1"
+}

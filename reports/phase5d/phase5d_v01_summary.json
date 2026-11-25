@@ -1,0 +1,63 @@
+{
+  "canonical_v1_reference_estimator_refits_in_phase5d": 0,
+  "development_rows_used_for_v2_refit": 11299,
+  "development_years": "1970-2018",
+  "frozen_v2_m4_expert_estimator_fits": 0,
+  "frozen_v2_pooled_estimator_fits": 3,
+  "historical_benchmark_result_used_to_reopen_selection": false,
+  "historical_benchmark_rows_evaluated": 1881,
+  "historical_benchmark_status": "previously_exposed_post_primary_historical_benchmark",
+  "historical_benchmark_years": "2019-2023",
+  "hyperparameter_search_performed_in_phase5d": false,
+  "input_hashes": {
+    "phase1b_feature_candidates_sha256": "10f0b015131872af06f6d9c710f79961b4b8152de21129a33fe53a684b982354",
+    "phase1b_predictor_registry_sha256": "cd393c10181792a0e17bfb30e641bb9f37dbfe25b49cb504696b70aaed7b382f",
+    "phase1c_outcomes_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase1c_split_assignments_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "phase2c_final_test_predictions_sha256": "7bbd72568a575164978282fc5f4e5ca967079f7abcba67b54a69a5afdea857f9",
+    "phase2c_final_test_scores_sha256": "5c018b412c01f4ce3ca7648292a6b7fd3b98a7cfa871682cbb6bbbc3a212570c",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase5b_full_development_redundancy_selection_sha256": "900c0649391acf21720ed53d2aa0f93737b0fd03fa65d0d177e38bf6888e20e6",
+    "phase5b_output_hash_manifest_sha256": "96f0443b7a5c603918212eab2458e334bace86060deed9157ee234c222302ba2",
+    "phase5c_frozen_v2_specifications_sha256": "ecb6e9abd9b7aab2418e7f470cfc029fea6e1330e0c43c385890c241599f3ecc",
+    "phase5c_output_hash_manifest_sha256": "5d1bc233d02d3059fc2970a418c633e3d0bacfeb97fdc2ef27116570d85cfbfc",
+    "phase5c_paired_development_comparison_sha256": "dd1dda78440d743c44a566a4edac06d51818e23f7db0aef07f94cbd768645490"
+  },
+  "model_v2_candidate_selection_performed_in_phase5d": false,
+  "new_independent_v2_test_claim_from_2019_2023_allowed": false,
+  "next_stage": "Phase_5E_definitive_analysis_package_and_Phase_5E_R_reception_atlas",
+  "original_phase2c_model_v1_results_changed": false,
+  "paired_bootstrap_replicates": 1000,
+  "phase": "paired_previously_exposed_historical_benchmark_v0.1",
+  "phase5c_frozen_specifications_changed": false,
+  "prospective_future_data_required_for_new_independent_v2_test": true,
+  "reception_atlas_executed": false,
+  "retuning_after_historical_benchmark_allowed": false,
+  "status": "frozen_v2_evaluated_on_previously_exposed_2019_2023_historical_benchmark",
+  "task_results": {
+    "primary_gap_direction_t10": {
+      "ci95_high": 0.034924012128128235,
+      "ci95_low": -0.011817962279150471,
+      "improvement_positive_delta": 0.011377487726446311,
+      "primary_metric": "macro_f1",
+      "v1": 0.42017065411919985,
+      "v2": 0.43154814184564616
+    },
+    "secondary_polarization_binary": {
+      "ci95_high": 0.013060150374601115,
+      "ci95_low": -0.01886458569803169,
+      "improvement_positive_delta": -0.002035665817480492,
+      "primary_metric": "balanced_accuracy",
+      "v1": 0.520039205415744,
+      "v2": 0.5180035395982635
+    },
+    "secondary_score_gap_regression": {
+      "ci95_high": 0.43575376376038766,
+      "ci95_low": -0.011342711926345304,
+      "improvement_positive_delta": 0.21003535486660496,
+      "primary_metric": "mae",
+      "v1": 19.26717293448784,
+      "v2": 19.057137579621234
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_INDEPENDENT_RESIDUAL_OUTPUT_AUDIT",
+  "prior_model_baseline_exactly_reused": true,
+  "prior_source_hashes_verified": true,
+  "official_split_rechecked": true,
+  "corrector_second_level_chronology_verified": true,
+  "bias_only_control_reconciled": true,
+  "selection_weights_recomputed_from_calibration": true,
+  "model_fold_targets": 10,
+  "evaluated_prediction_rows": 15878,
+  "calibration_prediction_rows": 30534,
+  "metric_rows_checked": 20,
+  "bootstrap_rows_recomputed": 8,
+  "no_final_test_predictions": true,
+  "note": "Output/selection-consistency verification only; not proof of prerelease plot availability, causal effect, or original metadata incumbent numerical parity"
+}

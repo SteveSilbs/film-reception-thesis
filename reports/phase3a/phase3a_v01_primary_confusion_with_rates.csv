@@ -1,0 +1,10 @@
+task_id,actual_class,predicted_class,count,actual_class_support,row_rate,is_correct_cell
+primary_gap_direction_t10,critic_higher,critic_higher,491,639,0.768388106416,True
+primary_gap_direction_t10,critic_higher,similar_reception,96,639,0.150234741784,False
+primary_gap_direction_t10,critic_higher,audience_higher,52,639,0.0813771518,False
+primary_gap_direction_t10,similar_reception,critic_higher,380,643,0.590979782271,False
+primary_gap_direction_t10,similar_reception,similar_reception,172,643,0.267496111975,True
+primary_gap_direction_t10,similar_reception,audience_higher,91,643,0.141524105754,False
+primary_gap_direction_t10,audience_higher,critic_higher,268,599,0.447412353923,False
+primary_gap_direction_t10,audience_higher,similar_reception,154,599,0.257095158598,False
+primary_gap_direction_t10,audience_higher,audience_higher,177,599,0.295492487479,True

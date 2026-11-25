@@ -1,0 +1,13 @@
+target,outer_fold,spec,incumbent_family,incumbent_label,train_rows,eval_rows,feature_set_label,feature_count,all_missing_features_dropped,mae,rmse,r2
+critic_score,BT2,current_incumbent,HGBT,H06_lr005_i300_leaf63_min30_l21,3351,1604,all_63,63,,18.667569350826405,23.43050426186945,0.2403759665070644
+critic_score,BT3,current_incumbent,HGBT,H05_lr005_i300_leaf31_min30_l21,4955,1362,all_63,63,,17.935272577211045,22.115406546767826,0.364881790133436
+critic_score,BT4,current_incumbent,HGBT,H05_lr005_i300_leaf31_min30_l21,6317,1199,all_63,63,,18.112487103181714,22.737608344073184,0.32355206342336973
+critic_score,BT5,current_incumbent,HGBT,H05_lr005_i300_leaf31_min30_l21,7516,1710,all_63,63,,18.649893299670275,23.142711156688854,0.32691774319004374
+audience_score,BT2,current_incumbent,RF,rf62_all_minus_release_year,3351,1604,all_62_minus_release_year,62,,13.172151866750989,16.45911442131952,0.29969921275287426
+audience_score,BT3,current_incumbent,RF,rf62_all_minus_release_year,4955,1362,all_62_minus_release_year,62,,12.428287742217526,15.380912356947276,0.3297315675598861
+audience_score,BT4,current_incumbent,RF,rf62_all_minus_release_year,6317,1199,all_62_minus_release_year,62,,13.294803871952235,16.450499208253696,0.30724010001187896
+audience_score,BT5,current_incumbent,RF,rf62_all_minus_release_year,7516,1710,all_62_minus_release_year,62,,13.375661333243213,16.708669315879177,0.3267227912024748
+score_gap,BT2,current_incumbent,HGBT,H06_lr005_i300_leaf63_min30_l21,3351,1604,all_61_minus_us_timing,61,,15.26550533806734,19.66296571141184,0.0678112416399077
+score_gap,BT3,current_incumbent,HGBT,H06_lr005_i300_leaf63_min30_l21,4955,1362,all_61_minus_us_timing,61,,14.994726851347979,18.90905856473267,0.1592737994250557
+score_gap,BT4,current_incumbent,HGBT,H06_lr005_i300_leaf63_min30_l21,6317,1199,all_61_minus_us_timing,61,,13.98368140407207,17.89418001147005,0.07125825183636747
+score_gap,BT5,current_incumbent,HGBT,H06_lr005_i300_leaf63_min30_l21,7516,1710,all_61_minus_us_timing,61,,14.949639695531616,19.396664495775465,0.16178333038000203

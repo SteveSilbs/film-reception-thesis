@@ -1,0 +1,45 @@
+{
+  "evidence_origin": "frozen_v04_primary_no_new_s3_refitting",
+  "interpretation": "Insufficient robust computational evidence of a stable dispersion/gap relationship",
+  "primary_estimates": [
+    {
+      "bh_q": 0.064,
+      "ci_high": -0.02826921921014527,
+      "ci_low": -0.5343666595823092,
+      "effect_per_one_sd": -0.28912268817538406,
+      "model": "textblob",
+      "p_boot": 0.032,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "bh_q": 0.428,
+      "ci_high": 0.20319327984812494,
+      "ci_low": -0.3999576590071076,
+      "effect_per_one_sd": -0.11792404037005572,
+      "model": "vader",
+      "p_boot": 0.428,
+      "period": "discovery_1970_2014"
+    },
+    {
+      "bh_q": 0.428,
+      "ci_high": 0.7813354641399365,
+      "ci_low": -0.3070030315126431,
+      "effect_per_one_sd": 0.24685102534582043,
+      "model": "textblob",
+      "p_boot": 0.428,
+      "period": "replication_2015_2023"
+    },
+    {
+      "bh_q": 0.424,
+      "ci_high": 1.0012963124905538,
+      "ci_low": -0.2535922726063572,
+      "effect_per_one_sd": 0.38450706006060725,
+      "model": "vader",
+      "p_boot": 0.212,
+      "period": "replication_2015_2023"
+    }
+  ],
+  "research_question": "S3",
+  "robustness_criterion": "BH_q_below_0.05_for_both_methods_and_periods_same_sign",
+  "status": "NOT_ROBUST_IN_V04"
+}

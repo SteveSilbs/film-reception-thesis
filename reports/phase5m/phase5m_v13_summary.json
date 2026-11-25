@@ -1,0 +1,32 @@
+{
+  "bounded_propensity_models_fit": 0,
+  "ready_for_v14": true,
+  "roles": {
+    "actor": {
+      "established_rows": 8202,
+      "novice_rows": 3679,
+      "target_creators": 1770,
+      "target_rows": 21614,
+      "target_unique_films": 7833
+    },
+    "director": {
+      "established_rows": 1238,
+      "novice_rows": 805,
+      "target_creators": 322,
+      "target_rows": 2345,
+      "target_unique_films": 2276
+    },
+    "writer": {
+      "established_rows": 1429,
+      "novice_rows": 987,
+      "target_creators": 403,
+      "target_rows": 2608,
+      "target_unique_films": 2091
+    }
+  },
+  "v12_denominator_clip_trigger_cells": 6,
+  "v12_warning_cells": 6,
+  "v12_warning_count_from_summary": 6,
+  "version": "phase5m_bounded_propensity_ipcw_design_freeze_v1.3",
+  "weighted_reception_models_fit": 0
+}

@@ -1,0 +1,30 @@
+{
+  "absolute_score_gap_definition": "absolute_value_of_audience_minus_critic_score",
+  "bootstrap_seed": 20260907,
+  "causal_oscar_effect_claim_allowed": false,
+  "estimator_model_fits": 0,
+  "film_level_outcomes": [
+    "critic_score",
+    "audience_score",
+    "score_gap",
+    "absolute_score_gap"
+  ],
+  "film_score_as_actor_performance_quality_claim_allowed": false,
+  "formal_null_hypothesis_tests": 0,
+  "matched_control_sample": "v0.1.3 control_eligible == true AND focal winner primary_support_eligible == true",
+  "matched_event_weighting": "one_focal_Oscar_event_one_row_in_cross_event_summaries",
+  "matched_primary_contrast": "winner_change_minus_median_of_eligible_control_person_changes_within_same_award_year_and_category",
+  "matched_secondary_contrast": "winner_change_minus_mean_of_eligible_control_person_changes_within_same_award_year_and_category",
+  "person_period_primary_statistic": "median_across_qualifying_films",
+  "post_window": "award_year_plus_2_through_award_year_plus_6",
+  "pre_window": "award_year_minus_4_through_award_year_excluding_nominated_event_film",
+  "primary_event": "first_competitive_acting_oscar_win",
+  "score_gap_definition": "audience_score_minus_critic_score",
+  "snapshot_semantics": "Rotten Tomatoes outcomes are frozen point-in-time snapshot reception, not release-week reception",
+  "source_design_freeze": "phase5k-v0.1.3 / oscar_acting_event_study_enrichment_design_freeze_v0.1.3",
+  "uncertainty": "deterministic_percentile_bootstrap_5000_resamples_across_event_or_person_change_rows",
+  "version": "oscar_acting_event_study_reception_analysis_v0.2",
+  "washout": "award_year_plus_1_excluded",
+  "winner_change": "post_person_median_minus_pre_person_median",
+  "winner_primary_sample": "v0.1.3 primary_support_eligible == true"
+}

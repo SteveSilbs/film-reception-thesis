@@ -1,0 +1,45 @@
+{
+  "analysis_status": "post_outcome_qualitative_design_freeze_no_review_quotation_examination",
+  "causal_claim_allowed": false,
+  "coding_blind_to_reception_group_and_scores": true,
+  "critic_score_bin_width": 10,
+  "emergent_code_status": "exploratory_memo_only_not_confirmatory",
+  "eras": [
+    "1970-1989",
+    "1990-1999",
+    "2000-2009",
+    "2010-2018",
+    "2019-2023"
+  ],
+  "estimator_model_fits": 0,
+  "film_count": 20,
+  "future_close_reading_review_pool_locked_to_selected_review_ids": true,
+  "future_quote_eligibility": "only_reviews_in_frozen_selected_review_ids_table",
+  "minimum_nonempty_reviews_per_film": 10,
+  "pair_count": 10,
+  "pair_groups": [
+    "critic_higher",
+    "audience_higher"
+  ],
+  "pair_selection_cost": "absolute_critic_score_difference + 0.25*absolute_release_year_difference + 2*absolute_log2_review_support_ratio",
+  "pairs_per_era": 2,
+  "phase5_model_development_reopened": false,
+  "pre_release_prediction_claim_allowed": false,
+  "purpose": "freeze_matched_qualitative_sample_review_ids_and_codebook_before_review_wording_is_examined",
+  "reliability_recode_fraction": 0.2,
+  "review_language_feature_used_for_pair_selection": false,
+  "review_selection": "metadata_only_stable_hash_with_publication_diversity",
+  "review_text_column_read_during_design_freeze": false,
+  "review_wording_examined_for_pair_selection": false,
+  "reviews_per_film": 6,
+  "strict_matching_keys": [
+    "critic_score_bin",
+    "release_era",
+    "review_support_bin",
+    "genre_primary_rt",
+    "mpa_rating",
+    "tmdb_us_theatrical_pattern"
+  ],
+  "target_top_critic_reviews_per_film": 3,
+  "version": "matched_structured_close_reading_design_freeze_v0.1"
+}

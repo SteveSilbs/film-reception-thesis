@@ -1,0 +1,20 @@
+{
+  "candidate_top_n": 3,
+  "frozen_v05_accepted_rows": 14903,
+  "input_hashes": {
+    "v05_candidate_sheet_sha256": "334881ac3cbc19c0944171bf99cc80834fc80bfa96baacb94bcf88729245d0a4",
+    "v05_resolution_sha256": "ea5ce642ea135a73c1fa4c499ad850eb1dea72aa3736f51b84bdbac0c1fb7da5",
+    "v05_triage_sha256": "aacd89218d05e9a5ee24f8d8a8521c72a70efa2bd618bdf96fc61b6162cb6838"
+  },
+  "manual_decision_values": [
+    "accept_candidate",
+    "accept_external",
+    "unresolved"
+  ],
+  "overwrite_policy": "do_not_rerun_after_manual_review_starts",
+  "phase": "0B_structured_manual_adjudication_preparation_v0.6",
+  "review_batch_size": 100,
+  "target_scores_used": false,
+  "worksheet_rows": 1589,
+  "worksheet_sha256_at_creation": "0d6793d9223b41053b8ba883d446775b24b334d7895b8183f69fb3e01d8a53fd"
+}

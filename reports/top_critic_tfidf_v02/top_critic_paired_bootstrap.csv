@@ -1,0 +1,13 @@
+protocol,target,reference,candidate,validation_films,mae_improvement,ci95_low,ci95_high,bootstrap_replicates,ci_excludes_zero
+all_films,critic_score,top_critics,all_critics,2297,3.9094322712773284,3.6793096632660602,4.129111990017324,5000,True
+all_films,audience_score,top_critics,all_critics,2297,1.2125225922414724,1.0518767435757244,1.3692755088424184,5000,True
+all_films,signed_gap_audience_minus_critic,top_critics,all_critics,2297,1.5425639862489016,1.4105194769374796,1.673890583848351,5000,True
+all_films,absolute_gap,top_critics,all_critics,2297,0.0105168940868386,-0.0595531607587596,0.08135323502678012,5000,False
+top_supported,critic_score,top_critics,all_critics,2112,3.9140517124623964,3.685589132864367,4.133862868267479,5000,True
+top_supported,audience_score,top_critics,all_critics,2112,1.1556023846973071,0.9970427637298902,1.3111806721849875,5000,True
+top_supported,signed_gap_audience_minus_critic,top_critics,all_critics,2112,1.5113065345495036,1.3856977873679364,1.641370714024048,5000,True
+top_supported,absolute_gap,top_critics,all_critics,2112,-0.009627158894683376,-0.08253477881803657,0.059751436509417756,5000,False
+count_matched,critic_score,non_top_count_matched,top_critics,1859,-0.9078415998404484,-1.1542720509447546,-0.6631323379621256,5000,True
+count_matched,audience_score,non_top_count_matched,top_critics,1859,-0.21643113602612082,-0.3694862335455424,-0.07034235303282681,5000,True
+count_matched,signed_gap_audience_minus_critic,non_top_count_matched,top_critics,1859,-0.2805818899656381,-0.4117855395598717,-0.14995018841118637,5000,True
+count_matched,absolute_gap,non_top_count_matched,top_critics,1859,-0.01934770642588894,-0.08233037183463028,0.04622788410022604,5000,False

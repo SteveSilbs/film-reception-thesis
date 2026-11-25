@@ -1,0 +1,28 @@
+{
+  "cast_role": "reviewer_context_only_not_auto_match_evidence",
+  "combined_v05_candidate_rows": 2672,
+  "existing_v04_candidate_rows": 2627,
+  "films_with_v05_candidates": 1512,
+  "imdb_candidates_with_cast_context": 2507,
+  "input_hashes": {
+    "name_basics_sha256": "3110adc90ec0a58badd0c672e90fa61c957e14bf43038fc35e253acdbd76a59b",
+    "phase0_parquet_sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09",
+    "title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+    "title_crew_sha256": "0034373e2cd60d371bfcc65bde4b733e1c9851341d1ca50e5264e7c114cdd6a6",
+    "title_principals_sha256": "b1ae714bef4095c10a25a4928fa75095819a39874e2b89af860f0cc0536d6c46",
+    "v04_name_matches_sha256": "1dab66d44f4c8586c022c87d1aa09c96347fb97f723231b64c4dd3789d9b34e9",
+    "v04_ranked_candidates_sha256": "b03aa70d2e193ef6080e0f415a5f19adfac43aa578c7e439e1c7a097a433c415",
+    "v04_resolution_sha256": "40678644ae0d421714eedfb2a96f022811e4544b93c568a425716711a7336d64"
+  },
+  "output_hashes": {
+    "candidate_table_sha256": "ee93e6fe5ffcfa487e7e8ed891aa0da6982069fa68a957489fca22f0200e9fc6",
+    "cast_context_sha256": "4dc8575908bc8a1862c48f22d4ffe376585dbb607653c11ab423c9421a7f76ac"
+  },
+  "phase": "0B_v0.5_cast_context_candidate_build",
+  "residual_writer_recovered_links_before_basics_filter": 6603,
+  "rt_cast_field_available": false,
+  "target_scores_used": false,
+  "v04_manual_review_films": 1490,
+  "v04_unmatched_films": 99,
+  "v04_unresolved_films": 1589
+}

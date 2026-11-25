@@ -1,0 +1,100 @@
+version: phase5m_peak_vs_volatility_mechanism_v0.5
+analysis_status: frozen_peak_vs_volatility_mechanism_test
+
+inputs:
+  v03_experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  v03_hashes: reports/phase5m/phase5m_v03_output_hashes.json
+  v041_hashes: reports/phase5m/phase5m_v041_output_hashes.json
+
+  phase5l_v02_reception_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  phase5l_v02_hashes: reports/phase5l/phase5l_v02_output_hashes.json
+
+scope:
+  roles: [actor, director, writer]
+  raw_outcomes: [critic_score, audience_score]
+  standardized_outcomes: [critic_score_year_z, audience_score_year_z]
+  primary_support_only: true
+  require_novice_and_established: true
+
+experience:
+  novice: 0-4_prior_qualifying_movies
+  established: 5-14_prior_qualifying_movies
+  veteran: 15plus_prior_qualifying_movies
+  focal_stage: novice
+
+tail_analysis:
+  minimum_films_best_top2: 5
+  minimum_films_quartile: 8
+  tail_definitions:
+    best1:
+      k_rule: 1
+    top2:
+      k_rule: 2
+    quartile:
+      k_rule: ceil_25_percent
+  tie_rule: fractional_weight_at_cutoff_so_tail_weight_sums_exactly_to_k
+  opportunity_null: score_rank_positions_exchangeable_across_each_creators_observed_experience_stage_slots
+  creator_weighting: equal
+  p_value_method: large_sample_normal_using_exact_within_creator_randomization_variance
+
+primary_test:
+  statistic: novice_upper_quartile_excess_minus_novice_lower_quartile_excess
+  score_scale: raw
+  interpretation:
+    positive: upper_tail_is_more_concentrated_in_novice_stage_than_lower_tail
+    near_zero_with_both_tails_positive: compatible_with_novice_volatility
+  multiplicity: benjamini_hochberg_across_6_role_outcome_primary_asymmetry_tests
+
+year_standardized_sensitivity:
+  statistic: same_quartile_asymmetry_using_release_year_standardized_scores
+  multiplicity: benjamini_hochberg_across_6_role_outcome_tests
+
+secondary_tail_tests:
+  upper_excess_multiplicity: benjamini_hochberg_within_score_scale_across_role_outcome_tail_definition
+  lower_excess_multiplicity: benjamini_hochberg_within_score_scale_across_role_outcome_tail_definition
+  asymmetry_multiplicity: benjamini_hochberg_within_score_scale_across_role_outcome_tail_definition
+
+dispersion_analysis:
+  score_scale: release_year_standardized
+  stage_comparison: novice_minus_established
+  minimum_films_per_stage: 3
+  scale_estimator: within_creator_stage_gini_mean_difference
+  creator_weighting: equal
+  test: one_sample_t_test_on_creator_level_paired_gmd_differences
+  bootstrap_repetitions: 5000
+  bootstrap_seed: 20260910
+  multiplicity: benjamini_hochberg_across_6_role_outcome_dispersion_tests
+  interpretation:
+    positive: novice_stage_is_more_dispersed
+    zero: no_detectable_novice_dispersion_increase
+    negative: novice_stage_is_less_dispersed
+
+inference:
+  alpha: 0.05
+
+interpretation_guardrails:
+  causal_claim_allowed: false
+  actor_performance_quality_claim_allowed: false
+  personal_best_equals_intrinsic_creator_quality: false
+  positive_tail_asymmetry_supports_quality_concentration_not_causal_mechanism: true
+  symmetric_upper_and_lower_excess_supports_volatility_interpretation: true
+  overlapping_films_across_creators_limit_independence_approximation: true
+
+outputs:
+  report_dir: reports/phase5m
+  figure_dir: reports/figures/phase5m
+
+  tail_creator_stats: reports/phase5m/phase5m_v05_tail_creator_stats.csv.gz
+  tail_tests: reports/phase5m/phase5m_v05_tail_opportunity_tests.csv
+  asymmetry_tests: reports/phase5m/phase5m_v05_tail_asymmetry_tests.csv
+
+  dispersion_creator_stats: reports/phase5m/phase5m_v05_dispersion_creator_stats.csv.gz
+  dispersion_tests: reports/phase5m/phase5m_v05_dispersion_tests.csv
+
+  support_audit: reports/phase5m/phase5m_v05_support_audit.csv
+  outcome_join_audit: reports/phase5m/phase5m_v05_outcome_join_audit.json
+  protocol: reports/phase5m/phase5m_v05_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v05_design_compliance.json
+  summary: reports/phase5m/phase5m_v05_summary.json
+  hashes: reports/phase5m/phase5m_v05_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v05_reports_complete.txt

@@ -1,0 +1,58 @@
+{
+  "debut_coverage": {
+    "actor": {
+      "debut_recovered": 52560,
+      "debut_recovery_rate": 1.0,
+      "person_role_units": 52560,
+      "primary_supported_debut_recovery_rate": 1.0
+    },
+    "director": {
+      "debut_recovered": 7454,
+      "debut_recovery_rate": 1.0,
+      "person_role_units": 7454,
+      "primary_supported_debut_recovery_rate": 1.0
+    },
+    "writer": {
+      "debut_recovered": 15924,
+      "debut_recovery_rate": 1.0,
+      "person_role_units": 15924,
+      "primary_supported_debut_recovery_rate": 1.0
+    }
+  },
+  "late_starter_falsification": {
+    "actor": {
+      "late_early_middle_eligible": 442,
+      "late_starters_ge35": 539,
+      "late_strict_2plus_each_stage": 296,
+      "ready": true,
+      "very_late_early_middle_eligible": 187
+    },
+    "director": {
+      "late_early_middle_eligible": 161,
+      "late_starters_ge35": 175,
+      "late_strict_2plus_each_stage": 121,
+      "ready": true,
+      "very_late_early_middle_eligible": 79
+    },
+    "writer": {
+      "late_early_middle_eligible": 178,
+      "late_starters_ge35": 209,
+      "late_strict_2plus_each_stage": 103,
+      "ready": true,
+      "very_late_early_middle_eligible": 71
+    }
+  },
+  "outcomes_loaded": false,
+  "qualifying_imdb_movie_titles": 585210,
+  "roles_ready_for_v02": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "source_year_conflicts": {
+    "auto_reconciled_one_year_conflicts": 80,
+    "raw_positive_conflicts": 80,
+    "unresolved_conflicts": 0
+  },
+  "version": "phase5m_true_debut_late_starter_design_freeze_v0.1.1"
+}

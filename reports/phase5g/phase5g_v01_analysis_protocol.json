@@ -1,0 +1,24 @@
+{
+  "analysis_status": "post_model_v2_freeze_descriptive_longitudinal_signal_hunt",
+  "annual_reception_statistics": [
+    "mean",
+    "median",
+    "trailing_5y_direct_film_aggregate"
+  ],
+  "causal_claim_allowed": false,
+  "film_universe": "frozen_phase1a_phase1c_13180_us_theatrical_films",
+  "focus_genres": [
+    "Western",
+    "Musical",
+    "Crime"
+  ],
+  "gangster_specific_inference_allowed": false,
+  "gap_definition": "audience_score_minus_critic_score",
+  "genre_composition_basis": "one_RT_primary_genre_per_film",
+  "genre_share_complete_decade_change": "1970s_to_2010s",
+  "new_estimator_fits": 0,
+  "new_model_selection": false,
+  "partial_2020s_used_for_complete_decade_change": false,
+  "study_window": "1970-01-01_through_2023-04-12_snapshot",
+  "version": "tier2_temporal_score_and_genre_evolution_signal_hunt_v0.1"
+}

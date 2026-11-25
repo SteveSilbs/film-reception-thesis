@@ -1,0 +1,39 @@
+DMC Priority #1 metadata residual + plot TF-IDF v0.1.1
+STATUS: PASS_EXPLORATORY_RESIDUAL_CORRECTOR
+NO final-test scoring. Historical plot availability before premiere is NOT proven.
+Reuse exact previously audited metadata predictions. Guarded text correction requires >=1.0% calibrated gain over BOTH metadata and bias-only residual controls.
+
+                     population         target             model    n     mae    rmse     r2
+historical_training_outer_folds   critic_score          metadata 5646 18.4195 22.9654 0.3091
+historical_training_outer_folds   critic_score      bias_control 5646 18.5459 23.0959 0.3012
+historical_training_outer_folds   critic_score text_unrestricted 5646 18.4567 22.9256 0.3115
+historical_training_outer_folds   critic_score      text_guarded 5646 18.4195 22.9654 0.3091
+historical_training_outer_folds   critic_score         text_unit 5646 18.6188 23.0012 0.3069
+historical_training_outer_folds audience_score          metadata 5646 13.0020 16.1939 0.3250
+historical_training_outer_folds audience_score      bias_control 5646 13.0020 16.1939 0.3250
+historical_training_outer_folds audience_score text_unrestricted 5646 12.8366 15.9815 0.3426
+historical_training_outer_folds audience_score      text_guarded 5646 13.0020 16.1939 0.3250
+historical_training_outer_folds audience_score         text_unit 5646 12.8168 15.9538 0.3448
+     exposed_phase1c_validation   critic_score          metadata 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score      bias_control 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score text_unrestricted 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score      text_guarded 2293 19.4962 24.2285 0.2910
+     exposed_phase1c_validation   critic_score         text_unit 2293 19.5619 24.2217 0.2914
+     exposed_phase1c_validation audience_score          metadata 2293 13.7741 16.9927 0.3388
+     exposed_phase1c_validation audience_score      bias_control 2293 13.7741 16.9927 0.3388
+     exposed_phase1c_validation audience_score text_unrestricted 2293 13.6513 16.9748 0.3402
+     exposed_phase1c_validation audience_score      text_guarded 2293 13.6513 16.9748 0.3402
+     exposed_phase1c_validation audience_score         text_unit 2293 13.6513 16.9748 0.3402
+
+Paired bootstrap: positive favors guarded text-correction (fixed prediction resamples).
+                     population         target                      comparison    n  mae_advantage  percentile_2p5  bootstrap_median  percentile_97p5  replicates                                                                                                                                  note
+historical_training_outer_folds   critic_score     metadata_minus_text_guarded 5646         0.0000          0.0000            0.0000           0.0000        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+historical_training_outer_folds   critic_score bias_control_minus_text_guarded 5646         0.1264          0.0631            0.1262           0.1865        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+historical_training_outer_folds audience_score     metadata_minus_text_guarded 5646         0.0000          0.0000            0.0000           0.0000        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+historical_training_outer_folds audience_score bias_control_minus_text_guarded 5646         0.0000          0.0000            0.0000           0.0000        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+     exposed_phase1c_validation   critic_score     metadata_minus_text_guarded 2293         0.0000          0.0000            0.0000           0.0000        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+     exposed_phase1c_validation   critic_score bias_control_minus_text_guarded 2293         0.0000          0.0000            0.0000           0.0000        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+     exposed_phase1c_validation audience_score     metadata_minus_text_guarded 2293         0.1229         -0.0030            0.1224           0.2542        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+     exposed_phase1c_validation audience_score bias_control_minus_text_guarded 2293         0.1229         -0.0126            0.1220           0.2533        3000 Conditional film-resampling of fixed predictions; overlapping training histories and earlier model-selection uncertainty not included
+
+Source provenance and fold-by-fold calibration: analysis_summary.json / fold_summaries.json.

@@ -1,0 +1,216 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 1308913,
+      "path": "data/interim/phase0_rt_critic_review_support.csv.gz",
+      "sha256": "00a713c30f416d215d4267ede4d00fadbf362a0e9a30e41a5aaeab7f8221076c"
+    },
+    {
+      "bytes": 2571958,
+      "path": "data/processed/phase0_rt_candidate_cohort.csv.gz",
+      "sha256": "315839c11153a173eadfb5d916f58ebb974ae18f6800823206a9de3c05449372"
+    },
+    {
+      "bytes": 10946522,
+      "path": "data/processed/phase0_rt_candidate_cohort.parquet",
+      "sha256": "6b839a499d7e87997a906ca42130c31b188dfc2f5af2f4aeedaf17becbd34e09"
+    },
+    {
+      "bytes": 793,
+      "path": "reports/phase0/phase0_candidate_missingness.csv",
+      "sha256": "3a912170b9aba3a11c140e61f3048c4db94b43fd531992c89cd43d86097bc1d1"
+    },
+    {
+      "bytes": 3134,
+      "path": "reports/phase0/phase0_candidate_missingness_by_decade.csv",
+      "sha256": "a135fbcc45721ea85d416fa259026f1a4c941f688d275d006ada78393bff14c4"
+    },
+    {
+      "bytes": 2827,
+      "path": "reports/phase0/phase0_candidate_missingness_by_rt_policy_era.csv",
+      "sha256": "42ee3c3f27b2c01744e9645ef9b99d99782675970928ceff09414d8bef652287"
+    },
+    {
+      "bytes": 1465,
+      "path": "reports/phase0/phase0_candidate_missingness_era_drift_summary.csv",
+      "sha256": "99700e18a5752bc4dbb548b766855800c18236f7457ed8e16b7ac2cbde881146"
+    },
+    {
+      "bytes": 716,
+      "path": "reports/phase0/phase0_conflicting_duplicate_records.csv",
+      "sha256": "a61060f56198ff6d3e0bc0e63f49990d1636572a130ada640149a3935cc648fe"
+    },
+    {
+      "bytes": 260,
+      "path": "reports/phase0/phase0_critic_review_count_band_distribution.csv",
+      "sha256": "3641376270686b0602537ebcfc0385a5a15f0b703b5ac638f8fd36d8f6ac9330"
+    },
+    {
+      "bytes": 451,
+      "path": "reports/phase0/phase0_critic_review_count_sensitivity.csv",
+      "sha256": "90f0d24e223f556ce54486ebccf95a3d22bd3d0ce1d4e75ab9d56caebac789bf"
+    },
+    {
+      "bytes": 17617,
+      "path": "reports/phase0/phase0_critic_review_reconstruction_outliers.csv",
+      "sha256": "5517facc09683bf3dc0b3a51845908d16e77da5c775bf8628b1104d57d233591"
+    },
+    {
+      "bytes": 302,
+      "path": "reports/phase0/phase0_critic_review_source_audit.json",
+      "sha256": "a90c1714bdb1af8fbc988ba0c756793b58efa336a5b5a5d77ed76e8648069945"
+    },
+    {
+      "bytes": 333,
+      "path": "reports/phase0/phase0_critic_review_support_band_summary.csv",
+      "sha256": "24f1ee7a5b281ec890f47e8338ee37a806374b35e1747bf7ac1d1155ab39a995"
+    },
+    {
+      "bytes": 460,
+      "path": "reports/phase0/phase0_critic_review_support_summary.csv",
+      "sha256": "73bc0ef77b76f8756b2882c8176c3f22d31cc91a53230dd4b4af6aa3453764d9"
+    },
+    {
+      "bytes": 7413,
+      "path": "reports/phase0/phase0_critic_review_unmatched_films.csv",
+      "sha256": "ab29c082b7532dfc2cd9479151c3a8620dfa2a6d3740b8f0f18fc5fd21eb2ca1"
+    },
+    {
+      "bytes": 3224,
+      "path": "reports/phase0/phase0_date_eligible_missingness_by_decade.csv",
+      "sha256": "2eb030c7dbb0a7a5a0aed97e4a911c6a47deb0726635aae5d348167d113e55ed"
+    },
+    {
+      "bytes": 1501,
+      "path": "reports/phase0/phase0_date_eligible_missingness_era_drift_summary.csv",
+      "sha256": "aea1bd199eddd9bf473ef3df86875b2e60e4834aba0708529de92c6d8d205a93"
+    },
+    {
+      "bytes": 4045,
+      "path": "reports/phase0/phase0_effective_config.json",
+      "sha256": "b632028e236c67eae577454ee89cc3cb4cd082c759f3a43c11edd96e242ee907"
+    },
+    {
+      "bytes": 470,
+      "path": "reports/phase0/phase0_exclusion_ledger.csv",
+      "sha256": "b6eef7e2f93cbf01446aaf9a8c8f642ac509c22fdea6b6e40de6eaeb89f1fdc0"
+    },
+    {
+      "bytes": 316,
+      "path": "reports/phase0/phase0_exclusion_reason_summary.csv",
+      "sha256": "8c0da5cf2c1cf7c5b2268c256d52eade76dbfd6821fefc45dc81bb974ccb1879"
+    },
+    {
+      "bytes": 265,
+      "path": "reports/phase0/phase0_gap_polarity_crosstab.csv",
+      "sha256": "5d9e402176c5bd687c5afbee798b7e94ae660fc908020c79e8bab06881a0b213"
+    },
+    {
+      "bytes": 195,
+      "path": "reports/phase0/phase0_polarity_distribution.csv",
+      "sha256": "62967c14837e190121d774af997e064b3cef35a5abfc56a89110110e6edf84ba"
+    },
+    {
+      "bytes": 7730,
+      "path": "reports/phase0/phase0_post_snapshot_records.csv",
+      "sha256": "4e5919d3464406895ef7333427e67f9498d50e25f4f167e9a48276bebea803a5"
+    },
+    {
+      "bytes": 11134,
+      "path": "reports/phase0/phase0_provenance_manifest.json",
+      "sha256": "b69b7bac33057d403dc71e1ef8e1df8f910303f8d3ef2dd54fce07bd4e1fa0a2"
+    },
+    {
+      "bytes": 2015,
+      "path": "reports/phase0/phase0_resolved_environment.txt",
+      "sha256": "54686aa160fbda86a66124f4da6c7cc259fa79b099d81e6e295fa5dad1641284"
+    },
+    {
+      "bytes": 4306494,
+      "path": "reports/phase0/phase0_row_eligibility_audit.csv.gz",
+      "sha256": "e2aea7e2a1603555f53d378b121d4eb002d9bc60b2a3b14321869b58fb54b7ad"
+    },
+    {
+      "bytes": 733,
+      "path": "reports/phase0/phase0_rt_policy_release_era_summary.csv",
+      "sha256": "7d2507e742ce17877b83b8263af9a351f4ae91ef23c0641321e236398adf40e8"
+    },
+    {
+      "bytes": 336,
+      "path": "reports/phase0/phase0_rt_policy_target_summary.csv",
+      "sha256": "60776ae6fd0711d7197e6b0643fb365506b6dbb96d2defcdf49ee47186f39577"
+    },
+    {
+      "bytes": 458,
+      "path": "reports/phase0/phase0_schema_mapping.csv",
+      "sha256": "073474f8e2d3f71c53976f62cf60ceb4d0f846eb54c6220dcaf331267d60a8ff"
+    },
+    {
+      "bytes": 274,
+      "path": "reports/phase0/phase0_score_availability_by_decade.csv",
+      "sha256": "9fb161747d918e0fa2c361f8948b48695520084d3fea73b048641695ad96c677"
+    },
+    {
+      "bytes": 2530,
+      "path": "reports/phase0/phase0_score_availability_by_language.csv",
+      "sha256": "3d7672dc3743fbaf0a9e4548a38a6aeabfe8944ee54c05ecb41e23fb78573024"
+    },
+    {
+      "bytes": 837,
+      "path": "reports/phase0/phase0_score_availability_by_primary_genre.csv",
+      "sha256": "af551f0a1d21d426fcb31e0da326c5a70f76765b595772e3a4c7059780ca9d67"
+    },
+    {
+      "bytes": 1489,
+      "path": "reports/phase0/phase0_score_availability_by_year.csv",
+      "sha256": "4b8bd108017398f6b019851a9a32bda71aa1ae6052e7df001ac25c778737ab60"
+    },
+    {
+      "bytes": 369,
+      "path": "reports/phase0/phase0_score_availability_continuous_comparison.csv",
+      "sha256": "22b87ca0a47298b7a2beda958c588a9f08a74809af5beaf5c5d34e49ac52c619"
+    },
+    {
+      "bytes": 2645,
+      "path": "reports/phase0/phase0_score_availability_metadata_by_decade.csv",
+      "sha256": "9967fa607632f20c873ecf1cf77cb58679625b5ea102258a6a3cff8e135bcc8a"
+    },
+    {
+      "bytes": 715,
+      "path": "reports/phase0/phase0_score_availability_metadata_completeness.csv",
+      "sha256": "30d4176ed1ce93f11b0e403dd7e59b7075de89bbe891f70426a691838062fec9"
+    },
+    {
+      "bytes": 217,
+      "path": "reports/phase0/phase0_score_availability_summary.csv",
+      "sha256": "4d2c691048d866871d95f25da5ef7bfe8a19fab636b06aed9f50a8bed474ba06"
+    },
+    {
+      "bytes": 633,
+      "path": "reports/phase0/phase0_snapshot_boundary_summary.csv",
+      "sha256": "50c9d11dcff4a93b3cfbf82bd9199d96ce8493bb40cb3d40f831cf7cda94ab09"
+    },
+    {
+      "bytes": 510,
+      "path": "reports/phase0/phase0_snapshot_lag_by_decade.csv",
+      "sha256": "9f70565f26329f51dca3ddec4a7cc6b4a5ae2f93140610bb0026aed830879010"
+    },
+    {
+      "bytes": 375,
+      "path": "reports/phase0/phase0_threshold_distribution.csv",
+      "sha256": "3a1b0a3df9fc3874681ef57df88dc202f99ec173b13193ec972d510a5b39c268"
+    },
+    {
+      "bytes": 152,
+      "path": "reports/phase0/phase0_tomatometer_reconstruction_agreement.csv",
+      "sha256": "b0765ccafdc89e4f6d85a2e5c8d6ad87f03107089849c8e8be87829fb57cca8c"
+    },
+    {
+      "bytes": 689,
+      "path": "reports/phase0/phase0_tomatometer_reconstruction_by_decade.csv",
+      "sha256": "5d5e9420394051d097919fdf4fac9356c1c210b075e29efe4d121cb0ed9bb5ac"
+    }
+  ],
+  "self_hash_included": false
+}

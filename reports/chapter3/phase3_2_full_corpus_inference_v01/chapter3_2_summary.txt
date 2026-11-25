@@ -1,0 +1,87 @@
+DMC CHAPTER 3.2 — FULL-CORPUS EXPLORATORY INFERENCE v0.1
+=====================================================================
+STATUS: COMPLETED; DESCRIPTIVE/OBSERVATIONAL, NOT PREDICTIVE
+Canonical films=13,180, unique film_id=13,180; targets=4; score_gap parity=PASS
+Input=C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\data\processed\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet
+Input SHA256=d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2
+Group minimum n=30; KFold=5; seed=2026
+Tests: Welch ANOVA and Kruskal-Wallis; pairwise Welch contrasts; overlapping genre yes/no Welch contrasts.
+Multiplicities: BH q values independently over omnibus, pairwise, genre, and adjusted coefficient families.
+Regression: four multivariable OLS fits with HC3 heteroskedasticity-robust intervals, baseline-dependent dummy coefficients.
+OLS covariates: release_year (per decade), MPA group, TMDB release pattern, binary genre flags where present.
+No target (including gap or critic/audience score) used as a covariate.
+Stability: leave-one-KFold-partition-out marginal contrasts; NOT predictive CV or independent validation.
+Group omnibus test rows=24; pairwise rows=96; genre rows=92; adjusted terms=132
+Genre flags analyzed=25; rank/constant features excluded=[]
+
+TARGET BASELINES
+                                    count     mean  median      std
+critic_score                      13180.0  59.5043    64.0  28.0102
+audience_score                    13180.0  61.7428    64.0  20.6352
+signed_gap_audience_minus_critic  13180.0   2.2385     0.0  21.9042
+absolute_gap                      13180.0  17.0735    14.0  13.9025
+
+GROUP OMNIBUS TESTS (ranked by BH q; exploratory)
+           dimension                           target  groups_tested  films_in_groups           test  statistic   p  q_bh_family
+tmdb_release_pattern                     critic_score              3            13180    welch_anova 435.572940 0.0          0.0
+tmdb_release_pattern                     critic_score              3            13180 kruskal_wallis 644.912105 0.0          0.0
+    mpa_rating_group signed_gap_audience_minus_critic              4            13166 kruskal_wallis 629.957053 0.0          0.0
+    mpa_rating_group signed_gap_audience_minus_critic              4            13166    welch_anova 213.505964 0.0          0.0
+    mpa_rating_group                     critic_score              4            13166 kruskal_wallis 566.929696 0.0          0.0
+    mpa_rating_group                     critic_score              4            13166    welch_anova 187.934984 0.0          0.0
+tmdb_release_pattern                   audience_score              3            13180    welch_anova 278.095525 0.0          0.0
+      release_decade signed_gap_audience_minus_critic              6            13180 kruskal_wallis 505.081991 0.0          0.0
+      release_decade signed_gap_audience_minus_critic              6            13180    welch_anova  95.414394 0.0          0.0
+tmdb_release_pattern                   audience_score              3            13180 kruskal_wallis 416.674461 0.0          0.0
+      release_decade                     critic_score              6            13180 kruskal_wallis 404.664106 0.0          0.0
+      release_decade                     critic_score              6            13180    welch_anova  82.967054 0.0          0.0
+tmdb_release_pattern signed_gap_audience_minus_critic              3            13180 kruskal_wallis 341.889469 0.0          0.0
+      release_decade                   audience_score              6            13180 kruskal_wallis 332.804644 0.0          0.0
+tmdb_release_pattern signed_gap_audience_minus_critic              3            13180    welch_anova 155.694272 0.0          0.0
+      release_decade                   audience_score              6            13180    welch_anova  59.176775 0.0          0.0
+    mpa_rating_group                   audience_score              4            13166 kruskal_wallis 194.506218 0.0          0.0
+    mpa_rating_group                   audience_score              4            13166    welch_anova  65.559409 0.0          0.0
+tmdb_release_pattern                     absolute_gap              3            13180    welch_anova  95.186405 0.0          0.0
+      release_decade                     absolute_gap              6            13180    welch_anova  38.658785 0.0          0.0
+
+TOP GENRE MARGINAL CONTRASTS (ranked by absolute score-point differences)
+                 genre                           target  n_yes  n_no  mean_yes  mean_no  difference_yes_minus_no  welch_95_low  welch_95_high       p   welch_df  q_bh_family
+     genre_documentary                     critic_score   1376 11804  82.65480 56.80566                 25.84914      24.79614       26.90214 0.00000 2274.80762      0.00000
+           genre_anime                   audience_score     54 13126  84.07407 61.65092                 22.42315      18.86164       25.98466 0.00000   54.10399      0.00000
+           genre_anime                     critic_score     54 13126  80.01852 59.41993                 20.59859      14.10453       27.09264 0.00000   53.60866      0.00000
+           genre_music                     critic_score    215 12965  76.91163 59.21566                 17.69597      14.68901       20.70293 0.00000  225.56706      0.00000
+     genre_documentary                   audience_score   1376 11804  76.52398 60.01974                 16.50424      15.61671       17.39178 0.00000 2003.45318      0.00000
+          genre_horror                   audience_score   1199 11981  47.20851 63.19731                -15.98881     -17.19191      -14.78570 0.00000 1444.22161      0.00000
+           genre_music                   audience_score    215 12965  76.00465 61.50629                 14.49837      12.19775       16.79898 0.00000  224.66761      0.00000
+       genre_biography                     critic_score    500 12680  70.88000 59.05576                 11.82424       9.75329       13.89520 0.00000  559.89881      0.00000
+       genre_biography                   audience_score    500 12680  73.00200 61.29882                 11.70318      10.21432       13.19205 0.00000  562.94275      0.00000
+          genre_action                     critic_score   1479 11701  49.13658 60.81480                -11.67822     -13.16418      -10.19227 0.00000 1883.72136      0.00000
+genre_mystery_thriller                   audience_score   2429 10751  53.10704 63.69389                -10.58685     -11.52210       -9.65160 0.00000 3430.11564      0.00000
+             genre_war                   audience_score    218 12962  72.13303 61.56805                 10.56498       8.26179       12.86817 0.00000  227.83349      0.00000
+         genre_holiday                     critic_score    152 13028  49.83553 59.61713                 -9.78161     -14.16088       -5.40233 0.00002  154.76701      0.00004
+          genre_horror                     critic_score   1199 11981  50.99249 60.35615                 -9.36365     -10.99178       -7.73553 0.00000 1459.64471      0.00000
+     genre_documentary signed_gap_audience_minus_critic   1376 11804  -6.13081  3.21408                 -9.34489     -10.39212       -8.29767 0.00000 1874.04221      0.00000
+             genre_war                     critic_score    218 12962  68.33028 59.35589                  8.97439       5.61753       12.33125 0.00000  226.35973      0.00000
+
+ADJUSTED OLS MODEL SUMMARY
+                          target     n  terms      r2  adjusted_r2  condition_number covariance                   interpretation
+                    critic_score 13180     33 0.21650      0.21459         203.52051        HC3 adjusted association; not causal
+                  audience_score 13180     33 0.19948      0.19753         203.52051        HC3 adjusted association; not causal
+signed_gap_audience_minus_critic 13180     33 0.10303      0.10085         203.52051        HC3 adjusted association; not causal
+                    absolute_gap 13180     33 0.04569      0.04337         203.52051        HC3 adjusted association; not causal
+
+CAREER EXTENSIONS
+CAREER DATA READINESS — NOT YET ESTABLISHED
+The film-level master is not proof of a verified person–film credit bridge.
+Birth year, first *professional* credit year, IMDb/TMDB person IDs, role, and credit order require independent provenance.
+No actor/director/writer age or career-tenure model was fit in Phase 3.2.
+Inspect career_field_inventory.csv; even present name fields are insufficient to identify people or career tenure.
+Age and tenure share a one-for-one within-person calendar-time increment; no causal age-vs-tenure conclusion is identified by within-person linear slopes.
+Next: validate a long person-film-role bridge using audit_career_bridge_v01.py, then design a dedicated career panel phase.
+
+CAUTIONS: films are a selected RT snapshot cohort, not a random sample of all theatrical releases.
+P values / confidence intervals describe hypothetical sampling uncertainty under assumptions; not causal effects.
+Genre groups overlap; historical time and later-updated scores are confounded in observational comparisons.
+KFold fold-out estimates overlap and are NOT independent replication.
+Avoid choosing a preferred story exclusively from low p values; emphasize effect size, adjustment, multiplicity, and external plausibility.
+No source files changed. No predictive final-test scoring.

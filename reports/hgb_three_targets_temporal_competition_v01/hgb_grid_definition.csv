@@ -1,0 +1,9 @@
+config_id,learning_rate,max_iter,max_leaf_nodes,min_samples_leaf,l2_regularization
+H01_lr003_i500_leaf15_min20_l20,0.03,500,15,20,0.0
+H02_lr003_i500_leaf31_min20_l21,0.03,500,31,20,1.0
+H03_lr005_i300_leaf15_min20_l20,0.05,300,15,20,0.0
+H04_lr005_i300_leaf31_min20_l20,0.05,300,31,20,0.0
+H05_lr005_i300_leaf31_min30_l21,0.05,300,31,30,1.0
+H06_lr005_i300_leaf63_min30_l21,0.05,300,63,30,1.0
+H07_lr010_i150_leaf15_min20_l21,0.1,150,15,20,1.0
+H08_lr010_i150_leaf31_min30_l21,0.1,150,31,30,1.0

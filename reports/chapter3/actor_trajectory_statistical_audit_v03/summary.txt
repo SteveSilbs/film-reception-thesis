@@ -1,0 +1,14 @@
+DMC CHAPTER 3 — ACTOR TRAJECTORY STATISTICAL AUDIT v0.3
+Frozen actor cohort: 3,773 in ALL 1,000 film multiplier replicates
+Shared canonical film weights: 13,180 unique films; linked to 10,527 distinct films in robust actor cohort
+Original v0.2 actor-slope parity: PASS
+METHOD: positive Exp(1) multipliers per FILM, NOT standard resampling that drops actor films.
+BASIC ESTIMATES (same as original v0.2):
+critic  : raw negative 58.65%; centered negative 64.30%; adjustment Δ +5.65 pp; medians -2.686 / -3.813 points/decade
+  frozen_annual_reference: adjustment Δ multiplier 2.5-97.5% interval [+2.73,+4.64] pp
+  reestimated_annual_reference: adjustment Δ multiplier 2.5-97.5% interval [+2.20,+5.12] pp
+audience: raw negative 62.50%; centered negative 59.98%; adjustment Δ -2.52 pp; medians -2.802 / -1.941 points/decade
+  frozen_annual_reference: adjustment Δ multiplier 2.5-97.5% interval [-3.31,-1.67] pp
+  reestimated_annual_reference: adjustment Δ multiplier 2.5-97.5% interval [-3.95,-1.17] pp
+INTERVALS: Bayesian/multiplier percentile sensitivity, NOT formally validated 95% frequentist confidence intervals.
+Read summary JSON, interval CSV and diagnostic CSV; raw master and Phase 5L bridge were not modified.

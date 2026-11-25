@@ -1,0 +1,133 @@
+version: phase5m_bounded_propensity_ipcw_design_freeze_v1.3
+analysis_status: post_v12_diagnostic_repair_freeze_before_bounded_propensity_execution
+
+inputs:
+  v11_target_bridge: reports/phase5m/phase5m_v11_lagged_ipcw_target_bridge.csv.gz
+  v11_selection_year_bridge: reports/phase5m/phase5m_v11_selection_year_bridge.csv.gz
+  v11_support_audit: reports/phase5m/phase5m_v11_ipcw_support_audit.csv
+  v11_hashes: reports/phase5m/phase5m_v11_output_hashes.json
+
+  v12_weight_diagnostics: reports/phase5m/phase5m_v12_weight_diagnostics.csv
+  v12_summary: reports/phase5m/phase5m_v12_summary.json
+  v12_hashes: reports/phase5m/phase5m_v12_output_hashes.json
+
+diagnostic_trigger:
+  require_any_v12_denominator_clip_share_gt: 0.10
+  interpretation: >
+    The v1.2 FE-LPM propensity specification produced out-of-range continuation
+    probabilities often enough to trigger its frozen diagnostic warning. The
+    bounded-probability branch is authorized as a model-form sensitivity, not
+    because of the direction or significance of weighted trajectory estimates.
+
+bounded_propensity_future_v14:
+  estimator: sparse_L2_penalized_logistic_regression
+  implementation: sklearn_LogisticRegression
+  solver: saga
+  max_iter: 10000
+  tolerance: 1.0e-8
+  fit_intercept: true
+  one_hot_effects:
+    - creator
+    - prior_release_year
+  denominator_predictors:
+    - prior_year_mean_same_source_reception_z
+    - prior_experience_stage
+    - prior_age_band
+    - prior_true_career_stage
+  numerator_predictors:
+    - prior_experience_stage
+    - prior_age_band
+    - prior_true_career_stage
+  penalty:
+    type: L2
+    primary_C: 1.0
+    sensitivity_C: [0.1, 10.0]
+    same_C_for_numerator_and_denominator_within_run: true
+  feature_scaling:
+    continuous_reception_z: no_additional_scaling
+    categorical_features: one_hot_binary
+  no_propensity_coefficient_significance_claims: true
+  probability_numeric_clip: [0.000001, 0.999999]
+  rationale: >
+    Logistic prediction is intrinsically bounded. Ridge regularization prevents
+    infinite creator/year coefficients in near-separated or all-event strata
+    while retaining creator and year adjustment as a nuisance prediction device.
+
+weights:
+  stabilized_for_observed_continuers: p_numerator_divided_by_p_denominator
+  primary_truncation_quantiles: [0.01, 0.99]
+  sensitivity_truncation_quantiles: [0.05, 0.95]
+  truncation_within_role_source_and_penalty_C: true
+  same_lagged_target_as_v11_v12: true
+  cumulative_weights: false
+
+future_v14_trajectory:
+  same_target_rows_as_v12: true
+  same_outcomes_as_v12: true
+  same_model_as_v12: >
+    current release-year-standardized reception ~ novice + veteran +
+    chronological age-band controls + creator FE + release-year FE
+  same_two_way_creator_film_clustered_covariance_as_v12: true
+  required_estimators:
+    - unweighted_same_target_reference
+    - logistic_ipcw_C1_primary_1_99
+    - logistic_ipcw_C1_sensitivity_5_95
+    - logistic_ipcw_C0_1_primary_1_99
+    - logistic_ipcw_C10_primary_1_99
+  formal_primary_weighted_family:
+    model: logistic_ipcw_C1_primary_1_99
+    focal: novice_vs_established
+    multiplicity: benjamini_hochberg_across_6_role_source_tests
+  penalty_sensitivity_results: descriptive_with_cluster_robust_CI
+  weighted_minus_unweighted_change: descriptive_only
+
+weight_diagnostics:
+  report:
+    - denominator_probability_min_p01_p50_p99_max
+    - numerator_probability_min_p01_p50_p99_max
+    - fraction_denominator_probability_below_0_05
+    - fraction_denominator_probability_above_0_95
+    - raw_weight_min_p01_p50_p99_max
+    - truncated_weight_min_p50_max
+    - effective_sample_size
+    - ess_fraction
+  warning_if:
+    denominator_probability_below_0_05_share_gt: 0.10
+    raw_weight_p99_gt: 10.0
+    primary_ess_fraction_lt: 0.50
+    logistic_convergence_failure: true
+  note: >
+    High continuation probabilities near one are not themselves positivity
+    violations for observed continuers. The critical instability is very small
+    denominator probability or extreme inverse weights.
+
+comparison_requirements:
+  compare_against:
+    - v12_unweighted_same_target
+    - v12_FE_LPM_IPCW
+    - v14_logistic_IPCW_C1
+    - v14_logistic_IPCW_C0_1
+    - v14_logistic_IPCW_C10
+  do_not_reinterpret_v12_null_weight_change_as_confirmatory: true
+
+interpretation:
+  causal_claim_allowed: false
+  full_marginal_structural_model_claim_allowed: false
+  bounded_logistic_branch_is_post_v12_model_form_sensitivity: true
+  v12_FE_LPM_weighting_remains_validly_executed_but_diagnostically_limited: true
+  actor_performance_quality_claim_allowed: false
+
+v13_execution:
+  reception_columns_loaded: false
+  bounded_propensity_models_fit: 0
+  weighted_reception_models_fit: 0
+
+outputs:
+  report_dir: reports/phase5m
+  support_audit: reports/phase5m/phase5m_v13_bounded_ipcw_support_audit.csv
+  v12_trigger_audit: reports/phase5m/phase5m_v13_v12_diagnostic_trigger_audit.csv
+  protocol: reports/phase5m/phase5m_v13_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v13_design_compliance.json
+  summary: reports/phase5m/phase5m_v13_summary.json
+  hashes: reports/phase5m/phase5m_v13_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v13_reports_complete.txt

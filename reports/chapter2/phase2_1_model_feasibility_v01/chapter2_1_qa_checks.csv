@@ -1,0 +1,12 @@
+check_code,severity,observed,detail
+MASTER_EMPTY,PASS,13180,Number of film rows
+MASTER_FILM_ID_NULL,PASS,0,Missing or empty film IDs
+MASTER_FILM_UNIQUENESS,PASS,0,Duplicate film IDs; no automatic row dropping
+RELEASE_YEAR_RANGE,PASS,0,Outside planned 1970–2023 range; 2023 is a partial observation year
+FEATURE_SCHEMA,PASS,0,Missing columns from frozen legacy 63-feature specification
+TARGET_RANGE_critic_score,PASS,0,"Expected scores in [0,100]; invalid observations excluded from audited target coverage"
+TARGET_PARSE_critic_score,PASS,0,Nonnumeric target entries after coercion
+TARGET_RANGE_audience_score,PASS,0,"Expected scores in [0,100]; invalid observations excluded from audited target coverage"
+TARGET_PARSE_audience_score,PASS,0,Nonnumeric target entries after coercion
+BRIDGE_UNMATCHED_FILMS,PASS,0,Entity bridge film IDs not found in current master; excluded from entity group audit
+BRIDGE_DUPLICATE_LINKS,PASS,0,Duplicate film/entity/type links removed for counting; input untouched

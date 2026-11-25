@@ -1,0 +1,1109 @@
+{
+  "folds": [
+    {
+      "fold": "BT2",
+      "target": "critic_score",
+      "train_films": 3349,
+      "eval_films": 1604,
+      "training_end": "1999-12-29",
+      "evaluation_start": "2000-01-01",
+      "evaluation_end": "2004-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.05,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 19.373460641758825,
+        "best_inner_mae": 19.35747472229857,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.01598591946025607,
+        "n_inner_film_predictions": 2264,
+        "grid_scores": {
+          "0.0": 19.373460641758825,
+          "0.05": 19.35747472229857,
+          "0.1": 19.37312587774927,
+          "0.15": 19.410695098606592,
+          "0.2": 19.469241211129965,
+          "0.25": 19.555385702921154,
+          "0.3": 19.671995684156688,
+          "0.35": 19.81454226428912,
+          "0.4": 19.977806581956656,
+          "0.45": 20.153230843099028,
+          "0.5": 20.338814403697064,
+          "0.55": 20.5462361170374,
+          "0.6": 20.77414436390437,
+          "0.65": 21.02150765117706,
+          "0.7": 21.284892068433734,
+          "0.75": 21.567300308442597,
+          "0.8": 21.866119245008644,
+          "0.85": 22.173890223356125,
+          "0.9": 22.495772722999945,
+          "0.95": 22.833477024059817,
+          "1.0": 23.183967143552252
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1985_1989",
+          "train_rows": 1085,
+          "evaluation_rows": 566,
+          "train_end": "1984-12-21",
+          "eval_start": "1985-01-01",
+          "eval_end": "1989-12-23"
+        },
+        {
+          "inner_fold": "inner_2_1990_1994",
+          "train_rows": 1651,
+          "evaluation_rows": 618,
+          "train_end": "1989-12-23",
+          "eval_start": "1990-01-01",
+          "eval_end": "1994-12-28"
+        },
+        {
+          "inner_fold": "inner_3_1995_1999",
+          "train_rows": 2269,
+          "evaluation_rows": 1080,
+          "train_end": "1994-12-28",
+          "eval_start": "1995-01-04",
+          "eval_end": "1999-12-29"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 63,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 1418589,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.833554154302558,
+          "rmse": 23.691027691396076,
+          "r2": 0.2233895560629784
+        },
+        "plot": {
+          "mae": 22.796005985696517,
+          "rmse": 27.265187701682926,
+          "r2": -0.028613949422225726
+        },
+        "fusion": {
+          "mae": 18.833554154302558,
+          "rmse": 23.691027691396076,
+          "r2": 0.2233895560629784
+        },
+        "equal_blend": {
+          "mae": 19.82053593557118,
+          "rmse": 23.990968191805628,
+          "r2": 0.20360050525412565
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT2",
+      "target": "audience_score",
+      "train_films": 3349,
+      "eval_films": 1604,
+      "training_end": "1999-12-29",
+      "evaluation_start": "2000-01-01",
+      "evaluation_end": "2004-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 13.6590531321562,
+        "best_inner_mae": 13.6590531321562,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 2264,
+        "grid_scores": {
+          "0.0": 13.6590531321562,
+          "0.05": 13.714601007183488,
+          "0.1": 13.779929561181916,
+          "0.15": 13.856742405207232,
+          "0.2": 13.943250980984226,
+          "0.25": 14.038535653127434,
+          "0.3": 14.144011356475787,
+          "0.35": 14.259845268334875,
+          "0.4": 14.381758722271556,
+          "0.45": 14.51482191184536,
+          "0.5": 14.660136189253157,
+          "0.55": 14.812903815517334,
+          "0.6": 14.971513295870906,
+          "0.65": 15.13679610188853,
+          "0.7": 15.306940183651248,
+          "0.75": 15.483094653009747,
+          "0.8": 15.664041268574008,
+          "0.85": 15.849440745706952,
+          "0.9": 16.04059494941615,
+          "0.95": 16.23640795638667,
+          "1.0": 16.43682892931933
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1985_1989",
+          "train_rows": 1085,
+          "evaluation_rows": 566,
+          "train_end": "1984-12-21",
+          "eval_start": "1985-01-01",
+          "eval_end": "1989-12-23"
+        },
+        {
+          "inner_fold": "inner_2_1990_1994",
+          "train_rows": 1651,
+          "evaluation_rows": 618,
+          "train_end": "1989-12-23",
+          "eval_start": "1990-01-01",
+          "eval_end": "1994-12-28"
+        },
+        {
+          "inner_fold": "inner_3_1995_1999",
+          "train_rows": 2269,
+          "evaluation_rows": 1080,
+          "train_end": "1994-12-28",
+          "eval_start": "1995-01-04",
+          "eval_end": "1999-12-29"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 1418589,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.1664415471444,
+          "rmse": 16.452522926994224,
+          "r2": 0.3002600089464831
+        },
+        "plot": {
+          "mae": 15.959028549014283,
+          "rmse": 19.057422128836645,
+          "r2": 0.06114182219140152
+        },
+        "fusion": {
+          "mae": 13.1664415471444,
+          "rmse": 16.452522926994224,
+          "r2": 0.3002600089464831
+        },
+        "equal_blend": {
+          "mae": 14.124766437069786,
+          "rmse": 17.046026352619272,
+          "r2": 0.24886500364047137
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT3",
+      "target": "critic_score",
+      "train_films": 4953,
+      "eval_films": 1361,
+      "training_end": "2004-12-31",
+      "evaluation_start": "2005-01-07",
+      "evaluation_end": "2008-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.05,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 18.993507312875185,
+        "best_inner_mae": 18.970294501386988,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.02321281148819665,
+        "n_inner_film_predictions": 3302,
+        "grid_scores": {
+          "0.0": 18.993507312875185,
+          "0.05": 18.970294501386988,
+          "0.1": 18.976421875284696,
+          "0.15": 19.014462240954,
+          "0.2": 19.072476460119695,
+          "0.25": 19.15656819434711,
+          "0.3": 19.26677376207398,
+          "0.35": 19.398043850935444,
+          "0.4": 19.554540515779692,
+          "0.45": 19.73014118069402,
+          "0.5": 19.929679666559466,
+          "0.55": 20.148137031866366,
+          "0.6": 20.390332866171853,
+          "0.65": 20.656997564089593,
+          "0.7": 20.94226083098944,
+          "0.75": 21.247933766568995,
+          "0.8": 21.57212802755419,
+          "0.85": 21.909769894089347,
+          "0.9": 22.263925112998106,
+          "0.95": 22.631925805463602,
+          "1.0": 23.015803579958114
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1990_1994",
+          "train_rows": 1651,
+          "evaluation_rows": 618,
+          "train_end": "1989-12-23",
+          "eval_start": "1990-01-01",
+          "eval_end": "1994-12-28"
+        },
+        {
+          "inner_fold": "inner_2_1995_1999",
+          "train_rows": 2269,
+          "evaluation_rows": 1080,
+          "train_end": "1994-12-28",
+          "eval_start": "1995-01-04",
+          "eval_end": "1999-12-29"
+        },
+        {
+          "inner_fold": "inner_3_2000_2004",
+          "train_rows": 3349,
+          "evaluation_rows": 1604,
+          "train_end": "1999-12-29",
+          "eval_start": "2000-01-01",
+          "eval_end": "2004-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 31,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 2148913,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.10809249364413,
+          "rmse": 22.122897634540376,
+          "r2": 0.3641250419695432
+        },
+        "plot": {
+          "mae": 23.01096038854291,
+          "rmse": 27.359243497599937,
+          "r2": 0.027485978310518355
+        },
+        "fusion": {
+          "mae": 18.10809249364413,
+          "rmse": 22.122897634540376,
+          "r2": 0.3641250419695432
+        },
+        "equal_blend": {
+          "mae": 19.555185767891107,
+          "rmse": 23.148088850500056,
+          "r2": 0.30382570498339645
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT3",
+      "target": "audience_score",
+      "train_films": 4953,
+      "eval_films": 1361,
+      "training_end": "2004-12-31",
+      "evaluation_start": "2005-01-07",
+      "evaluation_end": "2008-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 13.421097004156048,
+        "best_inner_mae": 13.421097004156048,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 3302,
+        "grid_scores": {
+          "0.0": 13.421097004156048,
+          "0.05": 13.469544507803146,
+          "0.1": 13.527968325070795,
+          "0.15": 13.599294709345124,
+          "0.2": 13.683545735038171,
+          "0.25": 13.779288133489896,
+          "0.3": 13.887658388794444,
+          "0.35": 14.003940006186168,
+          "0.4": 14.126908820464037,
+          "0.45": 14.258487853730768,
+          "0.5": 14.39814754166751,
+          "0.55": 14.545985708670267,
+          "0.6": 14.700955896049894,
+          "0.65": 14.863532147829144,
+          "0.7": 15.033363162876233,
+          "0.75": 15.211036483868153,
+          "0.8": 15.394931328287564,
+          "0.85": 15.586030250844193,
+          "0.9": 15.783324464802076,
+          "0.95": 15.986401444232959,
+          "1.0": 16.19509029060006
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1990_1994",
+          "train_rows": 1651,
+          "evaluation_rows": 618,
+          "train_end": "1989-12-23",
+          "eval_start": "1990-01-01",
+          "eval_end": "1994-12-28"
+        },
+        {
+          "inner_fold": "inner_2_1995_1999",
+          "train_rows": 2269,
+          "evaluation_rows": 1080,
+          "train_end": "1994-12-28",
+          "eval_start": "1995-01-04",
+          "eval_end": "1999-12-29"
+        },
+        {
+          "inner_fold": "inner_3_2000_2004",
+          "train_rows": 3349,
+          "evaluation_rows": 1604,
+          "train_end": "1999-12-29",
+          "eval_start": "2000-01-01",
+          "eval_end": "2004-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 2148913,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 12.43031767952894,
+          "rmse": 15.380392201475878,
+          "r2": 0.3302469176773313
+        },
+        "plot": {
+          "mae": 15.132514857619205,
+          "rmse": 18.387760214998558,
+          "r2": 0.04272313308048714
+        },
+        "fusion": {
+          "mae": 12.43031767952894,
+          "rmse": 15.380392201475878,
+          "r2": 0.3302469176773313
+        },
+        "equal_blend": {
+          "mae": 13.138484305042875,
+          "rmse": 16.21697336482083,
+          "r2": 0.2554060425515937
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT4",
+      "target": "critic_score",
+      "train_films": 6314,
+      "eval_films": 1197,
+      "training_end": "2008-12-31",
+      "evaluation_start": "2009-01-09",
+      "evaluation_end": "2011-12-30",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.05,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 18.80405086614839,
+        "best_inner_mae": 18.796687739756564,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.007363126391826569,
+        "n_inner_film_predictions": 4194,
+        "grid_scores": {
+          "0.0": 18.80405086614839,
+          "0.05": 18.796687739756564,
+          "0.1": 18.820386495668483,
+          "0.15": 18.87171951881419,
+          "0.2": 18.953101924807015,
+          "0.25": 19.058071923648527,
+          "0.3": 19.18607869442534,
+          "0.35": 19.333294424923427,
+          "0.4": 19.506730205796526,
+          "0.45": 19.70171087462418,
+          "0.5": 19.9174366126899,
+          "0.55": 20.156691421460447,
+          "0.6": 20.414434289194105,
+          "0.65": 20.687234834170855,
+          "0.7": 20.97903115137252,
+          "0.75": 21.287294785353293,
+          "0.8": 21.614638583878094,
+          "0.85": 21.961160166029813,
+          "0.9": 22.324428479322385,
+          "0.95": 22.70152498519743,
+          "1.0": 23.093868736022145
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1994_1998",
+          "train_rows": 2120,
+          "evaluation_rows": 963,
+          "train_end": "1993-12-25",
+          "eval_start": "1994-01-07",
+          "eval_end": "1998-12-25"
+        },
+        {
+          "inner_fold": "inner_2_1999_2003",
+          "train_rows": 3083,
+          "evaluation_rows": 1531,
+          "train_end": "1998-12-25",
+          "eval_start": "1999-01-12",
+          "eval_end": "2003-12-26"
+        },
+        {
+          "inner_fold": "inner_3_2004_2008",
+          "train_rows": 4614,
+          "evaluation_rows": 1700,
+          "train_end": "2003-12-26",
+          "eval_start": "2004-01-01",
+          "eval_end": "2008-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 31,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 2737678,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.169289094898147,
+          "rmse": 22.86766496217568,
+          "r2": 0.3138913523425947
+        },
+        "plot": {
+          "mae": 22.332753983677605,
+          "rmse": 26.254747628524726,
+          "r2": 0.09559084919878758
+        },
+        "fusion": {
+          "mae": 18.169289094898147,
+          "rmse": 22.86766496217568,
+          "r2": 0.3138913523425947
+        },
+        "equal_blend": {
+          "mae": 19.163984847792285,
+          "rmse": 22.851338657995576,
+          "r2": 0.31487069324329375
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT4",
+      "target": "audience_score",
+      "train_films": 6314,
+      "eval_films": 1197,
+      "training_end": "2008-12-31",
+      "evaluation_start": "2009-01-09",
+      "evaluation_end": "2011-12-30",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 13.147321774018447,
+        "best_inner_mae": 13.147321774018447,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 4194,
+        "grid_scores": {
+          "0.0": 13.147321774018447,
+          "0.05": 13.187955183873665,
+          "0.1": 13.242089256160869,
+          "0.15": 13.30865145323783,
+          "0.2": 13.383997851827028,
+          "0.25": 13.47133338380099,
+          "0.3": 13.568446645563347,
+          "0.35": 13.67451050880651,
+          "0.4": 13.791015793255248,
+          "0.45": 13.918872383842382,
+          "0.5": 14.057302046551209,
+          "0.55": 14.20676858864145,
+          "0.6": 14.36697074702385,
+          "0.65": 14.535466605907208,
+          "0.7": 14.710928583429654,
+          "0.75": 14.89410931680338,
+          "0.8": 15.084865380879771,
+          "0.85": 15.2830993284414,
+          "0.9": 15.488818595454694,
+          "0.95": 15.70083816440434,
+          "1.0": 15.919368985541654
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1994_1998",
+          "train_rows": 2120,
+          "evaluation_rows": 963,
+          "train_end": "1993-12-25",
+          "eval_start": "1994-01-07",
+          "eval_end": "1998-12-25"
+        },
+        {
+          "inner_fold": "inner_2_1999_2003",
+          "train_rows": 3083,
+          "evaluation_rows": 1531,
+          "train_end": "1998-12-25",
+          "eval_start": "1999-01-12",
+          "eval_end": "2003-12-26"
+        },
+        {
+          "inner_fold": "inner_3_2004_2008",
+          "train_rows": 4614,
+          "evaluation_rows": 1700,
+          "train_end": "2003-12-26",
+          "eval_start": "2004-01-01",
+          "eval_end": "2008-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 2737678,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.314367722901316,
+          "rmse": 16.463831964593712,
+          "r2": 0.3060889013031629
+        },
+        "plot": {
+          "mae": 16.226380705121638,
+          "rmse": 19.524624009981693,
+          "r2": 0.024095450288021292
+        },
+        "fusion": {
+          "mae": 13.314367722901316,
+          "rmse": 16.463831964593712,
+          "r2": 0.3060889013031629
+        },
+        "equal_blend": {
+          "mae": 14.2338372402171,
+          "rmse": 17.330669834457478,
+          "r2": 0.23109500658861903
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT5",
+      "target": "critic_score",
+      "train_films": 7511,
+      "eval_films": 1484,
+      "training_end": "2011-12-30",
+      "evaluation_start": "2012-01-06",
+      "evaluation_end": "2014-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.05,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 18.514629768477842,
+        "best_inner_mae": 18.495692923957233,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.018936844520609952,
+        "n_inner_film_predictions": 4889,
+        "grid_scores": {
+          "0.0": 18.514629768477842,
+          "0.05": 18.495692923957233,
+          "0.1": 18.508613397176973,
+          "0.15": 18.547289673035532,
+          "0.2": 18.615229167970305,
+          "0.25": 18.712770716109407,
+          "0.3": 18.83221264802638,
+          "0.35": 18.97240965544479,
+          "0.4": 19.13428516947832,
+          "0.45": 19.32278074741552,
+          "0.5": 19.538207034372974,
+          "0.55": 19.775406251419096,
+          "0.6": 20.03579220955676,
+          "0.65": 20.316110057999673,
+          "0.7": 20.61218800683121,
+          "0.75": 20.92611177201252,
+          "0.8": 21.259925013995716,
+          "0.85": 21.611033359853536,
+          "0.9": 21.980541421564535,
+          "0.95": 22.364739698685117,
+          "1.0": 22.76220940997342
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1997_2001",
+          "train_rows": 2622,
+          "evaluation_rows": 1277,
+          "train_end": "1996-12-25",
+          "eval_start": "1997-01-01",
+          "eval_end": "2001-12-28"
+        },
+        {
+          "inner_fold": "inner_2_2002_2006",
+          "train_rows": 3899,
+          "evaluation_rows": 1671,
+          "train_end": "2001-12-28",
+          "eval_start": "2002-01-01",
+          "eval_end": "2006-12-29"
+        },
+        {
+          "inner_fold": "inner_3_2007_2011",
+          "train_rows": 5570,
+          "evaluation_rows": 1941,
+          "train_end": "2006-12-29",
+          "eval_start": "2007-01-05",
+          "eval_end": "2011-12-30"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 31,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 3290388,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "plot": {
+          "mae": 22.68327462339102,
+          "rmse": 26.53734435945493,
+          "r2": 0.10472558191743453
+        },
+        "fusion": {
+          "mae": 18.459410605475618,
+          "rmse": 23.005806296802692,
+          "r2": 0.32715322912021183
+        },
+        "equal_blend": {
+          "mae": 19.755053140819697,
+          "rmse": 23.414570995840986,
+          "r2": 0.30303067419968555
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "BT5",
+      "target": "audience_score",
+      "train_films": 7511,
+      "eval_films": 1484,
+      "training_end": "2011-12-30",
+      "evaluation_start": "2012-01-06",
+      "evaluation_end": "2014-12-31",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 13.194168508961583,
+        "best_inner_mae": 13.194168508961583,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 4889,
+        "grid_scores": {
+          "0.0": 13.194168508961583,
+          "0.05": 13.226426324229445,
+          "0.1": 13.274571040822822,
+          "0.15": 13.334816021315566,
+          "0.2": 13.40677367490637,
+          "0.25": 13.487650522388005,
+          "0.3": 13.578789792011577,
+          "0.35": 13.678870615289611,
+          "0.4": 13.791121005872135,
+          "0.45": 13.916642230257342,
+          "0.5": 14.05273072498441,
+          "0.55": 14.201052512279576,
+          "0.6": 14.363107951260234,
+          "0.65": 14.53331914378959,
+          "0.7": 14.710884125954587,
+          "0.75": 14.897178632705385,
+          "0.8": 15.091475694762835,
+          "0.85": 15.2949850918207,
+          "0.9": 15.505657109369226,
+          "0.95": 15.722779739584414,
+          "1.0": 15.948466164030314
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_1997_2001",
+          "train_rows": 2622,
+          "evaluation_rows": 1277,
+          "train_end": "1996-12-25",
+          "eval_start": "1997-01-01",
+          "eval_end": "2001-12-28"
+        },
+        {
+          "inner_fold": "inner_2_2002_2006",
+          "train_rows": 3899,
+          "evaluation_rows": 1671,
+          "train_end": "2001-12-28",
+          "eval_start": "2002-01-01",
+          "eval_end": "2006-12-29"
+        },
+        {
+          "inner_fold": "inner_3_2007_2011",
+          "train_rows": 5570,
+          "evaluation_rows": 1941,
+          "train_end": "2006-12-29",
+          "eval_start": "2007-01-05",
+          "eval_end": "2011-12-30"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 3290388,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.096561183042901,
+          "rmse": 16.418353136431126,
+          "r2": 0.32922477001417083
+        },
+        "plot": {
+          "mae": 16.36674965621378,
+          "rmse": 19.870047268382333,
+          "r2": 0.017538292449725823
+        },
+        "fusion": {
+          "mae": 13.096561183042901,
+          "rmse": 16.418353136431126,
+          "r2": 0.32922477001417083
+        },
+        "equal_blend": {
+          "mae": 14.258017736769716,
+          "rmse": 17.44254564441673,
+          "r2": 0.24292733093593
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "PHASE1C_VALIDATION_EXPOSED",
+      "target": "critic_score",
+      "train_films": 8995,
+      "eval_films": 2293,
+      "training_end": "2014-12-31",
+      "evaluation_start": "2015-01-01",
+      "evaluation_end": "2018-12-28",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 18.510712826681452,
+        "best_inner_mae": 18.510712826681452,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 5646,
+        "grid_scores": {
+          "0.0": 18.510712826681452,
+          "0.05": 18.513580521493775,
+          "0.1": 18.54670661910803,
+          "0.15": 18.60440702371485,
+          "0.2": 18.68251361535959,
+          "0.25": 18.785090022573126,
+          "0.3": 18.912517462952973,
+          "0.35": 19.063996830226618,
+          "0.4": 19.23863480507606,
+          "0.45": 19.435527718390915,
+          "0.5": 19.653168463075964,
+          "0.55": 19.89024558145638,
+          "0.6": 20.147471872548927,
+          "0.65": 20.421165942513866,
+          "0.7": 20.708587820605516,
+          "0.75": 21.011993302634696,
+          "0.8": 21.333035378249466,
+          "0.85": 21.669787684752517,
+          "0.9": 22.022567433402,
+          "0.95": 22.388015415840712,
+          "1.0": 22.767681742973902
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_2000_2004",
+          "train_rows": 3349,
+          "evaluation_rows": 1604,
+          "train_end": "1999-12-29",
+          "eval_start": "2000-01-01",
+          "eval_end": "2004-12-31"
+        },
+        {
+          "inner_fold": "inner_2_2005_2009",
+          "train_rows": 4953,
+          "evaluation_rows": 1749,
+          "train_end": "2004-12-31",
+          "eval_start": "2005-01-07",
+          "eval_end": "2009-12-30"
+        },
+        {
+          "inner_fold": "inner_3_2010_2014",
+          "train_rows": 6702,
+          "evaluation_rows": 2293,
+          "train_end": "2009-12-30",
+          "eval_start": "2010-01-06",
+          "eval_end": "2014-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 31,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 3939188,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "plot": {
+          "mae": 23.828862840252572,
+          "rmse": 27.51790173431712,
+          "r2": 0.08540797590044003
+        },
+        "fusion": {
+          "mae": 19.496210520585496,
+          "rmse": 24.22851841739423,
+          "r2": 0.2909930470795087
+        },
+        "equal_blend": {
+          "mae": 20.890973561897614,
+          "rmse": 24.505366741370253,
+          "r2": 0.2746974711960841
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    },
+    {
+      "fold": "PHASE1C_VALIDATION_EXPOSED",
+      "target": "audience_score",
+      "train_films": 8995,
+      "eval_films": 2293,
+      "training_end": "2014-12-31",
+      "evaluation_start": "2015-01-01",
+      "evaluation_end": "2018-12-28",
+      "inner_selection": {
+        "best_unrestricted_weight": 0.0,
+        "chosen_weight": 0.0,
+        "metadata_inner_mae": 13.074030313320696,
+        "best_inner_mae": 13.074030313320696,
+        "guardrail_min_gain_pct": 0.01,
+        "improvement_points": 0.0,
+        "n_inner_film_predictions": 5646,
+        "grid_scores": {
+          "0.0": 13.074030313320696,
+          "0.05": 13.114578369126582,
+          "0.1": 13.167310142572065,
+          "0.15": 13.23210694604998,
+          "0.2": 13.308192519226726,
+          "0.25": 13.397767636468037,
+          "0.3": 13.497824887978062,
+          "0.35": 13.606181059429701,
+          "0.4": 13.727879782597148,
+          "0.45": 13.861732288546499,
+          "0.5": 14.005362460903301,
+          "0.55": 14.16076881882445,
+          "0.6": 14.326522915310266,
+          "0.65": 14.501187380518408,
+          "0.7": 14.685832324131148,
+          "0.75": 14.879438952518957,
+          "0.8": 15.082234446453304,
+          "0.85": 15.293584417305869,
+          "0.9": 15.513447601419426,
+          "0.95": 15.742255397798491,
+          "1.0": 15.98042372649901
+        }
+      },
+      "inner_windows": [
+        {
+          "inner_fold": "inner_1_2000_2004",
+          "train_rows": 3349,
+          "evaluation_rows": 1604,
+          "train_end": "1999-12-29",
+          "eval_start": "2000-01-01",
+          "eval_end": "2004-12-31"
+        },
+        {
+          "inner_fold": "inner_2_2005_2009",
+          "train_rows": 4953,
+          "evaluation_rows": 1749,
+          "train_end": "2004-12-31",
+          "eval_start": "2005-01-07",
+          "eval_end": "2009-12-30"
+        },
+        {
+          "inner_fold": "inner_3_2010_2014",
+          "train_rows": 6702,
+          "evaluation_rows": 2293,
+          "train_end": "2009-12-30",
+          "eval_start": "2010-01-06",
+          "eval_end": "2014-12-31"
+        }
+      ],
+      "metadata_spec": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "plot_spec": {
+        "algorithm": "char_wb_3to5_TFIDF_Ridge",
+        "vocabulary_size": 25000,
+        "ridge_alpha": 10.0,
+        "train_nonzeros": 3939188,
+        "max_features": 25000,
+        "min_df": 3
+      },
+      "metrics": {
+        "metadata": {
+          "mae": 13.774128486185479,
+          "rmse": 16.99274994003512,
+          "r2": 0.3387952769135236
+        },
+        "plot": {
+          "mae": 16.58092680746698,
+          "rmse": 20.030527257596162,
+          "r2": 0.08125841010630197
+        },
+        "fusion": {
+          "mae": 13.774128486185479,
+          "rmse": 16.99274994003512,
+          "r2": 0.3387952769135236
+        },
+        "equal_blend": {
+          "mae": 14.650426920550355,
+          "rmse": 17.728232292594512,
+          "r2": 0.28031992108162473
+        }
+      },
+      "fusion_minus_metadata_mae": 0.0
+    }
+  ]
+}

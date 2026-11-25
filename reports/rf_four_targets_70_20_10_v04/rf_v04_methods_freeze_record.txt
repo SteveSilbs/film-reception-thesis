@@ -1,0 +1,51 @@
+DMC RANDOM FOREST v0.4 — TARGET-SPECIFIC SPECIFICATION FREEZE
+
+No models were fitted in this phase.
+No hyperparameters were tuned in this phase.
+No final-test observations or predictions were accessed in this phase.
+
+Frozen target-specific specifications:
+
+critic_score:
+  feature_set = all_enriched
+  raw_predictors = 63
+  excluded = none
+  RF configuration = rf_unlimited_leaf05_half
+  validation MAE = 20.684021
+  validation RMSE = 24.675448
+  validation R2 = 0.237576
+
+audience_score:
+  feature_set = all_minus_release_year
+  raw_predictors = 62
+  excluded = release_year
+  RF configuration = rf_d12_leaf05_half
+  validation MAE = 14.443592
+  validation RMSE = 17.736523
+  validation R2 = 0.302859
+
+score_gap:
+  feature_set = all_minus_us_timing
+  raw_predictors = 61
+  excluded = us_theatrical_release_day_of_year_cos|us_theatrical_release_day_of_year_sin
+  RF configuration = rf_unlimited_leaf05_half
+  validation MAE = 17.063665
+  validation RMSE = 22.161672
+  validation R2 = 0.126693
+
+absolute_gap:
+  feature_set = all_enriched
+  raw_predictors = 63
+  excluded = none
+  RF configuration = rf_d12_leaf05_sqrt
+  validation MAE = 10.966026
+  validation RMSE = 14.617660
+  validation R2 = 0.002463
+
+Selection logic:
+critic_score retained the all-enriched specification; release pattern had stable positive incremental value, and no robust pruning rule justified further removal.
+audience_score removed release_year because its omission was stable-negative under the original inclusion contrast across RF seeds and both bootstrap procedures.
+score_gap removed the U.S.-theatrical sine/cosine timing pair because its inclusion was stably detrimental in the full enriched model.
+absolute_gap retained the existing all-enriched model only as a weak benchmark because overall predictability remained near zero and further optimization was not justified.
+
+STATUS: FREEZE READY

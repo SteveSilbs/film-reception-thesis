@@ -1,0 +1,76 @@
+version: creator_age_reception_descriptive_v0.2
+analysis_status: post_v01_freeze_descriptive_age_reception_analysis_no_causal_claims
+
+inputs:
+  v01_bridge: reports/phase5l/phase5l_v01_person_film_age_bridge.csv.gz
+  v01_creator_support: reports/phase5l/phase5l_v01_creator_support.csv.gz
+  v01_hashes: reports/phase5l/phase5l_v01_output_hashes.json
+  phase1c_outcomes: data/processed/phase1c_outcomes_v01.csv.gz
+  phase1c_hashes: reports/phase1c/phase1c_v01_output_hashes.json
+
+outcomes:
+  critic_candidates:
+    - critic_score
+    - critic_score_rt
+    - tomatometer
+    - critics_score
+  audience_candidates:
+    - audience_score
+    - audience_score_rt
+    - audience_rating
+    - audienceScore
+  score_min: 0
+  score_max: 100
+  year_standardization_min_films: 20
+  primary_measures:
+    - critic_score
+    - audience_score
+  secondary_measures:
+    - score_gap
+    - absolute_score_gap
+    - critic_score_year_z
+    - audience_score_year_z
+
+analysis:
+  roles: [actor, director, writer]
+  primary_support_only_for_creator_balanced: true
+  age_band_order:
+    - "<25"
+    - "25-29"
+    - "30-34"
+    - "35-39"
+    - "40-44"
+    - "45-49"
+    - "50-54"
+    - "55-59"
+    - "60-64"
+    - "65-69"
+    - "70+"
+  release_decades:
+    start: 1970
+    end: 2020
+  minimum_creator_age_band_films_for_profile: 1
+  no_formal_null_tests: true
+  no_causal_claims: true
+
+figures:
+  dpi: 180
+  format: png
+  make_raw_age_band_profiles: true
+  make_year_standardized_profiles: true
+
+outputs:
+  report_dir: reports/phase5l
+  figures_dir: reports/figures/phase5l
+  analysis_bridge: reports/phase5l/phase5l_v02_person_film_age_reception_bridge.csv.gz
+  outcome_join_audit: reports/phase5l/phase5l_v02_outcome_join_audit.json
+  outcome_coverage: reports/phase5l/phase5l_v02_outcome_coverage_by_role_age.csv
+  era_coverage: reports/phase5l/phase5l_v02_outcome_coverage_by_role_decade.csv
+  person_film_age_profile: reports/phase5l/phase5l_v02_person_film_age_band_profile.csv
+  creator_balanced_age_profile: reports/phase5l/phase5l_v02_creator_balanced_age_band_profile.csv
+  creator_age_band_means: reports/phase5l/phase5l_v02_creator_age_band_means.csv.gz
+  protocol: reports/phase5l/phase5l_v02_analysis_protocol.json
+  compliance: reports/phase5l/phase5l_v02_design_compliance.json
+  summary: reports/phase5l/phase5l_v02_summary.json
+  hashes: reports/phase5l/phase5l_v02_output_hashes.json
+  reports_complete: reports/phase5l/phase5l_v02_reports_complete.txt

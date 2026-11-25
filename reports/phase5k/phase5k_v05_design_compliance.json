@@ -1,0 +1,39 @@
+{
+  "adjusted_reception_sensitivity_authorized": false,
+  "authorization_status": "NOT_AUTHORIZED_WEIGHTING_DIAGNOSTICS_FAILED",
+  "calibration_covariates": [
+    "pre_window_acting_film_count",
+    "canonical_prior_acting_film_count",
+    "canonical_prior_active_year_count",
+    "canonical_career_tenure_years",
+    "prior_oscar_acting_nominations_1974plus"
+  ],
+  "causal_claim_allowed": false,
+  "estimator_reception_model_fits_performed": 0,
+  "event_total_control_weight_constraint": 1.0,
+  "formal_null_hypothesis_tests_performed": 0,
+  "matched_sets_modified": false,
+  "matched_units_added": 0,
+  "matched_units_removed": 0,
+  "multi_control_maximum_event_weight": 0.8,
+  "multi_control_minimum_multiplier_vs_base": 0.2,
+  "new_reception_comparisons_performed": 0,
+  "p_values_computed": 0,
+  "phase1c_outcomes_file_opened": false,
+  "pre_freeze_unconstrained_prototype_note": "An outcome-blind unconstrained exact-tilting prototype was rejected before freeze because it failed convergence and collapsed nearly all multi-control events toward a single control. No reception outcomes were accessed before replacement by this bounded design.",
+  "reception_outcomes_read": false,
+  "singleton_control_weight": 1.0,
+  "source_freeze_commit": "3d84b97b1907757ae5a5624e4960fb87f6b9521b",
+  "source_freeze_tag": "phase5k-v0.4",
+  "source_inputs_sha256": {
+    "reports/phase5k/phase5k_v04_balance_design_compliance.json": "1d578b915cd67d58224db571c4fe2e2556e3ebd222c5067ef945ca9ba5036f08",
+    "reports/phase5k/phase5k_v04_balance_summary.csv": "225e1085e60806bb1b35fbda12609cea636c8d80313a9dd790afe61a6707a405",
+    "reports/phase5k/phase5k_v04_balance_unit_covariates.csv": "33820a32086f996b95bff9792b26f62b76800a2eb030e0ae40a7ca97efc2f87c",
+    "reports/phase5k/phase5k_v04_output_hashes.json": "c4e06f42d439342c014e245d9554693454bb2479c674428b662c70bb7cf47e0a",
+    "reports/phase5k/phase5k_v04_summary.json": "d4c71a4ff3e9548e44d7834cd1048b9219b93a89b75313e6bd88debc1dab0c89"
+  },
+  "version": "phase5k_outcome_blind_bounded_calibration_weight_freeze_v0.5",
+  "weight_acceptance_rule_predeclared_before_reception_application": true,
+  "weighting_method": "bounded_event_normalized_approximate_entropy_balancing",
+  "winner_event_weight": 1.0
+}

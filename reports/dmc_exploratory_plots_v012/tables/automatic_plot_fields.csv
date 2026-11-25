@@ -1,0 +1,248 @@
+field,field_class,raw_multilabel_genre,classification_reason,ranking_eligible_numeric,ranking_eligible_categorical,ranking_eligible_exploded_genre,statistical_ranking_eligible,generic_plot_eligible,generic_plot_reason
+film_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+title,metadata,False,detected substantive metadata role: title,False,False,False,False,False,metadata not eligible for current automatic screen
+imdb_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+tmdb_movie_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+release_date_us_rt,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_year,metadata,False,detected substantive metadata role: release_year,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+critic_score,outcome,False,direct critic/audience reception outcome,False,False,False,False,False,quarantined class=outcome
+audience_score,outcome,False,direct critic/audience reception outcome,False,False,False,False,False,quarantined class=outcome
+score_gap,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+gap_direction_class,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+is_polarized,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+tmdb_us_theatrical_pattern,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+genres_rt,metadata,True,substantive film/release/personnel metadata,False,False,False,False,False,raw multi-label genre prohibited from generic plotting
+mpa_rating,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+runtime_minutes_primary,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+original_language,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+distributor,metadata,False,detected substantive metadata role: distributor,False,False,False,False,False,metadata not eligible for current automatic screen
+imdb_director_names,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_writer_names,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_principal_cast_names,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+production_company_names,metadata,False,detected substantive metadata role: production_company,False,False,False,False,False,metadata not eligible for current automatic screen
+phase1a_scope_source,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+phase1a_identity_source,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+phase1a_identity_override_applied,audit,False,"pipeline provenance, adjudication, matching, or audit field",False,False,False,False,False,quarantined class=audit
+phase1a_feature_scope_status,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+phase1a_tmdb_release_evidence_status,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+release_date_us_tmdb_first,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+release_decade,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_month,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_quarter,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_day_of_week,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_season,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_date_rt_minus_tmdb_days,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+runtime_minutes_rt,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+runtime_minutes_imdb,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+runtime_primary_source,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+runtime_diff_imdb_minus_rt,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+runtime_abs_diff_minutes,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+imdb_start_year,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+release_year_diff_imdb_minus_rt,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+release_year_abs_diff,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+imdb_primary_title,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_original_title,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+mpa_rating_raw,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+rating_contents,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_contents_count,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+genre_primary_rt,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_count_rt,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genres_imdb,identifier,True,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+genre_primary_imdb,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+genre_count_imdb,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+genre_literal_set_match_rt_imdb,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+sound_mix,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+rt_director_names,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+rt_director_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+rt_writer_names,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+rt_writer_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+tmdb_us_limited_theatrical_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+tmdb_us_theatrical_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_director_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_director_ids,metadata,False,detected substantive metadata role: director,False,False,False,False,False,metadata not eligible for current automatic screen
+imdb_writer_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_writer_ids,metadata,False,detected substantive metadata role: writer,False,False,False,False,False,metadata not eligible for current automatic screen
+imdb_principal_cast_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_principal_cast_ids,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_principal_cast_birth_year_known_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+phase1a_metadata_version,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_contents_raw,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_date_theaters,metadata,False,detected substantive metadata role: release_date,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+release_date_streaming,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+runtime_minutes,metadata,False,detected substantive metadata role: runtime_minutes,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+genres_raw,metadata,True,detected substantive metadata role: genre,False,False,True,True,False,ranked only via dedicated exploded-genre analysis; generic plot prohibited
+original_language_raw,metadata,False,detected substantive metadata role: language,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+director_raw,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+writer_raw,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+box_office_raw,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+distributor_raw,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+sound_mix_raw,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+source_row_number,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+score_snapshot_date,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+snapshot_lag_days,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+snapshot_lag_years,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+gap_direction_t5,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+gap_direction_t10,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+gap_direction_t15,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+polarity_class,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+polarization_direction,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+rt_critic_criteria_release_era,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rt_audience_verification_release_era,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rt_joint_policy_release_era,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_on_or_after_critic_criteria_refresh,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_on_or_after_verified_audience_launch,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+is_duplicate_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+is_conflicting_duplicate_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+phase0_manual_review_required,audit,False,"pipeline provenance, adjudication, matching, or audit field",False,False,False,False,False,quarantined class=audit
+critic_review_support_available,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_critic_review_count,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+archived_fresh_critic_review_count,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+archived_rotten_critic_review_count,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+archived_top_critic_review_count,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+archived_distinct_critic_count,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_distinct_publication_count,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_review_first_date,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_review_last_date,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_tomatometer_reconstructed,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+archived_tomatometer_reconstructed_rounded,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+archived_tomatometer_error_pp,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_tomatometer_abs_error_pp,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+archived_fresh_share_wilson95_low,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+archived_fresh_share_wilson95_high,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+archived_fresh_share_wilson95_width_pp,outcome_derived,False,derived from reception outcomes or reconstructed critic measures,False,False,False,False,False,quarantined class=outcome_derived
+archived_critic_review_count_band,post_release,False,post-release reception/commercial/availability variable,False,False,False,False,False,quarantined class=post_release
+release_date_us,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_year_us,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+release_month_sin,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_month_cos,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+release_day_of_week_us,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+runtime_minutes_squared,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_action,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_adventure,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_animation,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_anime,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_biography,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_comedy,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_crime,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_documentary,metadata,False,detected substantive metadata role: documentary_flag,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_drama,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_fantasy,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_history,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_holiday,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_horror,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_kids_family,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_lgbtq,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_music,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_musical,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_mystery_thriller,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_romance,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_sci_fi,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_sports,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+genre_sports_fitness,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+genre_war,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+genre_western,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+language_base,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+language_missing,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+language_english,metadata,False,detected substantive metadata role: english_flag,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+mpa_rating_group,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+rating_content_violence,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_language,metadata,False,substantive film/release/personnel metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+rating_content_sexual,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_nudity,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_substance,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_frightening,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_thematic,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+rating_content_peril,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+tmdb_release_pattern,metadata,False,detected substantive metadata role: release_pattern,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+director_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+director_prior_corpus_films_mean,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+director_prior_corpus_films_max,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+director_share_with_prior_corpus_film,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+director_age_mean_years,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+director_age_known_share,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_prior_corpus_films_mean,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_prior_corpus_films_max,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_share_with_prior_corpus_film,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_age_mean_years,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+writer_age_known_share,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_prior_corpus_films_mean,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_prior_corpus_films_max,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_share_with_prior_corpus_film,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_age_mean_years,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+principal_cast_age_known_share,metadata,False,substantive film/release/personnel metadata,True,False,False,True,True,eligible substantive metadata for generic automatic plotting
+phase1b_feature_version,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+phase1c_outcome_version,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+split,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+split_spec_id,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+phase1c_split_version,unknown,False,not confidently classified; quarantined from automatic screening,False,False,False,False,False,quarantined class=unknown
+imdb_person_link_count,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+imdb_person_links_json,identifier,False,"identifier, key, URL, or hash",False,False,False,False,False,quarantined class=identifier
+production_company_count,metadata,False,substantive film/release/personnel metadata,True,True,False,True,True,eligible substantive metadata for generic automatic plotting
+production_company_ids,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+production_company_origin_countries,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+production_company_links_json,metadata,False,substantive film/release/personnel metadata,False,False,False,False,False,metadata not eligible for current automatic screen
+mpa_rating_group_original,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_raw_original,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_resolved_raw_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_resolved_harmonized_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_resolved_display_group,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_resolution_method,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_confidence,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_needs_manual_review,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_conflict_reason,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_tmdb_movie_id,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_tmdb_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_tmdb_candidate_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_omdb_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_omdb_candidate_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_raw_enriched,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+mpa_rating_harmonized,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,True,eligible substantive metadata for generic automatic plotting
+mpa_rating_group_enriched,metadata,False,canonical final MPA/MPAA film metadata,False,True,False,True,False,ranked as metadata but plotted only in dedicated MPA plots 113-118
+mpa_rating_final_source,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_confidence,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_needs_manual_review,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_version,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_enrichment_generated_at_utc,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_raw_enriched_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_harmonized_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_group_enriched_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_final_source_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_confidence_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_needs_manual_review_pre_manual_closeout,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_final_mpa_rating_raw,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_review_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_resolution_method,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_authoritative_source,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_review_notes,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_reviewed,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_reviewer,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_review_date,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_identity_check_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_manual_identity_notes,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_lookup_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_title,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_year_rated,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_rating_raw,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_certificate_number,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_distributor,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_reason,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_official_mpa_source_reference,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_secondary_source_name,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_secondary_authoritative_rating_raw,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_secondary_source_reference,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_resolution_method,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_tmdb_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_tmdb_candidate_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_omdb_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_closeout_omdb_candidate_rating,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_nonmanual_override_applied,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_nonmanual_override_source,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_nonmanual_override_notes,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_nonmanual_override_original_value,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_final_status,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_rating_final_evidence_class,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_finalization_version,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit
+mpa_finalization_generated_at_utc,audit,False,MPA enrichment/adjudication provenance or audit field,False,False,False,False,False,quarantined class=audit

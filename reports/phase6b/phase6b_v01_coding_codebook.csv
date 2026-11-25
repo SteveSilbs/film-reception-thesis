@@ -1,0 +1,13 @@
+code_id,code_name,status,definition,phase6ar_expected_direction,coding_scale
+C01,acting_performance,primary_robust,"Attention to acting, performance, casting, character embodiment, or performer execution.",critic_higher_more,0 absent; 1 present; 2 central
+C02,emotion_heart,primary_robust,"Attention to emotional impact, heart, sentiment, empathy, poignancy, or affective connection.",audience_higher_more,0 absent; 1 present; 2 central
+C03,humor_fun,primary_robust,"Attention to humor, comedy, fun, enjoyment, amusement, or entertainment-as-fun.",critic_higher_more,0 absent; 1 present; 2 central
+C04,fan_ip_nostalgia,primary_robust,"Attention to fandom, franchise/IP continuity, adaptation, nostalgia, fan service, sequel/prequel identity, or source-material relationship.",audience_higher_more,0 absent; 1 present; 2 central
+C05,uncertainty_hedging,primary_robust,"Hedging, qualification, ambivalence, uncertainty, or explicitly mixed evaluative language.",critic_higher_more,0 absent; 1 present; 2 central
+C06,audience_orientation,secondary_robust,"Explicit framing around audiences, viewers, fans, crowds, accessibility, or who the film is for.",audience_higher_more,0 absent; 1 present; 2 central
+C07,family_accessibility,secondary_robust,"Attention to family viewing, children, broad accessibility, or age/family suitability as an evaluative frame.",audience_higher_more,0 absent; 1 present; 2 central
+C08,writing_story,secondary_mixed,"Attention to screenplay, writing, story, plot, narrative construction, dialogue, premise, or ending.",audience_higher_more_tentative,0 absent; 1 present; 2 central
+C09,blockbuster_spectacle,secondary_mixed,"Attention to spectacle, scale, action construction, set pieces, blockbuster mechanics, effects, or event-film qualities.",audience_higher_more_tentative,0 absent; 1 present; 2 central
+C10,prestige_awards,contextual_inconsistent,"Explicit prestige, awards, serious-art, acclaim, or awards-season framing. Retained because dictionary and broader prestige measure disagreed after conditioning.",no_directional_claim,0 absent; 1 present; 2 central
+C11,evaluative_valence,contextual_not_explanatory,Overall positive/negative evaluative stance. Used descriptively only because Phase 6A-R showed pooled valence was largely critic-score-dependent.,no_independent_disagreement_claim,-2 strongly negative; -1 negative; 0 mixed/neutral; 1 positive; 2 strongly positive
+C12,emergent_other,exploratory_memo_only,Substantively important discourse not captured by C01-C11. May motivate discussion but cannot become a confirmatory Phase 6B finding without separate labeling.,none,free-text memo plus 0/1 flag

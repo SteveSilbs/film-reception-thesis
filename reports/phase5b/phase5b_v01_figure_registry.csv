@@ -1,0 +1,6 @@
+figure_id,figure_type,path,recommended_placement,description,selection_role,uses_2019_2023
+P5B_F01,predictor_association_heatmap,reports/figures/phase5b/phase5b_v01_predictor_association_heatmap.png,appendix,Target-free association structure among the 64 frozen base predictors.,diagnostic_only,False
+P5B_F02,interaction_temporal_stability,reports/figures/phase5b/phase5b_v01_interaction_temporal_stability.png,main_candidate,Held-out score-gap MAE change for each predeclared interaction family across five temporal folds.,diagnostic_only,False
+P5B_F03,rarity_vs_regression_error,reports/figures/phase5b/phase5b_v01_rarity_vs_regression_error.png,main_candidate,Cross-fitted V1 score-gap error by target-free feature-space rarity decile.,diagnostic_only,False
+P5B_F04,release_pattern_regression_error,reports/figures/phase5b/phase5b_v01_release_pattern_regression_error.png,main_candidate,Cross-fitted V1 regression error by release-pattern subgroup.,diagnostic_only,False
+P5B_F05,parametric_influence,reports/figures/phase5b/phase5b_v01_parametric_influence.png,appendix,Classical leverage and Cook's D for the OLS core37 companion; not HGB influence.,diagnostic_only,False

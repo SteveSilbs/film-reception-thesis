@@ -1,0 +1,98 @@
+RF v0.1 ROW-LEVEL DISTRIBUTION AND STANDARD DEVIATION SUMMARY
+==================================================================
+
+critic_score — validation
+N: 2642
+MAE: 20.710130
+RMSE: 24.708986
+Median AE: 19.258843
+R2: 0.235502
+Actual-score SD: 28.264991
+Prediction SD: 14.723071
+Residual SD: 23.894391
+Absolute-error SD: 13.479365
+Residual mean: 6.309375
+
+critic_score — test
+N: 1312
+MAE: 21.712935
+RMSE: 25.214337
+Median AE: 19.861797
+R2: 0.128572
+Actual-score SD: 27.020749
+Prediction SD: 13.521232
+Residual SD: 23.019581
+Absolute-error SD: 12.823282
+Residual mean: 10.308519
+
+audience_score — validation
+N: 2642
+MAE: 14.738232
+RMSE: 18.040767
+Median AE: 12.986206
+R2: 0.278737
+Actual-score SD: 21.246650
+Prediction SD: 11.764033
+Residual SD: 17.567051
+Absolute-error SD: 10.406478
+Residual mean: 4.121263
+
+audience_score — test
+N: 1312
+MAE: 20.096104
+RMSE: 23.737527
+Median AE: 18.880059
+R2: -0.116810
+Actual-score SD: 22.470435
+Prediction SD: 11.517677
+Residual SD: 20.365326
+Absolute-error SD: 12.638770
+Residual mean: 12.208186
+
+score_gap — validation
+N: 2642
+MAE: 17.124262
+RMSE: 22.208690
+Median AE: 13.964530
+R2: 0.122984
+Actual-score SD: 23.719268
+Prediction SD: 7.438811
+Residual SD: 22.201376
+Absolute-error SD: 14.144303
+Residual mean: -0.715114
+
+score_gap — test
+N: 1312
+MAE: 19.660515
+RMSE: 25.615066
+Median AE: 15.478608
+R2: 0.107046
+Actual-score SD: 27.117305
+Prediction SD: 6.831902
+Residual SD: 25.372862
+Absolute-error SD: 16.425633
+Residual mean: 3.583318
+
+absolute_gap — validation
+N: 2642
+MAE: 10.964010
+RMSE: 14.615557
+Median AE: 8.792426
+R2: 0.002750
+Actual-score SD: 14.638469
+Prediction SD: 2.224955
+Residual SD: 14.406544
+Absolute-error SD: 9.666456
+Residual mean: 2.478822
+
+absolute_gap — test
+N: 1312
+MAE: 13.378179
+RMSE: 17.660097
+Median AE: 10.724122
+R2: -0.068999
+Actual-score SD: 17.087167
+Prediction SD: 2.068891
+Residual SD: 17.023077
+Absolute-error SD: 11.532767
+Residual mean: 4.723849

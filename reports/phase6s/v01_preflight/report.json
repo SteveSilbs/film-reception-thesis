@@ -1,0 +1,238 @@
+{
+  "canonical_master": {
+    "blank_film_id_count": 0,
+    "nonmissing_film_id_count": 13180,
+    "row_count": 13180,
+    "unique_film_id_count": 13180
+  },
+  "canonical_master_path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "checks": {
+    "both_sentiment_libraries_ready": true,
+    "canonical_film_coverage": true,
+    "canonical_ge5": true,
+    "canonical_master_row_count": true,
+    "canonical_top_ge3": true,
+    "canonical_unique_ids": true,
+    "complete_binary_reference_labels": true,
+    "expected_csv_rows": true,
+    "expected_distinct_rows": true,
+    "expected_duplicate_review_ids": true,
+    "expected_nonempty_text_rows": true,
+    "frozen_phase6a_source_inventory": true,
+    "no_cleaned_empty_canonical_text": true,
+    "no_conflicting_duplicates": true,
+    "no_missing_review_ids": true,
+    "pinned_csv_sha256": true,
+    "zero_state_sentiment_disagreements": true
+  },
+  "data_handling": "AGGREGATES_AND_SYNTHETIC_FIXTURES_ONLY_NO_RAW_TEXT_OR_REVIEW_IDS",
+  "design_config_path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\config\\phase6s_design_freeze_v01.json",
+  "design_config_sha256": "a8d1b29d301a22a92916bf7401cf6531e835629dcd0a102b57e0a9a7c308c492",
+  "failed_checks": [],
+  "phase": "6S",
+  "prior_audit_path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\phase6a_sentiment_readiness_v01\\audit.json",
+  "prior_phase6a_source_verification": {
+    "all_present_and_unchanged": true,
+    "files": [
+      {
+        "audit_normalized_sha256": "30f02c2e72af6dcb83cf280f9afbc8b70cedb08600e4c92de7c0a6a2d9dc5e06",
+        "current_normalized_sha256": "30f02c2e72af6dcb83cf280f9afbc8b70cedb08600e4c92de7c0a6a2d9dc5e06",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "src/dmc_thesis/phase6a.py",
+        "syntax_ok": true
+      },
+      {
+        "audit_normalized_sha256": "7111889853c92e2effb935d4b9d30178a895236772e22491b20446a30c297515",
+        "current_normalized_sha256": "7111889853c92e2effb935d4b9d30178a895236772e22491b20446a30c297515",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "src/dmc_thesis/phase6ar.py",
+        "syntax_ok": true
+      },
+      {
+        "audit_normalized_sha256": "5439e819449b738feb6b4257661b431761ba2a9fbdcfc25102cd7f673f89ed16",
+        "current_normalized_sha256": "5439e819449b738feb6b4257661b431761ba2a9fbdcfc25102cd7f673f89ed16",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "scripts/build_phase6a_review_language_analysis_v01.py",
+        "syntax_ok": true
+      },
+      {
+        "audit_normalized_sha256": "e4e22e6f0562f54b88be0f90cb1255c402f46a75d6fd2105181a454a14e91db0",
+        "current_normalized_sha256": "e4e22e6f0562f54b88be0f90cb1255c402f46a75d6fd2105181a454a14e91db0",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "scripts/build_phase6ar_review_language_robustness_v01.py",
+        "syntax_ok": true
+      },
+      {
+        "audit_normalized_sha256": "cc85bd1beb6722cd9785699bfe6bbff61fe9746d447b0db21829be5985e13625",
+        "current_normalized_sha256": "cc85bd1beb6722cd9785699bfe6bbff61fe9746d447b0db21829be5985e13625",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "tests/test_phase6a.py",
+        "syntax_ok": true
+      },
+      {
+        "audit_normalized_sha256": "7aef02188e2eaea203c9d9272dc3fddb1da3d7c5afcbee4f7667a5fc55315a58",
+        "current_normalized_sha256": "7aef02188e2eaea203c9d9272dc3fddb1da3d7c5afcbee4f7667a5fc55315a58",
+        "exists": true,
+        "matches_prior_inventory": true,
+        "relative_path": "tests/test_phase6ar.py",
+        "syntax_ok": true
+      }
+    ]
+  },
+  "review_diagnostics": {
+    "canonical_counts": {
+      "date_1800_01_01_rows": 12,
+      "empty_review_text_rows": 37457,
+      "nonempty_review_text_rows": 949675,
+      "reference_negative_rows": 349741,
+      "reference_positive_rows": 637391,
+      "review_rows": 987132,
+      "score_eligible_review_rows": 949675,
+      "top_critic_score_eligible_rows": 290878
+    },
+    "canonical_films_ge3_top_critic_text_reviews": 11196,
+    "canonical_films_ge5_text_reviews": 12647,
+    "canonical_films_with_text": 13079,
+    "canonical_films_without_text": 101,
+    "canonical_review_years": {
+      "1800": 12,
+      "1970": 1,
+      "1971": 1,
+      "1974": 1,
+      "1976": 1,
+      "1977": 2,
+      "1978": 1,
+      "1979": 5,
+      "1980": 3,
+      "1981": 4,
+      "1982": 3,
+      "1983": 3,
+      "1984": 4,
+      "1985": 6,
+      "1986": 4,
+      "1987": 2,
+      "1988": 7,
+      "1989": 5,
+      "1990": 13,
+      "1991": 13,
+      "1992": 13,
+      "1993": 16,
+      "1994": 15,
+      "1995": 19,
+      "1996": 19,
+      "1997": 12,
+      "1998": 18,
+      "1999": 10,
+      "2000": 31588,
+      "2001": 20302,
+      "2002": 32399,
+      "2003": 33529,
+      "2004": 34040,
+      "2005": 33935,
+      "2006": 31651,
+      "2007": 36007,
+      "2008": 34830,
+      "2009": 35879,
+      "2010": 35689,
+      "2011": 37715,
+      "2012": 36233,
+      "2013": 40397,
+      "2014": 40014,
+      "2015": 43239,
+      "2016": 48132,
+      "2017": 49350,
+      "2018": 62640,
+      "2019": 70577,
+      "2020": 42181,
+      "2021": 53247,
+      "2022": 54002,
+      "2023": 11886
+    },
+    "canonical_text_length_bins": {
+      "10_to_24": 481766,
+      "25_to_49": 366521,
+      "50_to_99": 271,
+      "under_10": 101117
+    },
+    "columns": [
+      "id",
+      "reviewId",
+      "creationDate",
+      "criticName",
+      "isTopCritic",
+      "originalScore",
+      "reviewState",
+      "publicatioName",
+      "reviewText",
+      "scoreSentiment",
+      "reviewUrl"
+    ],
+    "counts": {
+      "distinct_review_rows": 1432569,
+      "duplicate_review_ids": 12394,
+      "empty_review_text_rows": 68694,
+      "nonempty_review_text_rows": 1363875,
+      "raw_rows": 1444963,
+      "state_sentiment_comparable": 1432569
+    },
+    "label_cross_tab": {
+      "negative|negative": 477046,
+      "positive|positive": 955523
+    }
+  },
+  "review_source_path": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv",
+  "review_source_sha256": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+  "runtime_versions": {
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0",
+    "python": "3.13.7",
+    "textblob": "0.20.1",
+    "vaderSentiment": "3.3.2"
+  },
+  "status": "GO_FOR_V02_DUAL_SCORING",
+  "synthetic_model_fixtures": {
+    "html_entity_decoding": true,
+    "minimal_clean_preserves_negators_and_case": true,
+    "missing_packages": [],
+    "ready": true,
+    "tests": [
+      {
+        "fixture": "strong_positive",
+        "passed": true,
+        "textblob_polarity": 0.9,
+        "textblob_subjectivity": 0.933333,
+        "vader_compound": 0.9311
+      },
+      {
+        "fixture": "strong_negative",
+        "passed": true,
+        "textblob_polarity": -0.966667,
+        "textblob_subjectivity": 0.9,
+        "vader_compound": -0.9139
+      },
+      {
+        "fixture": "factual_neutral",
+        "passed": true,
+        "textblob_polarity": 0.0,
+        "textblob_subjectivity": 0.0,
+        "vader_compound": 0.0
+      }
+    ],
+    "textblob_version": "0.20.1",
+    "vaderSentiment_version": "3.3.2"
+  },
+  "version": "v0.1",
+  "warnings": [
+    "Historical text excerpts are post-outcome measurements, not pre-release predictors.",
+    "Fresh/Rotten and scoreSentiment are correlated label fields, not independent validation.",
+    "Review dates (especially 1800 placeholders) are not reliable substitutes for film release years.",
+    "Sentiment is scored from excerpts; mixed tone and movie subject-matter can affect accuracy.",
+    "Analyst must still review Phase 6A function bodies before v0.2 reuses shared code.",
+    "The current preflight makes no sentiment claims about actual films."
+  ]
+}

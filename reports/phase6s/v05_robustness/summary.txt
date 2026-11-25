@@ -1,0 +1,18 @@
+DMC Phase 6S v0.5 — Frozen v0.4 robustness extension
+STATUS: PASS_V05_ROBUSTNESS_COMPUTATIONAL_ONLY
+Film rows=13180 review support=949675
+S4: formal film-bootstrap comparison of historical slopes (raw units and era-standardized effects):
+  textblob: raw period difference=+23.199943; 95% CI [+13.589356, +33.414903]; BH q=0.002
+  vader: raw period difference=+11.793511; 95% CI [+7.483173, +15.852044]; BH q=0.002
+S4: deterministic five-fold retrospective held-out film-level R2/MAE (not pre-release prediction):
+  discovery_1970_2014 baseline: out-of-fold R2=0.535166; delta vs baseline=+0.000000; MAE delta=+0.000000
+  discovery_1970_2014 textblob: out-of-fold R2=0.535747; delta vs baseline=+0.000582; MAE delta=-0.008249
+  discovery_1970_2014 vader: out-of-fold R2=0.536683; delta vs baseline=+0.001518; MAE delta=-0.016949
+  discovery_1970_2014 both: out-of-fold R2=0.536598; delta vs baseline=+0.001432; MAE delta=-0.016036
+  replication_2015_2023 baseline: out-of-fold R2=0.349527; delta vs baseline=+0.000000; MAE delta=+0.000000
+  replication_2015_2023 textblob: out-of-fold R2=0.356953; delta vs baseline=+0.007427; MAE delta=-0.096486
+  replication_2015_2023 vader: out-of-fold R2=0.363712; delta vs baseline=+0.014186; MAE delta=-0.168922
+  replication_2015_2023 both: out-of-fold R2=0.363867; delta vs baseline=+0.014341; MAE delta=-0.176427
+S5: 18 paired support checks across 3/5/10 min reviews per critic group; numerical effects only, no accuracy claims.
+S3: NOT_ROBUST_IN_V04; no new S3 model selected.
+No annotations consumed and no frozen artifacts overwritten.

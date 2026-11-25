@@ -1,0 +1,20 @@
+DMC CHAPTER 3 — ACTOR TRAJECTORY STATISTICAL AUDIT v0.4
+STATUS: PASS_FIXED_COHORT_PERTURBATION_AND_COHORT_AUDIT
+Canonical unique films: 13,180; frozen actors: 3,773; actor film rows: 47,781
+Frozen actor parity with v0.2: AVAILABLE_REQUIRE_STRICT_PARITY
+Perturbation strengths: [0.1, 0.25, 0.5, 1.0]; 500 replicates per strength; reestimated annual means for [0.25, 1.0]
+critic: raw negative 58.65%; centered negative 64.30%; delta +5.65 pp
+  neutral ±1 point/decade: raw negative 55.53%; centered negative 60.72%
+  strength 0.10: median delta +5.38 pp (2.5–97.5%: [+4.88, +5.86]; full sample +5.65)
+  strength 0.25: median delta +5.04 pp (2.5–97.5%: [+4.32, +5.72]; full sample +5.65)
+  strength 0.50: median delta +4.56 pp (2.5–97.5%: [+3.60, +5.43]; full sample +5.65)
+  strength 1.00: median delta +3.60 pp (2.5–97.5%: [+2.69, +4.60]; full sample +5.65)
+audience: raw negative 62.50%; centered negative 59.98%; delta -2.52 pp
+  neutral ±1 point/decade: raw negative 57.75%; centered negative 54.57%
+  strength 0.10: median delta -2.78 pp (2.5–97.5%: [-3.26, -2.33]; full sample -2.52)
+  strength 0.25: median delta -2.86 pp (2.5–97.5%: [-3.60, -2.15]; full sample -2.52)
+  strength 0.50: median delta -2.73 pp (2.5–97.5%: [-3.54, -1.93]; full sample -2.52)
+  strength 1.00: median delta -2.57 pp (2.5–97.5%: [-3.31, -1.67]; full sample -2.52)
+Cohort comparisons require pooled common film-count/span support and remain descriptive.
+Multiplier percentile bars are sensitivity diagnostics, NOT classical 95% confidence intervals.
+Figures: 5; outputs: C:\Users\steph\OneDrive\Documents\DMC_Thesis\dmc-film-reception-thesis\reports\chapter3\actor_trajectory_statistical_audit_v04

@@ -1,0 +1,7 @@
+family,role,outcome,n_rows,n_parameters_tested,wald_statistic,p_value,p_adjust_holm_6_models,significant_holm05
+late_starter_interaction,actor,critic_score,38028,4,9.29966453063571,0.0540305091255549,0.19957355267956448,False
+late_starter_interaction,actor,audience_score,38028,4,32.70679767645497,1.3714932440151223e-06,8.228959464090734e-06,True
+late_starter_interaction,director,critic_score,3582,4,9.4928977225817,0.04989338816989112,0.19957355267956448,False
+late_starter_interaction,director,audience_score,3582,4,4.807126384099604,0.307666057984223,0.4012933059487966,False
+late_starter_interaction,writer,critic_score,4707,4,13.269322024562085,0.010032128624287918,0.050160643121439585,False
+late_starter_interaction,writer,audience_score,4707,4,5.9800029203732885,0.2006466529743983,0.4012933059487966,False

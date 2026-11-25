@@ -1,0 +1,54 @@
+{
+  "feature": {
+    "feature_minutes_boundary": 40,
+    "feature_review_or_identity_pending": 1589,
+    "feature_usable_provisionally": 14903,
+    "final_exclusions_made": 0,
+    "phase": "0B_provisional_feature_scope_v0.7",
+    "seed_rows": 16492,
+    "status_counts": {
+      "feature_confirmed_imdb_movie_gt40": 14897,
+      "feature_provisional_rt_runtime_fallback_gt40": 6,
+      "identity_pending": 1589
+    },
+    "target_scores_used": false,
+    "working_identity_rows": 14903
+  },
+  "identity": {
+    "completed_manual_accepts_incorporated": 0,
+    "frozen_v05_auto_accepted_rows": 14903,
+    "identity_rows_pending_or_unresolved": 1589,
+    "identity_semantics": "provisional_working_bridge_not_final_v0.6_identity_freeze",
+    "later_update_policy": "rerun_v0.7_after_new_valid_v0.6_manual_decisions; do_not_rewrite_prior_source_evidence",
+    "manual_adjudication_loaded": true,
+    "manual_adjudication_progress": {
+      "completed_rows": 0,
+      "completion_share": 0.0,
+      "context_rows_modified": 0,
+      "decision_counts": {},
+      "pending_rows": 1589,
+      "phase": "0B_structured_manual_adjudication_v0.6",
+      "require_complete": false,
+      "target_scores_used": false,
+      "worksheet_rows": 1589
+    },
+    "phase": "0B_provisional_identity_bridge_v0.7",
+    "seed_rows": 16492,
+    "target_scores_used": false,
+    "working_imdb_ids_populated": 14903
+  },
+  "input_hashes": {
+    "imdb_title_basics_sha256": "45a187d9d7b0a6e2d340cd6ac00ba5ca679b8df0aa608f456f6b4c23f0923239",
+    "v05_resolution_sha256": "ea5ce642ea135a73c1fa4c499ad850eb1dea72aa3736f51b84bdbac0c1fb7da5",
+    "v06_adjudication_sha256": "0d6793d9223b41053b8ba883d446775b24b334d7895b8183f69fb3e01d8a53fd"
+  },
+  "manual_review_may_continue": true,
+  "output_hashes": {
+    "working_feature_scope_sha256": "0f2acb77f3c365e337fa913ecb29cdb48dcbecec5557b6aa98706444819bbc2b",
+    "working_identity_sha256": "32b4c8b996c5605515c5f444ea8b80453520201e84b9cade018ca48a7eca2113",
+    "working_imdb_basics_sha256": "1956dbd9740f1b9720b67a7c7e7b1231a5a5a78d81f30a06ef2e0c2a12709cb7"
+  },
+  "phase": "0B_provisional_scope_bridge_v0.7",
+  "scope_is_final": false,
+  "target_scores_used": false
+}

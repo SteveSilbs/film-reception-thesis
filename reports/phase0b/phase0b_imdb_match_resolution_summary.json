@@ -1,0 +1,46 @@
+{
+  "accepted_imdb_ids": 14084,
+  "ambiguous_manual_review_rows": 304,
+  "auto_acceptance_is_rule_based_not_probabilistic": true,
+  "confidence_tier_counts": {
+    "high": 14084,
+    "low": 124,
+    "medium": 864,
+    "unresolved": 1420
+  },
+  "films_with_candidates": 15072,
+  "high_confidence_auto_matches": 14084,
+  "input_hashes": {
+    "phase0b_external_match_seed_sha256": "902b252729b293d0a18fa6b98437be4c1230aa1443a5147e1a1a4038a7793916",
+    "phase0b_imdb_basics_candidates_sha256": "84660ce87d9d7676660abc0575cfacd7da40bd6de763bff3acecb03001177856"
+  },
+  "manual_review_rows": 988,
+  "match_resolution_thresholds": {
+    "manual_medium_min_score": 60.0,
+    "multi_max_runtime_diff": 5.0,
+    "multi_min_margin": 15.0,
+    "multi_min_score": 85.0,
+    "severe_runtime_conflict_minutes": 20,
+    "singleton_exact_year_max_runtime_diff": 10.0,
+    "singleton_min_score": 70.0,
+    "singleton_offset_year_max_runtime_diff": 5.0
+  },
+  "output_hashes": {
+    "phase0b_imdb_accepted_matches_sha256": "dd1faba1233d09cedf090bab6e9ca04a38889c3efd9e0e41f03921e11ccf468b",
+    "phase0b_imdb_match_resolution_sha256": "157475bc021b9e3a52ecb44df5635e49a23588aaec298240f3c36f107994f175",
+    "phase0b_imdb_ranked_candidates_sha256": "d18e3c639d7b7100950da031290266d7204d1e33d07a7c160bd036321c41a89e"
+  },
+  "phase": "0B_match_resolution_v0.2",
+  "proposed_imdb_ids": 15072,
+  "ranked_candidate_rows": 16476,
+  "scoring_version": "imdb_basics_identity_v0.2",
+  "seed_rows": 16492,
+  "status_counts": {
+    "ambiguous_manual_review": 304,
+    "high_confidence_auto_match": 14084,
+    "manual_review": 684,
+    "unmatched_second_pass": 1420
+  },
+  "target_scores_used": false,
+  "unmatched_second_pass_rows": 1420
+}

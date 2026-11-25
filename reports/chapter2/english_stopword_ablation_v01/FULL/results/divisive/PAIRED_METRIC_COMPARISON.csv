@@ -1,0 +1,13 @@
+experiment,comparison_key,metric,none,english,delta_english_minus_none,improvement,improvement_percent,better,quick_unreportable
+divisive,model=tfidf_ridge_oof; n=12647; target=absolute_gap,mae,9.95386049,9.92785433,-0.02600616,0.02600616,0.26127,english,false
+divisive,model=tfidf_ridge_oof; n=12647; target=absolute_gap,r2,0.13406915,0.13885073,0.00478159,0.00478159,3.56651,english,false
+divisive,model=tfidf_ridge_oof; n=12647; target=absolute_gap,rmse,12.83609548,12.80060659,-0.03548889,0.03548889,0.27648,english,false
+divisive,model=tfidf_ridge_oof; n=12647; target=signed_gap,mae,12.70339912,12.67532896,-0.02807016,0.02807016,0.22097,english,false
+divisive,model=tfidf_ridge_oof; n=12647; target=signed_gap,r2,0.39793142,0.40100942,0.00307799,0.00307799,0.7735,english,false
+divisive,model=tfidf_ridge_oof; n=12647; target=signed_gap,rmse,16.87022332,16.82704471,-0.04317861,0.04317861,0.25595,english,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=absolute_gap,mae,10.45402072,10.45402072,0.0,0.0,0.0,tied,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=absolute_gap,r2,-0.0450849,-0.0450849,0.0,0.0,0.0,tied,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=absolute_gap,rmse,14.10155869,14.10155869,0.0,0.0,0.0,tied,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=signed_gap,mae,16.92891595,16.92891595,0.0,0.0,0.0,tied,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=signed_gap,r2,-0.00878467,-0.00878467,0.0,0.0,0.0,tied,false
+divisive,model=training_fold_median_baseline_oof; n=12647; target=signed_gap,rmse,21.83720687,21.83720687,0.0,0.0,0.0,tied,false

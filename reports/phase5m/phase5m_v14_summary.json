@@ -1,0 +1,74 @@
+{
+  "causal_claims_made": 0,
+  "full_msm_claim_made": false,
+  "primary_C1_novice_results": [
+    {
+      "C0_1_estimate_z": 0.01708776453234781,
+      "C10_estimate_z": 0.017124661328189593,
+      "C1_minus_unweighted_change_z_descriptive": -0.00037086329351799716,
+      "logistic_C1_estimate_z": 0.017106116332878774,
+      "logistic_C1_p_bh": 0.47068525758126806,
+      "role": "actor",
+      "source": "critic",
+      "unweighted_estimate_z": 0.01747697962639677,
+      "v12_FE_LPM_IPCW_estimate_z": 0.0173767800047605
+    },
+    {
+      "C0_1_estimate_z": 0.05518435182363931,
+      "C10_estimate_z": 0.05526317927782688,
+      "C1_minus_unweighted_change_z_descriptive": -0.00030358559648613337,
+      "logistic_C1_estimate_z": 0.055223494770028504,
+      "logistic_C1_p_bh": 0.05989955676760688,
+      "role": "actor",
+      "source": "audience",
+      "unweighted_estimate_z": 0.05552708036651464,
+      "v12_FE_LPM_IPCW_estimate_z": 0.0554343204809112
+    },
+    {
+      "C0_1_estimate_z": 0.09545805084896762,
+      "C10_estimate_z": 0.09488272313672905,
+      "C1_minus_unweighted_change_z_descriptive": -0.0029537232241163974,
+      "logistic_C1_estimate_z": 0.09539466569366262,
+      "logistic_C1_p_bh": 0.12463591150307363,
+      "role": "director",
+      "source": "critic",
+      "unweighted_estimate_z": 0.09834838891777901,
+      "v12_FE_LPM_IPCW_estimate_z": 0.0967578748868582
+    },
+    {
+      "C0_1_estimate_z": 0.11839657344462858,
+      "C10_estimate_z": 0.11676208265633316,
+      "C1_minus_unweighted_change_z_descriptive": -0.0016758175537687214,
+      "logistic_C1_estimate_z": 0.11760674821883559,
+      "logistic_C1_p_bh": 0.06959418180741617,
+      "role": "director",
+      "source": "audience",
+      "unweighted_estimate_z": 0.11928256577260431,
+      "v12_FE_LPM_IPCW_estimate_z": 0.1187838333849984
+    },
+    {
+      "C0_1_estimate_z": 0.15710354310286645,
+      "C10_estimate_z": 0.1555581357287123,
+      "C1_minus_unweighted_change_z_descriptive": -0.002521996492316131,
+      "logistic_C1_estimate_z": 0.15632633846250668,
+      "logistic_C1_p_bh": 0.01726503553956179,
+      "role": "writer",
+      "source": "critic",
+      "unweighted_estimate_z": 0.1588483349548228,
+      "v12_FE_LPM_IPCW_estimate_z": 0.156944181980261
+    },
+    {
+      "C0_1_estimate_z": 0.1340422447056372,
+      "C10_estimate_z": 0.13284273661400448,
+      "C1_minus_unweighted_change_z_descriptive": -0.00278706599538156,
+      "logistic_C1_estimate_z": 0.1337215766019721,
+      "logistic_C1_p_bh": 0.059596042853005196,
+      "role": "writer",
+      "source": "audience",
+      "unweighted_estimate_z": 0.13650864259735365,
+      "v12_FE_LPM_IPCW_estimate_z": 0.1338653802272774
+    }
+  ],
+  "primary_C1_warning_cells": 0,
+  "version": "phase5m_bounded_logistic_ipcw_survivorship_sensitivity_v1.4"
+}

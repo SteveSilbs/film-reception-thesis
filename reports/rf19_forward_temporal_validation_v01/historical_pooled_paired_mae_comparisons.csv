@@ -1,0 +1,5 @@
+target,candidate,reference,pooled_eval_rows,mae_improvement,ci_low,ci_high,bootstrap_reps
+critic_score,rf19_forward,rf63_all_features,6955,-1.3400978489799023,-1.5526644912230807,-1.1328517115814185,5000
+critic_score,rf19_forward,median_dummy,6955,4.3388811246997445,4.024807684336643,4.65467600522441,5000
+audience_score,rf19_forward,rf62_all_minus_release_year,6955,-0.1864142015090503,-0.2762997902605384,-0.0942333446843017,5000
+audience_score,rf19_forward,median_dummy,6955,3.778488738020593,3.5468619468948357,4.014079111511905,5000

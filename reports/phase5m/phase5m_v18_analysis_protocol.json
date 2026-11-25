@@ -1,0 +1,24 @@
+{
+  "base_model": "reception ~ novice + veteran + chronological age-band indicators + creator FE + release-year FE",
+  "causal_claim_allowed": false,
+  "coefficient_change_inference": "Adjusted-minus-base and percent attenuation are descriptive; no separate formal test of coefficient change is performed.",
+  "core_model": "base + multi-label genre + runtime linear/quadratic + language indicators + MPA rating group + director/writer/principal-cast counts",
+  "extended_model": "core + frozen top-25 distributor group + production-company count/missingness",
+  "limitations": [
+    "project mix may be endogenous to professional stage",
+    "budget unavailable in frozen canonical schema",
+    "validated explicit franchise/sequel status unavailable",
+    "unmeasured release scale, marketing, collaborator quality, and other project attributes may remain",
+    "actor Rotten Tomatoes film reception is not individual acting quality"
+  ],
+  "mediation_claim_allowed": false,
+  "multiplicity": {
+    "core": "BH across six authorized role x outcome novice coefficients",
+    "extended": "BH across all v1.7-authorized extended role x outcome novice coefficients"
+  },
+  "phase": "Phase 5M v1.8",
+  "primary_question": "Does the novice-versus-established film-reception association persist after adjustment for the observed project-composition fields frozen outcome-blind in Phase 5M v1.7?",
+  "same_sample_rule": "Every adjusted model is compared only against a base model fit on the exact same person-role-film rows for that role/outcome.",
+  "status": "OBSERVED_PROJECT_MIX_SENSITIVITY",
+  "version": "phase5m_project_mix_sensitivity_v1.8"
+}

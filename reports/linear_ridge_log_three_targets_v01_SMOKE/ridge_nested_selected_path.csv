@@ -1,0 +1,5 @@
+target,outer_fold,prior_folds_used_for_selection,selected_alpha,prior_mean_mae
+critic_score,BT2,BT1,10.0,19.72701782259483
+critic_score,BT3,BT1|BT2,10.0,19.108235325510833
+critic_score,BT4,BT1|BT2|BT3,10.0,18.86311861516765
+critic_score,BT5,BT1|BT2|BT3|BT4,10.0,18.952090665584997

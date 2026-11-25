@@ -1,0 +1,9 @@
+protocol,variant,target,train_films,validation_films,mae,rmse,r2,vocabulary_size,non_top_mae_advantage
+publication_diverse_seed2026_refit,top_critics,critic_score,6071,1751,16.8730858694,19.8834800786,0.4754173692,50000,1.1041999569
+publication_diverse_seed2026_refit,top_critics,audience_score,6071,1751,14.0733036823,17.4381645545,0.2422965436,50000,0.2795690714
+publication_diverse_seed2026_refit,top_critics,signed_gap_audience_minus_critic,6071,1751,14.8026724823,18.9241330526,0.1474181257,50000,0.4024494553
+publication_diverse_seed2026_refit,top_critics,absolute_gap,6071,1751,9.6787790983,12.6011695114,0.0028428852,50000,0.0460283213
+publication_diverse_seed2026_refit,non_top_length_matched,critic_score,6071,1751,15.7688859126,18.9372185792,0.5241594009,48437,1.1041999569
+publication_diverse_seed2026_refit,non_top_length_matched,audience_score,6071,1751,13.7937346109,17.1818659011,0.2644056656,48437,0.2795690714
+publication_diverse_seed2026_refit,non_top_length_matched,signed_gap_audience_minus_critic,6071,1751,14.4002230270,18.5388396334,0.1817816688,48437,0.4024494553
+publication_diverse_seed2026_refit,non_top_length_matched,absolute_gap,6071,1751,9.6327507770,12.6418435421,-0.0036047475,48437,0.0460283213

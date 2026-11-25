@@ -1,0 +1,20 @@
+version: phase5m_synthesis_closeout_v1.9
+inputs:
+  v18_hashes: reports/phase5m/phase5m_v18_output_hashes.json
+  v18_focal: reports/phase5m/phase5m_v18_novice_focal_comparison.csv
+  v16_hashes: reports/phase5m/phase5m_v16_output_hashes.json
+  v14_hashes: reports/phase5m/phase5m_v14_output_hashes.json
+  v10_hashes: reports/phase5m/phase5m_v10_output_hashes.json
+outputs:
+  registry: reports/phase5m/phase5m_v19_results_registry.csv
+  claims: reports/phase5m/phase5m_v19_claims_registry.csv
+  limitations: reports/phase5m/phase5m_v19_limitations_registry.csv
+  compliance: reports/phase5m/phase5m_v19_design_compliance.json
+  summary: reports/phase5m/phase5m_v19_summary.json
+  hashes: reports/phase5m/phase5m_v19_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v19_reports_complete.txt
+closeout:
+  new_models_fit: 0
+  new_significance_tests: 0
+  causal_claim_allowed: false
+  mediation_claim_allowed: false

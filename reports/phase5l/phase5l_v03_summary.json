@@ -1,0 +1,160 @@
+{
+  "causal_claims_made": 0,
+  "full_band_coefficient_count": 60,
+  "models": [
+    {
+      "full_age_band_omnibus_p": 0.0501491448329729,
+      "full_age_band_omnibus_p_holm": 0.1504474344989187,
+      "full_age_band_omnibus_significant_holm05": false,
+      "outcome": "critic_score",
+      "role": "actor",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": 0.0029440345605855844,
+          "estimate_score_points_vs_midlife": 0.0799152407643933,
+          "p": 0.8955691587674796,
+          "p_bh": 0.9758678995039713,
+          "significant_fdr05": false,
+          "std_error": 0.6088288550342944
+        },
+        "young": {
+          "effect_sd_units": 0.06118822810235831,
+          "estimate_score_points_vs_midlife": 1.660942451631396,
+          "p": 0.0009927197970366248,
+          "p_bh": 0.005956318782219749,
+          "significant_fdr05": true,
+          "std_error": 0.5044498517950404
+        }
+      }
+    },
+    {
+      "full_age_band_omnibus_p": 9.16839541156785e-09,
+      "full_age_band_omnibus_p_holm": 5.50103724694071e-08,
+      "full_age_band_omnibus_significant_holm05": true,
+      "outcome": "audience_score",
+      "role": "actor",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": 0.04641103113466381,
+          "estimate_score_points_vs_midlife": 0.9266049655369915,
+          "p": 0.039874026112418054,
+          "p_bh": 0.09569766266980333,
+          "significant_fdr05": false,
+          "std_error": 0.4508913494762899
+        },
+        "young": {
+          "effect_sd_units": 0.06933808648657423,
+          "estimate_score_points_vs_midlife": 1.3843479377321197,
+          "p": 0.0002782386585142851,
+          "p_bh": 0.003338863902171421,
+          "significant_fdr05": true,
+          "std_error": 0.3808635589587208
+        }
+      }
+    },
+    {
+      "full_age_band_omnibus_p": 0.18104319791918733,
+      "full_age_band_omnibus_p_holm": 0.36208639583837465,
+      "full_age_band_omnibus_significant_holm05": false,
+      "outcome": "critic_score",
+      "role": "director",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": -0.0926869957870246,
+          "estimate_score_points_vs_midlife": -2.4194033782313973,
+          "p": 0.07248184182676318,
+          "p_bh": 0.14496368365352635,
+          "significant_fdr05": false,
+          "std_error": 1.34704677803337
+        },
+        "young": {
+          "effect_sd_units": 0.014912612043653482,
+          "estimate_score_points_vs_midlife": 0.38926306382367715,
+          "p": 0.7884892442526781,
+          "p_bh": 0.9461870931032138,
+          "significant_fdr05": false,
+          "std_error": 1.450996450076669
+        }
+      }
+    },
+    {
+      "full_age_band_omnibus_p": 0.0023134738045090903,
+      "full_age_band_omnibus_p_holm": 0.011567369022545453,
+      "full_age_band_omnibus_significant_holm05": true,
+      "outcome": "audience_score",
+      "role": "director",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": -0.06880454588870209,
+          "estimate_score_points_vs_midlife": -1.32008335743383,
+          "p": 0.23584993175783564,
+          "p_bh": 0.35377489763675346,
+          "significant_fdr05": false,
+          "std_error": 1.1135961442266804
+        },
+        "young": {
+          "effect_sd_units": -0.0018642019249925808,
+          "estimate_score_points_vs_midlife": -0.0357665602511142,
+          "p": 0.9758678995039713,
+          "p_bh": 0.9758678995039713,
+          "significant_fdr05": false,
+          "std_error": 1.1823767525798583
+        }
+      }
+    },
+    {
+      "full_age_band_omnibus_p": 0.022096483854828316,
+      "full_age_band_omnibus_p_holm": 0.08838593541931326,
+      "full_age_band_omnibus_significant_holm05": false,
+      "outcome": "critic_score",
+      "role": "writer",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": -0.11731420054025776,
+          "estimate_score_points_vs_midlife": -3.0992254316934917,
+          "p": 0.021217519311069945,
+          "p_bh": 0.08487007724427979,
+          "significant_fdr05": false,
+          "std_error": 1.3450966281998777
+        },
+        "young": {
+          "effect_sd_units": 0.07781552375661074,
+          "estimate_score_points_vs_midlife": 2.0557430310772777,
+          "p": 0.11765226934791534,
+          "p_bh": 0.2016896045964263,
+          "significant_fdr05": false,
+          "std_error": 1.3138220970257712
+        }
+      }
+    },
+    {
+      "full_age_band_omnibus_p": 0.26426604119188835,
+      "full_age_band_omnibus_p_holm": 0.36208639583837465,
+      "full_age_band_omnibus_significant_holm05": false,
+      "outcome": "audience_score",
+      "role": "writer",
+      "stage_coefficients": {
+        "older": {
+          "effect_sd_units": -0.11870480548134464,
+          "estimate_score_points_vs_midlife": -2.3182546556101036,
+          "p": 0.035570294373114354,
+          "p_bh": 0.09569766266980333,
+          "significant_fdr05": false,
+          "std_error": 1.1029823495935949
+        },
+        "young": {
+          "effect_sd_units": 0.05342297796344949,
+          "estimate_score_points_vs_midlife": 1.0433281692187804,
+          "p": 0.29300267208361275,
+          "p_bh": 0.390670229444817,
+          "significant_fdr05": false,
+          "std_error": 0.9921742670027096
+        }
+      }
+    }
+  ],
+  "primary_model_count": 6,
+  "ready_for_interpretation": true,
+  "stage_coefficient_count": 12,
+  "version": "creator_age_within_person_inference_v0.3"
+}

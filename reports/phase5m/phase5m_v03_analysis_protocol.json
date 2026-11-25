@@ -1,0 +1,19 @@
+{
+  "actor_interpretive_boundary": "Actor experience uses IMDb title.principals and therefore counts principal movie acting credits, not an exhaustive acting filmography.",
+  "experience_definition": "Number of unique qualifying IMDb movie credits in the same role with title startYear strictly before the DMC film release year. Same-year credits are counted separately and never arbitrarily ordered.",
+  "experience_stages": {
+    "established": "5-14 prior qualifying movie credits",
+    "novice": "0-4 prior qualifying movie credits",
+    "veteran": "15+ prior qualifying movie credits"
+  },
+  "frozen_v04_joint_model": "Reception ~ experience stage + reconstructed true-career stage + creator FE + release-year FE + chronological-age-band FE, testing whether accumulated-credit position carries information beyond elapsed career years.",
+  "frozen_v04_late_starter_sensitivity": "Repeat novice-vs-established contrast among reconstructed debut age >=35 creators if the outcome-blind support threshold is satisfied.",
+  "frozen_v04_local_same_age_band_sensitivity": "Restrict identifying variation to creator x 5-year chronological-age-band cells that contain both novice and established films; include creator-age-band FE plus release-year FE. Run only if the outcome-blind support threshold is satisfied.",
+  "frozen_v04_primary_model": "Reception ~ experience-stage indicators + creator FE + release-year FE + 5-year chronological-age-band FE; focal contrast novice vs established; two-way clustered standard errors by creator and film.",
+  "outcomes_loaded": false,
+  "phase": "Phase 5M v0.3",
+  "purpose": "Construct a professional-experience clock that varies with accumulated movie credits rather than elapsed calendar years, reducing mechanical dependence on chronological age.",
+  "reception_comparisons_performed": 0,
+  "status": "OUTCOME_BLIND_EXPERIENCE_CLOCK_AND_CROSS_CLOCK_DESIGN_FREEZE",
+  "version": "phase5m_prior_credit_experience_clock_freeze_v0.3"
+}

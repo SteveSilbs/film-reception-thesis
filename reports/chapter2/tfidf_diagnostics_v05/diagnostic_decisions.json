@@ -1,0 +1,10 @@
+{
+  "decision": "GO_TARGETED_TRAIN_ONLY_MODEL_ASSESSMENT_NO_FINAL_TEST_YET",
+  "overall_receipt": "DIAGNOSTIC_ONLY_NO_MODEL_RESELECTION",
+  "score_targets_positive_validation_r2": true,
+  "gap_targets_positive_validation_r2": false,
+  "interpretation": "Investigate signed and absolute gap instability before choosing additional candidate models; make no validation-driven selection.",
+  "next_experiments_must_be_preregistered_train_cv_only": true,
+  "final_test_remains_unscored": true,
+  "no_historical_prerelease_provenance": true
+}

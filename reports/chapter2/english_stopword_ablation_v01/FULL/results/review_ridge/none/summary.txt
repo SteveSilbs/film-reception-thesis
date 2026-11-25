@@ -1,0 +1,14 @@
+DMC Chapter 2 Cross-Corpus Text Experiment v0.1.1
+Status: PASS_COMPLETE
+Canonical films: 13,180
+Selected plot-description TextBlob and VADER sentiment:
+Retrospective review-excerpt TF-IDF Ridge validation:
+  training_mean_only all_validation: n=2,282, MAE=25.388, RMSE=28.957, R2=-0.013
+  review_excerpt_word_tfidf_ridge all_validation: n=2,282, MAE=12.422, RMSE=15.904, R2=0.694
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_5: n=2,282, MAE=12.422, RMSE=15.904, R2=0.694
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_20: n=1,613, MAE=9.637, RMSE=12.119, R2=0.798
+  review_excerpt_word_tfidf_ridge validation_reviews_ge_50: n=1,111, MAE=7.738, RMSE=9.661, R2=0.863
+IMPORTANT: review excerpts overlap the RT critic-scoring process, so review TF-IDF is NOT an independent prerelease predictor.
+IMPORTANT: Chapter 2.2 selected plot description corpus is TMDb-dominant; OMDb standalone counts need separate corpus input.
+The frozen Phase 1C test split was not used for model fitting or validation.
+Previous source files were read only, never rewritten.

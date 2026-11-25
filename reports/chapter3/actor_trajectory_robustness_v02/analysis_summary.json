@@ -1,0 +1,1122 @@
+{
+  "status": "PASS_COMPLETE",
+  "study": "EXPLORATORY_OBSERVATIONAL_NO_CAUSAL_AGE_CLAIMS",
+  "source": "panel",
+  "master_panel_parity": {
+    "status": "PASS_ALL_PANEL_FILMS_MATCH_MASTER",
+    "canonical_id_column": "imdb_id",
+    "matched_unique_films": 12214,
+    "panel_actor_film_rows": 115932
+  },
+  "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "panel_or_bridge_sha256": "5d909cd6f2472361d4b8c8ae522ba4b8c6a6cd4491554167338709c1210d8ea4",
+  "master_films": 13180,
+  "primary": {
+    "n_actors": 4428,
+    "n_film_credits": 52092,
+    "mean_critic": -1.2837246088423233,
+    "mean_audience": -1.1480216924741218
+  },
+  "prior_consistency": {
+    "critic_score": {
+      "current": -1.2837246088423233,
+      "prior": -1.2837246087381942,
+      "abs_delta": 1.0412914974722298e-10,
+      "matches_original_if_n4428": true
+    },
+    "audience_score": {
+      "current": -1.1480216924741218,
+      "prior": -1.148021692395813,
+      "abs_delta": 7.830869286351572e-11,
+      "matches_original_if_n4428": true
+    }
+  },
+  "bootstrap_replicates_per_unit": 1999,
+  "bootstrap": {
+    "n_actors": 4428,
+    "n_actor_film_rows": 52092,
+    "distinct_films": 10718,
+    "distinct_years": 54,
+    "observed": {
+      "critic_score": {
+        "raw": -1.2837246087795124,
+        "annual_mean_centered": -4.124569683593395,
+        "annual_median_centered": -5.24402716174296
+      },
+      "audience_score": {
+        "raw": -1.1480216923990016,
+        "annual_mean_centered": -2.2496773929621314,
+        "annual_median_centered": -2.654388735302975
+      }
+    },
+    "intervals": {
+      "shared_film": {
+        "critic_score": {
+          "raw": {
+            "observed": -1.2837246087795124,
+            "ci95": {
+              "observed": -1.2837246087795124,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -1.938412899901046,
+                -0.629036317657979
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.0469045720591685,
+                -0.8478700705265159
+              ],
+              "replicate_mean": -1.4455852375170704,
+              "replicate_sd": 0.2996103690232958,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -1.2837246087795124,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.057514282569145,
+                -0.5099349349898801
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.123682394467778,
+                -0.7691529667465741
+              ],
+              "replicate_mean": -1.4455852375170704,
+              "replicate_sd": 0.2996103690232958,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_mean_centered": {
+            "observed": -4.124569683593395,
+            "ci95": {
+              "observed": -4.124569683593395,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -4.780119013075084,
+                -3.4690203541117066
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -4.865774454583235,
+                -3.6919306965847354
+              ],
+              "replicate_mean": -4.288487509380769,
+              "replicate_sd": 0.29800942424658466,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -4.124569683593395,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -4.872752772345823,
+                -3.3763865948409677
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -4.978941768082896,
+                -3.6231384219864995
+              ],
+              "replicate_mean": -4.288487509380769,
+              "replicate_sd": 0.29800942424658466,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_median_centered": {
+            "observed": -5.24402716174296,
+            "ci95": {
+              "observed": -5.24402716174296,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -5.896757055113365,
+                -4.591297268372556
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -5.9838175763608605,
+                -4.796839597238633
+              ],
+              "replicate_mean": -5.402311597288224,
+              "replicate_sd": 0.29871451363999685,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -5.24402716174296,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -5.996623768281815,
+                -4.491430555204106
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -6.090910483839018,
+                -4.743813389410858
+              ],
+              "replicate_mean": -5.402311597288224,
+              "replicate_sd": 0.29871451363999685,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "centered_minus_raw": {
+            "observed": -2.840845074813883,
+            "ci95": {
+              "observed": -2.840845074813883,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.9003834458825155,
+                -2.7813067037452504
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.9019725027380274,
+                -2.7842358589725977
+              ],
+              "replicate_mean": -2.842902271863698,
+              "replicate_sd": 0.03018557349114052,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          }
+        },
+        "audience_score": {
+          "raw": {
+            "observed": -1.1480216923990016,
+            "ci95": {
+              "observed": -1.1480216923990016,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -1.6948135090582572,
+                -0.6012298757397461
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -1.7655935567481356,
+                -0.8026396569725636
+              ],
+              "replicate_mean": -1.2814434369065555,
+              "replicate_sd": 0.2458264583466356,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -1.1480216923990016,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -1.772991152686698,
+                -0.5230522321113054
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -1.85315991996294,
+                -0.7158956297231196
+              ],
+              "replicate_mean": -1.2814434369065555,
+              "replicate_sd": 0.2458264583466356,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_mean_centered": {
+            "observed": -2.2496773929621314,
+            "ci95": {
+              "observed": -2.2496773929621314,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.790363026310109,
+                -1.708991759614154
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.8513556083191607,
+                -1.9228896952083716
+              ],
+              "replicate_mean": -2.380475231511268,
+              "replicate_sd": 0.240627010438083,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -2.2496773929621314,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.863194038241617,
+                -1.636160747682646
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.9489575359111653,
+                -1.8316972858368865
+              ],
+              "replicate_mean": -2.380475231511268,
+              "replicate_sd": 0.240627010438083,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_median_centered": {
+            "observed": -2.654388735302975,
+            "ci95": {
+              "observed": -2.654388735302975,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -3.199266350041461,
+                -2.109511120564489
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.2640072297376412,
+                -2.3223859211837223
+              ],
+              "replicate_mean": -2.7872316868279867,
+              "replicate_sd": 0.2401709247846817,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -2.654388735302975,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -3.266836546652232,
+                -2.041940923953718
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.3480196997147202,
+                -2.240663307211439
+              ],
+              "replicate_mean": -2.7872316868279867,
+              "replicate_sd": 0.2401709247846817,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "centered_minus_raw": {
+            "observed": -1.1016557005631298,
+            "ci95": {
+              "observed": -1.1016557005631298,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -1.1816580364532823,
+                -1.0216533646729773
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -1.175473959944835,
+                -1.0185779746559134
+              ],
+              "replicate_mean": -1.0990317946047128,
+              "replicate_sd": 0.0398417085122319,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          }
+        }
+      },
+      "release_year": {
+        "critic_score": {
+          "raw": {
+            "observed": -1.2837246087795124,
+            "ci95": {
+              "observed": -1.2837246087795124,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.2685425374243193,
+                -0.29890668013470556
+              ],
+              "two_sided_centered_p": 0.009,
+              "tail_count": 17,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.3974735827541362,
+                -0.5587488992243194
+              ],
+              "replicate_mean": -1.4391552701620585,
+              "replicate_sd": 0.467219755887261,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -1.2837246087795124,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.4197244373923863,
+                -0.1477247801666386
+              ],
+              "two_sided_centered_p": 0.009,
+              "tail_count": 17,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.503502076542183,
+                -0.47812358798006904
+              ],
+              "replicate_mean": -1.4391552701620585,
+              "replicate_sd": 0.467219755887261,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_mean_centered": {
+            "observed": -4.124569683593395,
+            "ci95": {
+              "observed": -4.124569683593395,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -4.726997780550822,
+                -3.5221415866359687
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -4.802419823172756,
+                -3.7321153959722624
+              ],
+              "replicate_mean": -4.260110031742732,
+              "replicate_sd": 0.2759272709288156,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -4.124569683593395,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -4.8055602306685365,
+                -3.443579136518254
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -4.892488789971158,
+                -3.6392315036551897
+              ],
+              "replicate_mean": -4.260110031742732,
+              "replicate_sd": 0.2759272709288156,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_median_centered": {
+            "observed": -5.24402716174296,
+            "ci95": {
+              "observed": -5.24402716174296,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -5.832152058004757,
+                -4.6559022654811635
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -5.894587776497237,
+                -4.822617869326079
+              ],
+              "replicate_mean": -5.362392334882401,
+              "replicate_sd": 0.27821815134369277,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -5.24402716174296,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -5.905500363569751,
+                -4.5825539599161695
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -5.972441430123828,
+                -4.760646071797557
+              ],
+              "replicate_mean": -5.362392334882401,
+              "replicate_sd": 0.27821815134369277,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "centered_minus_raw": {
+            "observed": -2.840845074813883,
+            "ci95": {
+              "observed": -2.840845074813883,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -3.409604112774437,
+                -2.2720860368533287
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.3496426743086785,
+                -2.228902136334033
+              ],
+              "replicate_mean": -2.8209547615806736,
+              "replicate_sd": 0.2918319770773426,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          }
+        },
+        "audience_score": {
+          "raw": {
+            "observed": -1.1480216923990016,
+            "ci95": {
+              "observed": -1.1480216923990016,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.4449429060407137,
+                0.14889952124271044
+              ],
+              "two_sided_centered_p": 0.078,
+              "tail_count": 155,
+              "exclude_zero": false,
+              "p_less_alpha": false,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.6271685411080066,
+                -0.10998037116770394
+              ],
+              "replicate_mean": -1.2941873913890427,
+              "replicate_sd": 0.6424159348030509,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -1.1480216923990016,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.6620292781345345,
+                0.3659858933365312
+              ],
+              "two_sided_centered_p": 0.078,
+              "tail_count": 155,
+              "exclude_zero": false,
+              "p_less_alpha": false,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.8394946619364947,
+                0.01768072809687403
+              ],
+              "replicate_mean": -1.2941873913890427,
+              "replicate_sd": 0.6424159348030509,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_mean_centered": {
+            "observed": -2.2496773929621314,
+            "ci95": {
+              "observed": -2.2496773929621314,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.862767683239869,
+                -1.6365871026843941
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -2.9584212534225256,
+                -1.8157521108427224
+              ],
+              "replicate_mean": -2.3666861166696362,
+              "replicate_sd": 0.28656367413691214,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -2.2496773929621314,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -2.9660331023326973,
+                -1.5333216835915655
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.0369922645629437,
+                -1.7555167066477595
+              ],
+              "replicate_mean": -2.3666861166696362,
+              "replicate_sd": 0.28656367413691214,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "annual_median_centered": {
+            "observed": -2.654388735302975,
+            "ci95": {
+              "observed": -2.654388735302975,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -3.201891279911404,
+                -2.1068861906945457
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.291542670428491,
+                -2.283974742666771
+              ],
+              "replicate_mean": -2.765050730949303,
+              "replicate_sd": 0.2583769032084984,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            },
+            "ci97_5_two_targets": {
+              "observed": -2.654388735302975,
+              "replicates": 1999,
+              "alpha": 0.025,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -3.2923490348988715,
+                -2.0164284357070783
+              ],
+              "two_sided_centered_p": 0.0005,
+              "tail_count": 0,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -3.390092466257329,
+                -2.2422733333298894
+              ],
+              "replicate_mean": -2.765050730949303,
+              "replicate_sd": 0.2583769032084984,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          },
+          "centered_minus_raw": {
+            "observed": -1.1016557005631298,
+            "ci95": {
+              "observed": -1.1016557005631298,
+              "replicates": 1999,
+              "alpha": 0.05,
+              "ci_method": "symmetric_absolute_error_multiplier_interval",
+              "ci": [
+                -1.9759898664650493,
+                -0.2273215346612103
+              ],
+              "two_sided_centered_p": 0.015,
+              "tail_count": 29,
+              "exclude_zero": true,
+              "p_less_alpha": true,
+              "decision_consistent": true,
+              "percentile_CI_DIAGNOSTIC_NOT_FOR_TEST": [
+                -1.8765594194753974,
+                -0.1542154002085181
+              ],
+              "replicate_mean": -1.0724987252805938,
+              "replicate_sd": 0.443254326464859,
+              "caveat": "Multiplier-error approximation conditional on cohort and annual reference; not a fully calibrated causal or population test."
+            }
+          }
+        }
+      }
+    }
+  },
+  "period_restrictions": [
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "critic_score",
+      "excluded_years": "",
+      "n_actors_with_min_films_in_period": 4428,
+      "n_actor_film_rows": 52092,
+      "n_master_films": 13180,
+      "unrestricted_same_actor_mean_slope": -1.2837246088423233,
+      "restricted_actor_mean_slope": -1.2837246087795124,
+      "difference_restricted_minus_full_same_actors": 6.281086761816823e-11,
+      "restricted_own_year_mean_centered_slope": -4.124569683593395,
+      "restricted_own_year_median_centered_slope": -5.24402716174296
+    },
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "audience_score",
+      "excluded_years": "",
+      "n_actors_with_min_films_in_period": 4428,
+      "n_actor_film_rows": 52092,
+      "n_master_films": 13180,
+      "unrestricted_same_actor_mean_slope": -1.1480216924741218,
+      "restricted_actor_mean_slope": -1.1480216923990016,
+      "difference_restricted_minus_full_same_actors": 7.512013233679227e-11,
+      "restricted_own_year_mean_centered_slope": -2.2496773929621314,
+      "restricted_own_year_median_centered_slope": -2.654388735302975
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "critic_score",
+      "excluded_years": "2023",
+      "n_actors_with_min_films_in_period": 4397,
+      "n_actor_film_rows": 51682,
+      "n_master_films": 13066,
+      "unrestricted_same_actor_mean_slope": -1.2958249607280692,
+      "restricted_actor_mean_slope": -1.299101329747781,
+      "difference_restricted_minus_full_same_actors": -0.0032763690197117334,
+      "restricted_own_year_mean_centered_slope": -4.17712627790054,
+      "restricted_own_year_median_centered_slope": -5.356486944106943
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "audience_score",
+      "excluded_years": "2023",
+      "n_actors_with_min_films_in_period": 4397,
+      "n_actor_film_rows": 51682,
+      "n_master_films": 13066,
+      "unrestricted_same_actor_mean_slope": -1.2534086683161823,
+      "restricted_actor_mean_slope": -1.4201225916886837,
+      "difference_restricted_minus_full_same_actors": -0.16671392337250146,
+      "restricted_own_year_mean_centered_slope": -2.316315686086675,
+      "restricted_own_year_median_centered_slope": -2.7109733172407333
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "critic_score",
+      "excluded_years": "2020,2021",
+      "n_actors_with_min_films_in_period": 4217,
+      "n_actor_film_rows": 49213,
+      "n_master_films": 12473,
+      "unrestricted_same_actor_mean_slope": -1.9104491061935305,
+      "restricted_actor_mean_slope": -2.7272187950767948,
+      "difference_restricted_minus_full_same_actors": -0.8167696888832643,
+      "restricted_own_year_mean_centered_slope": -4.807240151248854,
+      "restricted_own_year_median_centered_slope": -5.785925170815814
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "audience_score",
+      "excluded_years": "2020,2021",
+      "n_actors_with_min_films_in_period": 4217,
+      "n_actor_film_rows": 49213,
+      "n_master_films": 12473,
+      "unrestricted_same_actor_mean_slope": -1.8514932485955202,
+      "restricted_actor_mean_slope": -2.512314655272242,
+      "difference_restricted_minus_full_same_actors": -0.660821406676722,
+      "restricted_own_year_mean_centered_slope": -2.766525179018182,
+      "restricted_own_year_median_centered_slope": -2.9068033491936083
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "critic_score",
+      "excluded_years": "2020,2021,2022,2023",
+      "n_actors_with_min_films_in_period": 4067,
+      "n_actor_film_rows": 47190,
+      "n_master_films": 11826,
+      "unrestricted_same_actor_mean_slope": -2.1505060529936393,
+      "restricted_actor_mean_slope": -3.1656242668963053,
+      "difference_restricted_minus_full_same_actors": -1.015118213902666,
+      "restricted_own_year_mean_centered_slope": -5.02864247757165,
+      "restricted_own_year_median_centered_slope": -5.808961787862162
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "audience_score",
+      "excluded_years": "2020,2021,2022,2023",
+      "n_actors_with_min_films_in_period": 4067,
+      "n_actor_film_rows": 47190,
+      "n_master_films": 11826,
+      "unrestricted_same_actor_mean_slope": -2.3014918916083573,
+      "restricted_actor_mean_slope": -3.7370917122683536,
+      "difference_restricted_minus_full_same_actors": -1.4355998206599963,
+      "restricted_own_year_mean_centered_slope": -3.0895573848742806,
+      "restricted_own_year_median_centered_slope": -3.085847904373926
+    }
+  ],
+  "fixed_effects": [
+    {
+      "target": "critic_score",
+      "status": "PASS_APPROX_TWO_WAY_CLUSTER_SANDWICH",
+      "coefficient_name": "observed_film_order_midrank_per_10_credits",
+      "coef_per_ten_observed_films": -2.897972988750387,
+      "se_cluster_actor_and_film": 0.4241435174847312,
+      "ci95": [
+        -3.729279013853831,
+        -2.0666669636469432
+      ],
+      "p_two_sided": 8.343038836991906e-12,
+      "partial_R2": 0.0019154545019708369,
+      "n_rows": 52092,
+      "n_actors": 4428,
+      "n_films": 10718,
+      "n_years": 54,
+      "ztilde_norm": 82.2597310401422,
+      "z_norm": 288.5748603049129,
+      "mean_progress_per_ten_films": 0.8715829685940261,
+      "x_residualization": {
+        "istop": 2,
+        "iters": 203,
+        "normal_residual_ratio": 3.622155959491624e-11
+      },
+      "y_residualization": {
+        "istop": 2,
+        "iters": 194,
+        "normal_residual_ratio": 4.939500977980863e-11
+      },
+      "inference_caveat": "Approximate two-way clustered SE with high-dimensional actor FE; film outcome repeated for co-actors. Observational; distinct estimand from score points/decade."
+    },
+    {
+      "target": "audience_score",
+      "status": "PASS_APPROX_TWO_WAY_CLUSTER_SANDWICH",
+      "coefficient_name": "observed_film_order_midrank_per_10_credits",
+      "coef_per_ten_observed_films": -1.1203695889963676,
+      "se_cluster_actor_and_film": 0.32374083179947266,
+      "ci95": [
+        -1.7548899646533893,
+        -0.48584921333934594
+      ],
+      "p_two_sided": 0.000538774758863899,
+      "partial_R2": 0.0005094483830184737,
+      "n_rows": 52092,
+      "n_actors": 4428,
+      "n_films": 10718,
+      "n_years": 54,
+      "ztilde_norm": 82.2597310401422,
+      "z_norm": 288.5748603049129,
+      "mean_progress_per_ten_films": 0.8715829685940261,
+      "x_residualization": {
+        "istop": 2,
+        "iters": 203,
+        "normal_residual_ratio": 3.622155959491624e-11
+      },
+      "y_residualization": {
+        "istop": 2,
+        "iters": 194,
+        "normal_residual_ratio": 2.7515301772439245e-11
+      },
+      "inference_caveat": "Approximate two-way clustered SE with high-dimensional actor FE; film outcome repeated for co-actors. Observational; distinct estimand from score points/decade."
+    }
+  ],
+  "annual_period_trends": [
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "critic",
+      "statistic": "mean",
+      "n_films": 13180,
+      "n_years": 54,
+      "slope_points_per_decade": -0.2328533349936225,
+      "se_HAC": 1.1483684352521832,
+      "ci95_low_HAC": -2.537223186626106,
+      "ci95_high_HAC": 2.071516516638861,
+      "p_two_sided_HAC": 0.840107026471746
+    },
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "critic",
+      "statistic": "median",
+      "n_films": 13180,
+      "n_years": 54,
+      "slope_points_per_decade": -0.11390312192399381,
+      "se_HAC": 1.5107181903231157,
+      "ci95_low_HAC": -3.145380951884449,
+      "ci95_high_HAC": 2.9175747080364616,
+      "p_two_sided_HAC": 0.9401884305265406
+    },
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "audience",
+      "statistic": "mean",
+      "n_films": 13180,
+      "n_years": 54,
+      "slope_points_per_decade": -0.911852269254912,
+      "se_HAC": 0.8982831351254755,
+      "ci95_low_HAC": -2.714389252395244,
+      "ci95_high_HAC": 0.8906847138854199,
+      "p_two_sided_HAC": 0.31475551146342534
+    },
+    {
+      "restriction": "all_1970_to_2023_04",
+      "target": "audience",
+      "statistic": "median",
+      "n_films": 13180,
+      "n_years": 54,
+      "slope_points_per_decade": -1.1727018067582744,
+      "se_HAC": 1.1543768544681121,
+      "ci95_low_HAC": -3.489128433613873,
+      "ci95_high_HAC": 1.143724820097324,
+      "p_two_sided_HAC": 0.3143927629864673
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "critic",
+      "statistic": "mean",
+      "n_films": 13066,
+      "n_years": 53,
+      "slope_points_per_decade": -0.2749921004775306,
+      "se_HAC": 1.1614894755341034,
+      "ci95_low_HAC": -2.6067795209524487,
+      "ci95_high_HAC": 2.056795319997388,
+      "p_two_sided_HAC": 0.8137928234953652
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "critic",
+      "statistic": "median",
+      "n_films": 13066,
+      "n_years": 53,
+      "slope_points_per_decade": -0.14655697073908108,
+      "se_HAC": 1.5326600842359739,
+      "ci95_low_HAC": -3.223500481262124,
+      "ci95_high_HAC": 2.930386539783962,
+      "p_two_sided_HAC": 0.9241950488371977
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "audience",
+      "statistic": "mean",
+      "n_films": 13066,
+      "n_years": 53,
+      "slope_points_per_decade": -1.0407117405406017,
+      "se_HAC": 0.8703535396926527,
+      "ci95_low_HAC": -2.788019381264511,
+      "ci95_high_HAC": 0.7065959001833075,
+      "p_two_sided_HAC": 0.23733034296789504
+    },
+    {
+      "restriction": "exclude_partial_2023",
+      "target": "audience",
+      "statistic": "median",
+      "n_films": 13066,
+      "n_years": 53,
+      "slope_points_per_decade": -1.319631552082441,
+      "se_HAC": 1.1297826395505963,
+      "ci95_low_HAC": -3.587764843228804,
+      "ci95_high_HAC": 0.9485017390639221,
+      "p_two_sided_HAC": 0.24822204125866232
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "critic",
+      "statistic": "mean",
+      "n_films": 12473,
+      "n_years": 52,
+      "slope_points_per_decade": -0.7346709878328184,
+      "se_HAC": 1.1241678176037342,
+      "ci95_low_HAC": -2.9926285014112244,
+      "ci95_high_HAC": 1.5232865257455879,
+      "p_two_sided_HAC": 0.5164126196365053
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "critic",
+      "statistic": "median",
+      "n_films": 12473,
+      "n_years": 52,
+      "slope_points_per_decade": -0.7431116331225962,
+      "se_HAC": 1.5049843120995234,
+      "ci95_low_HAC": -3.765961586758789,
+      "ci95_high_HAC": 2.279738320513597,
+      "p_two_sided_HAC": 0.6236328557427236
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "audience",
+      "statistic": "mean",
+      "n_films": 12473,
+      "n_years": 52,
+      "slope_points_per_decade": -1.2477668954287329,
+      "se_HAC": 0.9065735035316833,
+      "ci95_low_HAC": -3.0686733667364066,
+      "ci95_high_HAC": 0.5731395758789408,
+      "p_two_sided_HAC": 0.1748447336697305
+    },
+    {
+      "restriction": "exclude_pandemic_2020_2021",
+      "target": "audience",
+      "statistic": "median",
+      "n_films": 12473,
+      "n_years": 52,
+      "slope_points_per_decade": -1.6327164960622376,
+      "se_HAC": 1.1580572474085216,
+      "ci95_low_HAC": -3.9587429326789483,
+      "ci95_high_HAC": 0.6933099405544734,
+      "p_two_sided_HAC": 0.16476681690008121
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "critic",
+      "statistic": "mean",
+      "n_films": 11826,
+      "n_years": 50,
+      "slope_points_per_decade": -1.2544975812521182,
+      "se_HAC": 1.0623063663926753,
+      "ci95_low_HAC": -3.3904076847667333,
+      "ci95_high_HAC": 0.8814125222624969,
+      "p_two_sided_HAC": 0.2434535319768468
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "critic",
+      "statistic": "median",
+      "n_films": 11826,
+      "n_years": 50,
+      "slope_points_per_decade": -1.4844262539298905,
+      "se_HAC": 1.4178549390166535,
+      "ci95_low_HAC": -4.335214675585959,
+      "ci95_high_HAC": 1.3663621677261788,
+      "p_two_sided_HAC": 0.30036516917503686
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "audience",
+      "statistic": "mean",
+      "n_films": 11826,
+      "n_years": 50,
+      "slope_points_per_decade": -1.9092704221145242,
+      "se_HAC": 0.6161853925489439,
+      "ci95_low_HAC": -3.148194189513762,
+      "ci95_high_HAC": -0.6703466547152863,
+      "p_two_sided_HAC": 0.0032475710379483796
+    },
+    {
+      "restriction": "exclude_2020_to_2023",
+      "target": "audience",
+      "statistic": "median",
+      "n_films": 11826,
+      "n_years": 50,
+      "slope_points_per_decade": -2.443715280045606,
+      "se_HAC": 0.8235389544786373,
+      "ci95_low_HAC": -4.099551326177874,
+      "ci95_high_HAC": -0.7878792339133376,
+      "p_two_sided_HAC": 0.004673104835839725
+    }
+  ],
+  "identification_warning": "release_year - actor_first_release_year is exactly an actor plus year fixed-effects linear combination. Cannot estimate a linear per-decade career-tenure coefficient with BOTH actor and calendar-year FE. Film-order progression is a separate estimand.",
+  "inference_warning": "Symmetric multiplier intervals and p-values are algebraically linked, but resampling approximations are exploratory. Annual reference frozen in resamples; no separate fully recalibrated null bootstrap.",
+  "limitations": [
+    "Actor-associated film scores are not acting ability",
+    "Full U.S.-theatrical selected study corpus only",
+    "Shared film scores across co-actors",
+    "Partial April 2023",
+    "Five-film eligibility may select careers and short spans",
+    "Year FE and creator FE cannot identify linear elapsed calendar-year tenure",
+    "No causal effect claims"
+  ],
+  "evidence_assessment": {
+    "critic_score": {
+      "classification": "CONSISTENT_NEGATIVE_ASSOCIATION_WITHIN_PRESPECIFIED_SENSITIVITIES",
+      "raw_cluster_two_target_97_5_intervals_both_negative": true,
+      "annual_mean_adjusted_cluster_two_target_97_5_intervals_both_negative": true,
+      "negative_in_all_restricted_periods": true,
+      "not_a_causal_conclusion": true
+    },
+    "audience_score": {
+      "classification": "MIXED_OR_INCONCLUSIVE_ON_STRICT_SENSITIVITIES",
+      "raw_cluster_two_target_97_5_intervals_both_negative": false,
+      "annual_mean_adjusted_cluster_two_target_97_5_intervals_both_negative": true,
+      "negative_in_all_restricted_periods": true,
+      "not_a_causal_conclusion": true
+    }
+  }
+}

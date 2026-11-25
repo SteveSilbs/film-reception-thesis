@@ -1,0 +1,119 @@
+version: phase5m_prior_credit_experience_clock_freeze_v0.3
+analysis_status: outcome_blind_prior_movie_experience_reconstruction_and_cross_clock_design_freeze
+
+inputs:
+  v011_true_career_bridge: reports/phase5m/phase5m_v011_true_career_age_bridge.csv.gz
+  v011_hashes: reports/phase5m/phase5m_v011_output_hashes.json
+
+  title_basics_candidates:
+    - data/raw/imdb/title.basics.tsv.gz
+    - data/raw/imdb/title.basics.tsv
+    - data/external/imdb/title.basics.tsv.gz
+    - data/external/imdb/title.basics.tsv
+    - data/raw/title.basics.tsv.gz
+    - data/raw/title.basics.tsv
+
+  title_principals_candidates:
+    - data/raw/imdb/title.principals.tsv.gz
+    - data/raw/imdb/title.principals.tsv
+    - data/external/imdb/title.principals.tsv.gz
+    - data/external/imdb/title.principals.tsv
+    - data/raw/title.principals.tsv.gz
+    - data/raw/title.principals.tsv
+
+  title_crew_candidates:
+    - data/raw/imdb/title.crew.tsv.gz
+    - data/raw/imdb/title.crew.tsv
+    - data/external/imdb/title.crew.tsv.gz
+    - data/external/imdb/title.crew.tsv
+    - data/raw/title.crew.tsv.gz
+    - data/raw/title.crew.tsv
+
+reconstruction:
+  qualifying_title_type: movie
+  minimum_year: 1888
+  maximum_year: 2023
+  pandas_chunk_size: 500000
+  actor_categories: [actor, actress]
+  count_rule: unique_qualifying_movie_titles_strictly_before_DMC_release_year
+  same_year_rule: count_separately_do_not_order_within_calendar_year
+  actor_source_limitation: title_principals_is_principal_credit_not_exhaustive_filmography
+
+experience_clock:
+  novice:
+    prior_movie_credits_min: 0
+    prior_movie_credits_max: 4
+  established:
+    prior_movie_credits_min: 5
+    prior_movie_credits_max: 14
+  veteran:
+    prior_movie_credits_min: 15
+    prior_movie_credits_max: 1000000
+  primary_future_reference: established
+  primary_future_focal_contrast: novice_vs_established
+
+future_cross_clock_design:
+  roles: [actor, director, writer]
+  future_outcomes: [critic_score, audience_score]
+  primary_sample: phase5l_v01_primary_supported_creators_with_valid_experience_clock
+  primary_model:
+    focal_predictor: experience_stage
+    fixed_effects:
+      - creator
+      - release_year
+      - chronological_age_band
+    covariance: two_way_cluster_creator_and_film
+    focal_contrast: novice_0_4_prior_movies_vs_established_5_14
+  secondary_joint_model:
+    predictors:
+      - experience_stage
+      - true_career_stage
+    fixed_effects:
+      - creator
+      - release_year
+      - chronological_age_band
+    covariance: two_way_cluster_creator_and_film
+  late_starter_sensitivity:
+    debut_age_min: 35
+    same_primary_focal_contrast: true
+  within_creator_age_band_local_sensitivity:
+    fixed_effect_unit: creator_x_5year_chronological_age_band
+    additional_fixed_effect: release_year
+    focal_contrast: novice_vs_established
+    authorization_min_creator_age_cells: 50
+
+support:
+  minimum_creator_clusters_primary_role: 100
+  minimum_creator_clusters_late_starter_role: 50
+  minimum_creator_age_cells_local_sensitivity: 50
+
+outcome_blind:
+  forbidden_column_fragments:
+    - critic_score
+    - audience_score
+    - score_gap
+    - absolute_score_gap
+    - tomatometer
+    - audience_rating
+    - reception
+  forbidden_input_fragments:
+    - phase1c
+    - phase5l_v02
+    - critic
+    - audience
+    - reception
+    - tomatometer
+
+outputs:
+  report_dir: reports/phase5m
+  experience_bridge: reports/phase5m/phase5m_v03_prior_credit_experience_bridge.csv.gz
+  person_role_credit_years: reports/phase5m/phase5m_v03_person_role_credit_year_counts.csv.gz
+  experience_support: reports/phase5m/phase5m_v03_experience_stage_support.csv
+  cross_clock_support: reports/phase5m/phase5m_v03_cross_clock_support.csv
+  local_age_band_support: reports/phase5m/phase5m_v03_creator_age_band_local_support.csv
+  reconstruction_audit: reports/phase5m/phase5m_v03_reconstruction_audit.json
+  protocol: reports/phase5m/phase5m_v03_analysis_protocol.json
+  compliance: reports/phase5m/phase5m_v03_design_compliance.json
+  summary: reports/phase5m/phase5m_v03_summary.json
+  hashes: reports/phase5m/phase5m_v03_output_hashes.json
+  reports_complete: reports/phase5m/phase5m_v03_reports_complete.txt

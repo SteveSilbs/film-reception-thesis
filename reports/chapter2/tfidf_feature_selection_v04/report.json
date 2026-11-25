@@ -1,0 +1,264 @@
+{
+  "phase": "chapter2_2_retrospective_plot_tfidf_feature_selection",
+  "version": "v0.4",
+  "status": "PASS_V04_TFIDF_TRAIN_CV_VALIDATION_ONLY",
+  "study_type": "RETROSPECTIVE_CACHE_PLOT_TEXT_NOT_CERTIFIED_PRERELEASE",
+  "population": 13180,
+  "n_train": 9002,
+  "n_validation": 2297,
+  "n_final_test_not_touched": 1881,
+  "test_transform_or_prediction_performed": false,
+  "human_prerelease_provenance_verified": false,
+  "config_sha256": "ad7fa3f52646029e01d08f2c501392d1c4aaf402c7b9f40e016fbf12afbaf492",
+  "input_hashes": {
+    "corpus": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v03_spec": "42135f1b33026235f596a5b06582c0efa09328d2bfc390b671a459efb0596b35",
+    "v03_report": "8352dfb98b5757b8b533890133dd88976782ce8d2eb209554f5e99b14fd6db44",
+    "v03_validation_metrics": "8c244e7719facf90c92958ce41d258473e19efcc1e94cff5c9322fdf35765d0f"
+  },
+  "cv": {
+    "folds": 3,
+    "grouping": "identical_nonempty_normalized_plot_text_grouped_within_train; missing_text_unique_film_group",
+    "candidates_per_target": 9,
+    "selection_rule": "minimum_pooled_out_of_fold_MAE_per_target",
+    "fold_shapes": [
+      {
+        "representation": "word_unigram",
+        "fold": 0,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 8641
+      },
+      {
+        "representation": "word_unigram",
+        "fold": 1,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 8678
+      },
+      {
+        "representation": "word_unigram",
+        "fold": 2,
+        "fit_films": 6002,
+        "holdout_films": 3000,
+        "vocab_size": 8665
+      },
+      {
+        "representation": "word_unigram_bigram",
+        "fold": 0,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 22375
+      },
+      {
+        "representation": "word_unigram_bigram",
+        "fold": 1,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 22383
+      },
+      {
+        "representation": "word_unigram_bigram",
+        "fold": 2,
+        "fit_films": 6002,
+        "holdout_films": 3000,
+        "vocab_size": 22443
+      },
+      {
+        "representation": "char_wb_3to5",
+        "fold": 0,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 25000
+      },
+      {
+        "representation": "char_wb_3to5",
+        "fold": 1,
+        "fit_films": 6001,
+        "holdout_films": 3001,
+        "vocab_size": 25000
+      },
+      {
+        "representation": "char_wb_3to5",
+        "fold": 2,
+        "fit_films": 6002,
+        "holdout_films": 3000,
+        "vocab_size": 25000
+      }
+    ]
+  },
+  "duplicate_text_audit": {
+    "training_nonempty_plot_rows": 8995,
+    "training_unique_normalized_plot_hashes": 8993,
+    "validation_nonempty_plot_rows": 2293,
+    "validation_unique_normalized_plot_hashes": 2293,
+    "train_validation_shared_plot_hash_count": 0,
+    "validation_rows_with_text_identical_to_any_training_plot": 0,
+    "note": "Hashed duplicate counts only; text and hashed per-film records are not exported."
+  },
+  "selected_models": [
+    {
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "target": "absolute_gap",
+      "cv_n": 9002,
+      "cv_folds": 3,
+      "cv_mae": 10.09039166708645,
+      "cv_rmse": 12.922421720893453,
+      "cv_r2": 0.013919850628308139
+    },
+    {
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "target": "audience_score",
+      "cv_n": 9002,
+      "cv_folds": 3,
+      "cv_mae": 16.051387023733962,
+      "cv_rmse": 19.06310567421596,
+      "cv_r2": 0.08444955173888213
+    },
+    {
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "target": "critic_score",
+      "cv_n": 9002,
+      "cv_folds": 3,
+      "cv_mae": 22.675281303550086,
+      "cv_rmse": 26.488884185469022,
+      "cv_r2": 0.08968324100159586
+    },
+    {
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "target": "signed_gap_audience_minus_critic",
+      "cv_n": 9002,
+      "cv_folds": 3,
+      "cv_mae": 15.703568772621768,
+      "cv_rmse": 19.852679712822397,
+      "cv_r2": 0.039194000458956824
+    }
+  ],
+  "validation_results": [
+    {
+      "model": "derived_selected_scores",
+      "target": "absolute_gap",
+      "representation": "derived_from_separately_selected_scores",
+      "alpha": null,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 15.080493513242685,
+      "rmse": 20.264170633948364,
+      "r2": -1.0382030668854023,
+      "v03_ridge_mae": 10.6897412237,
+      "delta_mae_vs_v03_ridge": 4.390752289542684,
+      "delta_rmse_vs_v03_ridge": 5.8954242381483635,
+      "delta_r2_vs_v03_ridge": -1.0134303779793024,
+      "v03_dummy_mae": 10.7003687179
+    },
+    {
+      "model": "selected_ridge",
+      "target": "absolute_gap",
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 10.726717768553373,
+      "rmse": 14.429617248259296,
+      "r2": -0.03347364502973127,
+      "v03_ridge_mae": 10.6897412237,
+      "delta_mae_vs_v03_ridge": 0.03697654485337232,
+      "delta_rmse_vs_v03_ridge": 0.06087085245929558,
+      "delta_r2_vs_v03_ridge": -0.008700956123631268,
+      "v03_dummy_mae": 10.7003687179
+    },
+    {
+      "model": "selected_ridge",
+      "target": "audience_score",
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 16.57846393853513,
+      "rmse": 20.024087827181834,
+      "r2": 0.0812115576629403,
+      "v03_ridge_mae": 16.7783445265,
+      "delta_mae_vs_v03_ridge": -0.19988058796486996,
+      "delta_rmse_vs_v03_ridge": -0.18668313921816448,
+      "delta_r2_vs_v03_ridge": 0.017211456253240304,
+      "v03_dummy_mae": 17.7197023503
+    },
+    {
+      "model": "selected_ridge",
+      "target": "critic_score",
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 23.832069176229634,
+      "rmse": 27.518390120625586,
+      "r2": 0.08512977698923607,
+      "v03_ridge_mae": 24.1236670384,
+      "delta_mae_vs_v03_ridge": -0.29159786217036654,
+      "delta_rmse_vs_v03_ridge": -0.19556409407441322,
+      "delta_r2_vs_v03_ridge": 0.013049565267136076,
+      "v03_dummy_mae": 25.4075978569
+    },
+    {
+      "model": "derived_selected_scores",
+      "target": "signed_gap_audience_minus_critic",
+      "representation": "derived_from_separately_selected_scores",
+      "alpha": null,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 18.858886803648826,
+      "rmse": 23.510669476353048,
+      "r2": -0.04474315008857066,
+      "v03_ridge_mae": 18.9609145383,
+      "delta_mae_vs_v03_ridge": -0.10202773465117332,
+      "delta_rmse_vs_v03_ridge": -0.08343520494695156,
+      "delta_r2_vs_v03_ridge": 0.007428374721629341,
+      "v03_dummy_mae": 19.4160242241
+    },
+    {
+      "model": "selected_ridge",
+      "target": "signed_gap_audience_minus_critic",
+      "representation": "char_wb_3to5",
+      "alpha": 10.0,
+      "n_train": 9002,
+      "n_validation": 2297,
+      "mae": 18.858885752876915,
+      "rmse": 23.510661923478075,
+      "r2": -0.044742478834769894,
+      "v03_ridge_mae": 18.9609145383,
+      "delta_mae_vs_v03_ridge": -0.10202878542308369,
+      "delta_rmse_vs_v03_ridge": -0.08344275782192412,
+      "delta_r2_vs_v03_ridge": 0.007429045975430107,
+      "v03_dummy_mae": 19.4160242241
+    }
+  ],
+  "output_sha256": {
+    "cv_results.csv": "6de367e47e242e28e32bdd9f633528564132d87832a346fc52b8b61a15b9e5c0",
+    "selected_configs.csv": "960606fe400e9d91e152d4ee808672c2aeedb62cce5814207f0a599c1372de65",
+    "validation_metrics.csv": "0bd6f290791f2eee834bc9b969474fd8a29d730a449e1a39d2454e24bc82dcd2",
+    "validation_predictions.csv": "65dd1f229abc24b7a5e53aa10503925342a03cfa9b41262b86aec22c2a3173eb",
+    "selected_train_oof_predictions.csv": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73",
+    "duplicate_text_audit.json": "7365d34ef5e848043b5fe7c889fe0240ef112df32fd5a1211e246a7f74c24793"
+  },
+  "versions": {
+    "python": "3.13.7",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "limitations": [
+    "Plot descriptions are retrospectively cached, not certified pre-release.",
+    "Validation partition was already examined in v0.3, and should not be described as pristine.",
+    "The 1,881 final-test films are unvectorized, unpredicted, and unscored by this analysis.",
+    "Selection uses train-only 3-fold grouped CV; validation metrics cannot certify future performance.",
+    "The parent thesis final-test cohort has been evaluated in earlier branches and is not globally pristine.",
+    "Missing plot text is retained as an empty string and maps to a zero sparse vector.",
+    "Potential exact train/validation duplicate plots are documented in duplicate_text_audit.json.",
+    "All existing v0.2 and v0.3 artifacts remain unmodified."
+  ]
+}

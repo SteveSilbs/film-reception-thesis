@@ -1,0 +1,44 @@
+{
+  "version": "v0.3.1-final-mpa-freeze-explicit-nonmanual-overrides",
+  "generated_at_utc": "2026-09-25T14:26:26.401685+00:00",
+  "input_master": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v02_mpa_enriched.parquet",
+  "input_closeout": "reports\\mpa_enrichment\\mpa_enrichment_v01_manual_adjudications_FINAL.csv",
+  "input_nonmanual_overrides": "reports\\mpa_enrichment\\mpa_enrichment_v03_nonmanual_overrides_FINAL.csv",
+  "nonmanual_override_rows": 151,
+  "output_master": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v03_mpa_final.parquet",
+  "rows": 13180,
+  "unique_imdb_ids": 13180,
+  "closeout_rows_merged": 960,
+  "remaining_manual_review": 0,
+  "final_status_counts": {
+    "CLASSIFIED_MPA_RATING": 10302,
+    "EXPLICIT_UNRATED": 2137,
+    "UNRESOLVED_MISSING": 741
+  },
+  "raw_rating_counts": {
+    "R": 5497,
+    "PG-13": 2798,
+    "UNRATED": 2137,
+    "PG": 1700,
+    "<MISSING>": 741,
+    "G": 257,
+    "NC-17": 35,
+    "GP": 12,
+    "M": 2,
+    "X": 1
+  },
+  "group_counts": {
+    "R": 5497,
+    "PG-13": 2798,
+    "Unrated": 2137,
+    "M/GP/PG": 1714,
+    "Missing": 741,
+    "G": 257,
+    "X/NC-17": 36
+  },
+  "closeout_review_status_counts": {
+    "unresolved_after_automated_sources": 591,
+    "genuinely_unrated": 263,
+    "resolved": 106
+  }
+}

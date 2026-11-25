@@ -1,0 +1,7 @@
+family,role,outcome,target_terms,n_rows,n_creator_clusters,n_film_clusters,wald_statistic,p_value,p_adjust_holm_family,significant_holm05
+joint_cross_clock,actor,critic_score,novice|career__early,37550,2774,9720,2.1996976733065363,0.33292140540842496,0.6658428108168499,False
+joint_cross_clock,actor,audience_score,novice|career__early,37550,2774,9720,16.21900319270356,0.0003006686902256822,0.0018040121413540932,True
+joint_cross_clock,director,critic_score,novice|career__early,3722,432,3601,4.984558441120149,0.08272121166346996,0.33088484665387985,False
+joint_cross_clock,director,audience_score,novice|career__early,3722,432,3601,2.0287237514813645,0.3626337614158999,0.6658428108168499,False
+joint_cross_clock,writer,critic_score,novice|career__early,4578,556,3557,6.221593111106454,0.04456544234753254,0.2228272117376627,False
+joint_cross_clock,writer,audience_score,novice|career__early,4578,556,3557,4.126294956349845,0.12705344196338728,0.3811603258901618,False

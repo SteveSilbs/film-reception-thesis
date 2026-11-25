@@ -1,0 +1,19 @@
+PASS — Phase 5D v0.1 frozen Model V2 paired historical benchmark complete.
+Development rows used for frozen V2 refit: 11,299 (1970-2018)
+Previously exposed historical benchmark rows evaluated: 1,881 (2019-2023)
+Historical benchmark status: PREVIOUSLY EXPOSED POST-PRIMARY HISTORICAL BENCHMARK
+Canonical Model V1 estimator refits performed in Phase 5D: 0
+Frozen Model V2 pooled estimator fits performed: 3
+Frozen M4 release-regime expert estimator fits performed: 0
+Historical benchmark primary_gap_direction_t10: V1 macro_f1=0.420171 | V2=0.431548 | improvement=+0.011377 | 95% paired bootstrap CI [-0.011818, +0.034924]
+Historical benchmark secondary_polarization_binary: V1 balanced_accuracy=0.520039 | V2=0.518004 | improvement=-0.002036 | 95% paired bootstrap CI [-0.018865, +0.013060]
+Historical benchmark secondary_score_gap_regression: V1 mae=19.267173 | V2=19.057138 | improvement=+0.210035 | 95% paired bootstrap CI [-0.011343, +0.435754]
+Model V2 candidate reselection performed in Phase 5D: NO
+Hyperparameter retuning performed in Phase 5D: NO
+Phase 5C frozen V2 specifications changed after benchmark: NO
+Retuning after viewing historical benchmark permitted: NO
+Reception & Divisiveness Atlas executed: NO (reserved for Phase 5E-R)
+Original Phase 2C Model V1 results changed: NO
+2019-2023 claimed as a new independent V2 test: NO
+A new independent V2 test claim still requires genuinely new prospective data: YES
+Next stage: Phase 5E definitive analysis package plus Phase 5E-R Reception & Divisiveness Atlas.

@@ -1,0 +1,286 @@
+{
+  "fold": "RANDOM5",
+  "train_films": 10544,
+  "eval_films": 2636,
+  "review_eligible_train": 10461,
+  "review_eligible_eval": 2618,
+  "metadata_and_review_base_spec": {
+    "metadata": {
+      "critic_score": {
+        "algorithm": "HGBT",
+        "feature_count": 63,
+        "hgb_max_leaf_nodes": 31,
+        "hgb_min_samples_leaf": 30,
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "audience_score": {
+        "algorithm": "RF-62",
+        "feature_count": 62,
+        "trees_per_seed": 600,
+        "seeds": [
+          163,
+          271,
+          397,
+          503,
+          617,
+          733,
+          859,
+          977,
+          1091,
+          1213
+        ],
+        "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+      },
+      "signed_gap": {
+        "algorithm": "HGBT_signed_gap_reconstructed",
+        "feature_count": 61,
+        "not_frozen_numerical_parity": true
+      },
+      "absolute_gap": {
+        "algorithm": "RF_absolute_gap_EXPLORATORY",
+        "feature_count": 63,
+        "max_features": 11,
+        "trees_per_seed": 600,
+        "seed_count": 10,
+        "not_frozen_numerical_parity": true
+      }
+    },
+    "review": {
+      "n_train_documents": 10461,
+      "vocabulary_size": 20000,
+      "nonzero_tfidf_entries": 9727480,
+      "min_df": 3,
+      "max_features": 20000,
+      "alpha": 10.0,
+      "ngram_range": [
+        1,
+        2
+      ]
+    }
+  },
+  "inner_folds": [
+    {
+      "fold": "INNER1",
+      "train_films": 8435,
+      "eval_films": 2109,
+      "train_review_eligible": 8373,
+      "eval_review_eligible": 2088
+    },
+    {
+      "fold": "INNER2",
+      "train_films": 8435,
+      "eval_films": 2109,
+      "train_review_eligible": 8366,
+      "eval_review_eligible": 2095
+    },
+    {
+      "fold": "INNER3",
+      "train_films": 8435,
+      "eval_films": 2109,
+      "train_review_eligible": 8370,
+      "eval_review_eligible": 2091
+    },
+    {
+      "fold": "INNER4",
+      "train_films": 8435,
+      "eval_films": 2109,
+      "train_review_eligible": 8366,
+      "eval_review_eligible": 2095
+    },
+    {
+      "fold": "INNER5",
+      "train_films": 8436,
+      "eval_films": 2108,
+      "train_review_eligible": 8369,
+      "eval_review_eligible": 2092
+    }
+  ],
+  "target_selection": {
+    "critic_score": {
+      "calibration_rows": 10461,
+      "level2_scores": {
+        "dummy_median": 23.82133639231431,
+        "metadata": 18.040128423698338,
+        "review": 12.540067732439697,
+        "equal_blend": 14.438163099203345,
+        "convex": 12.540067732439697,
+        "ridge_stack": 11.084565088161582
+      },
+      "best_standalone": "review",
+      "best_fusion": "ridge_stack",
+      "fusion_improvement": 1.4555026442781145,
+      "min_gain_pct": 0.01,
+      "selected_method": "ridge_stack",
+      "final_convex_review_weight": 1.0,
+      "final_convex_grid": {
+        "0.0": 18.040128423698334,
+        "0.05": 17.618465948057423,
+        "0.1": 17.20903018367475,
+        "0.15": 16.815793280096866,
+        "0.2": 16.436320188428486,
+        "0.25": 16.070089241305492,
+        "0.3": 15.715769319420103,
+        "0.35": 15.375106426429827,
+        "0.4": 15.048873858441269,
+        "0.45": 14.737076397848496,
+        "0.5": 14.438163099203349,
+        "0.55": 14.155273741566845,
+        "0.6": 13.890162597140703,
+        "0.65": 13.643834033508542,
+        "0.7": 13.415624137924123,
+        "0.75": 13.207390872097113,
+        "0.8": 13.01938740488379,
+        "0.85": 12.85670492502188,
+        "0.9": 12.720524928251908,
+        "0.95": 12.613306026273998,
+        "1.0": 12.540067732439693
+      },
+      "final_ridge_stack": {
+        "intercept": -26.378497875723227,
+        "coef_metadata": 0.129334642369771,
+        "coef_review": 1.3102185090862761,
+        "alpha": 10.0
+      }
+    },
+    "audience_score": {
+      "calibration_rows": 10461,
+      "level2_scores": {
+        "dummy_median": 17.410094637223974,
+        "metadata": 13.844562338820882,
+        "review": 12.795620708537907,
+        "equal_blend": 12.902226573066383,
+        "convex": 12.727318026905895,
+        "ridge_stack": 11.645507198091428
+      },
+      "best_standalone": "review",
+      "best_fusion": "ridge_stack",
+      "fusion_improvement": 1.150113510446479,
+      "min_gain_pct": 0.01,
+      "selected_method": "ridge_stack",
+      "final_convex_review_weight": 0.8,
+      "final_convex_grid": {
+        "0.0": 13.844562338820879,
+        "0.05": 13.718251914361618,
+        "0.1": 13.599316933963001,
+        "0.15": 13.486301706267646,
+        "0.2": 13.381138525515377,
+        "0.25": 13.28386412318147,
+        "0.3": 13.193116277086311,
+        "0.35": 13.107694250129908,
+        "0.4": 13.031136548233553,
+        "0.45": 12.962714093620688,
+        "0.5": 12.902226573066386,
+        "0.55": 12.851150638008829,
+        "0.6": 12.808074545612335,
+        "0.65": 12.773844693385769,
+        "0.7": 12.74795626120163,
+        "0.75": 12.732392271133525,
+        "0.8": 12.727318026905893,
+        "0.85": 12.730888230279291,
+        "0.9": 12.743532607255945,
+        "0.95": 12.765701528842476,
+        "1.0": 12.795620708537907
+      },
+      "final_ridge_stack": {
+        "intercept": -34.835295812765075,
+        "coef_metadata": 0.43256699206519056,
+        "coef_review": 1.1326379982845616,
+        "alpha": 10.0
+      }
+    },
+    "signed_gap": {
+      "calibration_rows": 10461,
+      "level2_scores": {
+        "dummy_median": 17.11786636076857,
+        "metadata": 15.14511295955931,
+        "review": 13.119332360138836,
+        "equal_blend": 13.605481632654007,
+        "convex": 13.112318275499446,
+        "ridge_stack": 12.656521591046122
+      },
+      "best_standalone": "review",
+      "best_fusion": "ridge_stack",
+      "fusion_improvement": 0.4628107690927141,
+      "min_gain_pct": 0.01,
+      "selected_method": "ridge_stack",
+      "final_convex_review_weight": 0.95,
+      "final_convex_grid": {
+        "0.0": 15.145112959559311,
+        "0.05": 14.955521663410122,
+        "0.1": 14.772762901458014,
+        "0.15": 14.59815269838222,
+        "0.2": 14.430872058192566,
+        "0.25": 14.271202241106458,
+        "0.3": 14.119597397223137,
+        "0.35": 13.97716241128859,
+        "0.4": 13.843016962794879,
+        "0.45": 13.71941958833824,
+        "0.5": 13.605481632654007,
+        "0.55": 13.502384136749333,
+        "0.6": 13.410206802651295,
+        "0.65": 13.329685526668,
+        "0.7": 13.26127650817228,
+        "0.75": 13.20575232639557,
+        "0.8": 13.163695916198341,
+        "0.85": 13.134617180711764,
+        "0.9": 13.117819289117596,
+        "0.95": 13.112318275499446,
+        "1.0": 13.119332360138834
+      },
+      "final_ridge_stack": {
+        "intercept": -1.1063493215945321,
+        "coef_metadata": 0.27413093190505655,
+        "coef_review": 1.368959881485126,
+        "alpha": 10.0
+      }
+    },
+    "absolute_gap": {
+      "calibration_rows": 10461,
+      "level2_scores": {
+        "dummy_median": 10.595354172641239,
+        "metadata": 10.463595027526766,
+        "review": 10.136465965313526,
+        "equal_blend": 10.214022989702038,
+        "convex": 10.140020916133963,
+        "ridge_stack": 9.907025309783048
+      },
+      "best_standalone": "review",
+      "best_fusion": "ridge_stack",
+      "fusion_improvement": 0.2294406555304782,
+      "min_gain_pct": 0.01,
+      "selected_method": "ridge_stack",
+      "final_convex_review_weight": 0.95,
+      "final_convex_grid": {
+        "0.0": 10.463595027526766,
+        "0.05": 10.43108532706825,
+        "0.1": 10.400167123240303,
+        "0.15": 10.37061546624277,
+        "0.2": 10.342787432895955,
+        "0.25": 10.316813125593473,
+        "0.3": 10.292598499332252,
+        "0.35": 10.270166149076005,
+        "0.4": 10.249823240032379,
+        "0.45": 10.231078580005596,
+        "0.5": 10.214022989702038,
+        "0.55": 10.198328689724649,
+        "0.6": 10.184155440045764,
+        "0.65": 10.171927089355199,
+        "0.7": 10.161576317334578,
+        "0.75": 10.152986087943408,
+        "0.8": 10.14625446041419,
+        "0.85": 10.141078689298402,
+        "0.9": 10.137761774834045,
+        "0.95": 10.136376279069967,
+        "1.0": 10.136465965313525
+      },
+      "final_ridge_stack": {
+        "intercept": -18.00590647093183,
+        "coef_metadata": 0.7343899613069736,
+        "coef_review": 1.316302896308978,
+        "alpha": 10.0
+      }
+    }
+  },
+  "train_film_ids_sha256": "532b2b93e2248a827fbcb3a3b51c0a4f3867992b1c981cb16ce94ae874f5c58f",
+  "eval_film_ids_sha256": "c0ff22a934d0330bf20eb1a560cc90010be1e19cdc9c54caab79146148e3e1f6"
+}

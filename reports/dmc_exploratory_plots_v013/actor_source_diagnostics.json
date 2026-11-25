@@ -1,0 +1,10 @@
+{
+  "actor_column_in_v03": null,
+  "person_links_path": "data\\processed\\phase1a_imdb_person_links_v01.csv.gz",
+  "entity_bridge_path": "reports\\phase5er\\phase5er_v01_entity_film_bridge.csv.gz",
+  "phase1a_person_link_rows_raw": 169712,
+  "restricted_by": "film_id<->film_id",
+  "method": "phase1a_imdb_person_links_principal_cast",
+  "actor_links_after_filter": 115932,
+  "unique_actors": 52560
+}

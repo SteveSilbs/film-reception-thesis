@@ -1,0 +1,251 @@
+FORWARD vs BACKWARD FINAL RETAINED FEATURE SETS
+================================================
+
+OVERLAP SUMMARY
+---------------
+          target  forward_retained  backward_retained  shared  forward_only  backward_only  jaccard  forward_contained_in_backward_pct  backward_matching_forward_pct
+    Critic Score                19                 58      19             0             39 0.327586                         100.000000                      32.758621
+  Audience Score                19                 56      19             0             37 0.339286                         100.000000                      33.928571
+Signed Score Gap                17                 56      17             0             39 0.303571                         100.000000                      30.357143
+
+VALIDATION PERFORMANCE
+------------------------------
+          target  forward_mae  backward_mae  forward_rmse  backward_rmse  forward_r2  backward_r2  mae_forward_advantage
+    Critic Score    19.884232     20.387902     24.130481      24.414990    0.270881     0.253586               0.503670
+  Audience Score    14.169842     14.278075     17.449950      17.536607    0.325205     0.318486               0.108233
+Signed Score Gap    16.893339     16.958107     22.093440      22.091173    0.132062     0.132240               0.064768
+
+CROSS-TARGET FORWARD CONSENSUS (selected by all three Forward models)
+---------------------------------------------------------------------
+  genre_action
+  language_base
+  principal_cast_age_known_share
+  tmdb_release_pattern
+
+Number of features retained by all three Backward models: 49
+
+FEATURES ELIMINATED BY ALL THREE BACKWARD PROCEDURES
+----------------------------------------------------
+  principal_cast_share_with_prior_corpus_film
+
+TARGET-BY-TARGET DETAILS
+------------------------
+
+CRITIC SCORE
+============
+Forward retained: 19
+Backward retained: 58
+Shared: 19
+Forward-only: 0
+Backward-only: 39
+Jaccard similarity: 0.327586
+
+SHARED FEATURES:
+  director_count
+  director_prior_corpus_films_max
+  director_share_with_prior_corpus_film
+  genre_action
+  genre_biography
+  genre_count
+  genre_crime
+  genre_documentary
+  genre_drama
+  genre_romance
+  genre_western
+  language_base
+  language_english
+  language_missing
+  principal_cast_age_known_share
+  principal_cast_count
+  rating_content_thematic
+  runtime_minutes
+  tmdb_release_pattern
+
+FORWARD-ONLY FEATURES:
+  [none]
+
+BACKWARD-ONLY FEATURES:
+  director_age_mean_years
+  director_prior_corpus_films_mean
+  genre_animation
+  genre_anime
+  genre_comedy
+  genre_fantasy
+  genre_history
+  genre_holiday
+  genre_horror
+  genre_kids_family
+  genre_lgbtq
+  genre_music
+  genre_musical
+  genre_mystery_thriller
+  genre_sci_fi
+  genre_sports
+  genre_sports_fitness
+  genre_war
+  mpa_rating_group
+  principal_cast_age_mean_years
+  principal_cast_prior_corpus_films_max
+  principal_cast_prior_corpus_films_mean
+  rating_content_frightening
+  rating_content_language
+  rating_content_nudity
+  rating_content_peril
+  rating_content_sexual
+  rating_content_substance
+  rating_content_violence
+  rating_contents_count
+  release_month_cos
+  release_month_sin
+  us_theatrical_release_day_of_year_cos
+  us_theatrical_release_day_of_year_sin
+  writer_age_mean_years
+  writer_count
+  writer_prior_corpus_films_max
+  writer_prior_corpus_films_mean
+  writer_share_with_prior_corpus_film
+
+AUDIENCE SCORE
+==============
+Forward retained: 19
+Backward retained: 56
+Shared: 19
+Forward-only: 0
+Backward-only: 37
+Jaccard similarity: 0.339286
+
+SHARED FEATURES:
+  genre_action
+  genre_animation
+  genre_biography
+  genre_comedy
+  genre_count
+  genre_documentary
+  genre_drama
+  genre_horror
+  genre_mystery_thriller
+  language_base
+  principal_cast_age_known_share
+  principal_cast_prior_corpus_films_mean
+  rating_content_nudity
+  rating_content_sexual
+  rating_content_thematic
+  release_month_cos
+  release_month_sin
+  runtime_minutes
+  tmdb_release_pattern
+
+FORWARD-ONLY FEATURES:
+  [none]
+
+BACKWARD-ONLY FEATURES:
+  director_count
+  director_prior_corpus_films_max
+  director_prior_corpus_films_mean
+  director_share_with_prior_corpus_film
+  genre_adventure
+  genre_anime
+  genre_crime
+  genre_fantasy
+  genre_history
+  genre_holiday
+  genre_kids_family
+  genre_lgbtq
+  genre_music
+  genre_musical
+  genre_romance
+  genre_sci_fi
+  genre_sports
+  genre_sports_fitness
+  genre_war
+  genre_western
+  language_english
+  language_missing
+  mpa_rating_group
+  principal_cast_age_mean_years
+  principal_cast_count
+  principal_cast_prior_corpus_films_max
+  rating_content_frightening
+  rating_content_language
+  rating_content_peril
+  rating_content_substance
+  rating_content_violence
+  rating_contents_count
+  us_theatrical_release_day_of_year_cos
+  us_theatrical_release_day_of_year_sin
+  writer_count
+  writer_prior_corpus_films_mean
+  writer_share_with_prior_corpus_film
+
+SIGNED SCORE GAP
+================
+Forward retained: 17
+Backward retained: 56
+Shared: 17
+Forward-only: 0
+Backward-only: 39
+Jaccard similarity: 0.303571
+
+SHARED FEATURES:
+  director_age_mean_years
+  director_share_with_prior_corpus_film
+  genre_action
+  genre_horror
+  genre_mystery_thriller
+  language_base
+  language_english
+  mpa_rating_group
+  principal_cast_age_known_share
+  principal_cast_count
+  rating_content_language
+  rating_content_nudity
+  rating_content_violence
+  release_year
+  tmdb_release_pattern
+  writer_age_mean_years
+  writer_share_with_prior_corpus_film
+
+FORWARD-ONLY FEATURES:
+  [none]
+
+BACKWARD-ONLY FEATURES:
+  director_age_known_share
+  director_count
+  director_prior_corpus_films_max
+  director_prior_corpus_films_mean
+  genre_adventure
+  genre_animation
+  genre_anime
+  genre_biography
+  genre_comedy
+  genre_count
+  genre_crime
+  genre_documentary
+  genre_drama
+  genre_fantasy
+  genre_history
+  genre_holiday
+  genre_kids_family
+  genre_lgbtq
+  genre_music
+  genre_musical
+  genre_romance
+  genre_sci_fi
+  genre_sports
+  genre_sports_fitness
+  genre_war
+  genre_western
+  language_missing
+  principal_cast_prior_corpus_films_max
+  rating_content_frightening
+  rating_content_peril
+  rating_content_substance
+  rating_content_thematic
+  rating_contents_count
+  release_month_cos
+  runtime_minutes
+  writer_age_known_share
+  writer_count
+  writer_prior_corpus_films_max
+  writer_prior_corpus_films_mean
+

@@ -1,0 +1,4 @@
+pair_type,association_measure,absolute_pruning_threshold,fit_scope
+numeric_or_binary,spearman_or_phi_as_applicable,0.9,training_fold_only
+categorical,cramers_v,0.9,training_fold_only
+mixed,appropriate_target_free_mixed_type_association,0.9,training_fold_only

@@ -1,0 +1,45 @@
+{
+  "crew_evidence_role": "identity_disambiguation_only_not_model_predictor",
+  "films_with_v04_candidates": 2043,
+  "frozen_v03_accepted_matches": 14350,
+  "frozen_v03_ids_changed": 0,
+  "input_hashes": {
+    "v03_resolution_sha256": "c6831832a22154c078c1f8ae50da8278b54a46bdabeae860c4834656fa7abecd",
+    "v04_candidates_sha256": "6889c521bd9eb6f3fb506b488df2761dac54a0175e33d8ee91988688623fc3cb"
+  },
+  "manual_review_rows_after_v04": 1490,
+  "output_hashes": {
+    "accepted_matches_sha256": "8b16044913b97e7766db34a1e7222b31ded23885c1d1a9c833348efc1de27b2a",
+    "final_resolution_sha256": "40678644ae0d421714eedfb2a96f022811e4544b93c568a425716711a7336d64",
+    "manual_review_sha256": "21b926e20571a2fb7880221015589c2e91524b23118dd5c1cfbe3be73be34310",
+    "ranked_candidates_sha256": "b03aa70d2e193ef6080e0f415a5f19adfac43aa578c7e439e1c7a097a433c415",
+    "resolution_counts_sha256": "029b5b29514c6ba73793425e4ca67324cee34690397d028595f20de34167d472",
+    "unmatched_sha256": "13fb01788562302471facf68462aa7d802f6717dc94a05de7c8744a0b800b44f"
+  },
+  "phase": "0B_crew_assisted_disambiguation_residual_recovery_v0.4",
+  "ranked_v04_candidate_rows": 4308,
+  "remaining_unresolved_rows": 1589,
+  "residual_director_recovery_role": "candidate_retrieval_only_not_auto_identity_by_itself",
+  "resolution_thresholds": {
+    "existing_multi_min_score": 145.0,
+    "existing_singleton_min_score": 125.0,
+    "max_auto_runtime_diff": 10.0,
+    "max_auto_year_diff": 1,
+    "multi_min_margin": 20.0,
+    "residual_missing_runtime_title_similarity_min": 0.95,
+    "residual_multi_min_score": 125.0,
+    "residual_singleton_min_score": 100.0,
+    "title_similarity_min": 0.9
+  },
+  "seed_rows": 16492,
+  "status_counts": {
+    "frozen_v03_accepted_match": 14350,
+    "high_confidence_crew_auto_match": 553,
+    "manual_review_after_crew": 1490,
+    "unmatched_after_residual_recovery": 99
+  },
+  "target_scores_used": false,
+  "total_accepted_imdb_ids_after_v04": 14903,
+  "unmatched_rows_after_v04": 99,
+  "v04_new_high_confidence_auto_matches": 553
+}

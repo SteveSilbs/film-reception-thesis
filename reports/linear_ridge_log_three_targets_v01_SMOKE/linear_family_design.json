@@ -1,0 +1,131 @@
+{
+  "script": "build_linear_ridge_log_three_targets_v01.py",
+  "input": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "rows": 13180,
+  "scikit_learn_version": "1.8.0",
+  "targets": {
+    "critic_score": {
+      "feature_set_label": "all_63",
+      "feature_count": 63,
+      "features": [
+        "release_year",
+        "runtime_minutes",
+        "genre_count",
+        "language_english",
+        "language_missing",
+        "director_count",
+        "writer_count",
+        "principal_cast_count",
+        "release_month_sin",
+        "release_month_cos",
+        "genre_action",
+        "genre_adventure",
+        "genre_animation",
+        "genre_anime",
+        "genre_biography",
+        "genre_comedy",
+        "genre_crime",
+        "genre_documentary",
+        "genre_drama",
+        "genre_fantasy",
+        "genre_history",
+        "genre_holiday",
+        "genre_horror",
+        "genre_kids_family",
+        "genre_lgbtq",
+        "genre_music",
+        "genre_musical",
+        "genre_mystery_thriller",
+        "genre_romance",
+        "genre_sci_fi",
+        "genre_sports",
+        "genre_sports_fitness",
+        "genre_war",
+        "genre_western",
+        "rating_contents_count",
+        "rating_content_violence",
+        "rating_content_language",
+        "rating_content_sexual",
+        "rating_content_nudity",
+        "rating_content_substance",
+        "rating_content_frightening",
+        "rating_content_thematic",
+        "rating_content_peril",
+        "director_prior_corpus_films_mean",
+        "director_prior_corpus_films_max",
+        "director_share_with_prior_corpus_film",
+        "director_age_mean_years",
+        "director_age_known_share",
+        "writer_prior_corpus_films_mean",
+        "writer_prior_corpus_films_max",
+        "writer_share_with_prior_corpus_film",
+        "writer_age_mean_years",
+        "writer_age_known_share",
+        "principal_cast_prior_corpus_films_mean",
+        "principal_cast_prior_corpus_films_max",
+        "principal_cast_share_with_prior_corpus_film",
+        "principal_cast_age_mean_years",
+        "principal_cast_age_known_share",
+        "us_theatrical_release_day_of_year_sin",
+        "us_theatrical_release_day_of_year_cos",
+        "mpa_rating_group",
+        "tmdb_release_pattern",
+        "language_base"
+      ]
+    }
+  },
+  "historical_folds": [
+    {
+      "fold": "BT1",
+      "train_start": "1970-01-01",
+      "train_end": "1994-12-31",
+      "eval_start": "1995-01-01",
+      "eval_end": "1999-12-31"
+    },
+    {
+      "fold": "BT2",
+      "train_start": "1970-01-01",
+      "train_end": "1999-12-31",
+      "eval_start": "2000-01-01",
+      "eval_end": "2004-12-31"
+    },
+    {
+      "fold": "BT3",
+      "train_start": "1970-01-01",
+      "train_end": "2004-12-31",
+      "eval_start": "2005-01-01",
+      "eval_end": "2008-12-31"
+    },
+    {
+      "fold": "BT4",
+      "train_start": "1970-01-01",
+      "train_end": "2008-12-31",
+      "eval_start": "2009-01-01",
+      "eval_end": "2011-12-31"
+    },
+    {
+      "fold": "BT5",
+      "train_start": "1970-01-01",
+      "train_end": "2011-12-31",
+      "eval_start": "2012-01-01",
+      "eval_end": "2015-06-11"
+    }
+  ],
+  "ridge_alpha_grid": [
+    0.1,
+    10.0
+  ],
+  "primary_metric": "MAE",
+  "logarithmic_model_definition": "signed-log1p transform of numeric predictors; target remains untransformed",
+  "score_gap_audit": {
+    "audited": true,
+    "comparable_rows": 13180,
+    "max_abs_difference": 0.0,
+    "consistent_with_audience_minus_critic": true
+  },
+  "methodological_status": {
+    "feature_selection_performed": false,
+    "outer_fold_used_for_its_own_ridge_alpha_selection": false,
+    "2020_plus_evaluation_performed": false
+  }
+}

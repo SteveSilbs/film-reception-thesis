@@ -1,0 +1,68 @@
+DMC — TOP CRITIC vs NON-TOP CRITIC REPEATED-SEED SENSITIVITY v0.3
+======================================================================
+STATUS: completed; original v0.2 seed=2026 count-matched metrics reproduced.
+Retrospective post-outcome explanation, NOT prerelease forecasting.
+Frozen original 13,180 films. Matched cohort: train 6,396; validation 1,859; test 1,555 NOT SCORED.
+Accepted metadata excerpts 950,531; unknown Top flags 0.
+TF-IDF: word unigrams/bigrams, max 50,000, min_df=5, max_df=.95,
+  English stop words, sublinear TF, unicode accents stripped; Ridge alpha=10.
+Selection seeds: [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035]. Same eligible films and targets for every seed.
+count_only: equal NUMBER of excerpts, original Top order; seeded non-Top selection.
+word_equalized: same selected excerpts, length-sorted pairwise symmetric truncation;
+  equal NUMBER OF EXCERPTS and EXACT whitespace-word count for each film.
+  Truncation changes excerpt endings; not a full-text-equivalence or causal design.
+POSITIVE MAE advantage = lower error for non-Top Critics.
+Film-resampling bootstrap CIs use seed-AVERAGED paired validation film errors.
+Reported 98.75% percentile intervals are Bonferroni familywise adjusted across
+  FOUR targets WITHIN each protocol (two exploratory protocols separately).
+Seed variability is shown separately; bootstrap is conditional on the analyzed seeds.
+Multiple validation uses make inference exploratory; no new pristine holdout.
+No critic or publication matching, no causal attribution, no complete reviews.
+NO final-test model scoring, NO raw review text in outputs.
+
+SEED-AVERAGED PAIRED VALIDATION RESULTS
+      protocol                           target  selection_seeds  train_films  validation_films  mean_non_top_mae_advantage  seed_sd  seed_min  seed_max  seeds_favor_non_top  bootstrap_95_low  bootstrap_95_high  bootstrap_bonferroni_98_75_low  bootstrap_bonferroni_98_75_high  bonferroni_ci_excludes_zero
+    count_only                     critic_score               10         6396              1859                      1.0066   0.0553    0.9078    1.0912                   10            0.7914             1.2213                          0.7369                           1.2820                         True
+    count_only                   audience_score               10         6396              1859                      0.2107   0.0399    0.1342    0.2753                   10            0.0759             0.3414                          0.0405                           0.3755                         True
+    count_only signed_gap_audience_minus_critic               10         6396              1859                      0.3789   0.0558    0.2806    0.4402                   10            0.2594             0.4903                          0.2314                           0.5163                         True
+    count_only                     absolute_gap               10         6396              1859                      0.0382   0.0179    0.0078    0.0633                   10           -0.0175             0.0935                         -0.0349                           0.1115                        False
+word_equalized                     critic_score               10         6396              1859                      1.1200   0.0571    1.0002    1.2094                   10            0.9131             1.3273                          0.8529                           1.3836                         True
+word_equalized                   audience_score               10         6396              1859                      0.3343   0.0444    0.2503    0.3894                   10            0.1985             0.4599                          0.1629                           0.4978                         True
+word_equalized signed_gap_audience_minus_critic               10         6396              1859                      0.3675   0.0606    0.2634    0.4400                   10            0.2532             0.4798                          0.2263                           0.5124                         True
+word_equalized                     absolute_gap               10         6396              1859                      0.0519   0.0175    0.0272    0.0791                   10           -0.0035             0.1076                         -0.0176                           0.1249                        False
+
+MEAN VALIDATION METRICS PER VARIANT ACROSS SELECTION SEEDS
+      protocol               variant                           target     mae    rmse      r2
+    count_only non_top_count_matched                     absolute_gap  9.8957 13.1846 -0.0060
+    count_only non_top_count_matched                   audience_score 14.1477 17.6121  0.2529
+    count_only non_top_count_matched                     critic_score 16.0608 19.4398  0.5162
+    count_only non_top_count_matched signed_gap_audience_minus_critic 14.7452 19.1094  0.1950
+    count_only           top_critics                     absolute_gap  9.9338 13.1714 -0.0039
+    count_only           top_critics                   audience_score 14.3585 17.7410  0.2419
+    count_only           top_critics                     critic_score 17.0674 20.2460  0.4752
+    count_only           top_critics signed_gap_audience_minus_critic 15.1241 19.4587  0.1653
+word_equalized non_top_count_matched                     absolute_gap  9.8842 13.1689 -0.0036
+word_equalized non_top_count_matched                   audience_score 14.1541 17.6037  0.2536
+word_equalized non_top_count_matched                     critic_score 16.3015 19.6428  0.5060
+word_equalized non_top_count_matched signed_gap_audience_minus_critic 14.8885 19.2479  0.1832
+word_equalized           top_critics                     absolute_gap  9.9361 13.1839 -0.0059
+word_equalized           top_critics                   audience_score 14.4884 17.8878  0.2293
+word_equalized           top_critics                     critic_score 17.4214 20.6414  0.4545
+word_equalized           top_critics signed_gap_audience_minus_critic 15.2560 19.5964  0.1534
+
+WORD-MATCH AUDIT (PER-SEED AGGREGATE)
+ excerpts_per_group  top_words_before  non_words_before  words_each_after  top_words_removed  non_words_removed  seed  train_films  validation_films  exact_word_balance
+             231529           5115390           4998234           4746824             368566             251410  2026         6396              1859                True
+             231529           5115390           4992861           4742933             372457             249928  2027         6396              1859                True
+             231529           5115390           4992728           4744215             371175             248513  2028         6396              1859                True
+             231529           5115390           4993328           4741870             373520             251458  2029         6396              1859                True
+             231529           5115390           5000210           4747189             368201             253021  2030         6396              1859                True
+             231529           5115390           4995232           4745525             369865             249707  2031         6396              1859                True
+             231529           5115390           4997479           4745264             370126             252215  2032         6396              1859                True
+             231529           5115390           4997643           4746517             368873             251126  2033         6396              1859                True
+             231529           5115390           5000410           4748607             366783             251803  2034         6396              1859                True
+             231529           5115390           4996494           4744753             370637             251741  2035         6396              1859                True
+
+Interpretation note: These are exploratory text-association differences;
+  they cannot establish objective critic quality or independent prerelease signals.
+Full source review excerpts are private third-party content. Do not git-add them.

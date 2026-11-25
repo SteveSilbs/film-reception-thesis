@@ -1,0 +1,40 @@
+{
+  "age_definition": "release_year_minus_IMDb_birth_year; approximate to plus_or_minus_1_year when only birth year is known",
+  "career_age_definition": "release_year_minus_first_observed_release_year_within_person_role",
+  "future_model_guardrail": "Do not estimate a naive linear age coefficient with both person and release-year fixed effects because age=year-birth_year creates exact age-period-cohort collinearity.",
+  "future_primary_estimand": "within_person_age_stage_association_with_film_reception_by_role",
+  "next_stage": "review_age_and_birth_year_support_before_freezing_v02_reception_analysis",
+  "outcomes_loaded_in_v01": false,
+  "phase": "Phase 5L v0.1",
+  "primary_age_bands": [
+    "<25",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70+"
+  ],
+  "primary_question": "Within creators, how much role-specific age support exists for later estimation of reception trajectories?",
+  "primary_support_rule": {
+    "minimum_distinct_age_bands": 2,
+    "minimum_observed_career_span_years": 10,
+    "minimum_role_specific_films": 5
+  },
+  "roles": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "status": "DESIGN_FREEZE_OUTCOME_BLIND",
+  "stayer_sensitivity_rule": {
+    "minimum_distinct_age_bands": 3,
+    "minimum_observed_career_span_years": 15,
+    "minimum_role_specific_films": 8
+  },
+  "version": "creator_age_design_freeze_v0.1"
+}

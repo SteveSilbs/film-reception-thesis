@@ -1,0 +1,8 @@
+component,applies_to,frozen_rule,fit_scope,rationale
+core_numeric,numeric core features,median imputation if needed; standardize for linear models only,training_fold_only,No global scaling or imputation.
+core_binary,boolean/binary indicators,cast to 0/1; no target encoding,deterministic,No fitting required.
+core_categorical,"release day, MPA group, TMDB release pattern",one-hot encode; handle unseen levels,training_fold_only,Unknown future levels must not alter training schema.
+secondary_numeric,age/career/runtime-squared/rating-content count,median imputation with missing indicators where applicable; standardize for linear models,training_fold_only,Secondary predictor sensitivity only.
+secondary_high_cardinality,distributor and language_base,rare-level grouping then one-hot; minimum training-fold count 20; unseen levels map to other/unknown,training_fold_only,No global top-N or frequency grouping.
+feature_selection,all predictors,no univariate target-screening outside training folds; regularization/model-intrinsic selection only in primary workflow,training_fold_only,Test set never informs feature retention.
+class_weighting,classification tasks,none in primary specification; balanced weighting only as predeclared sensitivity,training_fold_only,Avoid tuning class weights on test prevalence.

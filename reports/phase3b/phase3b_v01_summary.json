@@ -1,0 +1,41 @@
+{
+  "audience_rating_count_available": false,
+  "critic_review_support_is_predictor": false,
+  "future_calibration_or_threshold_adjustment_status": "separately_versioned_post_primary_sensitivity_only",
+  "future_scope_correction_status": "versioned_reproducibility_sensitivity_only",
+  "gap_threshold_sensitivity_final_test_macro_f1": {
+    "10": 0.420170654119,
+    "15": 0.39219645866112396,
+    "5": 0.3775034336170129
+  },
+  "input_hashes": {
+    "phase0_output_hash_manifest_sha256": "f72a088e3d6e37001a0672a17016538982d8d98512636c66da573bbb8f6e6328",
+    "phase1b_output_hash_manifest_sha256": "e71798cc40529fd64e7cb143d3ca134d83c366c4b2775cd03cadb9e249eb56d6",
+    "phase1c_output_hash_manifest_sha256": "9804e9c006f9730f22b62c7cb63ba32af6a4792b2e3c617bd0af30beaa52f53f",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0",
+    "phase2c_output_hash_manifest_sha256": "7a519f95b265e45964a0cd96ef1f19f7ce9f374a6e38025106667cd95d7463b2",
+    "phase2c_primary_test_consumption_sha256": "578548a47977954e42fb58cc0a08341b31cc3ca312066c1be669cb8280afbf79",
+    "phase3a_output_hash_manifest_sha256": "5b39e72c95839f1f3f339e49421b6ac7a71af66a8ca7bbe03c4e5a809fb40531"
+  },
+  "interpretive_exact_refits": 6,
+  "next_stage": "Phase_3C_optional_post_primary_calibration_expanded_predictor_or_scope_sensitivities_then_final_reporting",
+  "phase": "Phase_3B_v0.1_interpretive_figures_tables_and_post_primary_sensitivity",
+  "post_primary_model_fits_total": 10,
+  "primary_phase2c_result_remains_authoritative": true,
+  "publication_figures": 13,
+  "sensitivity_model_fits": 4,
+  "top_primary_final_test_permutation_features": [
+    "mpa_rating_group",
+    "genre_action",
+    "tmdb_release_pattern",
+    "genre_documentary",
+    "language_english",
+    "genre_mystery_thriller",
+    "writer_count",
+    "genre_horror",
+    "runtime_minutes",
+    "genre_biography"
+  ]
+}

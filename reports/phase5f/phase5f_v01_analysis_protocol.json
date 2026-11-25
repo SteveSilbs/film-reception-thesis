@@ -1,0 +1,23 @@
+{
+  "analysis_status": "post_model_v2_freeze_descriptive_synthesis_of_frozen_phase5er_rankings",
+  "causal_claim_allowed": false,
+  "divisiveness_ranking_reused_without_recalculation": "phase5er_divisiveness_rank",
+  "entity_types": [
+    "actor",
+    "writer",
+    "director",
+    "genre",
+    "production_company"
+  ],
+  "highest_joint_ranking_reused_without_recalculation": "phase5er_highest_joint_rank",
+  "input_scope": "phase5er_principal_support_eligible_entity_rankings_only",
+  "lowest_joint_ranking_reused_without_recalculation": "phase5er_lowest_joint_rank",
+  "map_point_size": "film_count",
+  "map_reference_line": "audience_score_equals_critic_score",
+  "map_x": "mean_critic_score_raw_entity_average",
+  "map_y": "mean_audience_score_raw_entity_average",
+  "new_bootstrap_replicates": 0,
+  "new_estimator_fits": 0,
+  "top_n": 10,
+  "version": "tier1_entity_reception_synthesis_v0.1"
+}

@@ -1,0 +1,22 @@
+{
+  "causal_claim_allowed": false,
+  "coefficient_change_boundary": "Weighted-minus-unweighted changes and differences across C values are descriptive.",
+  "full_marginal_structural_model": false,
+  "penalties": {
+    "primary_C": 1.0,
+    "same_C_numerator_denominator": true,
+    "sensitivities": [
+      0.1,
+      10.0
+    ]
+  },
+  "phase": "Phase 5M v1.4",
+  "positivity_boundary": "Warnings concern denominator probabilities below .05, raw weight p99 above 10, ESS below 50%, or logistic convergence warnings.",
+  "primary_inference": "C=1, 1/99 bounded-IPCW novice-vs-established coefficient with two-way creator/film clustered covariance and BH correction across six role/source cells.",
+  "propensity": "Sparse L2 logistic with full one-hot creator, prior-year, experience-stage, age-band, and true-career-stage nuisance effects. Denominator adds lagged same-source creator-role-year mean reception z; numerator omits reception.",
+  "status": "BOUNDED_LOGISTIC_ONE_STEP_IPCW_MODEL_FORM_SENSITIVITY",
+  "timing": "Post-v1.2 robustness branch authorized by v1.2's predeclared denominator clipping diagnostic and frozen in v1.3 before these logistic weights were fit.",
+  "trajectory": "Exact v1.2 target rows and exact v1.2 trajectory specification. The v1.4 unweighted coefficient is required to reproduce the v1.2 unweighted result.",
+  "version": "phase5m_bounded_logistic_ipcw_survivorship_sensitivity_v1.4",
+  "weights": "One-step stabilized continuer weight p_num/p_den. Primary 1/99 truncation; C=1 also reports 5/95 truncation sensitivity."
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "chronological_stack",
+  "arm": "english",
+  "replacement_files": [
+    {
+      "file": "cross_corpus_analysis.py",
+      "replacements": 1,
+      "sha256_before": "17f9e204447bd1d3c76e08b40764b3122f4a605289b8f92b62cab21f74e05bd8",
+      "sha256_after": "e9bc35a2a97f21290f0ef599b689870bf58547998c7a202407e3aa63870d6e6d"
+    },
+    {
+      "file": "metadata_review_stacking_v01.py",
+      "replacements": 1,
+      "sha256_before": "1e9c0144dbbe48407111802d59976da4ae066a05077fd2bab340efa605fea0f6",
+      "sha256_after": "c280afd971c18928ef5c7f7edb34fcbd864ee70d51caf1c8df4fcec8170428ea"
+    }
+  ],
+  "source_original": "C:\\Users\\steph\\Downloads\\DMC_TFIDF_English_Stopword_Ablation_v01\\sources\\DMC_Chapter2_Metadata_Review_TFIDF_Stacking_v01",
+  "source_copy": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\reports\\chapter2\\english_stopword_ablation_v01\\FULL\\source_copies\\chronological_stack\\english"
+}

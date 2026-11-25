@@ -1,0 +1,15 @@
+DMC WORD TF-IDF FEATURE-SELECTION COMPARISON v0.2
+Train 8,995 | Validation 2,293 | Final test 1,881 UNTOUCHED
+CV best tfidf_svd200_ridge / retained tfidf_svd200_ridge
+Model selection performed with TRAIN-only fold MAE. Validation never used for tuning.
+VALIDATION RESULTS:
+                model    n     mae    rmse      r2
+   tfidf_svd200_ridge 2293 23.9430 27.8455  0.0635
+   tfidf_ridge_direct 2293 24.1087 27.7080  0.0727
+tfidf_kbest5000_ridge 2293 24.1861 27.7816  0.0678
+      train_mean_only 2293 25.4071 28.9665 -0.0134
+PAIRED BOOTSTRAP:
+   n  paired_mae_improvement  ci95_lower  ci95_upper  bootstrap_reps  positive_ci  nonpositive_ci            challenger           baseline
+2293               -0.077400   -0.128080    -0.02536            2000        False            True tfidf_kbest5000_ridge tfidf_ridge_direct
+2293                0.165659   -0.022603     0.35079            2000        False           False    tfidf_svd200_ridge tfidf_ridge_direct
+CAUTION: Retrospective plot descriptions: availability before the theatrical release has NOT been established. No prerelease predictive claim permitted.

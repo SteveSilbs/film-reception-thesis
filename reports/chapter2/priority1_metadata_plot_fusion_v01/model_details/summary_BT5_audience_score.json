@@ -1,0 +1,116 @@
+{
+  "fold": "BT5",
+  "target": "audience_score",
+  "train_films": 7511,
+  "eval_films": 1484,
+  "training_end": "2011-12-30",
+  "evaluation_start": "2012-01-06",
+  "evaluation_end": "2014-12-31",
+  "inner_selection": {
+    "best_unrestricted_weight": 0.0,
+    "chosen_weight": 0.0,
+    "metadata_inner_mae": 13.194168508961583,
+    "best_inner_mae": 13.194168508961583,
+    "guardrail_min_gain_pct": 0.01,
+    "improvement_points": 0.0,
+    "n_inner_film_predictions": 4889,
+    "grid_scores": {
+      "0.0": 13.194168508961583,
+      "0.05": 13.226426324229445,
+      "0.1": 13.274571040822822,
+      "0.15": 13.334816021315566,
+      "0.2": 13.40677367490637,
+      "0.25": 13.487650522388005,
+      "0.3": 13.578789792011577,
+      "0.35": 13.678870615289611,
+      "0.4": 13.791121005872135,
+      "0.45": 13.916642230257342,
+      "0.5": 14.05273072498441,
+      "0.55": 14.201052512279576,
+      "0.6": 14.363107951260234,
+      "0.65": 14.53331914378959,
+      "0.7": 14.710884125954587,
+      "0.75": 14.897178632705385,
+      "0.8": 15.091475694762835,
+      "0.85": 15.2949850918207,
+      "0.9": 15.505657109369226,
+      "0.95": 15.722779739584414,
+      "1.0": 15.948466164030314
+    }
+  },
+  "inner_windows": [
+    {
+      "inner_fold": "inner_1_1997_2001",
+      "train_rows": 2622,
+      "evaluation_rows": 1277,
+      "train_end": "1996-12-25",
+      "eval_start": "1997-01-01",
+      "eval_end": "2001-12-28"
+    },
+    {
+      "inner_fold": "inner_2_2002_2006",
+      "train_rows": 3899,
+      "evaluation_rows": 1671,
+      "train_end": "2001-12-28",
+      "eval_start": "2002-01-01",
+      "eval_end": "2006-12-29"
+    },
+    {
+      "inner_fold": "inner_3_2007_2011",
+      "train_rows": 5570,
+      "evaluation_rows": 1941,
+      "train_end": "2006-12-29",
+      "eval_start": "2007-01-05",
+      "eval_end": "2011-12-30"
+    }
+  ],
+  "metadata_spec": {
+    "algorithm": "RF-62",
+    "feature_count": 62,
+    "trees_per_seed": 600,
+    "seeds": [
+      163,
+      271,
+      397,
+      503,
+      617,
+      733,
+      859,
+      977,
+      1091,
+      1213
+    ],
+    "implementation": "reconstructed documented settings; numeric parity with incumbent not guaranteed"
+  },
+  "plot_spec": {
+    "algorithm": "char_wb_3to5_TFIDF_Ridge",
+    "vocabulary_size": 25000,
+    "ridge_alpha": 10.0,
+    "train_nonzeros": 3290388,
+    "max_features": 25000,
+    "min_df": 3
+  },
+  "metrics": {
+    "metadata": {
+      "mae": 13.096561183042901,
+      "rmse": 16.418353136431126,
+      "r2": 0.32922477001417083
+    },
+    "plot": {
+      "mae": 16.36674965621378,
+      "rmse": 19.870047268382333,
+      "r2": 0.017538292449725823
+    },
+    "fusion": {
+      "mae": 13.096561183042901,
+      "rmse": 16.418353136431126,
+      "r2": 0.32922477001417083
+    },
+    "equal_blend": {
+      "mae": 14.258017736769716,
+      "rmse": 17.44254564441673,
+      "r2": 0.24292733093593
+    }
+  },
+  "fusion_minus_metadata_mae": 0.0
+}

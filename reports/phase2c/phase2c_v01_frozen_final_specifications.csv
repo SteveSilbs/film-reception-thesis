@@ -1,0 +1,4 @@
+task_id,model_id,config_id,params_json,primary_metric_name,phase2b_validation_primary_metric,source,specification_changed_in_phase2c
+primary_gap_direction_t10,hist_gradient_boosting,hgb_lr_0.05_leaves_31_l2_1,"{""l2_regularization"":1.0,""learning_rate"":0.05,""max_iter"":150,""max_leaf_nodes"":31}",macro_f1,0.468561149845,Phase_2B_v0.1_final_model_specifications,False
+secondary_polarization_binary,hist_gradient_boosting,hgb_lr_0.1_leaves_31_l2_0,"{""l2_regularization"":0.0,""learning_rate"":0.1,""max_iter"":150,""max_leaf_nodes"":31}",balanced_accuracy,0.509296955183,Phase_2B_v0.1_final_model_specifications,False
+secondary_score_gap_regression,hist_gradient_boosting,hgb_lr_0.05_leaves_15_l2_1,"{""l2_regularization"":1.0,""learning_rate"":0.05,""max_iter"":150,""max_leaf_nodes"":15}",mae,16.485353084,Phase_2B_v0.1_final_model_specifications,False

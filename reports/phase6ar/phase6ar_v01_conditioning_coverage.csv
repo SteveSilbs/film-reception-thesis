@@ -1,0 +1,7 @@
+conditioning_tier,critic_score_bin_width,stratum_keys,matched_strata,critic_higher_films_in_matched_strata,audience_higher_films_in_matched_strata,balanced_stratum_weight_sum,total_pair_group_films_available,matched_film_fraction
+critic_score_era_support,10,critic_score_bin|release_era|review_support_bin,134,1989,2189,931,7596,0.550026329647
+plus_primary_genre,10,critic_score_bin|release_era|review_support_bin|genre_primary_rt,338,1039,1008,579,7596,0.269483938915
+plus_genre_mpa_release_pattern,10,critic_score_bin|release_era|review_support_bin|genre_primary_rt|mpa_rating|tmdb_us_theatrical_pattern,272,511,500,347,7596,0.133096366509
+critic_score_era_support,5,critic_score_bin|release_era|review_support_bin,221,1808,1864,883,7596,0.483412322275
+plus_primary_genre,5,critic_score_bin|release_era|review_support_bin|genre_primary_rt,353,756,760,483,7596,0.199578725645
+plus_genre_mpa_release_pattern,5,critic_score_bin|release_era|review_support_bin|genre_primary_rt|mpa_rating|tmdb_us_theatrical_pattern,233,339,347,257,7596,0.0903106898368

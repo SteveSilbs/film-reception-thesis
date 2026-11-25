@@ -1,0 +1,49 @@
+{
+  "version": "v0.1",
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "reviews": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f"
+  },
+  "code_sha256": {
+    "all_data_review_metadata_fusion_v01.py": "35e59ae13cd882bb61c247d114d86bc32ab08d2f0dba9a08d6cdd74fea9fe556",
+    "metadata_review_stacking_core_v01.py": "768b1c86b2aa90a28aed15afe4a523f1b06982565588e3ea33176deb0b727cf8",
+    "metadata_plot_fusion_reference_v01.py": "62c4a72cbb82a7be7be7bfdd3ddb039fd9acd516f9a7189d9ea1c418f526aadf",
+    "cross_corpus_analysis.py": "e9bc35a2a97f21290f0ef599b689870bf58547998c7a202407e3aa63870d6e6d"
+  },
+  "review_map_sha256": null,
+  "min_reviews": 1,
+  "master_key": null,
+  "review_movie_key": null,
+  "review_map": null,
+  "rf_trees": 600,
+  "rf_seeds": [
+    163,
+    271,
+    397,
+    503,
+    617,
+    733,
+    859,
+    977,
+    1091,
+    1213
+  ],
+  "hgb_iter": 300,
+  "hgb_min_leaf": 30,
+  "vocab": 20000,
+  "min_df": 3,
+  "review_alpha": 10.0,
+  "stack_alpha": 10.0,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "second_folds": 3,
+  "min_gain_pct": 0.01,
+  "seed": 20261119,
+  "bootstrap": 3000,
+  "jobs": 2,
+  "quick": false,
+  "quick_film_limit": 150,
+  "min_review_train": 30,
+  "min_second_train": 10
+}

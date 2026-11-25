@@ -1,0 +1,26 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 649265,
+      "path": "data/processed/phase5er_production_company_links_v01.csv.gz",
+      "sha256": "2f5d50a9cba48cf4b79a1df13b37f76581b79298907170bbc8dc8bb8aaeb4867"
+    },
+    {
+      "bytes": 5071332,
+      "path": "data/processed/phase5er_production_company_links_v01.parquet",
+      "sha256": "4ddd0d8f24ba018f973ccc2fd57ff9e944f6e972875f18b0d7729eab9ffb1a55"
+    },
+    {
+      "bytes": 784302,
+      "path": "reports/phase5er/phase5er_v01_production_company_coverage_audit.csv",
+      "sha256": "8928872a1a2a345f42e2b344dad6fdbcb5b9b7bc30eb5fe7ba7e1f2635a9b32d"
+    },
+    {
+      "bytes": 1219,
+      "path": "reports/phase5er/phase5er_v01_production_company_source_snapshot.json",
+      "sha256": "4775a4b47bc63717705e39f89bdddc3bf1ef0ae1d3d3125e648a581162e9bbd5"
+    }
+  ],
+  "self_hash_included": false
+}

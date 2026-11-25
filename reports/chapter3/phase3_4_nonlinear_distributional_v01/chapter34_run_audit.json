@@ -1,0 +1,106 @@
+{
+  "status": "PASS_CH34_DESCRIPTIVE_NONLINEAR",
+  "canonical_films": 13180,
+  "input_targets": [
+    "critic_score",
+    "audience_score",
+    "signed_gap_audience_minus_critic",
+    "absolute_gap"
+  ],
+  "genre_features": [
+    "genre_drama",
+    "genre_comedy",
+    "genre_mystery_thriller",
+    "genre_action",
+    "genre_documentary",
+    "genre_romance",
+    "genre_horror",
+    "genre_adventure",
+    "genre_fantasy",
+    "genre_crime",
+    "genre_kids_family",
+    "genre_sci_fi",
+    "genre_biography",
+    "genre_history",
+    "genre_animation",
+    "genre_lgbtq",
+    "genre_musical",
+    "genre_war",
+    "genre_music",
+    "genre_holiday"
+  ],
+  "reference_categories": {
+    "mpa_rating_group": {
+      "levels": [
+        "unrated_or_missing",
+        "PG",
+        "PG-13",
+        "R",
+        "<OTHER>"
+      ],
+      "reference": "unrated_or_missing"
+    },
+    "tmdb_release_pattern": {
+      "levels": [
+        "theatrical_only",
+        "limited_and_theatrical",
+        "limited_only"
+      ],
+      "reference": "theatrical_only"
+    }
+  },
+  "model_features": [
+    "const",
+    "release_year_per_decade",
+    "mpa_rating_group::PG",
+    "mpa_rating_group::PG-13",
+    "mpa_rating_group::R",
+    "mpa_rating_group::<OTHER>",
+    "tmdb_release_pattern::limited_and_theatrical",
+    "tmdb_release_pattern::limited_only",
+    "genre_drama",
+    "genre_comedy",
+    "genre_mystery_thriller",
+    "genre_action",
+    "genre_documentary",
+    "genre_romance",
+    "genre_horror",
+    "genre_adventure",
+    "genre_fantasy",
+    "genre_crime",
+    "genre_kids_family",
+    "genre_sci_fi",
+    "genre_biography",
+    "genre_history",
+    "genre_animation",
+    "genre_lgbtq",
+    "genre_musical",
+    "genre_war",
+    "genre_music",
+    "genre_holiday"
+  ],
+  "spline_features": 5,
+  "folds": 5,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "outcome_leakage_features_used": 0,
+  "causal_inference_claims": 0,
+  "limitations": [
+    "Observed April-2023-like Rotten Tomatoes snapshot; historical sample selection and retroactive updates can confound temporal patterns.",
+    "Film-genre flags are overlapping, and adjusted coefficients are noncausal.",
+    "A standardized year curve holds the *observed mix* of other film characteristics fixed; it is not a causal time effect.",
+    "Quantile regression estimates conditional quantiles; raw and adjusted quantiles need not coincide.",
+    "K-fold here checks stability of descriptive fitted relationships, not prospective predictive accuracy.",
+    "Tree permutation importance is *in-sample fitted-model reliance*, not an unbiased estimate of explanatory importance or statistical significance.",
+    "Signed Gap and Absolute Gap are derived from critic/audience scores and are not independent outcomes."
+  ],
+  "quantile_fit_warnings": 0,
+  "tree_models": 8,
+  "descriptive_spline_models": 4,
+  "results_not_prospective_forecasts": true,
+  "input_master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "input_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2"
+}

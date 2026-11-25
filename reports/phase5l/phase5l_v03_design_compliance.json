@@ -1,0 +1,30 @@
+{
+  "causal_claims_allowed": false,
+  "creator_fixed_effects": true,
+  "full_band_reference": "40-44",
+  "multiple_testing_adjusted": true,
+  "naive_linear_age_coefficient_estimated": false,
+  "outcomes_analyzed": [
+    "critic_score",
+    "audience_score"
+  ],
+  "ready_for_interpretation": true,
+  "release_year_fixed_effects": true,
+  "roles_analyzed": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "three_stage_cutpoints_frozen": {
+    "midlife_max": 54,
+    "midlife_min": 35,
+    "older_min": 55,
+    "young_max": 34
+  },
+  "two_way_cluster_creator_film": true,
+  "v01_age_bands_modified": false,
+  "v01_hash_manifest_verified": true,
+  "v01_primary_support_rule_modified": false,
+  "v02_hash_manifest_verified": true,
+  "version": "creator_age_within_person_inference_v0.3"
+}

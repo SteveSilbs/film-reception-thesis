@@ -1,0 +1,47 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "age_period_cohort_guardrail": "No unrestricted linear age coefficient is interpreted with creator and release-year fixed effects. Inference is on predeclared nonlinear age-band/stage contrasts.",
+  "causal_age_effect_claim_allowed": false,
+  "covariance": "two_way_cluster_creator_and_film",
+  "fixed_effects": [
+    "creator",
+    "release_year"
+  ],
+  "full_age_band_order": [
+    "<25",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70+"
+  ],
+  "full_age_band_reference": "40-44",
+  "full_band_multiplicity": "benjamini_hochberg_across_all_primary_band_coefficients",
+  "next_stage": "interpret_v03_within_person_results_then_freeze_v04_personal_best_permutation_analysis",
+  "omnibus_multiplicity": "holm_across_six_primary_models",
+  "phase": "Phase 5L v0.3",
+  "primary_outcomes": [
+    "critic_score",
+    "audience_score"
+  ],
+  "primary_roles": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "sample": "v01_primary_support_eligible_creators_with_valid_age_and_nonmissing_outcome",
+  "stage_multiplicity": "benjamini_hochberg_across_all_primary_stage_coefficients",
+  "status": "FROZEN_WITHIN_PERSON_INFERENCE",
+  "three_stage_definition": {
+    "midlife": "35-54",
+    "older": "55+",
+    "reference": "midlife",
+    "young": "<35"
+  },
+  "version": "creator_age_within_person_inference_v0.3"
+}

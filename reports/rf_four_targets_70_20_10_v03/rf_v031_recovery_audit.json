@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "reason": "Original v0.3 completed all model fits and bootstraps but failed during final pandas merge.",
+  "recovery_method": "Reconstructed bootstrap intervals from saved seed-ensemble validation predictions and combined results using explicit one-to-one key lookup.",
+  "models_refit": 0,
+  "test_rows_scored": 0
+}

@@ -1,0 +1,240 @@
+{
+  "version": "v0.1",
+  "status": "PASS_EXPLORATORY_HISTORICAL_AND_EXPOSED_VALIDATION",
+  "created_utc": "2026-11-18T21:07:24.238759+00:00",
+  "input_paths": {
+    "master": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+    "splits": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\phase1c_temporal_split_assignments_v01.parquet",
+    "plots": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\chapter2_2_plot_corpus_v02.parquet"
+  },
+  "input_sha256": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "plots": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec"
+  },
+  "study_type": "HISTORICAL_INFORMATION_FUSION_PLOT_PROVENANCE_UNVERIFIED",
+  "strictly_prerelease_verified": false,
+  "targets": [
+    "critic_score",
+    "audience_score"
+  ],
+  "quick_smoke_test": false,
+  "warnings": [
+    "Plot text is archival; its actual prerelease existence is NOT authenticated.",
+    "Metadata incumbent pipeline is reconstructed from documented settings. Numerical parity with prior frozen models is not asserted.",
+    "Historical BT2-BT5 evaluations use official train rows only; Phase1C validation is exposed and diagnostic.",
+    "No Phase1C final test labels, texts, predictions or performance are used."
+  ],
+  "coverage": {
+    "canonical_films": 13180,
+    "matched_nonempty_plot_films_train": 8995,
+    "matched_nonempty_plot_films_validation": 2293,
+    "excluded_final_test_films": 1881,
+    "plot_source_counts": {
+      "tmdb_overview": 11281,
+      "omdb_plot": 7
+    }
+  },
+  "completed_utc": "2026-11-18T21:22:55.955394+00:00",
+  "model_details": "fold_summaries.json",
+  "metrics": [
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "metadata",
+      "n": 5646,
+      "mae": 18.419507462357394,
+      "rmse": 22.965392451730544,
+      "r2": 0.30907428942103676
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "plot",
+      "n": 5646,
+      "mae": 22.719978170286662,
+      "rmse": 26.8862603975803,
+      "r2": 0.053012138813266274
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "fusion",
+      "n": 5646,
+      "mae": 18.419507462357394,
+      "rmse": 22.965392451730544,
+      "r2": 0.30907428942103676
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n": 5646,
+      "mae": 19.600165815540162,
+      "rmse": 23.398487205256725,
+      "r2": 0.2827688050078211
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "metadata",
+      "n": 5646,
+      "mae": 13.00198894144652,
+      "rmse": 16.193894296469697,
+      "r2": 0.3249674665163329
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "plot",
+      "n": 5646,
+      "mae": 15.923639516062787,
+      "rmse": 19.21657789241161,
+      "r2": 0.049451665390716215
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "fusion",
+      "n": 5646,
+      "mae": 13.00198894144652,
+      "rmse": 16.193894296469697,
+      "r2": 0.3249674665163329
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n": 5646,
+      "mae": 13.945165427228023,
+      "rmse": 17.017298563238292,
+      "r2": 0.2545760521081534
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "metadata",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "plot",
+      "n": 2293,
+      "mae": 23.828862840252572,
+      "rmse": 27.51790173431712,
+      "r2": 0.08540797590044003
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "fusion",
+      "n": 2293,
+      "mae": 19.496210520585496,
+      "rmse": 24.22851841739423,
+      "r2": 0.2909930470795087
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "model": "equal_blend",
+      "n": 2293,
+      "mae": 20.890973561897614,
+      "rmse": 24.505366741370253,
+      "r2": 0.2746974711960841
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "metadata",
+      "n": 2293,
+      "mae": 13.774128486185479,
+      "rmse": 16.99274994003512,
+      "r2": 0.3387952769135236
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "plot",
+      "n": 2293,
+      "mae": 16.58092680746698,
+      "rmse": 20.030527257596162,
+      "r2": 0.08125841010630197
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "fusion",
+      "n": 2293,
+      "mae": 13.774128486185479,
+      "rmse": 16.99274994003512,
+      "r2": 0.3387952769135236
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "model": "equal_blend",
+      "n": 2293,
+      "mae": 14.650426920550355,
+      "rmse": 17.728232292594512,
+      "r2": 0.28031992108162473
+    }
+  ],
+  "paired_bootstrap": [
+    {
+      "population": "historical_training_outer_folds",
+      "target": "critic_score",
+      "n_films": 5646,
+      "point_advantage_metadata_mae_minus_fusion_mae": 0.0,
+      "percentile_2p5": 0.0,
+      "median": 0.0,
+      "percentile_97p5": 0.0,
+      "repetitions": 3000,
+      "note": "Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included"
+    },
+    {
+      "population": "historical_training_outer_folds",
+      "target": "audience_score",
+      "n_films": 5646,
+      "point_advantage_metadata_mae_minus_fusion_mae": 0.0,
+      "percentile_2p5": 0.0,
+      "median": 0.0,
+      "percentile_97p5": 0.0,
+      "repetitions": 3000,
+      "note": "Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "critic_score",
+      "n_films": 2293,
+      "point_advantage_metadata_mae_minus_fusion_mae": 0.0,
+      "percentile_2p5": 0.0,
+      "median": 0.0,
+      "percentile_97p5": 0.0,
+      "repetitions": 3000,
+      "note": "Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included"
+    },
+    {
+      "population": "exposed_phase1c_validation",
+      "target": "audience_score",
+      "n_films": 2293,
+      "point_advantage_metadata_mae_minus_fusion_mae": 0.0,
+      "percentile_2p5": 0.0,
+      "median": 0.0,
+      "percentile_97p5": 0.0,
+      "repetitions": 3000,
+      "note": "Conditional bootstrap on fixed outer-fold predictions; earlier selection and shared training histories not included"
+    }
+  ],
+  "historical_folds_executed": [
+    "BT2",
+    "BT3",
+    "BT4",
+    "BT5"
+  ],
+  "exposed_phase1c_validation_evaluated": true,
+  "final_test_evaluated": false
+}

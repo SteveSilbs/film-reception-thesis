@@ -1,0 +1,123 @@
+DMC — PHASE 2.5 / v0.4 INTACT REVIEW LENGTH + PUBLICATION / ERA SENSITIVITY
+===============================================================================
+STATUS: completed; prior Phase 2.4 metadata and corpus SHA-256 parity passed.
+Original 13,180 films; base count-matched split {'train': 6396, 'validation': 1859, 'test': 1555}; test NOT SCORED.
+Intact length-matched cohort train 6,078; validation 1,751.
+Seeds: [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035]; original text always intact; max 3 whitespace words per paired excerpt.
+Each film has >=3 pairs and equal excerpt counts in the two groups.
+Reviewer count and excerpt length matched; total per-film word counts may differ.
+No held-out final test texts loaded or scored; all inference remains exploratory.
+
+SEED-AVERAGED PAIRED VALIDATION ADVANTAGE (positive favors NON-Top)
+                          target  validation_films  selection_seeds  mean_non_top_mae_advantage  seed_sd  seed_min  seed_max  seeds_favor_non_top  bootstrap_95_low  bootstrap_95_high  bootstrap_bonferroni_98_75_low  bootstrap_bonferroni_98_75_high  bonferroni_ci_excludes_zero
+                    critic_score              1751               10                      1.1226   0.0436    1.0698    1.2025                   10            0.8978             1.3440                          0.8316                           1.4060                         True
+                  audience_score              1751               10                      0.2761   0.0218    0.2382    0.3111                   10            0.1378             0.4137                          0.0926                           0.4507                         True
+signed_gap_audience_minus_critic              1751               10                      0.4087   0.0235    0.3708    0.4524                   10            0.2850             0.5349                          0.2548                           0.5661                         True
+                    absolute_gap              1751               10                      0.0404   0.0081    0.0263    0.0523                   10           -0.0201             0.0996                         -0.0380                           0.1174                        False
+
+AVERAGE MODEL METRICS BY VARIANT
+               variant                           target     mae    rmse      r2
+non_top_length_matched                     absolute_gap  9.6376 12.6355 -0.0026
+non_top_length_matched                   audience_score 13.8003 17.1833  0.2643
+non_top_length_matched                     critic_score 15.7567 18.9428  0.5239
+non_top_length_matched signed_gap_audience_minus_critic 14.3949 18.5398  0.1817
+           top_critics                     absolute_gap  9.6780 12.6018  0.0027
+           top_critics                   audience_score 14.0763 17.4438  0.2418
+           top_critics                     critic_score 16.8792 19.8898  0.4751
+           top_critics signed_gap_audience_minus_critic 14.8036 18.9232  0.1475
+
+WORD IMBALANCE AUDIT
+ seed  train_films  validation_films  excerpts_each_group  top_words  non_words  total_absolute_pair_word_differences  largest_pair_word_difference  mean_film_word_imbalance_pct  median_film_word_imbalance_pct  pct_films_word_imbalance_le_5  exact_review_count_match  all_excerpts_intact
+ 2026         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2027         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2028         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2029         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2030         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2031         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2032         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2033         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2034         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+ 2035         6078              1751               223900    4900482    4426343                                482691                             3                         8.328                           9.302                         24.077                      True                 True
+
+PUBLICATION-DIVERSE CONDITIONAL RE-FIT (seed 2026; separately fitted)
+Eligible publication-diverse films train=6071 validation=1751.
+                          protocol                variant  train_films  validation_films                           target     mae    rmse      r2  vocabulary_size  non_top_mae_advantage
+publication_diverse_seed2026_refit            top_critics         6071              1751                     critic_score 16.8731 19.8835  0.4754            50000                 1.1042
+publication_diverse_seed2026_refit            top_critics         6071              1751                   audience_score 14.0733 17.4382  0.2423            50000                 0.2796
+publication_diverse_seed2026_refit            top_critics         6071              1751 signed_gap_audience_minus_critic 14.8027 18.9241  0.1474            50000                 0.4024
+publication_diverse_seed2026_refit            top_critics         6071              1751                     absolute_gap  9.6788 12.6012  0.0028            50000                 0.0460
+publication_diverse_seed2026_refit non_top_length_matched         6071              1751                     critic_score 15.7689 18.9372  0.5242            48437                 1.1042
+publication_diverse_seed2026_refit non_top_length_matched         6071              1751                   audience_score 13.7937 17.1819  0.2644            48437                 0.2796
+publication_diverse_seed2026_refit non_top_length_matched         6071              1751 signed_gap_audience_minus_critic 14.4002 18.5388  0.1818            48437                 0.4024
+publication_diverse_seed2026_refit non_top_length_matched         6071              1751                     absolute_gap  9.6328 12.6418 -0.0036            48437                 0.0460
+
+PUBLICATION REPRESENTATION (TOP 10 BY EXCERPT COUNT, SEED 2026)
+               variant                     publisher  excerpts  films  share_of_group_excerpts
+           top_critics                new york times      6683   6651                   0.0298
+           top_critics               washington post      6075   4934                   0.0271
+           top_critics                       variety      5878   5851                   0.0263
+           top_critics             los angeles times      5558   5502                   0.0248
+           top_critics                slant magazine      5168   5003                   0.0231
+           top_critics            hollywood reporter      5050   5023                   0.0226
+           top_critics                      time out      5040   4132                   0.0225
+           top_critics                 village voice      4557   4460                   0.0204
+           top_critics       san francisco chronicle      4539   4528                   0.0203
+           top_critics          entertainment weekly      4497   4460                   0.0201
+non_top_length_matched    film journal international      2673   2671                   0.0119
+non_top_length_matched               reeling reviews      2344   1990                   0.0105
+non_top_length_matched               efilmcritic.com      2023   1685                   0.0090
+non_top_length_matched             one guy's opinion      2013   2012                   0.0090
+non_top_length_matched            common sense media      1915   1913                   0.0086
+non_top_length_matched                filmcritic.com      1900   1889                   0.0085
+non_top_length_matched                   jam! movies      1780   1667                   0.0079
+non_top_length_matched             reel film reviews      1748   1736                   0.0078
+non_top_length_matched deseret news (salt lake city)      1577   1576                   0.0070
+non_top_length_matched        st. paul pioneer press      1566   1566                   0.0070
+
+DESCRIPTIVE SUBGROUP SUMMARY (era, review support, publication diversity, remaining word imbalance)
+                          target           dimension               group  validation_films  mean_non_top_mae_advantage  descriptive_bootstrap_95_low  descriptive_bootstrap_95_high                                                      note
+                    critic_score         release_era           2010-2019              1751                      1.1226                        0.8895                         1.3515 descriptive, unadjusted, not an independent subgroup test
+                    critic_score      review_support         11-20 pairs               287                      1.2437                        0.6637                         1.8342 descriptive, unadjusted, not an independent subgroup test
+                    critic_score      review_support           21+ pairs              1011                      1.4149                        1.1386                         1.6783 descriptive, unadjusted, not an independent subgroup test
+                    critic_score      review_support           3-5 pairs               226                      0.0482                       -0.6908                         0.7641 descriptive, unadjusted, not an independent subgroup test
+                    critic_score      review_support          6-10 pairs               227                      0.7371                        0.0343                         1.4274 descriptive, unadjusted, not an independent subgroup test
+                    critic_score publisher_diversity diverse_both_groups              1751                      1.1226                        0.9071                         1.3460 descriptive, unadjusted, not an independent subgroup test
+                    critic_score        word_balance             5-10pct               544                      1.0361                        0.6020                         1.4804 descriptive, unadjusted, not an independent subgroup test
+                    critic_score        word_balance              <=5pct               419                      0.4771                       -0.0277                         0.9699 descriptive, unadjusted, not an independent subgroup test
+                    critic_score        word_balance              >10pct               788                      1.5254                        1.2316                         1.8270 descriptive, unadjusted, not an independent subgroup test
+                  audience_score         release_era           2010-2019              1751                      0.2761                        0.1380                         0.4125 descriptive, unadjusted, not an independent subgroup test
+                  audience_score      review_support         11-20 pairs               287                      0.0245                       -0.3477                         0.3786 descriptive, unadjusted, not an independent subgroup test
+                  audience_score      review_support           21+ pairs              1011                      0.3775                        0.2102                         0.5408 descriptive, unadjusted, not an independent subgroup test
+                  audience_score      review_support           3-5 pairs               226                      0.0512                       -0.3895                         0.4787 descriptive, unadjusted, not an independent subgroup test
+                  audience_score      review_support          6-10 pairs               227                      0.3663                       -0.0766                         0.7982 descriptive, unadjusted, not an independent subgroup test
+                  audience_score publisher_diversity diverse_both_groups              1751                      0.2761                        0.1322                         0.4191 descriptive, unadjusted, not an independent subgroup test
+                  audience_score        word_balance             5-10pct               544                     -0.0777                       -0.3436                         0.1863 descriptive, unadjusted, not an independent subgroup test
+                  audience_score        word_balance              <=5pct               419                      0.2609                       -0.0338                         0.5603 descriptive, unadjusted, not an independent subgroup test
+                  audience_score        word_balance              >10pct               788                      0.5284                        0.3301                         0.7066 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic         release_era           2010-2019              1751                      0.4087                        0.2844                         0.5302 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic      review_support         11-20 pairs               287                      0.4708                        0.1383                         0.8048 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic      review_support           21+ pairs              1011                      0.5150                        0.3676                         0.6658 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic      review_support           3-5 pairs               226                      0.0164                       -0.3936                         0.4049 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic      review_support          6-10 pairs               227                      0.2473                       -0.1395                         0.6130 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic publisher_diversity diverse_both_groups              1751                      0.4087                        0.2871                         0.5314 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic        word_balance             5-10pct               544                      0.4112                        0.1689                         0.6577 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic        word_balance              <=5pct               419                      0.2093                       -0.0636                         0.4871 descriptive, unadjusted, not an independent subgroup test
+signed_gap_audience_minus_critic        word_balance              >10pct               788                      0.5130                        0.3475                         0.6744 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap         release_era           2010-2019              1751                      0.0404                       -0.0201                         0.1003 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap      review_support         11-20 pairs               287                     -0.1374                       -0.2897                         0.0154 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap      review_support           21+ pairs              1011                      0.0888                        0.0157                         0.1631 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap      review_support           3-5 pairs               226                     -0.0006                       -0.1816                         0.1789 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap      review_support          6-10 pairs               227                      0.0904                       -0.1003                         0.2740 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap publisher_diversity diverse_both_groups              1751                      0.0404                       -0.0209                         0.1007 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap        word_balance             5-10pct               544                     -0.0622                       -0.1778                         0.0510 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap        word_balance              <=5pct               419                      0.0253                       -0.1017                         0.1522 descriptive, unadjusted, not an independent subgroup test
+                    absolute_gap        word_balance              >10pct               788                      0.1193                        0.0348                         0.2028 descriptive, unadjusted, not an independent subgroup test
+
+Limitations: no publication identity matching; no clean new holdout;
+  v0.4 cohort changes due to intact length matching, so do not directly
+  compare raw MAE with v0.3 as though it were the identical film cohort.
+  Review content is post-release and partly determines Critic Score.
+  Publication diversity selection is conditional, NOT a causal intervention.
+  Subgroup bootstrap CIs are unadjusted and descriptive.
+  Multiple previous validation looks make statistical findings exploratory.
+Private full review text is NOT written to outputs.

@@ -1,0 +1,23 @@
+{
+  "actor_principal_credit_limitation_explicit": true,
+  "age_band_sensitivity_frozen_before_reception_join": true,
+  "causal_claims_allowed": false,
+  "continuation_horizons_frozen_before_reception_join": true,
+  "ipcw_gate_frozen_before_reception_join": true,
+  "primary_lpm_specification_frozen_before_reception_join": true,
+  "primary_six_test_bh_family_frozen_before_reception_join": true,
+  "reception_columns_loaded": false,
+  "reception_models_fit": 0,
+  "right_censoring_rules_frozen_before_reception_join": true,
+  "roles_ready_for_v10_primary": [
+    "actor",
+    "director",
+    "writer"
+  ],
+  "same_year_credit_not_ordered": true,
+  "stage_interaction_frozen_before_reception_join": true,
+  "three_year_sensitivity_frozen_before_reception_join": true,
+  "true_career_stage_sensitivity_frozen_before_reception_join": true,
+  "v03_hash_manifest_verified": true,
+  "version": "phase5m_selective_continuation_design_freeze_v0.9"
+}

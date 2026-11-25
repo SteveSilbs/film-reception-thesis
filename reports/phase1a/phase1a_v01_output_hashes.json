@@ -1,0 +1,86 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "bytes": 3730207,
+      "path": "data/processed/phase1a_imdb_person_links_v01.csv.gz",
+      "sha256": "0da52e0b35688b15f5c176ca294546d741dc9f12e281077b5adc165109186fb1"
+    },
+    {
+      "bytes": 30500563,
+      "path": "data/processed/phase1a_imdb_person_links_v01.parquet",
+      "sha256": "7e7885c08dfba4c64b09cbc821a9d9a594fc479380771a189093feda0ca93957"
+    },
+    {
+      "bytes": 3379065,
+      "path": "data/processed/phase1a_metadata_backbone_v01.csv.gz",
+      "sha256": "fbab7bd12ac3ad1847519961e58cfcade868d8a477ae6c6ff35dac6dc0ef8f9d"
+    },
+    {
+      "bytes": 14136186,
+      "path": "data/processed/phase1a_metadata_backbone_v01.parquet",
+      "sha256": "679cf2e58c53cfa117eea1601ecc07c63daf26ff4df7cd5e086693c890c853d7"
+    },
+    {
+      "bytes": 67515,
+      "path": "reports/phase1a/phase1a_v01_cross_source_conflict_queue.csv",
+      "sha256": "62329af433348e52fd0b16939cf89a92a6302488e073e41ad4d5cb55d7a5460b"
+    },
+    {
+      "bytes": 320,
+      "path": "reports/phase1a/phase1a_v01_cross_source_conflict_summary.csv",
+      "sha256": "537ef716e3a45c4bf61f3f4e81ee502b314a93292d6273777401bf04b55bd444"
+    },
+    {
+      "bytes": 97398,
+      "path": "reports/phase1a/phase1a_v01_distributor_levels.csv",
+      "sha256": "3c49a313fd9e98afbfde7b78a1b60563e8233ddccf34f1df20c0fdeb0a36b039"
+    },
+    {
+      "bytes": 5460,
+      "path": "reports/phase1a/phase1a_v01_field_registry.csv",
+      "sha256": "9b9c287e9ef13e5eb963d24709835325eb49f9cd98de4fcab06540a872c883f5"
+    },
+    {
+      "bytes": 2305,
+      "path": "reports/phase1a/phase1a_v01_language_levels.csv",
+      "sha256": "b9bf61aee9b600ce2750b27fbbb24b314ab7eac72c137ce0e429e9747b836f8f"
+    },
+    {
+      "bytes": 2818,
+      "path": "reports/phase1a/phase1a_v01_missingness.csv",
+      "sha256": "3e87847050713744a8823b46ef9ff65bb30b1164bbf713718efa3195cff0eac4"
+    },
+    {
+      "bytes": 210,
+      "path": "reports/phase1a/phase1a_v01_mpa_rating_levels.csv",
+      "sha256": "9837fcf22624ac70d2ba1f7a722598a17970bc03bd742f62df02bb26d96be4ad"
+    },
+    {
+      "bytes": 253,
+      "path": "reports/phase1a/phase1a_v01_person_role_counts.csv",
+      "sha256": "9c18f3b6664ef3785b7fb7cae393c22c50a2bfbc27db1a0b67ede31d150073d2"
+    },
+    {
+      "bytes": 667,
+      "path": "reports/phase1a/phase1a_v01_primary_genre_levels.csv",
+      "sha256": "e4626355e9718dd3d91ae33b6495c698a32b1cbaea93db3eca75d42e146d5440"
+    },
+    {
+      "bytes": 907,
+      "path": "reports/phase1a/phase1a_v01_quarantined_fields.csv",
+      "sha256": "a9c27c40639cba2351645896335a970bc213dcd4732ffcbc2f509df655fcad76"
+    },
+    {
+      "bytes": 2154,
+      "path": "reports/phase1a/phase1a_v01_summary.json",
+      "sha256": "b6712cd9bdcb0f580ec97896560da0b5fe5d5f589fe5b093cdb6a2848f58d8b1"
+    },
+    {
+      "bytes": 160,
+      "path": "reports/phase1a/phase1a_v01_tmdb_release_pattern_levels.csv",
+      "sha256": "dcfab6f2ccc45cc47b5587c8e402c607b647de3b54c794e3b2d34c3737e9381b"
+    }
+  ],
+  "self_hash_included": false
+}

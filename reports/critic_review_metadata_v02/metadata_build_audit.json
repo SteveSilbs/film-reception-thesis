@@ -1,0 +1,35 @@
+{
+  "build_version": "v0.2",
+  "master_hashes": {
+    "master_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "splits_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33"
+  },
+  "source_hashes": {
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\raw\\rotten_tomatoes_movie_reviews.csv": "fce65e53761e807276a16a2f1409da13148450036518323b2b37202142cb322f",
+    "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\Kaggle_Stefano_2020\\rotten_tomatoes_critic_reviews.csv": "ceaf1851d3948ca24b7a124ac3e15dbf0436666ec8673c25dd3f2ee0a5580c1f"
+  },
+  "stefano_movies_sha256": "c21dbd4849691e9b938a1bba362e374bb1aa82d5178ce7b8e06a17c14c3e9251",
+  "previous_corpus_sha256": "da65357d5048412f719897a4e4b0ace30192e7a2c12cbdc4f0a053f6bf569093",
+  "metadata_parquet_sha256": "3559e26a8624eac2220fa56578558a870ee8f6bcd88de15db508621125deb69a",
+  "counts": {
+    "andrea_rows_read": 1444963,
+    "andrea_outside_or_unmatched": 449236,
+    "andrea_accepted_unique": 928525,
+    "andrea_short_or_empty": 58732,
+    "andrea_duplicate_within_film": 8470,
+    "stefano_incremental_rows_read": 1130017,
+    "stefano_incremental_outside_or_unmatched": 254496,
+    "stefano_incremental_no_critic_name": 18529,
+    "stefano_incremental_duplicate_within_film": 780714,
+    "stefano_incremental_short_or_empty": 54272,
+    "stefano_incremental_accepted_unique": 22006
+  },
+  "matching": {
+    "AUTO_EXACT_RT_SLUG_AND_TITLE": 9083,
+    "UNMATCHED": 7988,
+    "HOLD_SLUG_TITLE_CONFLICT": 587,
+    "MANUAL_REVIEW_EXACT_TITLE_YEAR": 54
+  },
+  "strict_ordered_reconciliation": true,
+  "created_utc": "2026-10-31T00:46:18.811329+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "actor_performance_quality_claim_allowed": false,
+  "causal_claim_allowed": false,
+  "covariance": "two-way clustered by creator and film",
+  "direct_clock_superiority_claim_authorized": false,
+  "experience_stages": {
+    "established": "5-14 prior qualifying movie credits [reference]",
+    "novice": "0-4 prior qualifying movie credits",
+    "veteran": "15+ prior qualifying movie credits"
+  },
+  "interpretation_boundary": "A novice-vs-established contrast that survives creator, year, and biological-age-band adjustment is evidence for professional-position association, not proof of a causal experience effect. The local same-age-band sensitivity materially weakens a simple biological-age-only explanation but cannot eliminate within-band aging or selection.",
+  "joint_model": "Primary model plus reconstructed true-career-stage indicators, asking whether credit accumulation retains a signal beyond elapsed professional years.",
+  "late_starter_model": "Primary model restricted to reconstructed debut age >=35 creators, only for roles authorized by the outcome-blind v0.3 support audit.",
+  "local_same_age_band_model": "Restrict to creator x 5-year biological-age-band cells containing both novice and established films; absorb creator-age-band and release-year fixed effects.",
+  "multiplicity": {
+    "joint_novice": "benjamini_hochberg_across_6_role_outcome_novice_tests",
+    "joint_true_career_early": "benjamini_hochberg_across_6_role_outcome_early_tests",
+    "late_starter_novice": "benjamini_hochberg_across_authorized_role_outcome_novice_tests",
+    "local_novice": "benjamini_hochberg_across_authorized_role_outcome_novice_tests",
+    "omnibus": "holm_within_each_model_family",
+    "primary_novice": "benjamini_hochberg_across_6_role_outcome_novice_tests"
+  },
+  "phase": "Phase 5M v0.4.1",
+  "primary_model": "Reception ~ novice + veteran + 5-year chronological-age-band controls, absorbing creator and release-year fixed effects.",
+  "primary_question": "Does accumulated role-specific movie experience predict within-creator reception after conditioning on release year and broad chronological-age stage?",
+  "status": "EXPERIENCE_CROSS_CLOCK_INFERENCE_AFTER_OUTCOME_BLIND_FREEZE",
+  "version": "phase5m_experience_cross_clock_inference_v0.4.1"
+}

@@ -1,0 +1,44 @@
+{
+  "phase": "chapter2_2_retrospective_tfidf_uncertainty_closeout",
+  "version": "v0.7",
+  "status": "PASS_V07_TRAIN_OOF_UNCERTAINTY_CLOSEOUT",
+  "design": "descriptive paired group-cluster bootstrap of stored train OOF losses",
+  "target_count": 4,
+  "train_films": 9002,
+  "validation_films_not_accessed": 2297,
+  "test_films_not_accessed": 1881,
+  "no_models_fit_or_selected": true,
+  "reference_retained_all_targets": true,
+  "historically_prerelease_certified": false,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 5307,
+    "batch_size": 50,
+    "ci_quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "config_sha256": "3b1224729d95f2acd2aff7de98e310beca697ea1e280e21c0cf60a4316fb50da",
+  "input_sha256": {
+    "corpus": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v04_oof": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73",
+    "v06_oof": "7f29cc4b0dd4d8a18a4d8eaea9f850f6d40bb1cb76a3cdadb4a8aa4156cf4e4f",
+    "v06_cv": "406566c6033fc852e918457645613e35ca66c28e55ff60106b15a2e6f7684c52",
+    "v06_selected": "60f5385f1842fcf71761b44f13ec90d1c7b4d90c8844e5ffdf84a7b899355910",
+    "v06_report": "fe80a399ebb1948b3160bc1aaa5b2cc86f822b772b7608bbec7bc2860f378dd7"
+  },
+  "output_sha256": {
+    "paired_bootstrap.csv": "470cd58e48455588403b3d1c37fa53cb61655effd47d38dc270db125311b96d9",
+    "fold_consistency.csv": "0b68f4e733f0ba58076f7b1df8a3cd529c7e255e75ce3f4f1ccd7e6632344cd7",
+    "closeout_decisions.json": "35fde32e4fa65b937e765f86e3795ba27dad3ed4dc63ec5422ebec31b5715996"
+  },
+  "limitations": [
+    "Bootstrap is conditional on existing grouped cross-validation OOF predictions and on post-hoc choice of C=0.1; it is descriptive, not a formal prospective confidence interval.",
+    "CV folds are not time-forward; training-to-validation temporal shift remains a concern.",
+    "No validation or test observations were examined in v0.7.",
+    "Unstable SGD configurations are not proof that all Elastic Net variants fail.",
+    "Only retrospective cached plot descriptions are available."
+  ]
+}

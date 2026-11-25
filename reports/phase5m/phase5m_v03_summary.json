@@ -1,0 +1,64 @@
+{
+  "cross_clock_support": {
+    "actor": {
+      "late_starter_eligible_creators": 470,
+      "late_starter_ready": true,
+      "novice_established_eligible_creators": 2774,
+      "primary_ready": true
+    },
+    "director": {
+      "late_starter_eligible_creators": 150,
+      "late_starter_ready": true,
+      "novice_established_eligible_creators": 432,
+      "primary_ready": true
+    },
+    "writer": {
+      "late_starter_eligible_creators": 175,
+      "late_starter_ready": true,
+      "novice_established_eligible_creators": 556,
+      "primary_ready": true
+    }
+  },
+  "experience_clock_coverage": {
+    "actor": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 52560,
+      "person_film_rows": 115932,
+      "rows_with_experience_clock": 115932,
+      "unique_people": 52560
+    },
+    "director": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 7454,
+      "person_film_rows": 14680,
+      "rows_with_experience_clock": 14680,
+      "unique_people": 7454
+    },
+    "writer": {
+      "experience_clock_coverage_rate": 1.0,
+      "people_with_experience_clock": 15924,
+      "person_film_rows": 27917,
+      "rows_with_experience_clock": 27917,
+      "unique_people": 15924
+    }
+  },
+  "local_same_age_band_support": {
+    "actor": {
+      "eligible_creator_age_band_cells": 1276,
+      "ready": true,
+      "unique_creators": 1276
+    },
+    "director": {
+      "eligible_creator_age_band_cells": 145,
+      "ready": true,
+      "unique_creators": 145
+    },
+    "writer": {
+      "eligible_creator_age_band_cells": 203,
+      "ready": true,
+      "unique_creators": 203
+    }
+  },
+  "outcomes_loaded": false,
+  "version": "phase5m_prior_credit_experience_clock_freeze_v0.3"
+}

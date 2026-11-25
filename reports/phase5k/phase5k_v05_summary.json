@@ -1,0 +1,23 @@
+{
+  "adjusted_reception_sensitivity_authorized": false,
+  "authorization_status": "NOT_AUTHORIZED_WEIGHTING_DIAGNOSTICS_FAILED",
+  "base_control_ess": 92.812877263565,
+  "calibrated_control_ess": 92.812877263565,
+  "calibrated_to_base_ess_ratio": 1.0,
+  "calibration_covariates": 5,
+  "causal_claim_allowed": false,
+  "formal_null_hypothesis_tests_performed": 0,
+  "linear_balance_problem_feasible": false,
+  "matched_control_event_rows": 112,
+  "matched_winner_events": 62,
+  "maximum_multi_control_weight": 0.5,
+  "maximum_post_weight_absolute_smd": 0.3308616856468026,
+  "minimum_multi_control_weight_multiplier_vs_base": 1.0,
+  "multi_control_events_with_max_weight_ge_0_95": 0,
+  "new_reception_comparisons_performed": 0,
+  "optimizer_success": false,
+  "reception_outcomes_read": false,
+  "source_freeze_commit": "3d84b97b1907757ae5a5624e4960fb87f6b9521b",
+  "source_freeze_tag": "phase5k-v0.4",
+  "version": "phase5k_outcome_blind_bounded_calibration_weight_freeze_v0.5"
+}

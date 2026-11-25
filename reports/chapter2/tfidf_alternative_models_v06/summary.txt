@@ -1,0 +1,40 @@
+DMC CHAPTER 2.2 v0.6 — TRAIN-ONLY ALTERNATIVE MODEL ASSESSMENT
+STATUS: PASS_V06_TRAIN_ONLY_ALTERNATIVE_MODELS
+Train CV 9,002; validation 2,297 NOT EVALUATED; final test 1,881 NOT EVALUATED
+Frozen char_wb 3–5; GroupKFold 3; 4 alternative candidate models + v0.4 Ridge reference.
+
+TRAIN OOF candidate rankings (lower MAE better):
+
+critic_score:
+  linear_svr_c0p1          MAE=22.47215, RMSE=26.37667, R2=+0.09738, pred_SD=7.6082, gain_vs_Ridge=+0.90%
+  ridge_v04_frozen         MAE=22.67528, RMSE=26.48888, R2=+0.08968, pred_SD=5.8413, gain_vs_Ridge=+0.00%
+  linear_svr_c1            MAE=23.32786, RMSE=28.09904, R2=-0.02435, pred_SD=15.3258, gain_vs_Ridge=-2.88%
+  sgd_elasticnet_a001      MAE=40.87322, RMSE=50.09466, R2=-2.25573, pred_SD=34.0486, gain_vs_Ridge=-80.25%
+  sgd_elasticnet_a0001     MAE=418.26383, RMSE=616.44238, R2=-492.00371, pred_SD=616.1016, gain_vs_Ridge=-1744.58%
+  REFERENCE FOR NEXT PHASE: ridge_v04_frozen (>=1% change rule)
+
+audience_score:
+  linear_svr_c0p1          MAE=15.92938, RMSE=19.00866, R2=+0.08967, pred_SD=5.4250, gain_vs_Ridge=+0.76%
+  ridge_v04_frozen         MAE=16.05139, RMSE=19.06311, R2=+0.08445, pred_SD=4.1445, gain_vs_Ridge=+0.00%
+  linear_svr_c1            MAE=16.60848, RMSE=20.33563, R2=-0.04186, pred_SD=10.9301, gain_vs_Ridge=-3.47%
+  sgd_elasticnet_a001      MAE=31.10373, RMSE=38.55919, R2=-2.74585, pred_SD=25.2802, gain_vs_Ridge=-93.78%
+  sgd_elasticnet_a0001     MAE=221.83451, RMSE=294.47368, R2=-217.46806, pred_SD=293.7264, gain_vs_Ridge=-1282.03%
+  REFERENCE FOR NEXT PHASE: ridge_v04_frozen (>=1% change rule)
+
+signed_gap_audience_minus_critic:
+  linear_svr_c0p1          MAE=15.69344, RMSE=19.85836, R2=+0.03864, pred_SD=4.4200, gain_vs_Ridge=+0.06%
+  ridge_v04_frozen         MAE=15.70357, RMSE=19.85268, R2=+0.03919, pred_SD=3.1961, gain_vs_Ridge=+0.00%
+  linear_svr_c1            MAE=16.84159, RMSE=21.34033, R2=-0.11020, pred_SD=10.4835, gain_vs_Ridge=-7.25%
+  sgd_elasticnet_a001      MAE=27.16906, RMSE=34.31751, R2=-1.87097, pred_SD=21.3718, gain_vs_Ridge=-73.01%
+  sgd_elasticnet_a0001     MAE=397.03035, RMSE=672.19202, R2=-1100.49910, pred_SD=671.7063, gain_vs_Ridge=-2428.28%
+  REFERENCE FOR NEXT PHASE: ridge_v04_frozen (>=1% change rule)
+
+absolute_gap:
+  ridge_v04_frozen         MAE=10.09039, RMSE=12.92242, R2=+0.01392, pred_SD=1.7583, gain_vs_Ridge=+0.00%
+  linear_svr_c0p1          MAE=10.13464, RMSE=12.97441, R2=+0.00597, pred_SD=2.5057, gain_vs_Ridge=-0.44%
+  linear_svr_c1            MAE=10.90956, RMSE=14.05068, R2=-0.16579, pred_SD=6.4683, gain_vs_Ridge=-8.12%
+  sgd_elasticnet_a001      MAE=15.51665, RMSE=19.83141, R2=-1.32237, pred_SD=13.4306, gain_vs_Ridge=-53.78%
+  sgd_elasticnet_a0001     MAE=206.64092, RMSE=328.18862, R2=-635.02098, pred_SD=327.7235, gain_vs_Ridge=-1947.90%
+  REFERENCE FOR NEXT PHASE: ridge_v04_frozen (>=1% change rule)
+
+No v0.6 validation/test predictions. No prospective pre-release claim.

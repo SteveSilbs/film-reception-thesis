@@ -1,0 +1,14 @@
+diagnostic,status,definition
+results_timeline,descriptive,Consolidates already-recorded Phase 2A/2B/2C primary metrics; no selection.
+final_metric_bootstrap_ci,post_primary_descriptive,Uncertainty from resampling frozen predictions only; no refit.
+classification_confusion_and_per_class,descriptive,Error composition of locked final predictions.
+classification_confidence_bins,post_primary_diagnostic,Describes confidence versus correctness; not calibration fitting.
+polarization_probability_bins,post_primary_diagnostic,Describes predicted probabilities versus observed rates; not calibration fitting.
+regression_residuals,descriptive,"Residual magnitude, bias, year pattern, and largest locked errors."
+outcome_shift,post_primary_diagnostic,Describes validation-to-test outcome distribution change.
+core_predictor_shift,post_primary_diagnostic,Describes validation-to-test covariate distribution change.
+subgroup_performance,post_primary_exploratory,Performance slices using predictor-defined groups; cannot redefine primary result.
+genre_performance,post_primary_exploratory,All preexisting core genre indicators examined without selection.
+model_refit_or_retuning,prohibited_in_phase3a,No estimator fitting or parameter search is permitted.
+threshold_or_calibration_fit,prohibited_in_phase3a,No threshold tuning or calibration transformation is fitted.
+feature_or_model_family_selection,prohibited_in_phase3a,Final-test diagnostics cannot alter the primary specification.

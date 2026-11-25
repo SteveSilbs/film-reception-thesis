@@ -1,0 +1,46 @@
+{
+  "selected": [
+    "chronological_stack",
+    "full_data_stack"
+  ],
+  "quick": false,
+  "jobs": 2,
+  "repo": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis",
+  "timestamp": "2026-11-20T00:02:20+00:00",
+  "experiments": {
+    "chronological_stack": {
+      "batch": "3",
+      "source": "DMC_Chapter2_Metadata_Review_TFIDF_Stacking_v01",
+      "entry": "metadata_review_stacking_v01.py",
+      "args": [
+        "--repo",
+        "{repo}",
+        "--output",
+        "{out}",
+        "--jobs",
+        "{jobs}"
+      ],
+      "quick_args": [
+        "--quick"
+      ],
+      "description": "Chronological review Ridge + metadata second-stage stacking"
+    },
+    "full_data_stack": {
+      "batch": "3",
+      "source": "DMC_Chapter2_AllData_Nonchronological_Review_Metadata_Fusion_v01",
+      "entry": "all_data_review_metadata_fusion_v01.py",
+      "args": [
+        "--repo",
+        "{repo}",
+        "--output",
+        "{out}",
+        "--jobs",
+        "{jobs}"
+      ],
+      "quick_args": [
+        "--quick"
+      ],
+      "description": "Nested 5x5 full-data review Ridge + metadata stacking"
+    }
+  }
+}

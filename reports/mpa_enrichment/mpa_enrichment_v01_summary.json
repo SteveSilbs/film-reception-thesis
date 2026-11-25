@@ -1,0 +1,54 @@
+{
+  "candidate_rows_before_unique_id_collapse": 6243,
+  "generated_at_utc": "2026-09-24T21:42:47.905362+00:00",
+  "imdb_id_column": "imdb_id",
+  "input_path": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v01.parquet",
+  "input_sha256": "eb9ee67c9ba4cfd54b220c02fef2016940a3aaed638e609622594f6d9d9ca863",
+  "invalid_imdb_id_rows": 0,
+  "legacy_group_column": "mpa_rating_group",
+  "legacy_raw_column": "mpa_rating",
+  "manual_review_unique_films_this_run": 960,
+  "master_rows": 13180,
+  "master_rows_processed_this_run": 6243,
+  "methodological_rules": {
+    "exact_imdb_id_only": true,
+    "explicit_unrated_separate_from_missing": true,
+    "failed_lookup_is_unrated": false,
+    "source_conflicts_auto_resolved": false,
+    "source_master_overwritten": false,
+    "title_fuzzy_matching": false,
+    "tmdb_theatrical_types_preferred": [
+      2,
+      3
+    ],
+    "tmdb_us_only": true
+  },
+  "new_omdb_network_requests_this_run": 0,
+  "output_path": "data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v02_mpa_enriched.parquet",
+  "resolution_method_counts": {
+    "NO_USABLE_RATING_FOUND": 606,
+    "OMDB_ONLY": 1457,
+    "SOURCE_CONFLICT": 344,
+    "TMDB_CONFLICT_OMDB_AVAILABLE": 10,
+    "TMDB_OMDB_AGREEMENT": 50,
+    "TMDB_OMDB_AGREEMENT_THEATRICAL": 3593,
+    "TMDB_US_NON_THEATRICAL_UNIQUE": 24,
+    "TMDB_US_THEATRICAL_UNIQUE": 159
+  },
+  "resolved_display_group_counts": {
+    "G": 248,
+    "M/GP/PG": 806,
+    "Missing": 960,
+    "Other": 151,
+    "PG-13": 538,
+    "R": 1648,
+    "Unrated": 1874,
+    "X/NC-17": 18
+  },
+  "resolved_unique_films_this_run": 5283,
+  "strategy": "dual-source",
+  "unique_candidate_imdb_ids_processed_this_run": 6243,
+  "unique_candidate_imdb_ids_requested_for_batch": 6243,
+  "unique_candidate_imdb_ids_total": 6243,
+  "version": "mpa_enrichment_v0.1.2"
+}

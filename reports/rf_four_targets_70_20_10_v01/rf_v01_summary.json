@@ -1,0 +1,102 @@
+{
+  "version": "rf_four_targets_70_20_10_v0.1",
+  "input": "C:\\Users\\steph\\OneDrive\\Documents\\DMC_Thesis\\dmc-film-reception-thesis\\data\\processed\\dmc_us_theatrical_master_1970_2023-04-12_v051_release_timing.parquet",
+  "input_sha256": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+  "rows": 13180,
+  "split_date_column": "release_date_theaters",
+  "train_end_date": "2015-06-11",
+  "validation_end_date": "2020-02-14",
+  "split_counts": {
+    "train": 9226,
+    "validation": 2642,
+    "test": 1312
+  },
+  "split_percentages": {
+    "train": 70.0,
+    "validation": 20.045523520485585,
+    "test": 9.954476479514415
+  },
+  "target_columns_in_predictors": 0,
+  "targets": [
+    "critic_score",
+    "audience_score",
+    "score_gap",
+    "absolute_gap"
+  ],
+  "raw_predictor_count": 63,
+  "transformed_predictor_count": 134,
+  "selected_configs": {
+    "critic_score": "rf_unlimited_leaf05_half",
+    "audience_score": "rf_d12_leaf05_half",
+    "score_gap": "rf_unlimited_leaf05_half",
+    "absolute_gap": "rf_d12_leaf05_sqrt"
+  },
+  "final_test_results": [
+    {
+      "target": "critic_score",
+      "selected_config": "rf_unlimited_leaf05_half",
+      "test_mae": 19.100606807751085,
+      "test_rmse": 22.788501381575113,
+      "test_median_ae": 17.138526758269943,
+      "test_r2": 0.28818371414646693
+    },
+    {
+      "target": "audience_score",
+      "selected_config": "rf_d12_leaf05_half",
+      "test_mae": 17.562697321142466,
+      "test_rmse": 21.212845898723987,
+      "test_median_ae": 15.952879527599691,
+      "test_r2": 0.10812077655878716
+    },
+    {
+      "target": "score_gap",
+      "selected_config": "rf_unlimited_leaf05_half",
+      "test_mae": 19.343174905699193,
+      "test_rmse": 25.03893083918716,
+      "test_median_ae": 15.49223585822502,
+      "test_r2": 0.1467630375601221
+    },
+    {
+      "target": "absolute_gap",
+      "selected_config": "rf_d12_leaf05_sqrt",
+      "test_mae": 13.348334944112084,
+      "test_rmse": 17.139925750470216,
+      "test_median_ae": 11.2846495076325,
+      "test_r2": -0.006952223716141459
+    }
+  ],
+  "gap_coherence_comparison": [
+    {
+      "target": "score_gap",
+      "prediction_method": "direct_random_forest",
+      "mae": 19.343174905699193,
+      "rmse": 25.03893083918716,
+      "median_ae": 15.49223585822502,
+      "r2": 0.1467630375601221
+    },
+    {
+      "target": "score_gap",
+      "prediction_method": "derived_from_audience_minus_critic",
+      "mae": 19.15049737009083,
+      "rmse": 24.850010914548815,
+      "median_ae": 15.210957552393186,
+      "r2": 0.15958989166992454
+    },
+    {
+      "target": "absolute_gap",
+      "prediction_method": "direct_random_forest",
+      "mae": 13.348334944112084,
+      "rmse": 17.139925750470216,
+      "median_ae": 11.2846495076325,
+      "r2": -0.006952223716141459
+    },
+    {
+      "target": "absolute_gap",
+      "prediction_method": "derived_from_abs_audience_minus_critic",
+      "mae": 16.318607844348765,
+      "rmse": 22.27338230607333,
+      "median_ae": 11.188786681407478,
+      "r2": -0.700447922115085
+    }
+  ]
+}

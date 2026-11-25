@@ -1,0 +1,4 @@
+task_id,comparison_type,both_correct,v1_only_correct,v2_only_correct,both_wrong,net_correctness_gain_rows,v2_better_rows,v1_better_rows,tied_rows,v2_better_share,mean_per_film_improvement,median_per_film_improvement
+primary_gap_direction_t10,paired_correctness_transition,650,190,205,836,15,,,,,,
+secondary_polarization_binary,paired_correctness_transition,1185,102,77,517,-25,,,,,,
+secondary_score_gap_regression,paired_absolute_error,,,,,,989,892,0,0.525784157363,0.210035354867,0.30410890613

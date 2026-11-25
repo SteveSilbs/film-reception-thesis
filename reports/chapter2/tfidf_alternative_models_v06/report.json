@@ -1,0 +1,156 @@
+{
+  "phase": "chapter2_2_retrospective_plot_tfidf_alternative_models",
+  "version": "v0.6",
+  "status": "PASS_V06_TRAIN_ONLY_ALTERNATIVE_MODELS",
+  "study_type": "RETROSPECTIVE_CACHED_PLOT_TEXT_NOT_CERTIFIED_PRERELEASE",
+  "population": 13180,
+  "train_oof_films": 9002,
+  "validation_films_not_transformed_or_scored": 2297,
+  "test_films_not_transformed_or_scored": 1881,
+  "four_targets": [
+    "critic_score",
+    "audience_score",
+    "signed_gap_audience_minus_critic",
+    "absolute_gap"
+  ],
+  "representation": "char_wb_3to5_frozen_v04",
+  "grouped_folds": 3,
+  "cv_candidates_per_target": 5,
+  "candidate_models": [
+    "linear_svr_c0p1",
+    "linear_svr_c1",
+    "sgd_elasticnet_a0001",
+    "sgd_elasticnet_a001"
+  ],
+  "frozen_reference": "ridge_v04_frozen_alpha10",
+  "config_sha256": "3119331b6bf94d8864e568632a4808819703108d346daffaf6ec6df9d25c1603",
+  "input_sha256": {
+    "v04_config": "ad7fa3f52646029e01d08f2c501392d1c4aaf402c7b9f40e016fbf12afbaf492",
+    "v04_report": "54dfba3594f1e78522c002aa3c6ca7030bb24a43281b69762c97ab404f4e8fdb",
+    "v04_cv": "6de367e47e242e28e32bdd9f633528564132d87832a346fc52b8b61a15b9e5c0",
+    "v04_selected": "960606fe400e9d91e152d4ee808672c2aeedb62cce5814207f0a599c1372de65",
+    "v04_train_oof": "de760691dcae3ea0f7db13401f0647893956f7778f83090567c582efd7ef9c73",
+    "v05_report": "e45d5f23ffffeee89332ec2e3ffb0ff9450e6c0afc8e410bad045e4dbe507620",
+    "v05_decisions": "449daaa4d99e74a4dc57cc013152638111b4841acaeb81c2def9baa4f11b936f"
+  },
+  "output_sha256": {
+    "cv_results.csv": "406566c6033fc852e918457645613e35ca66c28e55ff60106b15a2e6f7684c52",
+    "selected_train_only.csv": "60f5385f1842fcf71761b44f13ec90d1c7b4d90c8844e5ffdf84a7b899355910",
+    "train_oof_predictions.csv": "7f29cc4b0dd4d8a18a4d8eaea9f850f6d40bb1cb76a3cdadb4a8aa4156cf4e4f",
+    "cv_fold_audit.csv": "f4c59a26ab853c37810c50f823fd64c13bbfeb605b4059a65aa3c412d8a63fbd",
+    "model_readiness.json": "2e82f0bc5c1b6d45b133d7c3a15f10f506744ef4fcf19c17dbb3c3761bf27d37"
+  },
+  "fold_audit": [
+    {
+      "fold": 0,
+      "n_fit": 6001,
+      "n_holdout": 3001,
+      "vocabulary_size": 25000,
+      "n_holdout_distinct_plot_groups": 3000,
+      "n_holdout_nonempty_text": 2999,
+      "warning_linear_svr_c0p1_critic_score": 0,
+      "warning_linear_svr_c0p1_audience_score": 0,
+      "warning_linear_svr_c0p1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c0p1_absolute_gap": 0,
+      "warning_linear_svr_c1_critic_score": 0,
+      "warning_linear_svr_c1_audience_score": 0,
+      "warning_linear_svr_c1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c1_absolute_gap": 0,
+      "warning_sgd_elasticnet_a0001_critic_score": 1,
+      "warning_sgd_elasticnet_a0001_audience_score": 1,
+      "warning_sgd_elasticnet_a0001_signed_gap_audience_minus_critic": 1,
+      "warning_sgd_elasticnet_a0001_absolute_gap": 1,
+      "warning_sgd_elasticnet_a001_critic_score": 0,
+      "warning_sgd_elasticnet_a001_audience_score": 0,
+      "warning_sgd_elasticnet_a001_signed_gap_audience_minus_critic": 0,
+      "warning_sgd_elasticnet_a001_absolute_gap": 0
+    },
+    {
+      "fold": 1,
+      "n_fit": 6001,
+      "n_holdout": 3001,
+      "vocabulary_size": 25000,
+      "n_holdout_distinct_plot_groups": 3000,
+      "n_holdout_nonempty_text": 2998,
+      "warning_linear_svr_c0p1_critic_score": 0,
+      "warning_linear_svr_c0p1_audience_score": 0,
+      "warning_linear_svr_c0p1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c0p1_absolute_gap": 0,
+      "warning_linear_svr_c1_critic_score": 0,
+      "warning_linear_svr_c1_audience_score": 0,
+      "warning_linear_svr_c1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c1_absolute_gap": 0,
+      "warning_sgd_elasticnet_a0001_critic_score": 1,
+      "warning_sgd_elasticnet_a0001_audience_score": 1,
+      "warning_sgd_elasticnet_a0001_signed_gap_audience_minus_critic": 1,
+      "warning_sgd_elasticnet_a0001_absolute_gap": 1,
+      "warning_sgd_elasticnet_a001_critic_score": 0,
+      "warning_sgd_elasticnet_a001_audience_score": 0,
+      "warning_sgd_elasticnet_a001_signed_gap_audience_minus_critic": 0,
+      "warning_sgd_elasticnet_a001_absolute_gap": 0
+    },
+    {
+      "fold": 2,
+      "n_fit": 6002,
+      "n_holdout": 3000,
+      "vocabulary_size": 25000,
+      "n_holdout_distinct_plot_groups": 3000,
+      "n_holdout_nonempty_text": 2998,
+      "warning_linear_svr_c0p1_critic_score": 0,
+      "warning_linear_svr_c0p1_audience_score": 0,
+      "warning_linear_svr_c0p1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c0p1_absolute_gap": 0,
+      "warning_linear_svr_c1_critic_score": 0,
+      "warning_linear_svr_c1_audience_score": 0,
+      "warning_linear_svr_c1_signed_gap_audience_minus_critic": 0,
+      "warning_linear_svr_c1_absolute_gap": 0,
+      "warning_sgd_elasticnet_a0001_critic_score": 1,
+      "warning_sgd_elasticnet_a0001_audience_score": 1,
+      "warning_sgd_elasticnet_a0001_signed_gap_audience_minus_critic": 1,
+      "warning_sgd_elasticnet_a0001_absolute_gap": 1,
+      "warning_sgd_elasticnet_a001_critic_score": 0,
+      "warning_sgd_elasticnet_a001_audience_score": 0,
+      "warning_sgd_elasticnet_a001_signed_gap_audience_minus_critic": 0,
+      "warning_sgd_elasticnet_a001_absolute_gap": 0
+    }
+  ],
+  "selection_train_cv_only": [
+    {
+      "target": "absolute_gap",
+      "best_candidate": "ridge_v04_frozen",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.0
+    },
+    {
+      "target": "audience_score",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.00760117027218722
+    },
+    {
+      "target": "critic_score",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.008958359918364883
+    },
+    {
+      "target": "signed_gap_audience_minus_critic",
+      "best_candidate": "linear_svr_c0p1",
+      "reference_to_carry_forward": "ridge_v04_frozen",
+      "model_change_warranted": false,
+      "gain_fraction": 0.0006451505468329266
+    }
+  ],
+  "limitations": [
+    "Retrospective cached text is not certified historically prerelease.",
+    "No validation/test outcome modeling, vectors or predictions are used in v0.6 (the v0.4 validation data are not re-analyzed).",
+    "v0.4 validation was inspected previously; CV gains may not transfer.",
+    "No new model is accepted or promoted on validation outcomes.",
+    "Missing-text films use empty strings and train-fold-only TF-IDF.",
+    "SGD elastic net is a stochastic optimization approximation, not exact coordinate-descent ElasticNet.",
+    "Training scores are pooled GroupKFold out-of-fold; no uncertainty intervals yet."
+  ]
+}

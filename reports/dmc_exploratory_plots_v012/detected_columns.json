@@ -1,0 +1,86 @@
+{
+  "critic_score": {
+    "column": "critic_score",
+    "method": "exact_alias:critic_score"
+  },
+  "audience_score": {
+    "column": "audience_score",
+    "method": "exact_alias:audience_score"
+  },
+  "runtime_minutes": {
+    "column": "runtime_minutes",
+    "method": "exact_alias:runtime_minutes"
+  },
+  "release_year": {
+    "column": "release_year",
+    "method": "exact_alias:release_year"
+  },
+  "release_date": {
+    "column": "release_date_theaters",
+    "method": "exact_alias:release_date_theaters"
+  },
+  "genre": {
+    "column": "genres_raw",
+    "method": "exact_alias:genres_raw"
+  },
+  "director": {
+    "column": "imdb_director_ids",
+    "method": "fuzzy_score:13"
+  },
+  "actor": {
+    "column": null,
+    "method": "not_found"
+  },
+  "writer": {
+    "column": "imdb_writer_ids",
+    "method": "fuzzy_score:13"
+  },
+  "production_company": {
+    "column": "production_company_names",
+    "method": "exact_alias:production_company_names"
+  },
+  "mpa_group": {
+    "column": "mpa_rating_group_enriched",
+    "method": "exact_alias:mpa_rating_group_enriched"
+  },
+  "mpa_raw": {
+    "column": "mpa_rating_raw_enriched",
+    "method": "exact_alias:mpa_rating_raw_enriched"
+  },
+  "language": {
+    "column": "original_language_raw",
+    "method": "exact_alias:original_language_raw"
+  },
+  "english_flag": {
+    "column": "language_english",
+    "method": "fuzzy_score:10"
+  },
+  "release_pattern": {
+    "column": "tmdb_release_pattern",
+    "method": "exact_alias:tmdb_release_pattern"
+  },
+  "documentary_flag": {
+    "column": "genre_documentary",
+    "method": "fuzzy_score:2"
+  },
+  "distributor": {
+    "column": "distributor",
+    "method": "exact_alias:distributor"
+  },
+  "film_id": {
+    "column": "film_id",
+    "method": "exact_alias:film_id"
+  },
+  "imdb_id": {
+    "column": "imdb_id",
+    "method": "exact_alias:imdb_id"
+  },
+  "rt_id": {
+    "column": null,
+    "method": "not_found"
+  },
+  "title": {
+    "column": "title",
+    "method": "exact_alias:title"
+  }
+}

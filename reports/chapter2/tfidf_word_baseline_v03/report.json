@@ -1,0 +1,70 @@
+{
+  "phase": "chapter2_2_tfidf_word_baseline",
+  "version": "v0.3",
+  "status": "PASS_V03_RETROSPECTIVE_TFIDF_TRAIN_VALIDATION_ONLY",
+  "study_type": "RETROSPECTIVE_TEXT_AS_OBSERVED_IN_CACHE_NOT_HISTORICALLY_PRERELEASE",
+  "input_shas": {
+    "corpus": "4023e05980eeff72a215fa18097c01691dedceb8ecbcc608064e9875b06158ec",
+    "targets": "28cf8752037c0d9360761a59561e63ee8867673682eff05280b3228568ce5ea2",
+    "v02_report": "f6ebdc117a56f58b45f201c7e9c61b52d1f1b7e4c8bff6ca970c0f8d5b071c45",
+    "v03_spec": "42135f1b33026235f596a5b06582c0efa09328d2bfc390b671a459efb0596b35"
+  },
+  "counts": {
+    "canonical_films": 13180,
+    "eligible_text_films": 13169,
+    "targets": 4,
+    "validation_metric_rows": 10,
+    "validation_prediction_rows": 2297
+  },
+  "diagnostics": {
+    "n_train": 9002,
+    "n_validation": 2297,
+    "n_test_not_scored": 1881,
+    "missing_train": 7,
+    "missing_validation": 4,
+    "conflicted_train": 19,
+    "conflicted_validation": 1,
+    "vocabulary_size": 25000,
+    "train_matrix_nnz": 501470,
+    "validation_matrix_nnz": 113530,
+    "train_matrix_shape": [
+      9002,
+      25000
+    ],
+    "validation_matrix_shape": [
+      2297,
+      25000
+    ],
+    "test_transform_or_prediction_performed": false
+  },
+  "methods": {
+    "features": "fixed word unigram/bigram TF-IDF fitted only on train",
+    "models": [
+      "dummy mean",
+      "ridge alpha=10",
+      "derived ridge gap comparisons"
+    ],
+    "scoring": "validation only, no hyperparameter selection",
+    "trained_on": "train",
+    "scored_on": "validation",
+    "test": "untransformed and unscored"
+  },
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1"
+  },
+  "output_sha256": {
+    "validation_metrics.csv": "8c244e7719facf90c92958ce41d258473e19efcc1e94cff5c9322fdf35765d0f",
+    "validation_predictions.csv": "f6a40fb2a91bc76ab78e0914f9785a08f7c6f3224fc9a8cfa287f370b63c578d"
+  },
+  "caveats": [
+    "Cached descriptions are NOT certified to predate theatrical release.",
+    "No retrospective model run is a legitimate historical pre-release forecast.",
+    "The original final test cohort has been used in earlier research and is not untouched for the overall thesis.",
+    "Current v0.3 results are exploratory first baselines, not finalized model selection.",
+    "Missing-text films retained as zero TF-IDF vectors; no leakage-based imputation.",
+    "Only 0.2% of films have missing text; 23 source conflicts have target-blind deterministic selection."
+  ]
+}

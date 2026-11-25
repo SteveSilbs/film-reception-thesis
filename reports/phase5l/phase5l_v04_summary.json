@@ -1,0 +1,166 @@
+{
+  "causal_claims_made": 0,
+  "mean_age_tests": 6,
+  "models": [
+    {
+      "eligible_creators": 3466,
+      "mean_age_p_holm": 5.459284071107659e-35,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -1.7321754015657476,
+      "mean_personal_best_age": 41.76985958838238,
+      "opportunity_expected_mean_age": 43.50203498994812,
+      "outcome": "critic_score",
+      "role": "actor",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.03796577419786639,
+          "expected_opportunity_share": 0.21982767071642767,
+          "observed_best_share": 0.18186189651856124,
+          "p_bh": 1.1451916856060417e-13,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.03923615460156859,
+          "expected_opportunity_share": 0.2938086617092604,
+          "observed_best_share": 0.333044816310829,
+          "p_bh": 1.5538565723011694e-12,
+          "significant_fdr05": true
+        }
+      }
+    },
+    {
+      "eligible_creators": 3466,
+      "mean_age_p_holm": 9.263649678088658e-10,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -0.8548432223005044,
+      "mean_personal_best_age": 42.64719176764762,
+      "opportunity_expected_mean_age": 43.50203498994812,
+      "outcome": "audience_score",
+      "role": "actor",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.012624362387902939,
+          "expected_opportunity_share": 0.21982767071642767,
+          "observed_best_share": 0.2072033083285247,
+          "p_bh": 0.011011708447765022,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.029426575836421446,
+          "expected_opportunity_share": 0.2938086617092604,
+          "observed_best_share": 0.32323523754568184,
+          "p_bh": 7.675267944313835e-08,
+          "significant_fdr05": true
+        }
+      }
+    },
+    {
+      "eligible_creators": 526,
+      "mean_age_p_holm": 1.0951070245608445e-26,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -3.6428894818314563,
+      "mean_personal_best_age": 44.282794676806084,
+      "opportunity_expected_mean_age": 47.925684158637544,
+      "outcome": "critic_score",
+      "role": "director",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.11431522686579852,
+          "expected_opportunity_share": 0.2594356324424779,
+          "observed_best_share": 0.14512040557667932,
+          "p_bh": 1.1451916856060417e-13,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.07084584875814762,
+          "expected_opportunity_share": 0.10279166708469144,
+          "observed_best_share": 0.17363751584283907,
+          "p_bh": 4.202990837859039e-10,
+          "significant_fdr05": true
+        }
+      }
+    },
+    {
+      "eligible_creators": 526,
+      "mean_age_p_holm": 1.1942230287683119e-17,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -2.9329718645944474,
+      "mean_personal_best_age": 44.992712294043095,
+      "opportunity_expected_mean_age": 47.925684158637544,
+      "outcome": "audience_score",
+      "role": "director",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.09498696324095696,
+          "expected_opportunity_share": 0.2594356324424779,
+          "observed_best_share": 0.1644486692015209,
+          "p_bh": 5.170236979094846e-10,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.05183444191404115,
+          "expected_opportunity_share": 0.10279166708469144,
+          "observed_best_share": 0.15462610899873258,
+          "p_bh": 3.816476480573567e-06,
+          "significant_fdr05": true
+        }
+      }
+    },
+    {
+      "eligible_creators": 677,
+      "mean_age_p_holm": 4.737451507911184e-22,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -3.13341004601527,
+      "mean_personal_best_age": 43.947316592811426,
+      "opportunity_expected_mean_age": 47.0807266388267,
+      "outcome": "critic_score",
+      "role": "writer",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.0829062128795431,
+          "expected_opportunity_share": 0.24218735517397932,
+          "observed_best_share": 0.15928114229443624,
+          "p_bh": 3.710668218285431e-11,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.07835623652748566,
+          "expected_opportunity_share": 0.1469022568255424,
+          "observed_best_share": 0.22525849335302806,
+          "p_bh": 8.770844580150259e-12,
+          "significant_fdr05": true
+        }
+      }
+    },
+    {
+      "eligible_creators": 677,
+      "mean_age_p_holm": 7.661220080652791e-10,
+      "mean_age_significant_holm05": true,
+      "mean_best_age_shift_years": -2.023365732869036,
+      "mean_personal_best_age": 45.05736090595765,
+      "opportunity_expected_mean_age": 47.0807266388267,
+      "outcome": "audience_score",
+      "role": "writer",
+      "stage_results": {
+        "older": {
+          "excess_share": -0.06050345561711079,
+          "expected_opportunity_share": 0.24218735517397932,
+          "observed_best_share": 0.18168389955686853,
+          "p_bh": 1.4622855886001137e-06,
+          "significant_fdr05": true
+        },
+        "young": {
+          "excess_share": 0.0515221646417151,
+          "expected_opportunity_share": 0.1469022568255424,
+          "observed_best_share": 0.19842442146725747,
+          "p_bh": 4.719883623848477e-06,
+          "significant_fdr05": true
+        }
+      }
+    }
+  ],
+  "ready_for_interpretation": true,
+  "role_outcome_models": 6,
+  "stage_tests": 12,
+  "version": "creator_age_personal_best_permutation_null_v0.4"
+}

@@ -1,0 +1,18 @@
+entity_type,ranking_family,entity_id,entity_name,film_count,mean_critic_score,mean_audience_score,mean_signed_gap,rank,ranking_metric_value,bootstrap_top10_probability
+actor,divisiveness,nm6466214,Josephine Langford,5,13.2,75.2,62,1,32.0490136571,0.755
+director,divisiveness,nm1625338,Dinesh D'Souza,4,9.5,81.25,71.75,1,32.6953717754,0.994
+genre,divisiveness,genre::holiday,Holiday,152,49.8355263158,56.8355263158,7,1,19.2514518818,0.997
+production_company,divisiveness,tmdb_company::3096,Tyler Perry Studios,17,26.8823529412,67.5882352941,40.7058823529,1,31.9531557354,0.951
+writer,divisiveness,nm1625338,Dinesh D'Souza,4,9.5,81.25,71.75,1,32.6953717754,0.98
+actor,highest_joint_reception,nm0504897,Tony Leung Chiu-wai,10,83.9,86.6,2.7,1,71.7021623672,0.601
+director,highest_joint_reception,nm0000217,Martin Scorsese,27,83.3333333333,79.2592592593,-4.07407407407,1,74.5250789484,0.93
+genre,highest_joint_reception,genre::anime,Anime,54,80.0185185185,84.0740740741,4.05555555556,1,76.8131757398,1
+production_company,highest_joint_reception,tmdb_company::66478,Artemis Rising,24,89.7916666667,85.4166666667,-4.375,1,78.4537623851,0.999
+writer,highest_joint_reception,nm0598531,Mark Monroe,18,86.0555555556,82.7222222222,-3.33333333333,1,75.2295686104,0.934
+actor,lowest_joint_reception,nm0001705,Rob Schneider,16,19.5625,44,24.4375,1,42.8744455469,0.615
+director,lowest_joint_reception,nm0783536,Aaron Seltzer,7,2.28571428571,28.4285714286,26.1428571429,1,41.9844461305,1
+director,lowest_joint_reception,nm0294997,Jason Friedberg,7,2.28571428571,28.4285714286,26.1428571429,1,41.9844461305,1
+genre,lowest_joint_reception,genre::horror,Horror,1199,50.9924937448,47.2085070892,-3.78398665555,1,49.1958110705,1
+production_company,lowest_joint_reception,tmdb_company::3604,Grindstone Entertainment Group,35,20.3142857143,32.4,12.0857142857,1,33.9719018715,1
+writer,lowest_joint_reception,nm0783536,Aaron Seltzer,12,12.8333333333,36.4166666667,23.5833333333,1,40.9879811008,0.997
+writer,lowest_joint_reception,nm0294997,Jason Friedberg,12,12.8333333333,36.4166666667,23.5833333333,1,40.9879811008,0.999

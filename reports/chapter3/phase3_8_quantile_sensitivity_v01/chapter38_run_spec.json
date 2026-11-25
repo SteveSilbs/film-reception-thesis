@@ -1,0 +1,37 @@
+{
+  "phase": "CH38_QUANTILE_SENSITIVITY_V01",
+  "source_hashes": {
+    "master": "d8365233e31d46ddb00c6f8585092f64aad2a6f05c5ae8068b20ddc642a3aef2",
+    "quantile_coeffs": "718fc6a75825bd673d8d0d1e689cb983a5733a72a0d4d3b324bd1813cadac00c",
+    "quantile_fit_audit": "74a59c8cfc914eecbc725cdb1ed402f3df4ec702848c27038ee68d486b0601af",
+    "prior_run_audit": "a56619f69c361066c0388d4ee88de0b6990ed07e380603059afaad8573196e36"
+  },
+  "original_phase37_hashes": {
+    "spec": "b352c865371e2a5e43068ed332356046be880d87c1cb046d2b6eb812a69739b8",
+    "draws": "8d0ff4fcec8222bdc0d7a1aec5aba44b9516193e2d38a0c98d272267bcfd801a",
+    "tests": "4a62d38fc9dcc26209b8edf3ce80534bcc81abcccd441e74aeb6fb1122926f0c",
+    "parity": "7a67e253c401c8e0ad3f1fa22103c11fee22ff28f116d4d38467bc4b8813f630"
+  },
+  "bootstrap_reps": 299,
+  "seed": 2026,
+  "original_phase37_bootstrap_reps": 99,
+  "hypotheses": [
+    {
+      "id": "D01",
+      "target": "critic_score",
+      "feature": "genre_documentary",
+      "comparison": "q90_minus_q10"
+    },
+    {
+      "id": "G01",
+      "target": "absolute_gap",
+      "feature": "release_year_per_decade",
+      "comparison": "q90_minus_q10"
+    }
+  ],
+  "frozen_ch37_script_sha256": "26de9226a95c2b603fa35ea3925db8f3716de6e4638896fd17797838534cd3f2",
+  "status": "PASS_POST_SELECTION_QUANTILE_SENSITIVITY",
+  "bootstrap_successes": 299,
+  "period_comparisons_evaluable": 8,
+  "interpretation": "EXPLORATORY_ONLY_NOT_CONFIRMATORY_OR_CAUSAL"
+}

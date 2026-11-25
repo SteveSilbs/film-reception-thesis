@@ -1,0 +1,34 @@
+{
+  "actor_interpretive_boundary": "IMDb title.principals is a principal-credit table, not an exhaustive acting filmography. Therefore actor debut is earliest observed principal movie acting credit and must not be labeled a guaranteed first-ever acting job.",
+  "career_age_definition": "release_year_minus_reconstructed_IMDb_role_specific_movie_debut_year",
+  "career_stages": {
+    "early": "0-9",
+    "late": "20+",
+    "middle": "10-19"
+  },
+  "debut_age_groups": {
+    "early_entrant": "<=25",
+    "late_starter": ">=35",
+    "typical_entrant": "26-34",
+    "very_late_sensitivity": ">=40"
+  },
+  "debut_definition_by_role": {
+    "actor": "earliest_observed_IMDb_principal_movie_acting_credit_not_guaranteed_first_ever_acting_credit",
+    "director": "earliest_observed_IMDb_title_crew_movie_directing_credit",
+    "writer": "earliest_observed_IMDb_title_crew_movie_writing_credit"
+  },
+  "frozen_future_primary_test": "Within late starters (debut age >=35), estimate early true-career stage (0-9 years) versus middle true-career stage (10-19 years), separately by role and critic/audience outcome, with creator and release-year fixed effects and two-way creator/film clustered standard errors.",
+  "frozen_secondary_test": "In the broader eligible sample, test whether the early-versus-middle career-stage contrast differs for late starters using career-stage x late-starter interactions.",
+  "outcomes_loaded_in_v01": false,
+  "phase": "Phase 5M v0.1.1",
+  "purpose": "Correct Phase 5L career-age left truncation using earliest qualifying IMDb movie credits and freeze a late-starter falsification before reception outcomes are reopened.",
+  "reception_comparisons_performed": 0,
+  "source_year_reconciliation": {
+    "effective_debut_uses_DMC_year_only_for_permitted_positive_gap": true,
+    "larger_positive_gap_fails_closed": true,
+    "maximum_auto_reconciled_positive_gap_years": 1,
+    "raw_IMDb_year_preserved": true
+  },
+  "status": "OUTCOME_BLIND_TRUE_DEBUT_RECONSTRUCTION_AND_FALSIFICATION_DESIGN_FREEZE",
+  "version": "phase5m_true_debut_late_starter_design_freeze_v0.1.1"
+}

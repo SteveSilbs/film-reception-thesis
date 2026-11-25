@@ -1,0 +1,3 @@
+target,candidate,reference,pooled_outer_rows,mae_improvement_hgb_vs_reference,ci_low,ci_high,bootstrap_reps
+critic_score,hgb_nested_selected,rf63_all_features,5875,-0.36050878410053544,-0.48761016807753593,-0.22666584687280994,500
+critic_score,hgb_nested_selected,median_dummy,5875,5.269794926553197,4.975316687048739,5.598616776460306,500

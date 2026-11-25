@@ -1,0 +1,52 @@
+{
+  "classification_threshold_tuned": false,
+  "core_predictor_features_used": 37,
+  "development_rows_used_for_refit": 11299,
+  "development_years": "1970-2018",
+  "feature_selection_performed": false,
+  "film_rows_in_provisional_corpus": 13180,
+  "final_test_rows_used": 1881,
+  "final_test_years": "2019-2023",
+  "frozen_final_model_fits_completed": 3,
+  "hyperparameter_search_performed": false,
+  "input_hashes": {
+    "phase1b_core_predictor_matrix_v01_parquet_sha256": "80d7600c28c1078437a1612885adabc19155cce24fc64583ef8c68e425665995",
+    "phase1c_design_freeze_json_sha256": "5fa9dcf351b0394da15fd7f4a3090250ac10e6e99c7b703324e25d1c5bbb6f39",
+    "phase1c_outcomes_v01_parquet_sha256": "3b0de3acd38b74be26c188e8b2047477beaff998ec3c7bfa16a12c85f19b256e",
+    "phase1c_temporal_split_assignments_v01_parquet_sha256": "c5ff23230264ff3c1163a9f00b52687bad2c1021dac30938352beedff4993e33",
+    "phase2a_output_hash_manifest_sha256": "28125f11e6ebb6dbe52612303b9b5153f5d7a7a6c4910e1bf8b0411c0ff0f17b",
+    "phase2b_final_model_specifications_json_sha256": "0f8d852c1ab612a26839f18b9d9919d9e9ed457fcaad577791e73c25670cfe1e",
+    "phase2b_output_hash_manifest_sha256": "ec51e8117cfa8a66d6e34bad54569a0758e72fd083fd9850a5e01fb61281dcf0"
+  },
+  "model_family_selection_performed": false,
+  "next_stage": "Phase_3_interpretation_error_analysis_and_predeclared_sensitivity_work_after_primary_test",
+  "phase": "Phase_2C_v0.1_one_time_final_evaluation_on_2019_2023",
+  "phase0b_scope_rows_reclassified": 0,
+  "post_primary_changes_must_be_sensitivity_or_exploratory": true,
+  "primary_model_specifications_locked_after_final_test": true,
+  "primary_test_consumed": true,
+  "probability_calibration_performed": false,
+  "secondary_predictors_used": 0,
+  "selected_model_specifications": {
+    "primary_gap_direction_t10": {
+      "config_id": "hgb_lr_0.05_leaves_31_l2_1",
+      "final_test_primary_metric": 0.42017065411919985,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "macro_f1"
+    },
+    "secondary_polarization_binary": {
+      "config_id": "hgb_lr_0.1_leaves_31_l2_0",
+      "final_test_primary_metric": 0.520039205415744,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "balanced_accuracy"
+    },
+    "secondary_score_gap_regression": {
+      "config_id": "hgb_lr_0.05_leaves_15_l2_1",
+      "final_test_primary_metric": 19.267172934487515,
+      "model_id": "hist_gradient_boosting",
+      "primary_metric": "mae"
+    }
+  },
+  "target_encoding_used": false,
+  "training_warning_rows": 0
+}
